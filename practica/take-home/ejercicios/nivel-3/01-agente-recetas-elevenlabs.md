@@ -32,7 +32,7 @@ Entregá un repositorio que funcione con el agente y sus herramientas: al menos 
 
 **Además:** un README, instrucciones para configurar la clave de la API (sin subirla al repositorio), al menos una prueba y una forma simple de evaluar si las respuestas son buenas.
 
-**Límites:** ponete un tope de 4 a 8 horas. En FDE se reportan trabajos para casa de 4 a 15 horas; algunas guías hablan de 4 a 16 horas, sin verificar. Nada de claves en el repositorio. El modelo de IA lo elegís vos, y lo dejás escrito.
+**Límites:** ponete un tope de 4 a 8 horas. En FDE se reportan trabajos para casa de 4 a 15 horas. Nada de claves en el repositorio. El modelo de IA lo elegís vos, y lo dejás escrito.
 
 ## Qué suelen evaluar
 

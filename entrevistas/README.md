@@ -39,7 +39,7 @@ El comportamiento no tiene una sola parada: en Palantir y ElevenLabs las pregunt
 | Página | Para qué te sirve |
 | --- | --- |
 | [Entrevistas por empresa](por-empresa.md) | Ronda por ronda, cómo entrevistan Palantir, Google, OpenAI, Anthropic, Sierra y otras |
-| [Banco de preguntas reales](preguntas-reales.md) | 77 preguntas reportadas por candidatos, ordenadas por tipo de ronda |
+| [Banco de preguntas reales](preguntas-reales.md) | 75 preguntas reportadas por candidatos, ordenadas por tipo de ronda |
 | [Por qué rechazan y qué elogian](por-que-rechazan.md) | Los errores que más se repiten y lo que los entrevistadores destacaron |
 
 Antes de aceptar una oferta, revisá [cómo leer un aviso de FDE](../rol/README.md#como-leer-un-aviso-de-fde) y las preguntas para hacerle al entrevistador.
