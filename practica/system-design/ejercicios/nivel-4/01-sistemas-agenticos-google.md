@@ -125,7 +125,7 @@ En los relatos FDE de system design de agentes (y en la [plantilla de esta ronda
 
 - Blind, GenAI FDE L5, «coding is standard, and rrk is system design but focus heavily on applied agentic system»: [teamblind.com/post/…](https://www.teamblind.com/post/google-cloud-genai-forward-deployed-engineer-l5-what-do-they-actually-ask-tq1ilmve)
 - Relato de segunda mano (Chill Interview), 07/2026, Blind: [teamblind.com/post/…](https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4)
-- Resumen en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y en el [banco](../../../../entrevistas/preguntas-reales.md)
+- Resumen en [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y en el [banco](../../../../entrevistas/preguntas-reales.md)
 
 **Lo que reporta la fuente (resumen, no texto oficial):** diseño de sistemas agénticos: escalar, guardrails, monitoreo y qué hacer si el agente queda en loop o actúa sin avanzar. Orquestación, humano en el circuito. Según Blind (06/2026), la ronda RRK es system design con mucho foco en agentes aplicados. En otro relato podías elegir un enfoque de workflow o uno enterprise.
 

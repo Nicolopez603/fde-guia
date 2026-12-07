@@ -86,7 +86,7 @@ La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. E
 
 **Etiqueta:** Consigna original (según fuente) en la pregunta citada; el resto, reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Wonderful (Estambul), FDE, Glassdoor, relato propio (original leído), 18/08/2026 (el banco lo data en 08/2026). [glassdoor.com.ar/Entrevista/Wonderful-…](https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm). El loop: 30 min con hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso. Lo rechazaron 3 días después sin explicación. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Wonderful (Estambul), FDE, Glassdoor, relato propio (original leído), 18/08/2026 (el banco lo data en 08/2026). [glassdoor.com.ar/Entrevista/Wonderful-…](https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm). El loop: 30 min con hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso. Lo rechazaron 3 días después sin explicación. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** «A bank wants to improve its VIP contact service lines. What would you do?» Se espera que lo aclares con preguntas, paso a paso.
 

@@ -86,7 +86,7 @@ Criterios de [esta ronda](../../README.md). En un FDE, un cliente que explota en
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Anthropic. El [banco](../../../../entrevistas/preguntas-reales.md) y el README de DSA: «Armar el cliente de una API, 15/04/2026» (y un glassdoor 18/03/2026 en el loop). También figura en [debugging](../../../debugging/README.md) y en coding. Tratalo como el mismo tema en formato take-home: un cliente usable, no un one-liner. Loop: [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Anthropic. El [banco](../../../../entrevistas/preguntas-reales.md) y el README de DSA: «Armar el cliente de una API, 15/04/2026» (y un glassdoor 18/03/2026 en el loop). También figura en [debugging](../../../debugging/README.md) y en coding. Tratalo como el mismo tema en formato take-home: un cliente usable, no un one-liner. Loop: [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Armar el cliente de una API. No está la API oficial ni si era take-home o live en todos los relatos.
 

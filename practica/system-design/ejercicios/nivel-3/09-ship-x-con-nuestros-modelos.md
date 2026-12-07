@@ -104,7 +104,7 @@ Si la pregunta existiera en un loop, el comentario la encuadra como *product* sy
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La frase entre comillas es lo que reporta la fuente; **X no está especificado** y la fuente misma está sin verificar.
 
-**Fuente:** comentario anónimo, supuesto ex SA de OpenAI, Reddit, 05/2026, **sin verificar**. [r/cscareerquestionsuk](https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/). Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** comentario anónimo, supuesto ex SA de OpenAI, Reddit, 05/2026, **sin verificar**. [r/cscareerquestionsuk](https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/). Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente:** product system design: «how would you ship x with our models». El mismo comentario habla de coding práctico (conectar APIs, tareas chicas de infra) y take-homes de 4 a 8 horas, nivel prototipo y con README claro. Eso no forma parte de esta consigna, solo da contexto del comentario.
 

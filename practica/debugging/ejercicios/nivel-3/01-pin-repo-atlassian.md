@@ -87,7 +87,7 @@ En el relato es extensión + tests en código ajeno, con IA. La [plantilla de de
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). El loop: coding con IA en un repo existente (HackerRank): validar el cambio de PIN, impedir que se reusen los últimos 3 y agregar tests unitarios desde cero. [banco](../../../../entrevistas/preguntas-reales.md); [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). El loop: coding con IA en un repo existente (HackerRank): validar el cambio de PIN, impedir que se reusen los últimos 3 y agregar tests unitarios desde cero. [banco](../../../../entrevistas/preguntas-reales.md); [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Validar el cambio de PIN de seguridad, después impedir que se reusen los últimos 3 PIN y agregar tests unitarios desde cero, en un repo existente, con asistente de IA. No está el repo ni los tests oficiales.
 

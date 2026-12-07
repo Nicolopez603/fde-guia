@@ -100,7 +100,7 @@ En este relato de C3 el foco reportado es clásico: datos, OOP, DB y ACID, no un
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. El nombre «Google Cars» y la analogía con Google Flights sí aparecen en la fuente; el resto del brief no.
 
-**Fuente:** C3 AI, Senior FDE, relato propio con oferta, 15/08/2026. Reddit r/OfferEngineering: [reddit.com/r/OfferEngineering/comments/1vopzug/…](https://www.reddit.com/r/OfferEngineering/comments/1vopzug/c3_ai_senior_forward_deployed_engineer_fde/). El banco lo data en 08/2026. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** C3 AI, Senior FDE, relato propio con oferta, 15/08/2026. Reddit r/OfferEngineering: [reddit.com/r/OfferEngineering/comments/1vopzug/…](https://www.reddit.com/r/OfferEngineering/comments/1vopzug/c3_ai_senior_forward_deployed_engineer_fde/). El banco lo data en 08/2026. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente:** diseñar un «Google Cars», como Google Flights pero de autos: modelo de datos, OOP, base de datos y ACID.
 

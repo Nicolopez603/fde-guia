@@ -19,7 +19,7 @@ Lo que cuentan los candidatos y lo poco que publican las empresas: qué rondas h
 
 | Página | Para qué te sirve |
 | --- | --- |
-| [Loops por empresa](loops-por-empresa.md) | Ronda por ronda, cómo entrevistan Palantir, Google, OpenAI, Anthropic, Sierra y otras |
+| [Entrevistas por empresa](por-empresa.md) | Ronda por ronda, cómo entrevistan Palantir, Google, OpenAI, Anthropic, Sierra y otras |
 | [Banco de preguntas reales](preguntas-reales.md) | 77 preguntas reportadas por candidatos, ordenadas por tipo de ronda |
 | [Por qué rechazan y qué elogian](por-que-rechazan.md) | Los errores que más se repiten y lo que los entrevistadores destacaron |
 
@@ -31,4 +31,4 @@ Cada dato lleva su origen al pie de cada empresa. «Relato propio» es alguien c
 
 ---
 
-[← Qué es un FDE](../rol/README.md) · [Loops por empresa →](loops-por-empresa.md)
+[← Qué es un FDE](../rol/README.md) · [Entrevistas por empresa →](por-empresa.md)

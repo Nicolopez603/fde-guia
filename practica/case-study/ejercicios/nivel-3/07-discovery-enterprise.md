@@ -87,7 +87,7 @@ La fuente arma el caso alrededor de discovery, seguridad y adopción, no de un m
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Anthropic, AgenticPrep Discuss, relato propio anónimo, s/f. [agenticprep.ai/discuss](https://agenticprep.ai/discuss). [banco](../../../../entrevistas/preguntas-reales.md); [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Anthropic, AgenticPrep Discuss, relato propio anónimo, s/f. [agenticprep.ai/discuss](https://agenticprep.ai/discuss). [banco](../../../../entrevistas/preguntas-reales.md); [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Escenario enterprise ambiguo: discovery del workflow, scope del piloto, revisión de seguridad, rollout y métricas de adopción. No hay un dominio oficial (no dice «es de tal industria»).
 

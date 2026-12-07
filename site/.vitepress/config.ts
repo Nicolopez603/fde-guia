@@ -59,6 +59,11 @@ const PRACTICA_ORDER = [
   'take-home'
 ]
 
+// Orden de lectura de las páginas sueltas de cada sección (el resto va alfabético).
+const FILE_ORDER: Record<string, string[]> = {
+  entrevistas: ['por-empresa.md', 'preguntas-reales.md', 'por-que-rechazan.md']
+}
+
 const ROUND_CHILD_ORDER = ['ejercicios', 'ejemplos']
 
 function isMarkdown(name: string): boolean {
@@ -164,7 +169,7 @@ function folderItems(relDir: string, opts?: { collapsed?: boolean; childOrder?: 
   }
 
   // Archivos sueltos (materiales, plantillas) al final, después de los niveles.
-  for (const name of sortNames(files)) {
+  for (const name of sortNames(files, FILE_ORDER[relDir])) {
     const rel = relDir ? `${relDir}/${name}` : name
     items.push(fileItem(rel, name.replace(/\.md$/, '')))
   }

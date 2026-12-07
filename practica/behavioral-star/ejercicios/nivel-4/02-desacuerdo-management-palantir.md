@@ -69,7 +69,7 @@ R: qué se decidió y qué aprendiste.
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** [`../README.md`](../../README.md): «go against management / skip a process / break a rule» — Palantir, 11/2025 y 02/2026. Loop: [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** [`../README.md`](../../README.md): «go against management / skip a process / break a rule» — Palantir, 11/2025 y 02/2026. Loop: [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** El tema, como está resumido en esta ronda. No está el texto oficial ni el año exacto de cada frase en un único relato citado acá.
 

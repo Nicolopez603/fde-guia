@@ -102,7 +102,7 @@ El relato solo dice «deduplication store, foco en IA». En una ronda FDE de IA 
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** DevRev, Glassdoor, relatos propios (original leído), 15/06, 16/07 y 13/08/2026. El banco data el prompt en 06/2026. [glassdoor.com.ar/Entrevista/DevRev-…](https://www.glassdoor.com.ar/Entrevista/DevRev-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE5463314.0,6_KO7,32.htm). En el loop de este repo: en Applied AI, la segunda técnica fue toda sobre IA, por ejemplo diseñar un deduplication store. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** DevRev, Glassdoor, relatos propios (original leído), 15/06, 16/07 y 13/08/2026. El banco data el prompt en 06/2026. [glassdoor.com.ar/Entrevista/DevRev-…](https://www.glassdoor.com.ar/Entrevista/DevRev-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE5463314.0,6_KO7,32.htm). En el loop de este repo: en Applied AI, la segunda técnica fue toda sobre IA, por ejemplo diseñar un deduplication store. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente:** diseñar un deduplication store, con foco en IA. No detalla el dominio (tickets, contactos, docs, etc.) ni el enunciado oficial.
 

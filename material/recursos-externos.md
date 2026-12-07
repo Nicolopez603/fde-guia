@@ -16,7 +16,7 @@ Prioridad, en este repo: **imprescindible** (entra en la práctica de una ronda 
 | Recurso | Prioridad | Para qué, en este repo | Cuándo |
 | --- | --- | --- | --- |
 | [Guía de decomposition (#3)](#3-guía-de-decomposition) | Imprescindible | [Decomposition interview](../practica/decomposition-interview/README.md) y [case study](../practica/case-study/README.md) | Desde el principio, junto con los simulacros de esas rondas |
-| [Handbook de entrevistas (#4)](#4-handbook-de-entrevistas) | Útil | Loops en [`entrevistas/loops-por-empresa.md`](../entrevistas/loops-por-empresa.md), system design, evals | Al empezar (loops y preguntas); después, para RAG, agentes y evals |
+| [Handbook de entrevistas (#4)](#4-handbook-de-entrevistas) | Útil | Loops en [`entrevistas/por-empresa.md`](../entrevistas/por-empresa.md), system design, evals | Al empezar (loops y preguntas); después, para RAG, agentes y evals |
 | [Notebooks en Colab (#2)](#2-notebooks-en-colab) | Útil | La parte técnica: APIs, RAG, evals, agentes, *serving* | Al empezar, para no llegar en blanco a un curso técnico; después, como laboratorio |
 | [Awesome FDE Roadmap (#1)](#1-awesome-fde-roadmap) | Útil | Case study / discovery: marco C.A.S.E. y plantilla de *site survey* | Al practicar un case de 45 min, o un discovery tipo «primera semana» |
 | [The FDE Handbook (#7)](#7-the-fde-handbook) | Útil | El trabajo en el cliente: discovery, producción, *handoff* | Cuando armes un proyecto de punta a punta, o tomes un curso de trabajo con clientes |
@@ -56,9 +56,9 @@ Esta ronda del repo ya tiene su propia rúbrica (priorizar, compañero, cliente,
 
 [bicced/ai-engineer-interview-handbook](https://github.com/bicced/ai-engineer-interview-handbook) — CC BY 4.0 (se puede reusar con atribución). Último commit y release `v2026.11`: 3/11/2026.
 
-Un handbook en Markdown (12 temas: del rol a loops por empresa, más banco de preguntas y flashcards) y un **PDF de 113 páginas** en los [releases](https://github.com/bicced/ai-engineer-interview-handbook/releases/latest/download/ai-engineer-fde-interview-handbook.pdf) (comprobado el 6/12/2026: el archivo existe y se descarga). El contenido de los loops se pudo leer en el Markdown de [`topics/12-companies.md`](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md); no hizo falta transcribir el PDF.
+Un handbook en Markdown (12 temas: del rol a entrevistas por empresa, más banco de preguntas y flashcards) y un **PDF de 113 páginas** en los [releases](https://github.com/bicced/ai-engineer-interview-handbook/releases/latest/download/ai-engineer-fde-interview-handbook.pdf) (comprobado el 6/12/2026: el archivo existe y se descarga). El contenido de los loops se pudo leer en el Markdown de [`topics/12-companies.md`](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md); no hizo falta transcribir el PDF.
 
-Cubre LLM, *prompts*, RAG, agentes y MCP, evals, producción, system design, behavioral de FDE, un playbook por tipo de ronda, y procesos de Anthropic, OpenAI, Palantir y otras. Separa lo oficial de lo que cuentan candidatos, y fecha las fuentes. Un resumen de lo que dice de esos tres loops, y en qué se diferencia de lo que ya está en este repo, está en [`entrevistas/loops-por-empresa.md`](../entrevistas/loops-por-empresa.md#un-handbook-de-noviembre-de-2026).
+Cubre LLM, *prompts*, RAG, agentes y MCP, evals, producción, system design, behavioral de FDE, un playbook por tipo de ronda, y procesos de Anthropic, OpenAI, Palantir y otras. Separa lo oficial de lo que cuentan candidatos, y fecha las fuentes. Un resumen de lo que dice de esos tres loops, y en qué se diferencia de lo que ya está en este repo, está en [`entrevistas/por-empresa.md`](../entrevistas/por-empresa.md#un-handbook-de-noviembre-de-2026).
 
 **Cuándo usarlo.** Al empezar, para loops y para ensayar preguntas en voz alta. Más adelante, los temas de RAG, agentes y evals. No pisa los relatos que ya tenemos: es otra fuente, compilada, de noviembre de 2026.
 

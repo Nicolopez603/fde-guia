@@ -116,7 +116,7 @@ Si terminás antes: tests extra, o una nota de complejidad. No empieces un cuart
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Palantir FDE Londres, Glassdoor, 10/2026, banco: «HackerRank de 60 minutos con 3 preguntas: dos tipo LeetCode fácil y una media.» Loop: [Glassdoor Londres](https://www.glassdoor.es/Entrevista/Palantir-Technologies-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE236375.0,21_KO22,47.htm). ElevenLabs: CodeSignal 60 min, 3 ejercicios (2 fáciles, 1 difícil), relato de Madrid; Aced/Glassdoor en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md). El formato es lo que está reportado; los problemas no.
+**Fuente:** Palantir FDE Londres, Glassdoor, 10/2026, banco: «HackerRank de 60 minutos con 3 preguntas: dos tipo LeetCode fácil y una media.» Loop: [Glassdoor Londres](https://www.glassdoor.es/Entrevista/Palantir-Technologies-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE236375.0,21_KO22,47.htm). ElevenLabs: CodeSignal 60 min, 3 ejercicios (2 fáciles, 1 difícil), relato de Madrid; Aced/Glassdoor en [`por-empresa.md`](../../../../entrevistas/por-empresa.md). El formato es lo que está reportado; los problemas no.
 
 **Lo que reporta la fuente:** El formato (60 min, 3 preguntas, dos easy y una media/difícil). No hay los tres enunciados oficiales.
 

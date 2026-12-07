@@ -94,7 +94,7 @@ En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, rest
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Palantir, relato propio, 12/02/2026. Reddit r/InterviewCoderHQ (new grad): [reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/…](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/). El banco data el prompt en 02/2026. El loop de este repo: decomposition 45–60 min, problema vago (habitaciones de hospital o cadena de suministro), te cambian los requisitos a mitad de camino. Ver [banco](../../../../entrevistas/preguntas-reales.md) y [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Palantir, relato propio, 12/02/2026. Reddit r/InterviewCoderHQ (new grad): [reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/…](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/). El banco data el prompt en 02/2026. El loop de este repo: decomposition 45–60 min, problema vago (habitaciones de hospital o cadena de suministro), te cambian los requisitos a mitad de camino. Ver [banco](../../../../entrevistas/preguntas-reales.md) y [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Un hospital quiere optimizar la asignación de habitaciones según departamento, urgencia y disponibilidad de médicos. Te cambian los requisitos en el medio. No está el enunciado oficial ni los números del hospital.
 

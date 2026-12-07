@@ -90,7 +90,7 @@ Misma ronda de decomp de Palantir: aclarar, modelar, restricciones, trade-offs, 
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Palantir, relato propio, 02/2026 (mismo tipo de decomp que el hospital; el loop habla de «armar una cadena de suministro»). [banco](../../../../entrevistas/preguntas-reales.md); [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md). Relato new grad, 12/02/2026: [r/InterviewCoderHQ](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/).
+**Fuente:** Palantir, relato propio, 02/2026 (mismo tipo de decomp que el hospital; el loop habla de «armar una cadena de suministro»). [banco](../../../../entrevistas/preguntas-reales.md); [`por-empresa.md`](../../../../entrevistas/por-empresa.md). Relato new grad, 12/02/2026: [r/InterviewCoderHQ](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/).
 
 **Lo que reporta la fuente:** Una red de depósitos y rutas con costos y capacidades distintas: minimizar el costo de entrega cubriendo la demanda. ¿Qué pasa si se cae un depósito o se dispara la demanda?
 

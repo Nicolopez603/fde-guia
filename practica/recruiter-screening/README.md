@@ -4,7 +4,7 @@
 
 El primer llamado: si hay match suficiente para seguir (motivación, comunicación, expectativa vs. banda) y si el recruiter puede «venderte» adentro. El criterio habitual es que quieran conocerte más y que el proceso siga. No es el filtro de código.
 
-En FDE también filtra alineación con el rol. Un relato de OpenAI (screen de 30 min) se cortó antes por «lacked signals»: llevá las historias listas aunque no te las pidan. Fuente: relatos de candidatos y guías públicas de screening (leídas 27/11/2026). Loops: [`../../entrevistas/loops-por-empresa.md`](../../entrevistas/loops-por-empresa.md).
+En FDE también filtra alineación con el rol. Un relato de OpenAI (screen de 30 min) se cortó antes por «lacked signals»: llevá las historias listas aunque no te las pidan. Fuente: relatos de candidatos y guías públicas de screening (leídas 27/11/2026). Loops: [`../../entrevistas/por-empresa.md`](../../entrevistas/por-empresa.md).
 
 ## Empezá acá
 

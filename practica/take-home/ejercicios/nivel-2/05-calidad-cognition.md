@@ -84,7 +84,7 @@ El relato destaca el demo corto y el poco plazo. Los criterios de [esta ronda](.
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Cognition, relato propio, 09/2026, toptechtransition: [experiences.toptechtransition.com/e/cognition-ai-…](https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b). El loop: «un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.» [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Cognition, relato propio, 09/2026, toptechtransition: [experiences.toptechtransition.com/e/cognition-ai-…](https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b). El loop: «un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.» [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Take-home con la API de Devin y un video demo de 5 minutos, con muy poco plazo. No están las consignas de las tareas ni el plazo exacto en horas.
 

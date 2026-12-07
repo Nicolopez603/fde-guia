@@ -107,7 +107,7 @@ En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Anthropic, AgenticPrep Discuss, relato propio anónimo, sin fecha. [agenticprep.ai/discuss](https://agenticprep.ai/discuss). El loop de este repo resume que en esa fuente se espera ver read-only, draft o write, aprobación humana, ACL y audit trail. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** Anthropic, AgenticPrep Discuss, relato propio anónimo, sin fecha. [agenticprep.ai/discuss](https://agenticprep.ai/discuss). El loop de este repo resume que en esa fuente se espera ver read-only, draft o write, aprobación humana, ACL y audit trail. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente (resumen):** un agente de revisión de fraude con requisitos de auditoría. El material de AgenticPrep, tal como está citado en este repo, menciona permisos read / draft / write, aprobación humana, ACL y audit trail. Eso es lo que dice esa fuente de prep, no un enunciado oficial de Anthropic.
 

@@ -53,7 +53,7 @@ Pasá cuando: en 45 min tenés un mapa de 5 líneas, un repro y un cambio chico 
 4. **Testear:** un test que falle sin el fix y pase con él; regresiones.
 5. **Explicar:** causa raíz en una frase, y cómo lo vigilarías en producción (log, alerta, eval).
 
-Relatos (Palantir, Google, Anthropic, Scale, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md) y [loops](../../entrevistas/loops-por-empresa.md). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
+Relatos (Palantir, Google, Anthropic, Scale, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md) y [loops](../../entrevistas/por-empresa.md). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

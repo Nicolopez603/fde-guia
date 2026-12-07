@@ -103,7 +103,7 @@ En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversi
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. El banco marca esta pregunta como **compilado por Aced**: sirve para practicar, no es prueba de que se pregunte así en un loop puntual.
 
-**Fuente:** Sierra, compilado por Aced, 2026. [aced.io/guides/sierra-agent-engineer-interview](https://www.aced.io/guides/sierra-agent-engineer-interview). El loop de este repo lo menciona en el screen técnico (60 min): detectar ciclos en una planilla, o diseñar un servicio agéntico, como un flujo de cancelación de suscripción. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** Sierra, compilado por Aced, 2026. [aced.io/guides/sierra-agent-engineer-interview](https://www.aced.io/guides/sierra-agent-engineer-interview). El loop de este repo lo menciona en el screen técnico (60 min): detectar ciclos en una planilla, o diseñar un servicio agéntico, como un flujo de cancelación de suscripción. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente:** diseñar un servicio agéntico para un caso de uso, por ejemplo un flujo de cancelación de suscripción.
 

@@ -19,3 +19,7 @@
 - Rechazos sin feedback aun después de llegar al closing call (r/cscareerquestions, 2026; Wonderful, 11/2026).
 
 Las guías de prep (Aced, FDE Club y Sundeep Teki) suman errores que coinciden con los relatos: decir «nosotros» en vez de «yo», quedarte callado mientras pensás, responder vago sobre cómo sabés que funciona, prometer de más en el role-play y contar historias sin un resultado medible.
+
+---
+
+[← Banco de preguntas reales](preguntas-reales.md) · [Práctica →](../practica/README.md)

@@ -82,7 +82,7 @@ La fuente solo dice el formato. En FDE pesa no bloquearse en un repo ajeno y no 
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Scale AI, relato propio, 08/2025 (publicado en un relato de Aced, 17/08/2026, entrevista 08/2025): [aced.io/guides/scale-ai-…](https://www.aced.io/guides/scale-ai-forward-deployed-engineer-interview/experiences). El banco: «Debuggear un repo gigante.» Scale, 08/2025. El loop: onsite de 5 partes, una es debuggear un repo gigante. [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Scale AI, relato propio, 08/2025 (publicado en un relato de Aced, 17/08/2026, entrevista 08/2025): [aced.io/guides/scale-ai-…](https://www.aced.io/guides/scale-ai-forward-deployed-engineer-interview/experiences). El banco: «Debuggear un repo gigante.» Scale, 08/2025. El loop: onsite de 5 partes, una es debuggear un repo gigante. [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Debuggear un repo gigante. No hay más detalle del bug ni del stack.
 

@@ -83,7 +83,7 @@ El relato solo marca el formato (notebook, Python, open book). Pesan el diagnós
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Anthropic, Glassdoor, relato propio (original leído), 18/03/2026: [glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-…](https://www.glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-Interview-Questions-EI_IE8109027.0,9_KO10,35.htm). El loop: una de las 6 etapas fue «bug fixing en Python en un notebook a libro abierto». [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Anthropic, Glassdoor, relato propio (original leído), 18/03/2026: [glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-…](https://www.glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-Interview-Questions-EI_IE8109027.0,9_KO10,35.htm). El loop: una de las 6 etapas fue «bug fixing en Python en un notebook a libro abierto». [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Bug fixing en Python en un notebook a libro abierto. No está el notebook ni el tipo de bug.
 

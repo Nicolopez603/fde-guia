@@ -100,7 +100,7 @@ El relato destaca el *después*: aplicar la función a una migración real. Pesa
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Google, Blind, 07/2026, banco: «Convertir identificadores y después usarlo para migrar todo un repo sin romper APIs externas ni tests.» Loop: coding DSA, hasta 3 preguntas, después cómo aplicarlo. Relato de segunda mano (Chill Interview), 07/2026, [Blind](https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4), en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Google, Blind, 07/2026, banco: «Convertir identificadores y después usarlo para migrar todo un repo sin romper APIs externas ni tests.» Loop: coding DSA, hasta 3 preguntas, después cómo aplicarlo. Relato de segunda mano (Chill Interview), 07/2026, [Blind](https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4), en [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Convertir identificadores y usarlo para migrar un repo sin romper APIs externas ni tests. No hay la firma de la conversión ni el estilo (snake/camel).
 

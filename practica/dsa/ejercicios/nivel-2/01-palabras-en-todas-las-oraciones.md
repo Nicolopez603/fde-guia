@@ -114,7 +114,7 @@ El relato solo marca el tema (strings en un screen Karat). En esta ronda: códig
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Palantir, Karat, 02/2026, según el [banco](../../../../entrevistas/preguntas-reales.md): «Dado un párrafo, encontrar las palabras que aparecen en todas las oraciones.» El loop: coding screen Karat o propio, 30–60 min, strings/arrays/grafos. Relatos: [12/02/2026](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/) y [15/03/2026](https://www.reddit.com/r/InterviewCoderHQ/comments/1ruqmm3/palantir_swe_interview_breakdown/) en r/InterviewCoderHQ, citados en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md). Esos hilos no transcriben acá este enunciado palabra por palabra.
+**Fuente:** Palantir, Karat, 02/2026, según el [banco](../../../../entrevistas/preguntas-reales.md): «Dado un párrafo, encontrar las palabras que aparecen en todas las oraciones.» El loop: coding screen Karat o propio, 30–60 min, strings/arrays/grafos. Relatos: [12/02/2026](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/) y [15/03/2026](https://www.reddit.com/r/InterviewCoderHQ/comments/1ruqmm3/palantir_swe_interview_breakdown/) en r/InterviewCoderHQ, citados en [`por-empresa.md`](../../../../entrevistas/por-empresa.md). Esos hilos no transcriben acá este enunciado palabra por palabra.
 
 **Lo que reporta la fuente:** Dado un párrafo, encontrar las palabras que aparecen en todas las oraciones. No hay ejemplos, constraints ni firma oficiales.
 

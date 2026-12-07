@@ -82,7 +82,7 @@ El relato es breve: código ajeno + IA. En FDE (y en este repo) pesa explicar la
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Google, video, relato propio, 08/10/2026. Eric Tech: [youtube.com/watch?v=D0eHUcbOpUk](https://www.youtube.com/watch?v=D0eHUcbOpUk). El loop de este repo: «Debugging con herramientas de IA. Según Eric Tech: te dan código existente y lo arreglás usando IA.» [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Google, video, relato propio, 08/10/2026. Eric Tech: [youtube.com/watch?v=D0eHUcbOpUk](https://www.youtube.com/watch?v=D0eHUcbOpUk). El loop de este repo: «Debugging con herramientas de IA. Según Eric Tech: te dan código existente y lo arreglás usando IA.» [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Te dan código existente y lo arreglás usando IA. No está el bug ni el lenguaje.
 

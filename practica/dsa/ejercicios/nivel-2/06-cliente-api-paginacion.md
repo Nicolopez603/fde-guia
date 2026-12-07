@@ -98,7 +98,7 @@ El tema es un cliente usable, no un one-liner. Pesan errores y la extensión sin
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Anthropic, AgenticPrep, sin fecha, banco: «Cliente de una API con paginación y reintentos que después extendés.» Take-home hermano: [`../../take-home/ejercicios/04-api-client-anthropic.md`](../../../take-home/ejercicios/nivel-2/04-api-client-anthropic.md). AgenticPrep no es un comunicado de Anthropic. Loop: [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Anthropic, AgenticPrep, sin fecha, banco: «Cliente de una API con paginación y reintentos que después extendés.» Take-home hermano: [`../../take-home/ejercicios/04-api-client-anthropic.md`](../../../take-home/ejercicios/nivel-2/04-api-client-anthropic.md). AgenticPrep no es un comunicado de Anthropic. Loop: [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** Armar el cliente de una API con paginación y reintentos, y después extenderlo. No está la API oficial.
 

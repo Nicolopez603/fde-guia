@@ -90,7 +90,7 @@ Los criterios de [esta ronda](../../README.md): que corra, README, tests, no env
 
 **Fuente:** La lista de ejercicios de [`../README.md`](../../README.md) lo describe como «ElevenLabs (Madrid, 11/2026): take-home de un agente de recetas con tools (función, HTTP, MCP)». El loop de ElevenLabs en este repo cita Glassdoor (10/2025 y 08/04/2026) y el compilado de Aced (11/2026): [aced.io/guides/elevenlabs-…](https://www.aced.io/guides/elevenlabs-forward-deployed-engineer-interview). Esos relatos hablan de coding challenge, sistema de permisos y caso de cliente; **no citan aquí, con esa literalidad, un «agente de recetas»**. Tratalo como formato de práctica de esta ronda, no como texto oficial de ElevenLabs.
 
-**Lo que reporta la fuente:** En esta ronda: take-home de un agente de recetas con tools (función, HTTP, MCP), formato ElevenLabs, 11/2026. El loop publicado en `loops-por-empresa.md` no transcribe ese enunciado. Aced no es un comunicado de la empresa.
+**Lo que reporta la fuente:** En esta ronda: take-home de un agente de recetas con tools (función, HTTP, MCP), formato ElevenLabs, 11/2026. El loop publicado en `por-empresa.md` no transcribe ese enunciado. Aced no es un comunicado de la empresa.
 
 </details>
 

@@ -102,7 +102,7 @@ Como system design: 45–60 min. Como take-home: ver la [consigna hermana](../..
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** OpenAI, relato propio, 05/2026, Aced vía toptechtransition: [experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09](https://experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09). Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md). Hay un ejercicio hermano en [take-home](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md), con el mismo origen, enfocado en la entrega.
+**Fuente:** OpenAI, relato propio, 05/2026, Aced vía toptechtransition: [experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09](https://experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09). Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md). Hay un ejercicio hermano en [take-home](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md), con el mismo origen, enfocado en la entrega.
 
 **Lo que reporta la fuente:** take-home de una semana, búsqueda semántica sobre productos de Amazon para que ChatGPT la use; se entrega código y una app andando. En la defensa te preguntan por el caso de uso, por qué tomaste cada decisión y **qué tan específica tiene que ser la búsqueda**. Un take-home de OpenAI que no compilaba aparece como motivo de rechazo en este repo: si lo implementás, tiene que correr.
 

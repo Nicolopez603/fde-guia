@@ -71,7 +71,7 @@ R: qué cambió, y una línea de aprendizaje.
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Palantir, 02/2026, según [`../README.md`](../../README.md): «a time you were wrong, humble, disagreed». El loop de Palantir: behavioral metido en cada ronda técnica (~15–20 min). Fuentes del loop: relatos 12/02/2026 y 15/03/2026 en r/InterviewCoderHQ, entre otros, en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** Palantir, 02/2026, según [`../README.md`](../../README.md): «a time you were wrong, humble, disagreed». El loop de Palantir: behavioral metido en cada ronda técnica (~15–20 min). Fuentes del loop: relatos 12/02/2026 y 15/03/2026 en r/InterviewCoderHQ, entre otros, en [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** El tema (equivocado / humilde / disagreed) como está resumido en esta ronda. No hay un enunciado oficial de Palantir en el banco.
 

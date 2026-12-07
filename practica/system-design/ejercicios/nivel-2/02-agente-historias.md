@@ -103,7 +103,7 @@ En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La pregunta en forma de pregunta es la que reporta el banco; no es un enunciado oficial.
 
-**Fuente:** Google, Reddit, relato propio, 17/04/2026. [r/interviews](https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/). El banco lo resume en 04/2026. Ver también [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** Google, Reddit, relato propio, 17/04/2026. [r/interviews](https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/). El banco lo resume en 04/2026. Ver también [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente:** «¿Cómo diseñarías un agente de escritura creativa de historias?»
 

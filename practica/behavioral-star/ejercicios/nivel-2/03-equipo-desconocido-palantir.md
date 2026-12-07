@@ -69,7 +69,7 @@ R: confianza o un entregable.
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** [`../README.md`](../../README.md), Palantir, 02/2026. Loop: [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+**Fuente:** [`../README.md`](../../README.md), Palantir, 02/2026. Loop: [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
 
 **Lo que reporta la fuente:** El tema, resumido en esta ronda. No hay enunciado oficial en el banco.
 

@@ -107,3 +107,7 @@ El formato de *decomposition interview* que describe Colin Jarvis en [Ojstersek,
 | Un proyecto donde ayudaste a un cliente y otro donde lideraste la parte técnica. ¿Estás dispuesto a trabajar tarde y los fines de semana? | HappyRobot (Ciudad de México), Glassdoor, 08/2026 |
 | ¿Conocés Anthropic? ¿Usás Claude? ¿Por qué Anthropic? ¿Qué te pone nervioso de la IA? | Anthropic, rol vecino no técnico, Glassdoor, 07/2026 |
 | ¿Cuánto de tu trabajo era con clientes y cuánto interno? | Stripe, Aced (ese relato tiene partes repetidas, así que es poco confiable) |
+
+---
+
+[← Entrevistas por empresa](por-empresa.md) · [Por qué rechazan y qué elogian →](por-que-rechazan.md)

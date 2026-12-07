@@ -103,7 +103,7 @@ En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, res
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). El banco y el loop lo resumen como un asistente enterprise que responde sobre avances, riesgos y bloqueos con datos de varias herramientas. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). El banco y el loop lo resumen como un asistente enterprise que responde sobre avances, riesgos y bloqueos con datos de varias herramientas. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
 
 **Lo que reporta la fuente (resumen):** un asistente enterprise que responde sobre avances, riesgos y bloqueos con datos de varias herramientas. El loop de este repo habla de «proyectos, riesgos y bloqueos». No está el enunciado oficial ni la lista de tools.
 
