@@ -2,13 +2,13 @@
 
 # «How would you ship x with our models»
 
-Práctica de diseño de sistemas pensado como producto (45 a 60 minutos), basada en un comentario anónimo y **sin verificar** de alguien que dice haber trabajado como arquitecto de soluciones en OpenAI. Tomá la consigna con esa reserva.
+Práctica de diseño de sistemas pensado como producto (45 a 60 minutos). **La consigna es inventada:** ningún relato verificado de candidatos la cuenta así, pero sirve para practicar una pregunta que encaja con las empresas que hacen modelos de IA: cómo llevarías un producto concreto a producción usando sus modelos.
 
 ## La situación
 
-*Inventado. El comentario no dice qué es X.*
+*Inventado.*
 
-Una aseguradora mediana (genérica) quiere un asistente para las personas que evalúan siniestros (los *ajustadores*): que, usando los modelos de la empresa que te entrevista (el comentario sugiere una empresa que hace modelos de IA), lea un reclamo, busque la póliza y proponga un borrador del siguiente paso. No es un aviso real ni un caso que se pueda atribuir a OpenAI.
+Una aseguradora mediana (genérica) quiere un asistente para las personas que evalúan siniestros (los *ajustadores*): que, usando los modelos de la empresa que te entrevista (pensá en una empresa que hace modelos de IA), lea un reclamo, busque la póliza y proponga un borrador del siguiente paso. No es un aviso real ni un caso que se pueda atribuir a OpenAI.
 
 ### Cómo lo ve el cliente
 
@@ -23,7 +23,7 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Respondé la pregunta del comentario: **cómo lanzarías X con «nuestros» modelos**. En este ejemplo, X es el asistente para siniestros. Si querés practicar con otra X (soporte, un extractor de datos de contratos, un agente que da turnos), cambiá el tema y anotalo en tu registro de práctica; no hagas de cuenta que esa X salió del comentario.
+Respondé la pregunta: **cómo lanzarías X con «nuestros» modelos**. En este ejemplo, X es el asistente para siniestros. Si querés practicar con otra X (soporte, un extractor de datos de contratos, un agente que da turnos), cambiá el tema y anotalo en tu registro de práctica.
 
 Es una pregunta de diseño pensado como producto: no alcanza con un diagrama de cajas. Hablá de quién lo usa, de qué entra en la primera versión, de los riesgos, de cómo lo evaluás y de cómo llega a una prueba piloto.
 
@@ -48,7 +48,7 @@ Es una pregunta de diseño pensado como producto: no alcanza con un diagrama de 
 
 ## Qué suelen evaluar
 
-Si esta pregunta existe en algún proceso, el comentario la presenta como diseño pensado como producto: lanzar algo que se use, no solo «armar un agente». En este sitio eso se parece a resolver los últimos detalles para que funcione en el cliente, evaluar y hacer una prueba piloto. No hay rúbrica, y la fuente no está verificada.
+La pregunta apunta a un diseño pensado como producto: lanzar algo que se use, no solo «armar un agente». En este sitio eso se parece a resolver los últimos detalles para que funcione en el cliente, evaluar y hacer una prueba piloto. No hay una rúbrica oficial.
 
 ## Para practicar más
 
@@ -100,14 +100,7 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La frase entre comillas es lo que reporta la fuente; **X no está especificado** y la fuente misma está sin verificar.
-
-**Fuente:** comentario anónimo, supuesto ex SA de OpenAI, Reddit, 05/2026, **sin verificar**. [r/cscareerquestionsuk](https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/). Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
-
-**Lo que reporta la fuente:** product system design: «how would you ship x with our models». El mismo comentario habla de coding práctico (conectar APIs, tareas chicas de infra) y take-homes de 4 a 8 horas, nivel prototipo y con README claro. Eso no forma parte de esta consigna, solo da contexto del comentario.
-
-> [!WARNING]
-> Esta fuente es un comentario anónimo **sin verificar**. No la uses como prueba de que OpenAI pregunta exactamente esto. El «X» de abajo es un ejemplo inventado para que tengas algo concreto que diseñar.
+**Etiqueta:** consigna inventada para practicar. No viene de un relato verificado de una entrevista, así que no la uses como prueba de que alguna empresa pregunte exactamente esto. El caso de la aseguradora también es inventado.
 
 </details>
 

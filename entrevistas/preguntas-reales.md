@@ -6,11 +6,10 @@ Cada pregunta dice de qué empresa es y cuánto confiar en la fuente:
 
 - 🟢 **Primera mano:** un candidato contando su propia entrevista.
 - 🟡 **Segunda mano o compilado:** un sitio de preparación que resume relatos de otros.
-- ⚪ **Sin verificar:** un comentario suelto o un relato con partes dudosas.
 
 Cuando hay un ejercicio para practicar esa pregunta, tiene el link **Practicar →**.
 
-Hay 77 preguntas en total: 12 de case / decomposition, 13 de system design LLM, 23 de coding y debugging, 10 de cliente simulado y 19 de behavioral.
+Hay 75 preguntas en total: 12 de case / decomposition, 12 de system design LLM, 23 de coding y debugging, 10 de cliente simulado y 18 de behavioral.
 
 ## Case / decomposition
 
@@ -59,8 +58,6 @@ El formato de *decomposition interview* que describe Colin Jarvis en [Ojstersek,
   🟡 <small>segunda mano, 2026</small>
 - **OpenAI.** Take-home: búsqueda semántica sobre productos de Amazon para ChatGPT. Defender qué tan específica es la búsqueda según la intención.  
   🟢 <small>relato propio, 05/2026</small> · [Practicar →](../practica/system-design/ejercicios/nivel-3/06-busqueda-semantica-amazon.md)
-- **OpenAI.** Product system design: «how would you ship x with our models».  
-  ⚪ <small>Comentario anónimo de un supuesto ex SA de OpenAI, Reddit, 05/2026, sin verificar</small> · [Practicar →](../practica/system-design/ejercicios/nivel-3/09-ship-x-con-nuestros-modelos.md)
 - **C3 AI.** Diseñar un «Google Cars», como Google Flights pero de autos: modelo de datos, OOP, base de datos y ACID.  
   🟢 <small>Reddit, 08/2026</small> · [Practicar →](../practica/system-design/ejercicios/nivel-2/05-google-cars.md)
 - **Salesforce.** ¿Cómo construirías un agente determinado? (ronda con un FDE senior)  
@@ -180,8 +177,6 @@ El formato de *decomposition interview* que describe Colin Jarvis en [Ojstersek,
   🟢 <small>Glassdoor (con oferta), 06/2025</small>
 - **HappyRobot (Ciudad de México).** Un proyecto donde ayudaste a un cliente y otro donde lideraste la parte técnica. ¿Estás dispuesto a trabajar tarde y los fines de semana?  
   🟢 <small>Glassdoor, 08/2026</small>
-- **Stripe.** ¿Cuánto de tu trabajo era con clientes y cuánto interno?  
-  ⚪ <small>Aced (ese relato tiene partes repetidas, así que es poco confiable)</small>
 
 ---
 
