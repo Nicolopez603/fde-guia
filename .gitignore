@@ -1,0 +1,5 @@
+# Sitio de docs (VitePress). No commitear dependencias ni el build.
+site/node_modules/
+site/.vitepress/cache/
+site/.vitepress/dist/
+.vercel/

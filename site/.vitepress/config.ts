@@ -1,0 +1,393 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { defineConfig, type DefaultTheme } from 'vitepress'
+import { withMermaid } from 'vitepress-plugin-mermaid'
+
+const vitepressRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const srcDir = path.resolve(vitepressRoot, '..')
+
+const FOLDER_LABELS: Record<string, string> = {
+  roadmap: 'Roadmap',
+  'silver-dev': 'Silver.dev',
+  'curso-henry': 'Curso Henry',
+  entrevistas: 'Entrevistas',
+  practica: 'Práctica',
+  portfolio: 'Portfolio',
+  openings: 'Openings',
+  material: 'Material',
+  ingles: 'Inglés',
+  pendientes: 'Pendientes',
+  'recruiter-screening': 'Recruiter screening',
+  dsa: 'DSA / live coding',
+  'system-design': 'System design',
+  'case-study': 'Case study',
+  'decomposition-interview': 'Decomposition interview',
+  debugging: 'Debugging',
+  'behavioral-star': 'Behavioral STAR',
+  'cliente-en-ingles': 'Cliente en inglés',
+  'take-home': 'Take-home',
+  ejercicios: 'Ejercicios',
+  ejemplos: 'Ejemplos',
+  intentos: 'Log de intentos',
+  'nivel-1': 'Nivel 1',
+  'nivel-2': 'Nivel 2',
+  'nivel-3': 'Nivel 3',
+  'nivel-4': 'Nivel 4'
+}
+
+const TOP_LEVEL_ORDER = [
+  'roadmap',
+  'silver-dev',
+  'curso-henry',
+  'entrevistas',
+  'practica',
+  'portfolio',
+  'openings',
+  'material',
+  'ingles',
+  'pendientes'
+]
+
+const PRACTICA_ORDER = [
+  'recruiter-screening',
+  'dsa',
+  'system-design',
+  'case-study',
+  'decomposition-interview',
+  'debugging',
+  'behavioral-star',
+  'cliente-en-ingles',
+  'take-home'
+]
+
+const ROUND_CHILD_ORDER = ['ejemplos', 'ejercicios', 'intentos']
+
+function isMarkdown(name: string): boolean {
+  return name.endsWith('.md')
+}
+
+function listDir(dir: string): string[] {
+  if (!fs.existsSync(dir)) return []
+  return fs.readdirSync(dir)
+}
+
+function pageTitle(file: string, fallback: string): string {
+  try {
+    const text = fs.readFileSync(file, 'utf8')
+    const match = text.match(/^#\s+(.+)$/m)
+    if (match) return match[1].replace(/\*\*/g, '').trim()
+  } catch {
+    // ignore unreadable files
+  }
+  return fallback
+}
+
+function toUrl(relPosix: string): string {
+  const normalized = relPosix.replace(/\\/g, '/')
+  if (normalized === 'README.md') return '/'
+  if (normalized.endsWith('/README.md')) {
+    return `/${normalized.slice(0, -'README.md'.length)}`
+  }
+  if (normalized.endsWith('.md')) return `/${normalized.slice(0, -3)}`
+  return `/${normalized}`
+}
+
+function collectReadmeRewrites(dir: string, prefix = ''): Record<string, string> {
+  const rewrites: Record<string, string> = {}
+  for (const name of listDir(dir).sort()) {
+    if (name.startsWith('.') || name === 'site' || name === 'node_modules') continue
+    const full = path.join(dir, name)
+    const rel = prefix ? `${prefix}/${name}` : name
+    const stat = fs.statSync(full)
+    if (stat.isDirectory()) {
+      Object.assign(rewrites, collectReadmeRewrites(full, rel))
+    } else if (name === 'README.md') {
+      const dest = prefix ? `${prefix}/index.md` : 'index.md'
+      rewrites[rel] = dest
+    }
+  }
+  return rewrites
+}
+
+function fileItem(relPosix: string, fallback: string): DefaultTheme.SidebarItem {
+  const abs = path.join(srcDir, ...relPosix.split('/'))
+  return {
+    text: pageTitle(abs, fallback),
+    link: toUrl(relPosix)
+  }
+}
+
+function sortNames(names: string[], preferred: string[] = []): string[] {
+  const rank = new Map(preferred.map((name, index) => [name, index]))
+  return [...names].sort((a, b) => {
+    const ra = rank.has(a) ? rank.get(a)! : 1000
+    const rb = rank.has(b) ? rank.get(b)! : 1000
+    if (ra !== rb) return ra - rb
+    return a.localeCompare(b, 'es')
+  })
+}
+
+function folderItems(relDir: string, opts?: { collapsed?: boolean; childOrder?: string[] }): DefaultTheme.SidebarItem[] {
+  const abs = path.join(srcDir, ...relDir.split('/').filter(Boolean))
+  const names = listDir(abs).filter((name) => !name.startsWith('.') && name !== 'site' && name !== 'node_modules')
+  const files = names.filter((name) => isMarkdown(name) && name !== 'README.md')
+  const dirs = names.filter((name) => fs.statSync(path.join(abs, name)).isDirectory())
+  const items: DefaultTheme.SidebarItem[] = []
+
+  for (const name of sortNames(files)) {
+    const rel = relDir ? `${relDir}/${name}` : name
+    items.push(fileItem(rel, name.replace(/\.md$/, '')))
+  }
+
+  for (const name of sortNames(dirs, opts?.childOrder)) {
+    const childRel = relDir ? `${relDir}/${name}` : name
+    const childAbs = path.join(srcDir, ...childRel.split('/'))
+    const hasReadme = fs.existsSync(path.join(childAbs, 'README.md'))
+    const children = folderItems(childRel, {
+      collapsed: true,
+      childOrder: name === 'ejercicios' ? ['nivel-1', 'nivel-2', 'nivel-3', 'nivel-4'] : ROUND_CHILD_ORDER
+    })
+    const label = FOLDER_LABELS[name] ?? name
+    if (hasReadme) {
+      items.push({
+        text: label,
+        link: toUrl(`${childRel}/README.md`),
+        collapsed: opts?.collapsed ?? true,
+        items: children
+      })
+    } else if (children.length) {
+      items.push({
+        text: label,
+        collapsed: opts?.collapsed ?? true,
+        items: children
+      })
+    }
+  }
+
+  return items
+}
+
+function buildSidebar(): DefaultTheme.SidebarItem[] {
+  const items: DefaultTheme.SidebarItem[] = [
+    { text: 'Inicio', link: '/' },
+    { text: 'Changelog', link: '/CHANGELOG' }
+  ]
+
+  for (const name of TOP_LEVEL_ORDER) {
+    const abs = path.join(srcDir, name)
+    if (!fs.existsSync(abs)) continue
+    const label = FOLDER_LABELS[name] ?? name
+    const childOrder = name === 'practica' ? PRACTICA_ORDER : undefined
+    const children = folderItems(name, { collapsed: true, childOrder })
+    const hasReadme = fs.existsSync(path.join(abs, 'README.md'))
+    items.push({
+      text: label,
+      link: hasReadme ? toUrl(`${name}/README.md`) : undefined,
+      collapsed: false,
+      items: children
+    })
+  }
+
+  return items
+}
+
+const MD_LINK_RE = /(!?\[(?:[^\]]|\\.)*\]\()(<?)([^)\s>]+)(>?)((?:\s+"[^"]*")?\))/g
+
+function rewriteDirectoryLinks(code: string, filePath: string): string {
+  const parts: string[] = []
+  const fence = /```[\s\S]*?```|~~~[\s\S]*?~~~/g
+  let last = 0
+  let match: RegExpExecArray | null
+  while ((match = fence.exec(code))) {
+    parts.push(rewriteLinksInText(code.slice(last, match.index), filePath))
+    parts.push(match[0])
+    last = match.index + match[0].length
+  }
+  parts.push(rewriteLinksInText(code.slice(last), filePath))
+  return parts.join('')
+}
+
+function rewriteLinksInText(text: string, filePath: string): string {
+  return text.replace(MD_LINK_RE, (full, prefix, open, href, close, suffix, offset) => {
+    if (full.startsWith('![')) return full
+    if (/^(https?:|mailto:|tel:|#|\/\/)/i.test(href)) return full
+    const [pathname, hash] = href.split('#')
+    if (!pathname || pathname.endsWith('.md') || pathname.endsWith('.html')) return full
+    const decoded = decodeURIComponent(pathname)
+    const target = path.resolve(path.dirname(filePath), decoded)
+    const readme = path.join(target, 'README.md')
+    if (fs.existsSync(target) && fs.statSync(target).isDirectory() && fs.existsSync(readme)) {
+      const next = pathname.endsWith('/') ? `${pathname}README.md` : `${pathname}/README.md`
+      const withHash = hash ? `${next}#${hash}` : next
+      return `${prefix}${open}${withHash}${close}${suffix}`
+    }
+    return full
+  })
+}
+
+const ALLOWED_HTML_TAGS = new Set([
+  'a', 'abbr', 'b', 'blockquote', 'br', 'caption', 'cite', 'code', 'col', 'colgroup',
+  'dd', 'del', 'details', 'dfn', 'div', 'dl', 'dt', 'em', 'figcaption', 'figure',
+  'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'hr', 'i', 'img', 'ins', 'kbd', 'li', 'mark',
+  'ol', 'p', 'pre', 'q', 's', 'samp', 'section', 'small', 'span', 'strong', 'sub',
+  'summary', 'sup', 'table', 'tbody', 'td', 'tfoot', 'th', 'thead', 'tr', 'u', 'ul',
+  'var', 'wbr'
+])
+
+function splitFencesAndCode(code: string): { text: string; raw: boolean }[] {
+  const tokens: { text: string; raw: boolean }[] = []
+  const re = /```[\s\S]*?```|~~~[\s\S]*?~~~|`[^`]*`/g
+  let last = 0
+  let match: RegExpExecArray | null
+  while ((match = re.exec(code))) {
+    if (match.index > last) tokens.push({ text: code.slice(last, match.index), raw: false })
+    tokens.push({ text: match[0], raw: true })
+    last = match.index + match[0].length
+  }
+  if (last < code.length) tokens.push({ text: code.slice(last), raw: false })
+  return tokens
+}
+
+function escapeUnknownHtmlTags(text: string): string {
+  return text.replace(/<\/?([A-Za-z][A-Za-z0-9:-]*)(?:\s[^<>]*?)?\/?>/g, (full, name) => {
+    const tag = String(name).toLowerCase()
+    const escape = () => full.replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+    if (!ALLOWED_HTML_TAGS.has(tag)) return escape()
+    if (full.startsWith('</')) return full
+    if (/^<[A-Za-z][A-Za-z0-9:-]*\s*\/?>$/.test(full)) return full
+    // Solo dejar pasar tags reales con atributos (`id=`, `href=`, ...), no placeholders tipo `<a reason...>`.
+    if (/\s[A-Za-z_:][\w:.-]*\s*=/.test(full)) return full
+    return escape()
+  })
+}
+
+function rewriteReadmeFileLinks(text: string): string {
+  return text.replace(MD_LINK_RE, (full, prefix, open, href, close, suffix) => {
+    if (full.startsWith('![')) return full
+    if (/^(https?:|mailto:|tel:|#|\/\/)/i.test(href)) return full
+    const [pathname, hash] = href.split('#')
+    if (!pathname || !pathname.endsWith('README.md')) return full
+    let next = pathname.slice(0, -'README.md'.length)
+    if (next === '') next = './'
+    if (!next.endsWith('/')) next += '/'
+    const withHash = hash ? `${next}#${hash}` : next
+    return `${prefix}${open}${withHash}${close}${suffix}`
+  })
+}
+
+function prepareMarkdown(code: string, filePath: string): string {
+  const rewritten = rewriteReadmeFileLinks(rewriteDirectoryLinks(code, filePath))
+  return splitFencesAndCode(rewritten)
+    .map((part) => (part.raw ? part.text : escapeUnknownHtmlTags(part.text)))
+    .join('')
+}
+
+function directoryLinkPlugin() {
+  return {
+    name: 'fde-dir-readme-links',
+    enforce: 'pre' as const,
+    transform(code: string, id: string) {
+      const file = id.split('?')[0]
+      if (!file.endsWith('.md')) return
+      if (!file.startsWith(srcDir)) return
+      const next = prepareMarkdown(code, file)
+      if (next !== code) return next
+    }
+  }
+}
+
+export default withMermaid(
+  defineConfig({
+    lang: 'es-AR',
+    title: 'FDE',
+    description: 'Material de práctica para entrevistas de Forward Deployed Engineer: consignas, ejemplos y procesos por empresa.',
+    srcDir,
+    srcExclude: ['site/**', '**/node_modules/**'],
+    outDir: path.join(vitepressRoot, '.vitepress/dist'),
+    cleanUrls: true,
+    rewrites: collectReadmeRewrites(srcDir),
+    ignoreDeadLinks: false,
+    lastUpdated: false,
+    markdown: {
+      gfmAlerts: true,
+      theme: { light: 'github-light', dark: 'github-dark' },
+      config(md) {
+        const escapeHtmlToken = (tokens: { content: string }[], idx: number) => {
+          const content = tokens[idx].content
+          const escaped = escapeUnknownHtmlTags(content)
+          return escaped === content ? content : escaped
+        }
+        const htmlInline = md.renderer.rules.html_inline
+        md.renderer.rules.html_inline = (tokens, idx, options, env, self) => {
+          const escaped = escapeHtmlToken(tokens, idx)
+          if (escaped !== tokens[idx].content) return escaped
+          return htmlInline ? htmlInline(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
+        }
+        const htmlBlock = md.renderer.rules.html_block
+        md.renderer.rules.html_block = (tokens, idx, options, env, self) => {
+          const escaped = escapeHtmlToken(tokens, idx)
+          if (escaped !== tokens[idx].content) return escaped
+          return htmlBlock ? htmlBlock(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
+        }
+      }
+    },
+    mermaid: {
+      theme: 'neutral'
+    },
+    head: [['meta', { name: 'robots', content: 'noindex, nofollow' }]],
+    vite: {
+      plugins: [directoryLinkPlugin()],
+      resolve: {
+        dedupe: ['vue'],
+        alias: {
+          vue: path.join(vitepressRoot, 'node_modules/vue'),
+          'vue/server-renderer': path.join(vitepressRoot, 'node_modules/vue/server-renderer')
+        }
+      },
+      server: {
+        fs: { allow: [srcDir, vitepressRoot] }
+      }
+    },
+    themeConfig: {
+      siteTitle: 'FDE',
+      appearance: 'dark',
+      outline: { level: [2, 3], label: 'En esta página' },
+      search: {
+        provider: 'local',
+        options: {
+          translations: {
+            button: { buttonText: 'Buscar', buttonAriaLabel: 'Buscar' },
+            modal: {
+              displayDetails: 'Ver detalle',
+              resetButtonTitle: 'Limpiar búsqueda',
+              backButtonTitle: 'Cerrar',
+              noResultsText: 'Sin resultados para',
+              footer: {
+                selectText: 'para elegir',
+                navigateText: 'para navegar',
+                closeText: 'para cerrar'
+              }
+            }
+          }
+        }
+      },
+      nav: [
+        { text: 'Inicio', link: '/' },
+        { text: 'Práctica', link: '/practica/' },
+        { text: 'Entrevistas', link: '/entrevistas/' },
+        { text: 'Material', link: '/material/' }
+      ],
+      sidebar: buildSidebar(),
+      docFooter: {
+        prev: 'Anterior',
+        next: 'Siguiente'
+      },
+      darkModeSwitchLabel: 'Apariencia',
+      lightModeSwitchTitle: 'Cambiar a modo claro',
+      darkModeSwitchTitle: 'Cambiar a modo oscuro',
+      sidebarMenuLabel: 'Menú',
+      returnToTopLabel: 'Volver arriba'
+    }
+  })
+)
