@@ -1,23 +1,35 @@
 # Materiales — system design
 
-| Recurso | Tipo | Gratis/pago | Por qué te sirve |
+Recursos para la ronda de diseño de sistemas. En FDE suele mezclar lo clásico (servidores, bases de datos, colas) con el diseño de agentes de IA, así que la tabla tiene de las dos cosas.
+
+## Lo clásico
+
+| Recurso | Qué es | Gratis o pago | Para qué te sirve |
 | --- | --- | --- | --- |
-| [System Design Primer](https://github.com/donnemartin/system-design-primer) | Repo / guía | Gratis | Base clásica (APIs, caches, colas) para no llegar en blanco a una ronda mixta; no reemplaza el diseño de agentes |
-| [ByteByteGo](https://bytebytego.com/) | Newsletter + curso | Hay material visible y oferta paga; **precio no anotado** (no lo confirmé en la ficha) | Diagramas de sistemas; cubre este tipo de material teórico |
-| [Grokking the System Design Interview](https://www.educative.io/courses/grokking-the-system-design-interview) (Educative) | Curso | Pago (Educative). Lo mencionan como material recomendado. **Precio no anotado.** | Formato de la entrevista; no es un diseño de agentes |
-| [Hello Interview](https://www.hellointerview.com/) | Práctica | Lo presentan como pago y que hay un challenge gratis (Bit.ly). **Precio no anotado.** | Lo recomiendan para el formato; usalo si el filtro de SD pesa en el target |
-| [Effective context engineering for AI agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Artículo | Gratis | Contexto, tools y agentes; calza con Google/Anthropic |
-| [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) | Artículo | Gratis | Patrones de agentes; encaja con tu gap de un agent loop en Python puro |
-| [OpenAI, Agents](https://developers.openai.com/api/docs/guides/agents) | Docs | Gratis | Cómo piensan agents en el producto que vas a integrar |
-| [OpenAI, Evals](https://developers.openai.com/api/docs/guides/evals) | Docs | Gratis | Cómo hablar de evals en un diseño, no solo de prompts |
-| [Chip Huyen, AI Engineering](https://huyenchip.com/books/) | Libro | Pago (O'Reilly / Amazon, según su sitio). **Precio no anotado.** | RAG, evals, agentes, deploy; es el tipo de diseño que te piden, no un frontend pesado |
-| [Arize, evaluation pipeline](https://arize.com/glossary/evaluation-pipeline/) | Glosario | Gratis | Vocabulario de evals para el hito del 31/3 |
-| [Guía FDE interviews 2026](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026) | Guía | Gratis (web) | Cómo se ven estas rondas en FDE |
+| [System Design Primer](https://github.com/donnemartin/system-design-primer) | Un repositorio con una guía completa de diseño de sistemas | Gratis | Repasa las piezas básicas (APIs, cachés, colas) para no llegar en blanco; no cubre agentes |
+| [ByteByteGo](https://bytebytego.com/) | Un boletín y un curso con diagramas de sistemas | Tiene una parte gratis y una paga | Los diagramas ayudan a entender rápido cómo se conectan las piezas |
+| [*Grokking the System Design Interview*](https://www.educative.io/courses/grokking-the-system-design-interview) (Educative) | Un curso sobre la entrevista de diseño | Pago | Enseña el formato de la entrevista paso a paso; tampoco cubre agentes |
+| [Hello Interview](https://www.hellointerview.com/) | Una plataforma para practicar entrevistas | Pago, con un desafío gratis | Conviene si la empresa que te interesa le da mucho peso a esta ronda |
 
-Salteá tracks profundos de frontend/backend, Spark y Kubernetes en roadmap.sh; usalo como checklist: [roadmap.sh/FDE](https://roadmap.sh/forward-deployed-engineer) (200).
+## Diseño con modelos de IA y agentes
 
-Notas de estudio del libro de Gayle (cap. 2, working set y costo cuando la factura no está a tu nombre): [`../../material/libro-fde-oreilly/02-el-deployment-stack.md`](../../material/libro-fde-oreilly/02-el-deployment-stack.md). Ejercicio inventado: [costo de un workload de LLM](ejercicios/nivel-3/13-costo-workload-llm.md).
+| Recurso | Qué es | Gratis o pago | Para qué te sirve |
+| --- | --- | --- | --- |
+| [Anthropic, *Building effective agents*](https://www.anthropic.com/engineering/building-effective-agents) | Un artículo sobre los patrones más simples para armar agentes | Gratis | Te da los patrones con nombre para explicar tu diseño, y recomienda empezar llamando directo a la API del modelo, sin librerías que agreguen capas encima |
+| [Anthropic, *Effective context engineering*](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) | Un artículo sobre qué información darle al modelo y cuál dejar afuera | Gratis | Calza con las rondas de diseño con agentes de Google y Anthropic |
+| [OpenAI, guía de agentes](https://developers.openai.com/api/docs/guides/agents) | La documentación oficial de OpenAI | Gratis | Muestra cómo piensa los agentes una empresa cuyo producto vas a integrar |
+| [OpenAI, guía de evaluaciones](https://developers.openai.com/api/docs/guides/evals) | La documentación oficial de OpenAI | Gratis | Para incluir en tu diseño cómo vas a medir si funciona, no solo qué instrucciones le das al modelo |
+| [Chip Huyen, *AI Engineering*](https://huyenchip.com/books/) | Un libro sobre cómo construir productos con modelos de IA | Pago | Cubre búsqueda con documentos propios (RAG), evaluaciones, agentes y puesta en producción, que es el tipo de diseño que te piden |
+| [Arize, *evaluation pipeline*](https://arize.com/glossary/evaluation-pipeline/) | Una entrada de glosario | Gratis | Te da el vocabulario para hablar de evaluaciones |
+| [Sundeep Teki, guía de entrevistas FDE 2026](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026) | Una guía en inglés sobre todas las rondas | Gratis | Muestra cómo se ve esta ronda en entrevistas de FDE |
+
+[roadmap.sh tiene un mapa de FDE](https://roadmap.sh/forward-deployed-engineer) que sirve como lista para chequear qué te falta. Podés saltear las ramas más profundas de frontend, backend, Spark y Kubernetes: no es lo que suele pedir esta ronda.
+
+## Dentro de este sitio
+
+- **Notas del libro de FDE de O'Reilly, capítulo 2:** las cuatro piezas de cualquier sistema con un modelo (el modelo, las acciones que puede hacer, el conocimiento que consulta y dónde corre) y cómo pensar el costo cuando la factura está a nombre del cliente. Está en [el deployment stack](../../material/libro-fde-oreilly/02-el-deployment-stack.md).
+- **Ejercicio para practicarlo:** [calcular el costo de un uso de un modelo de lenguaje](ejercicios/nivel-3/13-costo-workload-llm.md). El caso es inventado.
 
 ## Para practicar en vivo
 
-Pizarras, coding pads, mocks con pares y grabadores: están todos juntos en [herramientas para practicar](../../material/herramientas.md).
+Pizarras, editores compartidos para programar, simulacros con otra persona y grabadores: están todos juntos en [herramientas para practicar](../../material/herramientas.md).

@@ -1,13 +1,16 @@
 # Materiales — DSA / live coding
 
-| Recurso | Tipo | Gratis/pago | Por qué te sirve |
-| --- | --- | --- | --- |
-| [NeetCode roadmap](https://neetcode.io/roadmap) | Roadmap + videos | Hay track gratis y opciones pagas; **no anoto un precio** porque no lo confirmé en la ficha | Orden claro de temas; Python; no es un relato FDE, es práctica general |
-| [NeetCode practice](https://neetcode.io/practice) | Ejercicios | Idem | Para sumar más problemas easy y medium después de los de este sitio |
-| [Tech Interview Handbook, study plan](https://www.techinterviewhandbook.org/coding-interview-study-plan/) | Guía | Gratis (web) | Plan de coding; en inglés, nivel razonable para B2 |
+Recursos de afuera para seguir practicando algoritmos y estructuras de datos (DSA) cuando terminaste los ejercicios de este sitio. Ninguno es específico de FDE: son materiales generales de entrevistas de programación.
 
-LeetCode.com devolvió 403 al checker (bloqueo automático); no lo uso como único canal. Preferí NeetCode, que respondió 200. *Cracking the Coding Interview* está en [crackingthecodinginterview.com](https://crackingthecodinginterview.com/) (200); es un libro pago, sin precio anotado acá porque no lo confirmé en la ficha.
+| Recurso | Qué es | Gratis o pago | Para qué te sirve |
+| --- | --- | --- | --- |
+| [NeetCode roadmap](https://neetcode.io/roadmap) | Un mapa de temas con videos que explican cada problema | Tiene una parte gratis y planes pagos | Te da un orden claro para estudiar los temas, con soluciones en Python |
+| [NeetCode practice](https://neetcode.io/practice) | Una lista de problemas agrupados por tema | Tiene una parte gratis y planes pagos | Para sumar problemas fáciles y medianos cuando terminaste los de este sitio |
+| [Tech Interview Handbook, plan de estudio](https://www.techinterviewhandbook.org/coding-interview-study-plan/) | Una guía con un plan semana por semana | Gratis | Te ayuda a repartir el estudio en semanas; está en inglés, en un nivel fácil de seguir |
+| [*Cracking the Coding Interview*](https://crackingthecodinginterview.com/) | El libro clásico de entrevistas de programación, de Gayle Laakmann McDowell | Pago | Explica cómo pensar en voz alta y cómo encarar cada tipo de problema |
+
+LeetCode, el sitio más conocido de problemas de entrevista, también sirve. Lo dejamos afuera de la tabla porque NeetCode ya ordena esos mismos problemas por tema.
 
 ## Para practicar en vivo
 
-Pizarras, coding pads, mocks con pares y grabadores: están todos juntos en [herramientas para practicar](../../material/herramientas.md).
+Pizarras, editores compartidos para programar, simulacros con otra persona y grabadores: están todos juntos en [herramientas para practicar](../../material/herramientas.md).
