@@ -6,6 +6,13 @@ En esta ronda cuentan si tus historias son concretas y tienen un resultado para 
 
 **STAR** son las iniciales en inglés de las cuatro partes de una buena historia: *Situation* (el contexto), *Task* (qué te pedían a vos), *Action* (lo que hiciste, que debería ocupar más o menos el 60% del tiempo) y *Result* (qué cambió). Si no tenés un número confirmado, contá el resultado con palabras y no inventes la cifra.
 
+```mermaid
+flowchart LR
+  S["S · Situación<br/>el contexto, en una frase"] --> T["T · Tarea<br/>qué te pedían a vos"]
+  T --> A["A · Acción<br/>lo que hiciste (60%)"]
+  A --> R["R · Resultado<br/>qué cambió"]
+```
+
 ## Empezá acá
 
 1. Escribí [un único STAR, sin timer](ejercicios/nivel-1/10-un-star-sin-timer.md).

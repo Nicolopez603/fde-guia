@@ -19,6 +19,16 @@ El término viene de Palantir (hace unos 15 años, «forward deployed» es lengu
 3. **Medir:** cómo sabés que funciona. En IA, eso son evals.
 4. **Hacerse cargo:** quedarse hasta que se use y llevar lo que se repite de vuelta al producto.
 
+```mermaid
+flowchart LR
+  D["1. Discovery<br/>qué duele y quién lo mide"] --> C["2. Construir<br/>prototipo y producción"]
+  C --> M["3. Medir<br/>evals con datos reales"]
+  M --> H["4. Hacerse cargo<br/>hasta que se use"]
+  H -->|"lo propio de este cliente"| I["Implementación del cliente"]
+  H -->|"lo que sirve para varios"| P["Plataforma de la empresa"]
+  P -.->|"el próximo cliente arranca con más resuelto"| D
+```
+
 Si cada FDE construye todo desde cero para cada cliente, la empresa no tiene una función de FDE: tiene una consultora. Lo propio de un cliente queda en su implementación, y lo que sirve para varios va a la plataforma.
 
 ## Las distintas formas de ser FDE
@@ -29,6 +39,18 @@ Los cuatro salen de cruzar dos preguntas que ya están en el material:
 
 - **¿Cuánto es código y cuánto es cliente?** Es una de las preguntas para el entrevistador de la guía de FDE Club. Separa los perfiles 1 y 2.
 - **¿*Deployed to whom*, a quién atendés?** Es una de las tres preguntas de Simon Allardice (Accenture). Separa los perfiles 3 y 4.
+
+```mermaid
+flowchart TB
+  Q1{"¿Cuánto es código<br/>y cuánto es cliente?"}
+  Q1 -->|"sobre todo código"| P1["1. Más cerca del código"]
+  Q1 -->|"sobre todo cliente"| P2["2. Más cerca de ventas"]
+  Q2{"¿A quién atendés?"}
+  Q2 -->|"a otras áreas de tu empresa"| P3["3. Producto interno"]
+  Q2 -->|"a los clientes que compran tu plataforma"| P4["4. Producto externo"]
+```
+
+Un puesto real tiene una respuesta para cada pregunta. Por ejemplo, el FDSE de Palantir es producto externo y, a la vez, más cerca del código.
 
 ### 1. Más cerca del código
 

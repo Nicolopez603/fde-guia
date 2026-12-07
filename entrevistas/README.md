@@ -15,6 +15,25 @@ Lo que cuentan los candidatos y lo poco que publican las empresas: qué rondas h
 - **Los take-homes pueden ser pesados:** un candidato de HappyRobot dijo que le llevó unas 15 horas. Preguntá el alcance antes de empezar.
 - **Los procesos duran de 2 semanas a 2 meses.**
 
+### El recorrido típico
+
+No hay un proceso único, pero en las [entrevistas por empresa](por-empresa.md) se repite esta forma. El orden y la cantidad de rondas cambian según la empresa.
+
+```mermaid
+flowchart LR
+  R["1. Primer llamado<br/>quién sos y por qué FDE"] --> F["2. Filtro técnico<br/>código o take-home"]
+  F --> O["3. Ronda final<br/>caso, diseño y código"]
+  O --> J["4. Cierre<br/>jefe, fundador o valores"]
+  J --> Of["Oferta"]
+```
+
+1. **Primer llamado:** con un recruiter o con un ingeniero. Te preguntan quién sos, por qué FDE y por qué esa empresa.
+2. **Filtro técnico:** programación en vivo, una prueba online con reloj o un trabajo para hacer en casa (*take-home*).
+3. **Ronda final** (en inglés, *onsite*): varias entrevistas seguidas que mezclan un caso con cliente, diseño de sistemas, código o debugging.
+4. **Cierre:** con quien sería tu jefe (*hiring manager*), un fundador o una entrevista sobre los valores de la empresa.
+
+El comportamiento no tiene una sola parada: en Palantir y ElevenLabs las preguntas sobre tu experiencia aparecen dentro de cada ronda técnica.
+
 ## En esta sección
 
 | Página | Para qué te sirve |
