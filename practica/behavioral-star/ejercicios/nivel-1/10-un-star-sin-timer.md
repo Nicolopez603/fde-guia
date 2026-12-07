@@ -2,37 +2,48 @@
 
 # Calentamiento: un único STAR, por escrito, sin timer
 
-El primer paso para armar tus historias de comportamiento. Inventado como ejercicio de formato, no como pregunta de una empresa. Sin métricas en disputa.
+El primer paso para armar tus historias de comportamiento: escribir una sola, sin apuro. Es un ejercicio inventado para aprender el formato, no una pregunta de una empresa.
 
 ## La situación
 
-30–40 min en un doc, en español, sin reloj agresivo. Después lo leés en voz alta (3 min) y recién ahí lo pasás a inglés.
+Tenés 30 a 40 minutos, un documento en blanco y nadie que te apure. Escribís en español, después lo leés en voz alta (3 minutos) y recién ahí lo pasás al inglés.
 
 ## Qué tenés que hacer
 
-Elegí un incidente real (de un proyecto, de operaciones, de tu equipo) y escribí un STAR de una página: Situation, Task, Action, Result. **Sin datos de terceros ni cifras que no puedas respaldar.** Si no tenés un número firme, usá un resultado cualitativo.
+Elegí algo real que te haya pasado (en un proyecto, en operaciones, en tu equipo) y escribilo en una página con el formato STAR:
 
-**Tiempo:** 30–40 min de escritura + 3 min en voz alta.
+- **Situación:** el contexto.
+- **Tarea:** qué te tocaba hacer a vos.
+- **Acción:** qué hiciste, paso a paso.
+- **Resultado:** qué cambió.
+
+No incluyas datos de otras personas ni números que no puedas respaldar. Si no tenés un número firme, contá el resultado con palabras.
+
+**Tiempo:** 30 a 40 minutos para escribir y 3 minutos para leerlo en voz alta.
 
 ## Qué tiene que incluir
 
-Primera persona; el Task es tuyo, no del grupo; las Actions en orden; un Resultado (aunque sea cualitativo); opcional, qué harías distinto.
+- Todo en primera persona.
+- Una Tarea que sea tuya, no «del equipo».
+- Las Acciones en orden.
+- Un Resultado, aunque sea sin números.
+- Si querés, qué harías distinto hoy.
 
-**Límites:** Una historia, no cinco. Sin datos personales. No inventes un final épico.
+**Límites:** una sola historia. No menciones datos personales de otros. No inventes un final heroico.
 
 ## Qué suelen evaluar
 
-Si se entiende la historia de principio a fin y cuál fue el Resultado. Un criterio habitual: concreto, en «yo».
+Que la historia se entienda de principio a fin y que el Resultado quede claro. Lo habitual es que valoren historias concretas, contadas con «yo».
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Esta historia podría servir después para conflicto, fracaso o liderazgo?
+- **¿Esta historia te sirve para otras preguntas?** Fijate si la podrías usar también para una pregunta de conflicto, de fracaso o de liderazgo. Así armás de a poco tu banco de historias.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, pensá qué te repreguntaría un entrevistador (por ejemplo, «¿y si hubiera salido mal?») y respondelo en una línea.
 
 ## Para profundizar
 
@@ -44,15 +55,15 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- S en una frase. T: qué te pedían a vos. A: 3–5 acciones. R: qué cambió.
-- Si no hay métrica, «el cliente pudo X» alcanza, marcado como cualitativo.
+- Situación en una frase. Tarea: qué te pedían a vos. Acción: de 3 a 5 pasos. Resultado: qué cambió.
+- Si no hay número, alcanza con algo como «el cliente pudo hacer X», aclarando que no es una cifra.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-S / T / A / R / (qué haría distinto).
+Situación, Tarea, Acción, Resultado y, si querés, qué harías distinto.
 
 </details>
 

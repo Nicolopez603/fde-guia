@@ -2,39 +2,42 @@
 
 # Un momento en que estuviste equivocado o tuviste que ser humilde
 
-Práctica STAR de una pregunta que esta ronda atribuye a Palantir (02/2026). El banco no transcribe un texto oficial; las frases entre comillas salen del README de esta ronda.
+«Contame una vez que te equivocaste o tuviste que ser humilde.» Es un tema que aparece en relatos de Palantir (02/2026). No hay un texto oficial de la pregunta; esta es una forma de practicarla.
 
 ## La situación
 
-Una ronda técnica de Palantir (o un simulacro) se corta 10–15 min para behavioral. Te preguntan por una vez que te equivocaste o tuviste que ser humilde.
+En Palantir, cada ronda técnica dedica 10 a 15 minutos a preguntas de comportamiento. En una de esas te preguntan por una vez que te equivocaste o tuviste que reconocer que el otro tenía razón.
 
 ## Qué tenés que hacer
 
-Contá una historia en STAR, 2–3 min, en español y después en inglés. El Resultado no puede ser «y por eso nunca me equivoco». Sin métricas en disputa.
+Contá una historia con el formato STAR en 2 o 3 minutos, primero en español y después en inglés. El Resultado no puede ser «y desde entonces nunca me equivoco». No uses números que no puedas respaldar.
 
-**Tiempo:** 2–3 min hablados + 10 min para escribir el STAR antes.
+**Tiempo:** 10 minutos para escribir la historia y 2 a 3 minutos para contarla.
 
 ## Qué tiene que incluir
 
-Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); qué cambió; opcional, qué harías distinto. Nada de datos personales.
+- Un error real, o una vez que alguien te corrigió.
+- Qué hiciste vos (no «el equipo» en general).
+- Qué cambió después.
+- Si querés, qué harías distinto hoy.
 
-**Límites:** 2–3 min. Si la métrica no es firme, usá el resultado cualitativo. No inventes una historia de un cliente con datos internos.
+**Límites:** 2 a 3 minutos. Si no tenés un número firme, contá el resultado con palabras. No inventes una historia con datos internos de un cliente.
 
 ## Qué suelen evaluar
 
-En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Historias concretas, en primera persona. No invento rúbrica de Palantir.
+En Palantir las preguntas de comportamiento aparecen en todas las rondas técnicas (ver [cómo entrevista Palantir](../../../../entrevistas/por-empresa.md#palantir-fdse)). Buscan historias concretas, en primera persona. Palantir no publica una rúbrica.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Buscan un error técnico, uno con un cliente, o da igual?
-- ¿Puedo usar un ejemplo de un equipo interno?
+- **¿Sirve un error técnico o tiene que ser con un cliente?** Si te dejan elegir, un error con un cliente muestra más del trabajo de FDE; si no tenés uno, un error técnico bien contado también funciona.
+- **¿Puede ser con un equipo de tu propia empresa?** Sí: lo importante es que se vea qué aprendiste.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «What would you do differently now?»
-- «How did the other person take it?»
+- «What would you do differently now?» (¿qué harías distinto hoy?).
+- «How did the other person take it?» (¿cómo lo tomó la otra persona?).
 
 ## Para profundizar
 
@@ -46,8 +49,8 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Elegí un caso donde *vos* estabas equivocado, no «el cliente no entendía».
-- A: qué te hizo cambiar de opinión, no solo el final feliz.
+- Elegí un caso donde *vos* estabas equivocado, no uno donde «el cliente no entendía».
+- En la Acción, contá qué te hizo cambiar de opinión, no solo el final feliz.
 - No uses números que no puedas respaldar.
 
 </details>
@@ -55,10 +58,10 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-S: contexto en una frase.
-T: qué te pedían.
-A: el error, cómo te lo señalaron, qué hiciste.
-R: qué cambió, y una línea de aprendizaje.
+- Situación: el contexto en una frase.
+- Tarea: qué te pedían.
+- Acción: el error, cómo te lo hicieron notar y qué hiciste.
+- Resultado: qué cambió y qué aprendiste, en una línea.
 
 </details>
 

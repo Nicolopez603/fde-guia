@@ -2,38 +2,44 @@
 
 # Motivación, gap laboral, por qué te irías del trabajo actual
 
-Práctica de un screen que esta ronda atribuye a Sierra (Levels, 10/2025). El loop de Aced (11/2026) describe un recruiter de 30 min: motivación, lenguajes y rango salarial. El relato de Levels no está linkeado en `fuentes.md` en esta pasada.
+Preguntas de motivación en la primera llamada con Sierra. Según la guía de Aced (11/2026), el recruiter de Sierra habla 30 minutos sobre motivación, lenguajes de programación y rango salarial.
 
 ## La situación
 
-Recruiter o hiring, ~30 min. Pueden preguntar por un gap o por qué te irías ahora.
+Una llamada de unos 30 minutos con el recruiter o con tu posible jefe. Te pueden preguntar por un período sin trabajo en tu CV o por qué te irías de tu trabajo actual.
 
 ## Qué tenés que hacer
 
-Prepará respuestas honestas de 1–2 min cada una: motivación para Sierra o para un rol de Agent Engineer, cómo explicás un gap si lo hay, y por qué te irías del trabajo actual sin quemar el puente ni filtrar datos internos.
+Prepará respuestas honestas de 1 a 2 minutos para tres preguntas:
 
-**Tiempo:** 5–8 min el bloque completo.
+1. Por qué te interesa Sierra, o el puesto de *Agent Engineer* (así llama Sierra a su FDE).
+2. Cómo explicás un período sin trabajo, si lo tenés.
+3. Por qué te irías de tu trabajo actual, sin hablar mal de nadie ni contar datos internos.
+
+**Tiempo:** 5 a 8 minutos en total.
 
 ## Qué tiene que incluir
 
-Motivación específica (agentes en producción, cara al cliente — lo que sea verdad); gap sin drama innecesario; un «por qué me iría» de rol o de crecimiento, no un chisme.
+- Una motivación concreta (por ejemplo, poner agentes en producción o trabajar con clientes), siempre que sea verdad.
+- El período sin trabajo contado sin dramatismo.
+- Un motivo para cambiar que hable de lo que buscás o de crecer, no de conflictos.
 
-**Límites:** 1–2 min por bloque. Si no tenés gap, decilo y listo: no inventes uno. Sin datos internos de un empleador.
+**Límites:** 1 a 2 minutos por pregunta. Si no tenés un período sin trabajo, decilo y listo. No cuentes datos internos de tu empleador.
 
 ## Qué suelen evaluar
 
-Coherencia y madurez. No invento rúbrica de Sierra.
+Si tu historia es coherente y si respondés con madurez. Sierra no publica una rúbrica.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Ya salió el tema de compensación? (si sí, ver [recruiter #6](../../../recruiter-screening/ejercicios/nivel-2/06-expectativa-salarial.md).)
+- **¿Ya salió el tema del sueldo?** Si ya salió, practicalo con el [ejercicio de expectativa salarial](../../../recruiter-screening/ejercicios/nivel-2/06-expectativa-salarial.md).
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Why now, not a year ago?»
-- «What would make you stay where you are?»
+- «Why now, not a year ago?» (¿por qué ahora y no hace un año?).
+- «What would make you stay where you are?» (¿qué te haría quedarte donde estás?).
 
 ## Para profundizar
 
@@ -45,8 +51,8 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El gap: qué hiciste en ese tiempo, en una frase, sin sobreexplicar.
-- Por qué te irías: el pull del rol nuevo, no solo el push.
+- Sobre el período sin trabajo: qué hiciste en ese tiempo, en una frase, sin dar demasiadas explicaciones.
+- Sobre por qué te irías: hablá de lo que te atrae del puesto nuevo, no solo de lo que no te gusta del actual.
 
 </details>
 
@@ -54,8 +60,8 @@ Videos que ayudan con esta consigna:
 <summary>Un esquema posible (solo la estructura)</summary>
 
 1. Motivación.
-2. Gap (si aplica) o continuidad.
-3. Por qué el cambio, con respeto al rol actual.
+2. El período sin trabajo, si lo hay.
+3. Por qué el cambio, con respeto por tu trabajo actual.
 
 </details>
 

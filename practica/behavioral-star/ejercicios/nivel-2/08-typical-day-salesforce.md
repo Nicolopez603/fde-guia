@@ -2,38 +2,40 @@
 
 # «What would a typical day look like? How would you spend your time?»
 
-La misma pregunta que el role-play de cliente, acá en formato behavioral / hiring. La frase está citada en esta ronda como Salesforce FDE, 06/2026; el URL puntual de ese relato no está en `fuentes.md` en esta pasada.
+«¿Cómo sería un día típico tuyo como FDE?» Es una pregunta que aparece en relatos de Salesforce FDE (06/2026). Acá se practica como pregunta de comportamiento, para la entrevista con tu posible jefe.
 
 ## La situación
 
-Hiring manager o FDE senior. Quieren ver si tu idea del día es de FDE (cliente + delivery) o de un SWE de producto puro.
+Te entrevista tu posible jefe o un FDE con experiencia. Quieren ver si tu idea del día a día es la de un FDE (trabajo con el cliente y entregar soluciones) o la de un ingeniero que solo programa el producto.
 
 ## Qué tenés que hacer
 
-STAR relajado o una semana tipo, 3–5 min, español e inglés. Apoyate en lo que ya hiciste (cara al cliente + técnico), sin inventar un día en Salesforce.
+Describí en 3 a 5 minutos, en español y en inglés, cómo sería una semana típica. Apoyate en lo que ya hiciste con clientes y en la parte técnica. No inventes que trabajaste en Salesforce.
 
-**Tiempo:** 3–5 min.
+**Tiempo:** 3 a 5 minutos.
 
 ## Qué tiene que incluir
 
-Una proporción honesta de tiempo; un entregable; un incendio y cómo lo cortás.
+- Una división honesta de tu tiempo entre código, reuniones con el cliente y otras tareas.
+- Algo concreto que entregarías esa semana.
+- Un problema urgente que aparece y cómo lo resolvés.
 
-**Límites:** 3–5 min. Sin métricas en disputa. No finjas experiencia en Agentforce si no la tenés.
+**Límites:** 3 a 5 minutos. No uses números que no puedas respaldar. Si no usaste Agentforce (la plataforma de agentes de Salesforce), no digas que sí.
 
 ## Qué suelen evaluar
 
-Si entendés el rol. No invento rúbrica de Salesforce.
+Si entendés en qué consiste el puesto. Salesforce no publica una rúbrica.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hablamos de una semana on-site o remota?
+- **¿El trabajo es en la oficina del cliente o remoto?** Cambia mucho cómo se organiza la semana: en la oficina del cliente pasás más tiempo en reuniones y menos programando a solas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «The client books you all day. How do you still ship?»
-- «First 30 days?»
+- «The client books you all day. How do you still ship?» (el cliente te ocupa todo el día en reuniones; ¿cómo hacés para seguir entregando?).
+- «First 30 days?» (¿qué harías en tus primeros 30 días?).
 
 ## Para profundizar
 
@@ -45,16 +47,16 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Una semana en 4 bloques gana a un «depende».
-- Nombrá un artefacto (alcance, piloto, eval).
+- Una semana dividida en 4 partes concretas convence más que un «depende».
+- Nombrá un documento o entregable real: el alcance del proyecto, un piloto, una prueba de calidad.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Semana tipo.
-2. Incendio.
+1. Una semana típica.
+2. Un problema urgente y cómo lo resolvés.
 3. Qué no harías.
 
 </details>

@@ -2,38 +2,40 @@
 
 # Criterio: open-source vs. closed-source, y por qué
 
-Práctica de una pregunta de criterio que esta ronda atribuye a Cognition, 04/2026. El loop de este repo tiene un relato de 09/2026 (recruiter con preguntas de criterio y take-home de Devin). No unifiques las fechas como si fueran el mismo relato.
+«¿Cuándo usarías un modelo de IA abierto y cuándo uno cerrado?» Es una pregunta de criterio que aparece en relatos de Cognition (04/2026). En [cómo entrevista Cognition](../../../../entrevistas/por-empresa.md#postman-ramp-cognition) hay otro relato, de 09/2026, con preguntas de criterio y un take-home; son dos relatos distintos.
 
 ## La situación
 
-Un recruiter o un hiring te pide criterio, no la respuesta «correcta»: cuándo usarías un modelo abierto y cuándo uno cerrado.
+El recruiter o tu posible jefe no busca una respuesta «correcta», sino ver cómo razonás. Un modelo **abierto** es uno que podés descargar y correr en tus propios servidores; uno **cerrado** lo usás a través de la API de la empresa que lo hace.
 
 ## Qué tenés que hacer
 
-En 3–5 min, tomá una postura con matices: datos / soberanía / costo / calidad / soporte / evals. Un ejemplo de tu experiencia (sin secretos). No hace falta pelear por Devin.
+En 3 a 5 minutos, tomá una postura con matices. Pensá en estos factores: dónde pueden estar los datos, costo, calidad para la tarea, soporte y cómo vas a medir si funciona. Sumá un ejemplo de tu experiencia, sin secretos de nadie. No hace falta hablar de Devin (el producto de Cognition).
 
-**Tiempo:** 3–5 min.
+**Tiempo:** 3 a 5 minutos.
 
 ## Qué tiene que incluir
 
-Un criterio (no un fan club); un caso donde elegirías open y uno donde elegirías closed; qué medirías.
+- Un criterio para decidir, no una preferencia por una marca.
+- Un caso donde elegirías un modelo abierto y otro donde elegirías uno cerrado.
+- Qué medirías para comparar.
 
-**Límites:** 3–5 min. No inventes benchmarks. Si no operaste los dos, decí qué viste y dónde está tu límite.
+**Límites:** 3 a 5 minutos. No inventes resultados de pruebas. Si no usaste los dos tipos, contá lo que viste y hasta dónde llega tu experiencia.
 
 ## Qué suelen evaluar
 
-Criterio y si podés defender un trade-off. El relato de 09/2026 habla de preguntas de criterio. No invento rúbrica.
+Si tenés criterio y si podés defender una decisión con sus costos y beneficios. Cognition no publica una rúbrica.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿La pregunta es sobre modelos, sobre Devin, o sobre software en general?
+- **¿La pregunta es sobre modelos de IA, sobre Devin o sobre software en general?** Aclarar esto antes de responder te evita contestar algo que no te preguntaron.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «The customer wants open-source only, but quality drops. What do you do?»
-- «How would you evaluate both in a week?»
+- «The customer wants open-source only, but quality drops. What do you do?» (el cliente quiere solo modelos abiertos, pero la calidad baja; ¿qué hacés?).
+- «How would you evaluate both in a week?» (¿cómo compararías los dos en una semana?).
 
 ## Para profundizar
 
@@ -45,18 +47,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Ejes: datos sensibles, latencia, costo, calidad en *esa* tarea, lock-in, capacidad de eval.
-- Un «depende» con una regla es mejor que un manifiesto.
+- Factores para comparar: datos sensibles, velocidad de respuesta, costo, calidad en *esa* tarea, dependencia de un proveedor y cómo los vas a evaluar.
+- Un «depende» con una regla clara vale más que una opinión fuerte sin matices.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. La regla en una frase.
-2. Caso open.
-3. Caso closed.
-4. Cómo lo evalúas.
+1. Tu regla, en una frase.
+2. Un caso para modelo abierto.
+3. Un caso para modelo cerrado.
+4. Cómo los compararías.
 
 </details>
 

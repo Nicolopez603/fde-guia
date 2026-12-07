@@ -2,39 +2,44 @@
 
 # Clásicas: tell me about yourself, fortaleza y debilidad, conflicto, fracaso, liderazgo
 
-Set de práctica de las preguntas clásicas de un screen. No son, por sí solas, una entrevista real de FDE, pero aparecen (con otras palabras) en casi cualquier screen.
+Las preguntas de comportamiento clásicas: fortaleza, debilidad, conflicto, fracaso y liderazgo. No son propias de las entrevistas de FDE, pero aparecen, con otras palabras, en casi todos los procesos.
 
 ## La situación
 
-Hiring manager o un screen largo. En FDE, las mismas historias sirven si terminan en un cliente o un equipo, no solo en un commit.
+Te las hace tu posible jefe o un recruiter en una llamada larga. En FDE sirven las mismas historias de siempre, siempre que terminen en algo que cambió para un cliente o un equipo, y no solo en «subí el código».
 
 ## Qué tenés que hacer
 
-Escribí cinco STAR (o un pitch + cuatro STAR), 2–3 min cada uno, en español y en inglés. Grabate. Sin métricas en disputa. No uses la misma anécdota para las cinco.
+Escribí cinco historias con el formato STAR (Situación, Tarea, Acción, Resultado), de 2 a 3 minutos cada una, en español y en inglés. Si preferís, una puede ser tu presentación («tell me about yourself») y las otras cuatro, historias STAR. Grabate. No uses la misma anécdota para las cinco.
 
-**Tiempo:** Una sesión de 45–60 min para las cinco, o una por día.
+**Tiempo:** una sesión de 45 a 60 minutos para las cinco, o una por día.
 
 ## Qué tiene que incluir
 
-Tell me about yourself: < 3 min, relevante al rol. Fortaleza con ejemplo. Debilidad real y qué estás haciendo (no «trabajo demasiado»). Conflicto: tu parte. Fracaso: el error y el cambio. Liderazgo: influyente, no hace falta un título.
+- **Contame sobre vos:** menos de 3 minutos y solo lo que importa para el puesto.
+- **Una fortaleza**, con un ejemplo que la muestre.
+- **Una debilidad real** y qué estás haciendo para mejorarla. «Trabajo demasiado» no cuenta.
+- **Un conflicto**, contando qué parte fue responsabilidad tuya.
+- **Un fracaso**: cuál fue el error y qué cambiaste después.
+- **Liderazgo**: una vez que lograste que otros te siguieran, aunque no fueras jefe.
 
-**Límites:** 2–3 min por historia. Sin datos personales.
+**Límites:** 2 a 3 minutos por historia. No menciones datos personales de otros. No uses números que no puedas respaldar.
 
 ## Qué suelen evaluar
 
-Un criterio habitual: historias concretas, en primera persona, que se puedan recortar. Ver [plantilla](../../README.md).
+Historias concretas, contadas en primera persona, que puedas acortar si te lo piden. La estructura está en la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Priorizo historias de cliente o también internas?
-- ¿El tell me about yourself puede solaparse con el pitch Why FDE? (sí, pero no sean idénticos.)
+- **¿Conviene contar historias con clientes o también sirven las internas?** Para FDE pesan más las de clientes, pero una historia con otro equipo de tu empresa también vale si mostrás cómo lo trataste como a un cliente.
+- **¿Puede parecerse tu «contame sobre vos» a tu presentación de por qué FDE?** Sí, pueden compartir partes, pero no deberían ser idénticas: una cuenta tu recorrido y la otra tu motivación.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Give me another example» (tené un backup).
-- «What would your manager say is your weakness?»
+- «Give me another example» (dame otro ejemplo). Tené una historia de reserva para cada pregunta.
+- «What would your manager say is your weakness?» (¿qué diría tu jefe que es tu debilidad?).
 
 ## Para profundizar
 
@@ -47,21 +52,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Un banco de 6–8 historias cubre casi todo el set (mapealas: cuál sirve para conflicto y cuál para fracaso).
-- Resultado cualitativo si el número está pendiente.
-- En inglés, las mismas historias; no inventes otra vida.
+- Con 6 a 8 historias bien armadas cubrís casi todas las preguntas. Anotá cuál sirve para conflicto, cuál para fracaso, etc.
+- Si todavía no tenés un número confirmado, contá el resultado con palabras («el cliente pudo empezar a usarlo»).
+- En inglés usá las mismas historias; no inventes otras.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Pitch de 90 s.
-2. Fortaleza + debilidad.
+1. Presentación de 90 segundos.
+2. Fortaleza y debilidad.
 3. Conflicto.
 4. Fracaso.
 5. Liderazgo.
-Backup: una historia más.
+6. De reserva: una historia más.
 
 </details>
 

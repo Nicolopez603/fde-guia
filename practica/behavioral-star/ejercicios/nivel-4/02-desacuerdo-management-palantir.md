@@ -2,38 +2,41 @@
 
 # Desacuerdo con management, saltearte un proceso o «romper una regla»
 
-Práctica STAR de un tema que esta ronda atribuye a Palantir (11/2025 y 02/2026). No hay un enunciado oficial en el banco.
+«Contame una vez que fuiste en contra de tus jefes o rompiste una regla.» Es un tema que aparece en relatos de Palantir (11/2025 y 02/2026). No hay un texto oficial de la pregunta.
 
 ## La situación
 
-Te preguntan si alguna vez fuiste contra management, te salteaste un proceso o «rompiste una regla». No es una invitación a alardear de caos: quieren criterio y consecuencias.
+Te preguntan si alguna vez fuiste en contra de una decisión de tus jefes, te salteaste un proceso o rompiste una regla. No es una invitación a mostrar que sos rebelde: quieren ver tu criterio y si medís las consecuencias.
 
 ## Qué tenés que hacer
 
-STAR de 2–3 min, español e inglés. Dejá claro la regla, por qué la cuestionaste, qué hiciste, y el resultado (incluido si te equivocaste).
+Contá una historia con el formato STAR en 2 o 3 minutos, en español y en inglés. Dejá claro cuál era la regla, por qué la cuestionaste, qué hiciste y cuál fue el resultado, aunque te hayas equivocado.
 
-**Tiempo:** 2–3 min.
+**Tiempo:** 2 a 3 minutos.
 
 ## Qué tiene que incluir
 
-Una regla o un proceso real; tu razonamiento; a quién involucraste; el resultado. Sin datos internos de un cliente.
+- Una regla o un proceso real.
+- Por qué pensabas que había que cuestionarla.
+- A quién involucraste.
+- Qué pasó al final.
 
-**Límites:** 2–3 min. No inventes una insubordinación épica. Si el caso es sensible, anonimizá.
+**Límites:** 2 a 3 minutos. No cuentes datos internos de un cliente. No inventes una rebeldía épica. Si el caso es delicado, cambiá los nombres.
 
 ## Qué suelen evaluar
 
-Criterio bajo presión y si podés discrepar sin ser un riesgo. Ver [plantilla STAR](../../README.md).
+Si tenés buen criterio bajo presión y si podés no estar de acuerdo sin convertirte en un riesgo para el equipo. La estructura está en la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Buscan un sí con criterio, o también aceptan un «evalué romperla y no lo hice»?
+- **¿Sirve una historia donde evaluaste romper la regla y decidiste no hacerlo?** Sí: muestra el mismo criterio. Si no tenés un caso donde rompiste una regla, contá un desacuerdo claro y cómo lo llevaste a quien correspondía.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Would you do it again?»
-- «How did you tell your manager?»
+- «Would you do it again?» (¿lo harías de nuevo?).
+- «How did you tell your manager?» (¿cómo se lo dijiste a tu jefe?).
 
 ## Para profundizar
 
@@ -45,18 +48,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El centro es el criterio (riesgo, cliente, seguridad), no el drama.
-- Si no tenés un «rompí una regla», usá un desacuerdo explícito y cómo lo escalaste.
+- Lo importante es el criterio (el riesgo, el cliente, la seguridad), no el drama.
+- Si no tenés un caso de romper una regla, usá un desacuerdo explícito y cómo lo escalaste.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-S: la regla y el contexto.
-T: el conflicto.
-A: qué dijiste, a quién, qué alternativa proponías.
-R: qué se decidió y qué aprendiste.
+- Situación: la regla y el contexto.
+- Tarea: el conflicto.
+- Acción: qué dijiste, a quién y qué alternativa propusiste.
+- Resultado: qué se decidió y qué aprendiste.
 
 </details>
 

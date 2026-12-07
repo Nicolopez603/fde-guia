@@ -2,38 +2,41 @@
 
 # Trabajar en un equipo que no conocías
 
-Práctica STAR del tema «work in a team you weren’t familiar with», atribuido a Palantir, 02/2026, en esta ronda.
+«Contame una vez que trabajaste en un equipo que no conocías» (*work in a team you weren’t familiar with*). Es un tema que aparece en relatos de Palantir (02/2026).
 
 ## La situación
 
-Te preguntan por una vez que entraste a un equipo (o a un cliente) que no conocías. En FDE es el día a día: llegar a un context ajeno y entregar igual.
+Te preguntan por una vez que entraste a un equipo, o a un cliente, que no conocías. En FDE esto pasa todo el tiempo: llegás a un lugar con su propia forma de trabajar y tenés que entregar algo igual.
 
 ## Qué tenés que hacer
 
-STAR de 2–3 min, español e inglés. Mostrá cómo agarraste contexto, qué pediste, y un resultado concreto. Sin datos personales.
+Contá una historia con el formato STAR en 2 o 3 minutos, en español y en inglés. Mostrá cómo entendiste el contexto, qué pediste y qué resultado concreto lograste.
 
-**Tiempo:** 2–3 min.
+**Tiempo:** 2 a 3 minutos.
 
 ## Qué tiene que incluir
 
-Cómo entraste; qué no sabías; qué hiciste vos para destrabar; qué quedó andando.
+- Cómo llegaste a ese equipo o cliente.
+- Qué no sabías al principio.
+- Qué hiciste vos para destrabar la situación.
+- Qué quedó funcionando al final.
 
-**Límites:** 2–3 min. Sin datos de terceros. No inventes que «al día 2 ya liderabas todo».
+**Límites:** 2 a 3 minutos. No menciones datos de otras personas. No digas que «al segundo día ya liderabas todo».
 
 ## Qué suelen evaluar
 
-Si entrás en frío sin bloquearte y sin pisar a la gente que ya está. [Plantilla STAR](../../README.md).
+Si podés llegar a un lugar nuevo sin trabarte y sin pasarle por encima a la gente que ya estaba. La estructura está en la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Puede ser un cliente, o tiene que ser un equipo interno?
+- **¿Puede ser un cliente o tiene que ser un equipo de tu empresa?** Si te dejan elegir, un cliente se parece más al trabajo de FDE.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «What did you get wrong in the first week?»
-- «How did you earn trust?»
+- «What did you get wrong in the first week?» (¿qué hiciste mal la primera semana?).
+- «How did you earn trust?» (¿cómo te ganaste la confianza del equipo?).
 
 ## Para profundizar
 
@@ -45,18 +48,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Un ritual de onboarding que vos armaste (preguntas, un doc, un pair) es mejor que «soy adaptable».
-- Nombrá una fricción real y cómo la bajaste.
+- Contá algo concreto que hiciste para ponerte al día (una lista de preguntas, un documento, programar junto a alguien). Vale más que decir «soy adaptable».
+- Nombrá un roce real y cómo lo resolviste.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-S: el equipo o el cliente, en una frase.
-T: qué te pedían sin que conocieras el terreno.
-A: cómo agarraste contexto y qué entregaste.
-R: confianza o un entregable.
+- Situación: el equipo o el cliente, en una frase.
+- Tarea: qué te pedían sin que conocieras el terreno.
+- Acción: cómo entendiste el contexto y qué entregaste.
+- Resultado: la confianza que ganaste o lo que quedó funcionando.
 
 </details>
 

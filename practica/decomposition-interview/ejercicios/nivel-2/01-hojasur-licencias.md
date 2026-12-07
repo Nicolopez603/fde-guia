@@ -94,7 +94,7 @@ Videos que ayudan con esta consigna:
 
 **Fase 2 — cliente (min 8–20).** Hablá como alguien que no quiere oír de modelos. Preguntá: «So the bot will just… do the whole process?» A mitad de esta fase, el giro: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.» Si el candidato promete aprobación automática, pedí: «What happens when it's wrong?»
 
-**Cierre (min 20–25).** «What's the próximo paso, and how will I know it worked?» Si el plan no tiene un chequeo que RR.HH. pueda ver, insistí una vez y cortá.
+**Cierre (min 20–25).** «What's the next step, and how will I know it worked?» Si el plan no tiene un chequeo que RR.HH. pueda ver, insistí una vez y cortá.
 
 **Qué anotar.** ¿Priorizó en voz alta? ¿El recorte de la semana es el mismo en las dos fases? ¿Ajustó al giro sin tirar todo?
 

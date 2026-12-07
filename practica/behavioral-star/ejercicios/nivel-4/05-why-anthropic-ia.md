@@ -2,39 +2,45 @@
 
 # «Por qué Anthropic? ¿Qué te pone nervioso de la IA? ¿Cómo usás los modelos día a día?»
 
-Práctica de un screen que el banco cita para Anthropic (rol vecino no técnico, Glassdoor, 07/2026). Un candidato reprobó este tipo de screen, según el loop.
+Preguntas de motivación de Anthropic: «¿Conocés Anthropic? ¿Usás Claude? ¿Por qué Anthropic? ¿Qué te pone nervioso de la IA?». Las reportó un candidato a un puesto no técnico de Anthropic (Glassdoor, 07/2026). Según los relatos, esta llamada se puede reprobar.
 
 ## La situación
 
-Un screen de 20–30 min, en inglés o en español. No alcanza un elogio genérico del modelo.
+Una llamada de 20 a 30 minutos, en inglés o en español. Un elogio genérico al modelo no alcanza.
 
 ## Qué tenés que hacer
 
-Respondé las tres (o cuatro) en ~5 min: por qué Anthropic (específico y verdadero), qué te pone nervioso de la IA (un riesgo real, no un meme), y cómo usás los modelos en el día a día (un caso concreto, sin datos de un cliente). Grabate.
+Respondé estas preguntas en unos 5 minutos y grabate:
 
-**Tiempo:** ~5 min.
+1. Por qué Anthropic, con una razón concreta y verdadera.
+2. Qué te preocupa de la IA: un riesgo real, no un chiste.
+3. Cómo usás los modelos de IA en tu día a día: un caso concreto, sin datos de un cliente.
+
+**Tiempo:** unos 5 minutos.
 
 ## Qué tiene que incluir
 
-Una razón no intercambiable con otra lab de modelos; un nervio concreto (auditoría, overreliance, escritura en un core, evals débiles); un uso real.
+- Una razón que no sirva igual para cualquier otra empresa de IA.
+- Una preocupación concreta. Por ejemplo: que no se pueda auditar lo que hace el sistema, que la gente confíe de más en las respuestas, que un agente escriba directo en un sistema importante o que no haya buenas pruebas de calidad.
+- Un uso real tuyo.
 
-**Límites:** ~5 min. No inventes que usás Claude si no lo usás: sé honesto y hablá de los modelos que sí usás. Sin secretos ni prompts internos de un empleador.
+**Límites:** unos 5 minutos. Si no usás Claude, no digas que sí: hablá de los modelos que usás de verdad. No cuentes secretos ni instrucciones internas de un empleador.
 
 ## Qué suelen evaluar
 
-El loop: alineación real, no eslóganes. Ver [plantilla](../../README.md).
+Según los relatos, que tu interés sea real y no un eslogan. La estructura está en la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El screen es para FDE o para el rol vecino del relato?
-- ¿Esperan que hayas usado Claude específicamente?
+- **¿La llamada es para el puesto de FDE o para otro?** El relato es de un puesto no técnico; para FDE es probable que además te pregunten por la parte técnica.
+- **¿Esperan que hayas usado Claude?** No hace falta mentir: si usás otros modelos, contá cómo y qué te gustaría probar de Claude.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «So what would you not automate?»
-- «How do you keep up with new models without chasing every release?»
+- «So what would you not automate?» (¿qué no automatizarías?).
+- «How do you keep up with new models without chasing every release?» (¿cómo te mantenés al día con los modelos nuevos sin perseguir cada lanzamiento?).
 
 ## Para profundizar
 
@@ -46,18 +52,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Why Anthropic: leé algo público (enfoque de seguridad, product, investigación) y conectalo con tu trabajo.
-- El nervio: un fallo concreto que viste o que temés en producción.
-- El uso diario: una tarea, un límite, cómo lo verificás.
+- Por qué Anthropic: leé algo público (su enfoque de seguridad, un producto, una investigación) y conectalo con tu trabajo.
+- Lo que te preocupa: una falla concreta que viste o que te preocupa ver en producción.
+- El uso diario: una tarea, un límite que encontraste y cómo verificás lo que te responde.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Why Anthropic (específico).
-2. Un nervio de la IA, con un ejemplo.
-3. Uso diario y cómo te mantenés al día.
+1. Por qué Anthropic (concreto).
+2. Algo que te preocupa de la IA, con un ejemplo.
+3. Cómo la usás en el día a día y cómo te mantenés al día.
 
 </details>
 

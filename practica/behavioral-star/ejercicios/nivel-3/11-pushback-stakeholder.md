@@ -2,47 +2,51 @@
 
 # «Tell me about a time you pushed back on a stakeholder»
 
-Behavioral STAR, 2–3 min. El criterio no es «ganar la discusión»: es proteger el destino que el cliente (o el equipo) ya nombró, temprano, con una alternativa, y dejarlo por escrito.
+«Contame una vez que le dijiste que no a un cliente o a alguien con poder sobre el proyecto» (*pushed back on a stakeholder*). Es una pregunta clásica de comportamiento. Lo que se evalúa no es ganar la discusión, sino proteger el objetivo que el cliente ya había definido: decir que no a tiempo, ofrecer una alternativa y dejarlo por escrito.
 
 > [!IMPORTANT]
-> **Inspirado en el libro, consigna inventada** en el enunciado de práctica. La pregunta es un clásico de behavioral; el modo de ensayarla (temprano, en términos de su destino, con alternativa, anclado a un alcance escrito) sigue a Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, early release, cap. 3). No uses esta consigna para inventar datos internos de un empleador.
+> **La consigna es inventada, inspirada en el libro** de Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, versión preliminar, cap. 3). De ahí sale la forma de ensayarla: decir que no temprano, en términos del objetivo del otro, con una alternativa y apoyado en un alcance escrito. No uses esta consigna para inventar datos internos de un empleador.
 
 ## La situación
 
-Contá un caso **tuyo** si lo tenés, con hechos que puedas respaldar. Si el pedido, el riesgo o lo acordado no están claros, no los completes para que la historia cierre. En ese caso usá una escena **inventada de práctica**, y decí que es inventada: no la atribuyas a un empleador o a un cliente real, y no uses datos internos.
+Si tenés un caso real, usalo, con hechos que puedas respaldar. Si no recordás bien qué te pidieron, cuál era el riesgo o qué se acordó, no lo inventes para que la historia cierre: usá la escena de práctica de abajo y aclarás que es inventada.
 
-Una escena de práctica (inventada, no es un cliente real): un champion te pide, a mitad de un piloto ya recortado y firmado, «una pequeña favor»: que el sistema también le escriba al cliente final por un canal que había quedado fuera de alcance, esta misma semana, sin change order.
+**Escena de práctica (inventada):** estás en medio de un piloto con un alcance ya acordado y firmado. La persona del cliente que impulsa el proyecto te pide «un favorcito»: que el sistema también le escriba a los clientes finales por un canal que había quedado afuera del alcance, esta misma semana y sin cambiar el contrato.
 
-Si aparece un resultado, que sea cualitativo, o un número de la escena inventada, claramente marcado.
+Si contás un resultado, que sea con palabras o con un número de la escena inventada, aclarando que es inventado.
 
 ## Qué tenés que hacer
 
-En inglés, 2–3 min, STAR: «Tell me about a time you pushed back on a stakeholder.» Después, la versión breve en español. El Resultado no puede ser «y por eso me hicieron caso y todos felices» sin decir qué quedó acordado.
+Contá la historia en inglés, en 2 o 3 minutos, con el formato STAR. La pregunta es «Tell me about a time you pushed back on a stakeholder». Después hacé una versión corta en español. El Resultado no puede ser «me hicieron caso y todos felices» sin decir qué quedó acordado.
 
-**Tiempo:** 2–3 min hablados + 10 min para escribir el STAR antes, si es el primer ensayo.
+**Tiempo:** 10 minutos para escribir la historia, si es la primera vez, y 2 a 3 minutos para contarla.
 
 ## Qué tiene que incluir
 
-Situación concreta; qué te pedían a vos; qué dijiste y qué ofreciste en su lugar (Action ~60%); qué quedó por escrito o qué cambió. Si usás la escena inventada, nombrala como práctica.
+- Una situación concreta.
+- Qué te pedían a vos.
+- Qué dijiste y qué ofreciste a cambio. Esta parte debería ser más de la mitad de la historia.
+- Qué quedó por escrito o qué cambió.
+- Si usás la escena inventada, decí que es de práctica.
 
-**Límites:** 2–3 min hablados. Sin cifras que no puedas respaldar. Sin datos internos de un empleador.
+**Límites:** 2 a 3 minutos. No uses números que no puedas respaldar ni datos internos de un empleador.
 
 ## Qué suelen evaluar
 
-Si podés decir que no sin pelear el ego, si el no llega temprano, si está atado al objetivo del otro y no solo a tu preferencia, y si el acuerdo no se evaporó en el chat. En una entrevista de FDE esto puede aparecer en una ronda técnica, no solo en un bloque «behavioral». No invento rúbrica de empresa.
+Si podés decir que no sin pelearte, si lo decís a tiempo, si lo explicás en función del objetivo del otro y no de tu preferencia, y si el acuerdo quedó por escrito. En las entrevistas de FDE esta pregunta puede aparecer dentro de una ronda técnica, no solo en la de comportamiento. No hay una rúbrica pública.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Buscan un no a un cliente, a un manager interno, o da igual?
-- ¿Puedo usar un ejemplo de práctica si el caso real todavía tiene huecos?
+- **¿Tiene que ser un no a un cliente o también sirve a un jefe de tu empresa?** Para FDE pesa más un cliente, pero si tu mejor historia es con tu jefe, también sirve.
+- **¿Puedo usar un ejemplo de práctica?** Si tu caso real tiene huecos que no recordás, es mejor usar uno de práctica y decirlo que inventar detalles.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «How did they take it?»
-- «What would you do differently now?»
-- «What if they had insisted anyway?»
+- «How did they take it?» (¿cómo lo tomaron?).
+- «What would you do differently now?» (¿qué harías distinto hoy?).
+- «What if they had insisted anyway?» (¿y si hubieran insistido igual?).
 
 ## Para profundizar
 
@@ -54,19 +58,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Empujá para atrás en términos del destino que *ellos* nombraron, no «eso no se puede».
-- Un no sin ruta es un obstáculo. Un no con una alternativa (esta semana / con change order / en un siguiente tramo) es ingeniería.
-- El Resultado más fuerte suele ser un alcance que se sostuvo por escrito, no una frase memorable en una reunión.
+- Explicá el no en función del objetivo que *ellos* definieron, no con un «eso no se puede».
+- Un no sin alternativa es un obstáculo. Un no con alternativa («esta semana no, pero sí con un cambio de contrato» o «en la próxima etapa») es resolver el problema.
+- El mejor Resultado suele ser un alcance que se respetó porque estaba por escrito, no una frase ingeniosa en una reunión.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-S: quién era el stakeholder y qué estaba en vuelo.
-T: qué te pedían que excedía el alcance o se alejaba del destino.
-A: cuándo lo dijiste, cómo lo ataste a *su* objetivo, qué alternativa ofreciste, qué dejaste escrito.
-R: qué se hizo (y qué no) y cómo quedó la relación, sin cifras no confirmadas.
+- Situación: quién te lo pidió y en qué punto estaba el proyecto.
+- Tarea: qué te pedían que se salía del alcance o del objetivo.
+- Acción: cuándo lo dijiste, cómo lo conectaste con *su* objetivo, qué alternativa ofreciste y qué dejaste por escrito.
+- Resultado: qué se hizo, qué no, y cómo quedó la relación, sin números que no puedas confirmar.
 
 </details>
 
