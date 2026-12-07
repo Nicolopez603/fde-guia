@@ -2,13 +2,13 @@
 
 # Búsqueda semántica de productos de Amazon para ChatGPT
 
-Práctica de system design / defensa de un take-home (45–60 min de diseño, o el take-home aparte) a partir de un relato de OpenAI FDE de 05/2026: búsqueda semántica sobre productos de Amazon para que ChatGPT la use, y qué tan específica tiene que ser según la intención.
+Práctica de diseño de sistemas, o de defensa de un trabajo para hacer en casa (*take-home*), basada en un relato de una entrevista de FDE en OpenAI de mayo de 2026: una búsqueda por significado (*búsqueda semántica*) sobre productos de Amazon para que la use ChatGPT, y qué tan precisa tiene que ser según lo que busca el usuario. Como diseño son 45 a 60 minutos; el trabajo para casa va aparte.
 
 ## La situación
 
-*El dominio (productos de Amazon + ChatGPT) sí está en la fuente. El usuario y las métricas de abajo son un recorte inventado para practicar.*
+*El tema (productos de Amazon y ChatGPT) sí está en el relato. El usuario y las métricas de abajo son un recorte inventado para practicar.*
 
-Un usuario le pide a ChatGPT algo como «necesito un regalito para una persona que empieza a correr» o «el cable exacto de este modelo». El sistema tiene que recuperar productos y devolver algo útil: a veces un set amplio, a veces un ítem preciso. No tenés el catálogo real de Amazon en esta práctica: usá un corpus chico y decilo.
+Un usuario le pide a ChatGPT algo como «necesito un regalito para una persona que empieza a correr» o «el cable exacto para este modelo». El sistema tiene que encontrar productos y devolver algo útil: a veces muchas opciones distintas, a veces un único producto exacto. En esta práctica no tenés el catálogo real de Amazon: usá un conjunto chico de productos y aclaralo.
 
 ### Cómo lo ve el cliente
 
@@ -22,49 +22,49 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá (y, si lo hacés como take-home, implementá un recorte de) la búsqueda. El punto que la fuente marca en la defensa: **qué tan específica es la búsqueda según la intención**. Explicá cómo detectás o inferís esa intención y cómo cambia el retrieval (recall amplio vs. un SKU).
+Diseñá la búsqueda (y, si lo hacés como trabajo para casa, programá una parte). El punto que el relato marca para la defensa es **qué tan específica tiene que ser la búsqueda según lo que quiere el usuario**. Explicá cómo detectás o deducís esa intención, y cómo cambia la forma de buscar: traer muchas opciones variadas o un producto exacto (un código de producto, o *SKU*).
 
-**Tiempo:** Como system design: 45–60 min. Como take-home: ver la [consigna hermana](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md).
+**Tiempo:** como diseño, 45 a 60 minutos. Como trabajo para casa, mirá la [consigna hermana](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md).
 
 ## Qué tiene que incluir
 
-Funcionales (el recorte de intención sí está inspirado en la fuente; el detalle es inventado):
+**Lo que el sistema hace (requisitos funcionales).** La idea de ajustar según la intención sí viene del relato; el detalle es inventado.
 
-- Indexar un corpus de productos (título, atributos, descripción).
-- Dado un pedido en lenguaje natural, devolver una lista ranqueada.
-- Ajustar qué tan estrecha es la búsqueda según la intención (exploratoria vs. precisa).
-- Poder explicar una decisión de diseño (por qué semántica, por qué un filtro estructurado, por qué un híbrido).
+- Cargar y organizar un conjunto de productos (título, características, descripción) para poder buscarlos.
+- Recibir un pedido escrito con palabras normales y devolver una lista ordenada de productos.
+- Ajustar qué tan cerrada es la búsqueda según la intención: explorar opciones o encontrar algo preciso.
+- Poder explicar cada decisión de diseño: por qué buscar por significado, por qué filtrar por campos fijos o por qué combinar las dos cosas.
 
-No funcionales: una app o un endpoint que corre; latencia aceptable en un corpus chico; no alucinar un producto que no está en el índice.
+**Cómo se tiene que comportar (requisitos no funcionales):** que haya una aplicación o un servicio que funcione de verdad; que responda en un tiempo razonable con un catálogo chico; que nunca muestre un producto que no está en el catálogo.
 
 **Límites:**
 
-*Inventadas, más lo de «código y app andando» de la fuente.*
+*Inventados, salvo lo de «código y aplicación funcionando», que sí está en el relato.*
 
-- Datos: un dump o un subset, no la API real de Amazon ni datos que no puedas compartir. Sin secretos en el repo.
-- Latencia: en el corpus de práctica, una consulta en un par de segundos.
-- Compliance: no scrapees ni subas un catálogo que no te pertenece a un repo público.
-- Presupuesto / tiempo: si lo pensás como take-home, acotá el MVP (el relato habla de 1 semana; otros comentarios de OpenAI hablan de 4–15 h; no lo tomes como cifra única).
+- Datos: una copia o una parte de un catálogo, no la conexión real con Amazon ni datos que no puedas compartir. Nada de contraseñas o claves en el repositorio.
+- Tiempo de respuesta: con el catálogo de práctica, una búsqueda en un par de segundos.
+- Reglas: no copies automáticamente (*scrapear*) ni subas a un repositorio público un catálogo que no es tuyo.
+- Tiempo disponible: si lo encarás como trabajo para casa, achicá la primera versión. El relato habla de una semana y otros comentarios sobre OpenAI hablan de 4 a 15 horas, así que no lo tomes como un número único.
 
 ## Qué suelen evaluar
 
-En el relato: decisiones de diseño, el caso de uso y la especificidad según intención, más que un ranking perfecto. También, en este repo, que lo entregado **corra**. La [plantilla](../../README.md) ayuda a hablar de retrieval, evals y fallback.
+Según el relato, importan las decisiones de diseño, el caso de uso y cómo ajustás la precisión a la intención, más que un orden de resultados perfecto. Este sitio suma que lo que entregues **funcione**. La [plantilla](../../README.md) te ayuda a hablar de búsqueda, evaluación y qué pasa cuando no hay resultado.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿La «especificidad» la decide un clasificador de intención, el propio LLM, o reglas?
-- ¿Hay filtros estructurados (precio, marca, talle) además del vector?
-- ¿Qué es un buen resultado: un click, un add-to-cart, o que el usuario no reformule?
-- ¿Qué hacés cuando no hay un match bueno?
-- ¿ChatGPT llama a tu API como tool y después redacta, o mostrás cards?
+- **¿Quién decide si la búsqueda es exploratoria o precisa: un clasificador aparte, el propio modelo de lenguaje o reglas fijas?** Cada opción tiene distinto costo y distinta forma de fallar.
+- **¿Además de buscar por significado, hay filtros fijos como precio, marca o talle?** Esos filtros resuelven bien los pedidos precisos, donde buscar por significado trae cosas «parecidas».
+- **¿Qué cuenta como un buen resultado: un clic, que el usuario agregue el producto al carrito, o que no tenga que volver a escribir el pedido?** Sin esa definición no podés medir si el sistema mejora.
+- **¿Qué hacemos cuando no hay ningún producto que sirva?** Lo correcto es decirlo, no mostrar lo menos malo como si fuera una buena respuesta.
+- **¿ChatGPT llama a tu servicio como una herramienta y después escribe la respuesta, o mostrás tarjetas de producto?** Cambia qué datos tenés que devolver y en qué formato.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Traeme *ese* cargador y no uno parecido.» ¿Cómo evitás un vector que devuelve «parecidos»?
-- «Necesito ideas para un regalo de 30 dólares.» ¿Cómo abrís la búsqueda a propósito?
-- El catálogo tiene 100× más ítems. ¿Qué se rompe (índice, latencia, precisión)?
+- «Traeme *ese* cargador, no uno parecido.» ¿Cómo evitás que la búsqueda por significado devuelva productos solo «parecidos»?
+- «Necesito ideas para un regalo de 30 dólares.» ¿Cómo hacés que la búsqueda se abra a propósito?
+- El catálogo crece 100 veces. ¿Qué se rompe: el índice, la velocidad o la precisión?
 
 ## Para profundizar
 
@@ -77,21 +77,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Intent: una rama «preciso» (SKU, modelo, «el mismo que…») con filtros duros; una rama «exploratoria» con semántica amplia y diversidad.
-- Híbrido (léxico + vector) suele ser más fácil de defender que solo embeddings.
-- Evals: un set de queries etiquetadas (preciso vs. amplio) y un «el producto no está» que no debería alucinar.
-- README: cómo corre, supuestos, límites, qué harías con más tiempo.
+- Intención: un camino «preciso» (código de producto, modelo, «el mismo que…») con filtros estrictos, y un camino «exploratorio» que busca por significado y trae opciones variadas.
+- Combinar búsqueda por palabras exactas con búsqueda por significado (una búsqueda *híbrida*) suele ser más fácil de defender que usar solo *embeddings*.
+- Para evaluar: un conjunto de búsquedas marcadas como precisas o amplias, y casos de «el producto no existe» en los que el sistema no debe inventar nada.
+- En el README (el archivo que explica el proyecto): cómo se ejecuta, qué supusiste, qué no hace y qué harías con más tiempo.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar: tool de ChatGPT sobre un índice propio; corpus chico.
-2. Clasificar o inferir intención; dos modos de retrieval.
-3. Ranking, citas (id de producto), fallback «no encontré».
-4. Evals y un ejemplo de query de cada modo.
-5. Cómo lo mostrarías andando y qué no entra en el MVP.
+1. Aclarar: una herramienta que usa ChatGPT sobre un índice propio, con un catálogo chico.
+2. Detectar o deducir la intención, y las dos formas de buscar.
+3. Orden de resultados, identificar cada producto con su código y responder «no encontré» cuando corresponde.
+4. Evaluación y un ejemplo de búsqueda de cada tipo.
+5. Cómo lo mostrarías funcionando y qué queda fuera de la primera versión.
 
 </details>
 

@@ -2,11 +2,11 @@
 
 # Calentamiento: un FAQ con RAG de solo lectura (20–25 min)
 
-Puente inventado entre un diseño clásico y el mundo FDE: un bot que **solo lee** un corpus y cita la fuente. Sin tools de escritura. No es un relato de una empresa.
+Un ejercicio inventado que sirve de puente entre un diseño clásico y el mundo FDE: un bot que **solo lee** un conjunto de documentos y siempre dice de dónde sacó la respuesta. No puede escribir ni modificar nada en otros sistemas. No es el relato de ninguna empresa.
 
 ## La situación
 
-20–25 min. Un «cliente» interno quiere un bot de FAQ para un manual de 200 páginas. No es un cliente real.
+Tenés entre 20 y 25 minutos. Un área de la misma empresa (un «cliente» interno, inventado) quiere un bot que responda preguntas frecuentes sobre un manual de 200 páginas.
 
 ### Cómo lo ve el cliente
 
@@ -21,31 +21,36 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá un sistema que responda preguntas sobre un corpus estático, cite el pasaje, y diga «no sé» si no está en el manual. Solo lectura. Definí un eval informal (10 preguntas) y un fallback humano.
+Diseñá un sistema que responda preguntas sobre un conjunto de documentos que no cambia, que muestre el pasaje del manual de donde sacó la respuesta y que diga «no sé» cuando la respuesta no está en el manual. Solo lee: no toca ningún otro sistema. Definí también una forma simple de medir si funciona (por ejemplo, 10 preguntas con su respuesta correcta) y qué pasa cuando el bot no puede responder (derivar a una persona).
 
-**Tiempo:** 20–25 min.
+**Tiempo:** 20 a 25 minutos.
 
 ## Qué tiene que incluir
 
-Ingesta, retrieval, generación, citas, abstenerse, un eval chico, sin escritura en ningún sistema de atrás.
+- Cómo se carga el manual al sistema.
+- Cómo se buscan los pasajes que sirven para cada pregunta (*retrieval*).
+- Cómo se genera la respuesta y cómo se cita el pasaje.
+- Cuándo el bot prefiere no responder.
+- Una evaluación chica.
+- La garantía de que el bot no escribe en ningún sistema.
 
-**Límites:** 20–25 min. Corpus estático. Sin números inventados de «95% de precisión».
+**Límites:** 20 a 25 minutos, con un manual que no cambia. No inventes números como «95% de precisión».
 
 ## Qué suelen evaluar
 
-Si recortás a read-only y nombrás eval + abstención. No un orquestador de 8 agentes.
+Si te animás a recortar el alcance a un bot que solo lee, y si mencionás cómo lo vas a evaluar y cuándo debe abstenerse. No buscan un sistema con ocho agentes coordinados.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién mantiene el manual?
-- ¿Qué es peor, un no-sé o una invención?
-- ¿Hay datos sensibles en el corpus?
+- **¿Quién mantiene el manual y cada cuánto cambia?** Si cambia seguido, tenés que pensar cómo se actualiza lo que el bot sabe.
+- **¿Qué es peor para ustedes: que el bot diga «no sé» o que invente una respuesta?** Casi siempre es peor inventar, y eso justifica que el bot se abstenga cuando duda.
+- **¿El manual tiene datos sensibles?** Si los tiene, hay que pensar quién puede hacerle preguntas al bot y qué puede ver cada uno.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, agregá un caso difícil o una pregunta de seguimiento chica (por ejemplo, dos partes del manual que se contradicen). No hace falta que sea un giro de una entrevista real.
 
 ## Para profundizar
 
@@ -58,16 +63,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Chunks + embeddings + top-k + un prompt que obliga a citar.
-- Un «no encounter» cuando el score es bajo.
-- Un canal de escalamiento a un humano.
+- Partir el manual en fragmentos (*chunks*), convertir cada uno en un vector que representa su significado (*embedding*), buscar los fragmentos más parecidos a la pregunta (*top-k*) y usar una instrucción que obligue al modelo a citar.
+- Si los fragmentos encontrados se parecen poco a la pregunta, responder «no sé».
+- Un canal para derivar la pregunta a una persona.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Job-to-be-done. 2. Flujo read-only. 3. Eval de 10 preguntas. 4. Fallback.
+1. Para qué lo quieren usar de verdad (qué problema le resuelve al empleado).
+2. El recorrido de una pregunta, solo con lectura.
+3. La evaluación con 10 preguntas.
+4. Qué pasa cuando el bot no sabe.
 
 </details>
 

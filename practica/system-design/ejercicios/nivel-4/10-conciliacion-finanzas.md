@@ -2,11 +2,11 @@
 
 # Conciliación en finanzas (caso inventado, estilo fraude de Anthropic)
 
-Caso de práctica **inventado**, en la forma del diseño de fraude con auditoría. Sin datos internos de un empleador.
+Caso de práctica **inventado**, con la misma forma que el diseño del agente de fraude con auditoría. No usa datos internos de ningún empleador.
 
 ## La situación
 
-El área de finanzas de una empresa grande de servicios (genérica) quiere un agente que concilie facturas contra extractos bancarios y proponga asientos contables. Auditoría exige trazabilidad: qué factura, qué movimiento, qué diferencia y quién aprobó. Hoy lo hace un equipo con Excel y dos sistemas que no se hablan bien.
+El área de finanzas de una empresa grande de servicios (genérica) quiere un agente que concilie, es decir, que compare las facturas con los movimientos del banco para ver que coincidan, y que proponga los registros contables (*asientos*) que hagan falta. Auditoría exige que todo se pueda rastrear: qué factura, qué movimiento, qué diferencia y quién lo aprobó. Hoy lo hace un equipo con Excel y dos sistemas que no se comunican bien entre sí.
 
 ### Cómo lo ve el cliente
 
@@ -23,51 +23,51 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá el agente y el control alrededor. Límites de acción, del caso: el agente lee, arma **borradores** de asientos y **nunca contabiliza solo**. Aprobación humana según el monto y ACL por sociedad o área. Audit trail de cada decisión y de qué fuentes usó. Evals: un set histórico conciliado, precisión por tipo de diferencia y casos adversos.
+Diseñá el agente y los controles que lo rodean. El caso fija qué puede hacer el agente: lee, prepara **borradores** de asientos y **nunca registra nada en la contabilidad por su cuenta**. Una persona aprueba según el monto, y cada área o empresa del grupo solo ve lo suyo. Queda registro de cada decisión y de qué fuentes se usaron. Para evaluar: un historial de conciliaciones ya resueltas, cuántos aciertos hay por tipo de diferencia y casos difíciles.
 
-**Tiempo:** 45–60 min. Los primeros 10 min, solo para preguntar.
+**Tiempo:** 45 a 60 minutos. Usá los primeros 10 minutos solo para preguntar.
 
 ## Qué tiene que incluir
 
-Funcionales:
+**Lo que el sistema hace (requisitos funcionales):**
 
-- Ingerir facturas y extractos (export o API de lectura).
-- Proponer matches, marcar diferencias (fecha, monto, factura de más, movimiento sin factura) y armar un borrador de asiento.
-- Nunca contabilizar en el ERP en el piloto.
-- ACL por sociedad o área; un lead aprueba por encima de un umbral de monto.
-- Audit trail de inputs, reglas o modelo, y decisión humana.
+- Cargar las facturas y los movimientos del banco (desde un archivo exportado o con una conexión de solo lectura).
+- Proponer qué factura corresponde a qué movimiento, marcar las diferencias (fecha, monto, una factura de más, un movimiento sin factura) y preparar un borrador de asiento.
+- No registrar nada en el sistema contable (*ERP*) durante la prueba piloto.
+- Permisos por empresa del grupo o por área; un jefe aprueba cuando el monto supera un límite.
+- Registro de auditoría con los datos de entrada, las reglas o el modelo usado, y la decisión de la persona.
 
-No funcionales: poder reconstruir un cierre meses después; no inventar un match; el cierre mensual no se puede «perder» en un loop del agente.
+**Cómo se tiene que comportar (requisitos no funcionales):** poder reconstruir un cierre de mes meses después; no inventar una coincidencia entre factura y movimiento; que el cierre mensual no se trabe porque el agente quedó dando vueltas.
 
 **Límites:**
 
-- Datos: extractos diarios; facturas con lag de 1–3 días; a veces falta el identificador compartido. Todo **sintético** en la práctica.
-- Latencia: un lote de un día puede correr en minutos, no hace falta tiempo real.
-- Compliance: trazabilidad para auditoría; datos personales de proveedores tratada con cuidado; nada de datos reales de un empleador.
-- Presupuesto: una sociedad y un banco en el piloto.
+- Datos: los movimientos del banco llegan todos los días; las facturas, con 1 a 3 días de atraso; a veces no hay un dato en común para cruzarlas. En la práctica, todo es **inventado**.
+- Tiempo de respuesta: el lote de un día puede procesarse en unos minutos; no hace falta que sea al instante.
+- Reglas: todo tiene que poder rastrearse para auditoría; los datos personales de los proveedores se cuidan; nada de datos reales de un empleador.
+- Alcance: una empresa del grupo y un banco en la prueba piloto.
 
 > [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay un [ejemplo resuelto en Case study](../../../case-study/ejemplos/01-conciliacion-finanzas.md) del mismo caso inventado (preguntas, recorte, flujo, evals). Es otro ángulo, no un deep dive de arquitectura; igual es spoiler del flujo.
+> **Spoiler.** Si ya intentaste esta consigna, hay un [ejemplo resuelto en Case study](../../../case-study/ejemplos/01-conciliacion-finanzas.md) del mismo caso inventado (preguntas, recorte, recorrido y evaluación). Lo encara desde otro ángulo y no profundiza en la arquitectura, pero igual te adelanta el recorrido.
 
 ## Qué suelen evaluar
 
-Es un ejercicio de práctica, no una ronda real. Te sirve para ensayar lo mismo que en el caso de fraude: permisos, humano, audit trail, evals y un rollout sin escritura en el core. Ver la [plantilla](../../README.md).
+Es un ejercicio de práctica, no una ronda real. Te sirve para ensayar lo mismo que en el caso de fraude: permisos, la intervención de una persona, el registro de auditoría, la evaluación y un lanzamiento en el que el agente no modifica los sistemas centrales. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién declara que una conciliación está cerrada hoy, y con qué tolerancia de monto?
-- ¿Qué sistemas son la fuente de verdad (ERP, banco, un CSV)?
-- ¿El agente puede escribir en el ERP algún día, o siempre es borrador?
-- ¿Hay varias sociedades y monedas?
-- ¿Qué es una diferencia «aceptable» vs. una que exige investigación?
+- **¿Quién decide hoy que una conciliación está cerrada, y qué diferencia de monto se tolera?** Sin esa tolerancia, el agente no sabe cuándo una diferencia de centavos es un error y cuándo no importa.
+- **¿Qué sistema manda cuando los datos no coinciden: el contable, el banco o un archivo exportado?** Necesitás una fuente que mande para saber contra qué comparar.
+- **¿Algún día el agente va a poder registrar en el sistema contable, o siempre va a quedar en borrador?** Cambia cuánto control y cuánta auditoría tenés que diseñar desde ahora.
+- **¿Hay varias empresas del grupo y varias monedas?** Cada una suma permisos, tipos de cambio y casos difíciles.
+- **¿Qué diferencia se considera aceptable y cuál obliga a investigar?** Eso define qué va directo a una persona y qué puede resolver el agente.
 
 ### Qué te pueden cambiar o repreguntar
 
-- IT no da escritura en el ERP (ya es el default del caso). La dirección quiere que «también valide cobranzas de otro sistema». ¿Cómo rearmás el alcance sin abrirte de más?
-- Un asiento propuesto matcheó dos facturas al mismo movimiento. ¿Cómo lo ves en evals y en el audit trail?
-- Auditoría pide el rastro de un cierre de hace un trimestre.
+- Sistemas no da permiso para escribir en el sistema contable (eso ya es lo normal en este caso). La dirección quiere que el agente «también revise los cobros de otro sistema». ¿Cómo reorganizás el alcance sin prometer de más?
+- Un asiento propuesto asignó dos facturas al mismo movimiento del banco. ¿Cómo lo detectás en la evaluación y en el registro de auditoría?
+- Auditoría pide el registro de un cierre de hace tres meses.
 
 ## Para profundizar
 
@@ -80,21 +80,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Read + draft. El asiento queda en una cola, no en el libro.
-- Tipos de diferencia como clases de eval, no un único «accuracy».
-- ACL por sociedad; el audit trail cita las dos fuentes y la regla o el modelo.
-- El caso ya marca: set histórico conciliado, precisión por tipo y casos adversos.
+- Leer y preparar borradores. El asiento queda en una fila de aprobación, no en el libro contable.
+- Usá los tipos de diferencia como categorías para evaluar, en vez de un único porcentaje de aciertos.
+- Permisos por empresa del grupo; el registro de auditoría cita las dos fuentes y la regla o el modelo que se usó.
+- El caso ya te marca cómo evaluar: un historial de conciliaciones resueltas, aciertos por tipo de diferencia y casos difíciles.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar tolerancia, sistemas y que no hay write.
-2. Flujo de lote: ingestión → candidatos de match (reglas + IA) → borrador → aprobación.
-3. ACL, umbral de monto, audit trail.
-4. Evals por tipo de diferencia; fallback humano.
-5. Piloto: una sociedad, un banco, un cierre.
+1. Aclarar la tolerancia, los sistemas y que no hay escritura.
+2. El recorrido del lote: cargar datos → buscar posibles coincidencias (reglas más IA) → borrador → aprobación.
+3. Permisos, límite de monto y registro de auditoría.
+4. Evaluación por tipo de diferencia y derivación a una persona.
+5. Prueba piloto: una empresa del grupo, un banco y un cierre.
 
 </details>
 

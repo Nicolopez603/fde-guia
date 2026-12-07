@@ -2,13 +2,13 @@
 
 # Diseño de sistemas agénticos: escala, guardrails, monitoreo y loops
 
-Práctica de system design (unos 45–60 min) a partir de un relato de Google FDE: orquestación de agentes, guardrails, monitoreo y qué hacer si el agente entra en loop o actúa sin avanzar.
+Práctica de diseño de sistemas (unos 45 a 60 minutos) basada en un relato de una entrevista de FDE en Google: cómo coordinar agentes, qué controles les ponés, cómo los vigilás y qué hacés si un agente se queda dando vueltas sin avanzar.
 
 ## La situación
 
 *Inventado para practicar; no forma parte del relato.*
 
-Una empresa de logística (no es un cliente real de Google ni un aviso de un loop) quiere un agente que, frente a un pedido de un operador de depósito, consulte stock, arme un plan de picking y, si hace falta, dispare una reposición. Hoy lo hacen a mano en tres herramientas (WMS, un Excel de excepciones y un chat interno). El comprador no es técnico: le importa que no se «inventen» movimientos de stock.
+Una empresa de logística (no es un cliente real de Google ni sale de un aviso) quiere un agente que, cuando un operador de depósito le hace un pedido, consulte el stock, arme un plan para juntar los productos del pedido (*picking*) y, si hace falta, pida que se repongan productos. Hoy lo hacen a mano en tres herramientas: el sistema de gestión del depósito (*WMS*), un Excel de excepciones y un chat interno. Quien compra la solución no es técnico: le importa que el sistema no «invente» movimientos de stock.
 
 ### Cómo lo ve el cliente
 
@@ -25,62 +25,62 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá el sistema agéntico de punta a punta. El entrevistador espera que cubras, como mínimo, lo que sí aparece en la fuente: **cómo escala**, **qué guardrails ponés**, **cómo lo monitoreás** y **qué hacés si el agente entra en loop o actúa sin avanzar**. También, según el loop de este repo: orquestación y humano en el circuito.
+Diseñá el sistema de agentes de punta a punta. El entrevistador espera que cubras, como mínimo, los cuatro temas que sí aparecen en el relato: **cómo escala**, **qué controles le ponés para que no haga cosas indebidas** (*guardrails*), **cómo lo vigilás** y **qué hacés si el agente se queda en un ciclo repitiendo pasos sin avanzar** (un *loop*). Según el proceso de Google que recopila este sitio, también: cómo se coordinan los pasos y en qué momento interviene una persona.
 
-Empezá por aclarar el job-to-be-done y un MVP. No hace falta nombrar un producto de Google.
+Empezá por aclarar qué problema le resuelve al operador y qué entra en la primera versión. No hace falta nombrar ningún producto de Google.
 
-**Tiempo:** 45–60 min (el loop habla de alrededor de 1 h). Los primeros 8–10 min, solo para preguntar y fijar alcance.
+**Tiempo:** 45 a 60 minutos (el proceso habla de alrededor de una hora). Usá los primeros 8 a 10 minutos solo para preguntar y definir el alcance.
 
 ## Qué tiene que incluir
 
-*Los de abajo son del ejemplo inventado, salvo los temas que la fuente ya nombra (escala, guardrails, monitoreo, loops).*
+*Lo de abajo es del ejemplo inventado, salvo los temas que ya nombra el relato: escala, controles, vigilancia y ciclos.*
 
-Funcionales:
+**Lo que el sistema hace (requisitos funcionales):**
 
 - El operador hace una pregunta o pide un plan («¿puedo armar el pedido 1842 esta tarde?»).
-- El agente consulta herramientas (stock, excepciones, reglas de depósito) y propone un plan.
-- Si va a mover o reservar stock, hay un modo lectura, un modo borrador y un modo escritura con aprobación.
-- Tiene que poder explicarse: qué datos usó y por qué recomienda eso.
+- El agente consulta herramientas (stock, excepciones, reglas del depósito) y propone un plan.
+- Si va a mover o reservar stock, hay tres modos: solo lectura, borrador, y escritura con aprobación.
+- Tiene que poder explicar qué datos usó y por qué recomienda lo que recomienda.
 
-No funcionales:
+**Cómo se tiene que comportar (requisitos no funcionales):**
 
-- Escalar a varios depósitos y a picos de fin de mes, sin que un loop de un agente tire abajo el resto.
-- Guardrails: no inventar existencias; no escribir en el WMS el día uno.
-- Monitoreo: detectar loops, tools que fallan, latencia y costo por conversación.
-- Humano en el circuito cuando la confianza es baja o el impacto es irreversible.
+- Escalar a varios depósitos y a los picos de fin de mes, sin que un agente trabado tire abajo al resto.
+- Controles: no inventar existencias y no escribir en el sistema del depósito el primer día.
+- Vigilancia: detectar ciclos, herramientas que fallan, tiempo de respuesta y costo por conversación.
+- Una persona interviene cuando el sistema no está seguro o cuando la acción no se puede deshacer.
 
 **Límites:**
 
-*Inventadas para el ejercicio.*
+*Inventados para el ejercicio.*
 
-- Datos: el WMS tiene API de lectura; la escritura es un batch de noche. El Excel de excepciones está desfasado hasta 12 h.
-- Latencia: una respuesta útil en menos de 15 s para consultas; el plan de picking puede tardar un poco más si avisa.
-- Compliance: no salir de los datos del depósito; no loguear datos personales de clientes finales en traces sin redactor.
-- Presupuesto: un piloto en un depósito, no una plataforma global el primer mes. El costo de tokens no puede irse de control si un agente entra en loop.
+- Datos: el sistema del depósito permite consultar en cualquier momento, pero las modificaciones se cargan en un proceso de noche. El Excel de excepciones puede estar hasta 12 horas atrasado.
+- Tiempo de respuesta: una respuesta útil en menos de 15 segundos para las consultas; el plan de picking puede tardar un poco más si avisa.
+- Reglas: no usar datos fuera de los del depósito, y no guardar datos personales de los clientes finales en los registros sin ocultarlos antes.
+- Alcance: una prueba piloto en un depósito, no una plataforma mundial el primer mes. El gasto en el modelo no puede descontrolarse si un agente entra en un ciclo.
 
 ## Qué suelen evaluar
 
-En los relatos FDE de system design de agentes (y en la [plantilla de esta ronda](../../README.md)) pesa: aclarar antes de dibujar; orquestación vs. un solo agente; guardrails y permisos; qué pasa cuando el modelo falla; observabilidad (traces, loops, costo); un rollout chico. , en System design meta, marca comunicación, sistemas complejos y bases teóricas. No hay una rúbrica oficial de Google en este repo.
+En los relatos de FDE sobre diseño de sistemas con agentes (y en la [plantilla de esta ronda](../../README.md)) pesa: aclarar antes de dibujar; cuándo usar varios agentes coordinados y cuándo uno solo; controles y permisos; qué pasa cuando el modelo falla; poder ver qué está haciendo el sistema (registros de cada paso, ciclos, costo); y un lanzamiento chico. Las guías generales de diseño de sistemas también marcan la comunicación, el manejo de sistemas complejos y las bases teóricas. El material no incluye una rúbrica oficial de Google.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién es el usuario y cómo miden hoy el éxito (tiempo de picking, errores de stock, tickets)?
-- ¿El agente solo recomienda, o también reserva / mueve stock?
-- ¿Qué tools existen de verdad y cuáles habría que simular en el piloto?
-- ¿Qué está prohibido (escribir en el WMS, hablar con proveedores, cambiar precios)?
-- ¿Qué pasa hoy cuando hay un loop humano (el operador insiste, el dato no cierra)?
-- ¿Cuántos depósitos y de qué tamaño es el piloto vs. el diseño a 12 meses?
+- **¿Quién es el usuario y cómo miden hoy si el trabajo sale bien: tiempo para armar pedidos, errores de stock, reclamos?** Te da la métrica para saber si el agente mejora algo.
+- **¿El agente solo recomienda, o también puede reservar o mover stock?** Si modifica datos, los controles y las aprobaciones pasan a ser lo más importante del diseño.
+- **¿Qué herramientas existen de verdad y cuáles habría que simular en la prueba piloto?** Diseñar contra una conexión que no existe es una forma típica de prometer de más.
+- **¿Qué tiene prohibido hacer el agente: escribir en el sistema del depósito, hablar con proveedores, cambiar precios?** Esa lista define los permisos de cada herramienta.
+- **¿Qué pasa hoy cuando una persona se traba con un pedido, porque el operador insiste o el dato no cierra?** Ese proceso manual te muestra cómo debería salir el agente de un ciclo.
+- **¿Cuántos depósitos, y de qué tamaño, entran en la prueba piloto, y cuántos en un año?** Así sabés cuánto tenés que pensar la escala ahora y cuánto después.
 
 ### Qué te pueden cambiar o repreguntar
 
-*Los dos primeros temas sí están en la fuente. Los números y el escenario concreto son del ejemplo inventado.*
+*Los dos primeros temas sí están en el relato. Los números y el escenario concreto son del ejemplo inventado.*
 
-- El agente entró en un loop: llama 40 veces a la misma tool y no avanza. ¿Qué cortás, cómo lo ves y cómo volvés a un estado seguro?
-- De un día para el otro el tráfico se multiplica por 10 (un depósito grande entra al piloto). ¿Qué se cae primero?
-- Giro de práctica (*inventado*): IT no da escritura en el WMS. ¿Cómo cambia el MVP?
-- Giro de práctica (*inventado*): un plan del agente reservó stock que no existía. ¿Cómo lo detectás y cómo lo evitás la próxima?
+- El agente entró en un ciclo: llama 40 veces a la misma herramienta y no avanza. ¿Qué cortás, cómo te das cuenta y cómo volvés a un estado seguro?
+- De un día para el otro el tráfico se multiplica por 10, porque un depósito grande entra a la prueba piloto. ¿Qué se cae primero?
+- Giro de práctica (*inventado*): sistemas no te da permiso para escribir en el sistema del depósito. ¿Cómo cambia la primera versión?
+- Giro de práctica (*inventado*): un plan del agente reservó stock que no existía. ¿Cómo lo detectás y cómo evitás que vuelva a pasar?
 
 ## Para profundizar
 
@@ -93,24 +93,24 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Separá percepción (entender el pedido), planificación, tools y ejecución. El loop suele nacer cuando reintentás una tool sin tope ni criterio de «no progreso».
-- Guardrails de tres capas sirve para hablar: lo que el modelo no debería poder invocar (permisos), lo que se valida después de la tool (el stock no puede ser negativo) y lo que pide un humano (escritura).
-- Monitoreo: un trace por conversación (spans de cada tool), un contador de reintentos y una alerta de «mismo tool + mismo argumento N veces».
-- Escala: no hace falta un diseño de Twitter. Hablá de colas por depósito, isolation si un agente se descontrola, y de costo (tokens / tool calls) como un no funcional más.
-- El día uno: solo lectura + borrador. La escritura, si entra, es opt-in y con tope.
+- Separá cuatro etapas: entender el pedido, planificar, usar herramientas y ejecutar. Los ciclos suelen aparecer cuando el agente reintenta una herramienta sin un límite de intentos ni una regla que detecte que no está avanzando.
+- Para hablar de controles sirven tres capas: lo que el modelo no puede llamar (permisos), lo que se revisa después de usar una herramienta (por ejemplo, el stock no puede quedar negativo) y lo que necesita la aprobación de una persona (cualquier escritura).
+- Vigilancia: un registro de cada conversación con cada llamada a herramientas, un contador de reintentos y una alerta cuando se repite la misma herramienta con los mismos datos varias veces.
+- Escala: no hace falta un diseño del tamaño de Twitter. Hablá de colas separadas por depósito, de aislar a un agente que se descontrola para que no afecte a los demás, y del costo (texto procesado y llamadas a herramientas) como un requisito más.
+- El primer día: solo lectura y borradores. La escritura, si entra, se activa de forma explícita y con un tope.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar usuario, métrica y si hay escritura.
-2. MVP: un depósito, solo lectura y un plan en un doc o ticket; sin escribir en el WMS.
-3. Componentes: gateway, orquestador, registry de tools, store de memoria corta, traces, cola de aprobación.
-4. Permisos: read / draft / write; ACL por depósito; humano si el impacto pasa un umbral.
-5. Loops: máximo de pasos, detector de no progreso, kill switch, fallback a un humano.
-6. Evals: casos de «stock insuficiente», «dato vencido», «pedido ambiguo»; regresiones cuando cambia un prompt.
-7. Rollout: un depósito, métrica de precisión del plan vs. lo que hizo el operador, después herramientas de escritura.
+1. Aclarar el usuario, la métrica y si hay escritura.
+2. Primera versión: un depósito, solo lectura y un plan escrito en un documento o ticket; sin escribir en el sistema del depósito.
+3. Piezas: la puerta de entrada de los pedidos, el coordinador de pasos, el catálogo de herramientas disponibles, una memoria de corto plazo, los registros de cada paso y una cola de aprobaciones.
+4. Permisos: leer, preparar borradores y escribir; permisos separados por depósito; una persona aprueba cuando el impacto supera un límite.
+5. Ciclos: un máximo de pasos, un detector de «no está avanzando», un botón para cortar todo y la derivación a una persona.
+6. Evaluación: casos como «stock insuficiente», «dato vencido» y «pedido ambiguo»; pruebas que se repiten cada vez que cambia una instrucción.
+7. Lanzamiento: un depósito, comparar el plan del agente con lo que hizo el operador, y recién después herramientas que escriben.
 
 </details>
 

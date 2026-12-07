@@ -2,13 +2,13 @@
 
 # Asistente enterprise de avances, riesgos y bloqueos
 
-Práctica de system design (45–60 min) a partir de un relato de Atlassian FDE: un asistente que responde sobre avances, riesgos y bloqueos con datos de varias herramientas.
+Práctica de diseño de sistemas (45 a 60 minutos) basada en un relato de una entrevista de FDE en Atlassian: un asistente que responde sobre avances, riesgos y bloqueos de un proyecto usando datos de varias herramientas a la vez.
 
 ## La situación
 
 *Inventado para practicar.*
 
-Una empresa de producto (genérica, no un cliente publicado en el relato) quiere que un manager de programa pueda preguntar en lenguaje natural: «¿qué está bloqueado esta semana y por qué?», y obtener una respuesta basada en tickets, docs y chat, no en una opinión del modelo. Hoy esa persona entra a tres o cuatro herramientas y arma un status a mano.
+Una empresa de software (genérica; no es un cliente que aparezca en el relato) quiere que una persona que coordina proyectos (*program manager*) pueda preguntar con sus palabras, por ejemplo «¿qué está bloqueado esta semana y por qué?», y que la respuesta salga de los tickets, los documentos y el chat del equipo, no de una opinión del modelo. Hoy esa persona entra a tres o cuatro herramientas y arma el informe de estado a mano.
 
 ### Cómo lo ve el cliente
 
@@ -24,48 +24,58 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá el asistente y cómo se conecta a varias fuentes. Aclará qué significa «avance», «riesgo» y «bloqueo», qué tools entran en el piloto y qué hace el sistema cuando las fuentes no coinciden.
+Diseñá el asistente y cómo se conecta con las distintas fuentes. Aclará qué quiere decir «avance», «riesgo» y «bloqueo» para ellos, qué herramientas entran en la prueba piloto y qué hace el sistema cuando dos fuentes dicen cosas distintas.
 
-**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar.
+**Tiempo:** 45 a 60 minutos. Usá los primeros 8 a 10 minutos solo para preguntar.
 
 ## Qué tiene que incluir
 
-*Inventados, sobre el tema que sí reporta la fuente.*
+*Inventado, alrededor del tema que sí reporta el relato.*
 
-Funcionales: preguntar por un proyecto o un equipo; armar un resumen de avances, riesgos y bloqueos con cita a tickets o docs; distinguir «lo dice Jira» vs. «lo infiero»; opcionalmente abrir un follow-up (un comentario o un ticket) solo como borrador.
+**Lo que el sistema hace (requisitos funcionales):**
 
-No funcionales: no inventar un bloqueo que no está en los datos; permisos (si no podés ver el proyecto, el asistente tampoco); frescura de datos; latencia útil en una reunión de 30 min.
+- Responder preguntas sobre un proyecto o un equipo.
+- Armar un resumen de avances, riesgos y bloqueos que cite los tickets o documentos de donde sale cada dato.
+- Separar lo que dice una herramienta (por ejemplo, «lo dice Jira») de lo que el asistente deduce.
+- Opcionalmente, preparar una acción de seguimiento (un comentario o un ticket), pero solo como borrador.
+
+**Cómo se tiene que comportar (requisitos no funcionales):**
+
+- No inventar un bloqueo que no aparece en los datos.
+- Respetar los permisos: si una persona no puede ver un proyecto, el asistente tampoco se lo muestra.
+- Trabajar con datos actualizados.
+- Responder lo bastante rápido como para usarlo en una reunión de 30 minutos.
 
 **Límites:**
 
-*Inventadas.*
+*Inventados.*
 
-- Datos: cada herramienta tiene su API y su modelo de permisos; no hay un data lake único. El chat es ruidoso.
-- Latencia: una respuesta de status en menos de 20 s con las fuentes del piloto.
-- Compliance: respetar ACL de cada tool; no filtrar un doc confidencial a quien no tiene acceso.
-- Presupuesto: dos o tres integraciones en el piloto, no «todas las tools de la empresa».
+- Datos: cada herramienta tiene su propia forma de conectarse (API) y su propio sistema de permisos; no hay un único lugar donde esté todo junto. El chat tiene mucho ruido.
+- Tiempo de respuesta: un resumen de estado en menos de 20 segundos con las fuentes de la prueba piloto.
+- Reglas: respetar la lista de quién puede ver qué en cada herramienta (*ACL*) y no mostrarle un documento confidencial a quien no tiene acceso.
+- Alcance: dos o tres herramientas conectadas en la prueba piloto, no «todas las herramientas de la empresa».
 
 ## Qué suelen evaluar
 
-En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, respetar permisos y no alucinar un status. La [plantilla](../../README.md) aplica: aclarar, MVP, retrieval + agente, ACL, evals, rollout. No hay rúbrica oficial de Atlassian en este repo.
+En entrevistas de FDE, un diseño así sirve para ver si sabés conectar sistemas que no se parecen entre sí, respetar permisos y no inventar un estado que no existe. Te sirve la [plantilla](../../README.md): aclarar, definir la versión mínima, buscar información y coordinarla con un agente, permisos, evaluación y lanzamiento. El material no incluye una rúbrica oficial de Atlassian.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Cuáles son las tools de verdad en el piloto y cuál es la fuente de verdad si Jira y el doc no coinciden?
-- ¿Quién usa el asistente (un PM, un director, todo el equipo)?
-- ¿Cómo miden un buen status hoy?
-- ¿El asistente solo lee, o también escribe?
-- ¿Qué pasa con proyectos secretos o con clientes nombrados en los tickets?
+- **¿Qué herramientas entran de verdad en la prueba piloto, y cuál manda si Jira y un documento no coinciden?** Sin una fuente que mande, el asistente no tiene cómo decidir y termina mezclando datos.
+- **¿Quién va a usar el asistente: una persona que coordina proyectos, un director o todo el equipo?** Cada uno necesita un nivel de detalle distinto y tiene permisos distintos.
+- **¿Cómo saben hoy que un informe de estado está bien hecho?** Eso te da la forma de medir si el asistente lo hace igual o mejor.
+- **¿El asistente solo lee, o también puede escribir en las herramientas?** Escribir suma riesgo; en la primera versión conviene que solo lea.
+- **¿Qué pasa con los proyectos confidenciales o con los tickets que nombran a un cliente?** Te obliga a pensar los permisos desde el principio y no como un parche.
 
 ### Qué te pueden cambiar o repreguntar
 
-*Inventados, salvo el tema de «varias herramientas» que sí está en la fuente.*
+*Inventados, salvo el tema de «varias herramientas», que sí está en el relato.*
 
-- Jira dice que el hito está on track y un doc de ayer habla de un bloqueo legal. ¿Qué respondés?
-- Una tool se cae en medio de la demo. ¿Qué hace el asistente?
-- Legal pide que nada de un proyecto con un cliente nombrado salga en un resumen para otro equipo.
+- Jira dice que una etapa del proyecto va en fecha y un documento de ayer menciona un bloqueo legal. ¿Qué responde el asistente?
+- Una de las herramientas deja de responder en medio de la demostración. ¿Qué hace el asistente?
+- El área legal pide que nada de un proyecto que nombra a un cliente aparezca en un resumen para otro equipo.
 
 ## Para profundizar
 
@@ -78,21 +88,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Definí «bloqueo» con reglas (ticket bloqueado, mención en un doc de riesgos, etc.) y mostrá la evidencia.
-- Un índice por proyecto con sync incremental suele alcanzar para el piloto; no hace falta un knowledge graph perfecto.
-- El permiso se resuelve en cada tool (query-time), no «el bot lo ve todo y después filtramos a ojo».
-- Evals: un set de preguntas reales de status con respuesta esperada y citas.
+- Definí «bloqueo» con reglas concretas (un ticket marcado como bloqueado, una mención en un documento de riesgos, etc.) y mostrá de dónde sale cada uno.
+- Para la prueba piloto suele alcanzar con un índice por proyecto que se actualiza de a poco; no hace falta un mapa perfecto de cómo se relaciona todo.
+- Los permisos se revisan en cada herramienta en el momento de la consulta, no con un bot que ve todo y después «filtramos a ojo».
+- Para evaluar: un conjunto de preguntas reales de estado, con la respuesta esperada y sus citas.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar tools, fuente de verdad y si hay escritura (no, en el MVP).
-2. Flujo: pregunta → resolver proyecto → recuperar ítems → redactar con citas → (opcional) borrador de follow-up.
-3. Componentes: conectores, índice, capa de ACL, orquestador, traces.
-4. Conflictos entre fuentes: mostrar ambos y etiquetarlos, no «promediar».
-5. Rollout: un programa, dos tools; después más equipos.
+1. Aclarar las herramientas, cuál manda y si hay escritura (en la primera versión, no).
+2. El recorrido: pregunta → identificar el proyecto → traer los datos → redactar con citas → (opcional) borrador de seguimiento.
+3. Piezas: conectores a cada herramienta, índice, control de permisos, el coordinador de pasos y un registro de cada consulta (*traces*).
+4. Cuando las fuentes no coinciden: mostrar las dos y decir de dónde sale cada una, en vez de «promediarlas».
+5. Lanzamiento: un programa y dos herramientas; después más equipos.
 
 </details>
 

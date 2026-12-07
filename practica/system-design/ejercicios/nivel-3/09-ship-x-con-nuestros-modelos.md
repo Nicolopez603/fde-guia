@@ -2,13 +2,13 @@
 
 # «How would you ship x with our models»
 
-Práctica de product system design (45–60 min) a partir de un comentario anónimo y **sin verificar** que dice ser de un ex SA de OpenAI. Tratá el enunciado con esa reserva.
+Práctica de diseño de sistemas pensado como producto (45 a 60 minutos), basada en un comentario anónimo y **sin verificar** de alguien que dice haber trabajado como arquitecto de soluciones en OpenAI. Tomá la consigna con esa reserva.
 
 ## La situación
 
-*Inventado. La fuente no da un X.*
+*Inventado. El comentario no dice qué es X.*
 
-Una aseguradora mediana (genérica) quiere un copiloto para sus claims adjusters: que, con los modelos de «la empresa que te entrevista» (en el comentario, se sugiere un lab de modelos), lea un reclamo, recupere la póliza y proponga un borrador de siguiente paso. No es un aviso real ni un caso atribuible a OpenAI.
+Una aseguradora mediana (genérica) quiere un asistente para las personas que evalúan siniestros (los *ajustadores*): que, usando los modelos de la empresa que te entrevista (el comentario sugiere una empresa que hace modelos de IA), lea un reclamo, busque la póliza y proponga un borrador del siguiente paso. No es un aviso real ni un caso que se pueda atribuir a OpenAI.
 
 ### Cómo lo ve el cliente
 
@@ -23,50 +23,50 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Respondé la pregunta de la fuente: **cómo shippearías X con «nuestros» modelos**. En este ejemplo, X = el copiloto de claims. Si querés practicar otra X (soporte, un extractor de contratos, un agente de turnos), cambiá el dominio y anotalo en el log; no finjas que esa X salió de la fuente.
+Respondé la pregunta del comentario: **cómo lanzarías X con «nuestros» modelos**. En este ejemplo, X es el asistente para siniestros. Si querés practicar con otra X (soporte, un extractor de datos de contratos, un agente que da turnos), cambiá el tema y anotalo en tu registro de práctica; no hagas de cuenta que esa X salió del comentario.
 
-La pregunta es de *product* system design: no alcanza un diagrama de boxes. Hablá de usuario, recorte del MVP, riesgos, evals y cómo sale a un piloto.
+Es una pregunta de diseño pensado como producto: no alcanza con un diagrama de cajas. Hablá de quién lo usa, de qué entra en la primera versión, de los riesgos, de cómo lo evaluás y de cómo llega a una prueba piloto.
 
-**Tiempo:** 45–60 min. Los primeros 8–10 min, para fijar X y el recorte.
+**Tiempo:** 45 a 60 minutos. Usá los primeros 8 a 10 minutos para definir X y qué entra en la primera versión.
 
 ## Qué tiene que incluir
 
-*Inventados para este X.*
+*Inventado para esta X.*
 
-Funcionales: subir o conectar un reclamo y la póliza; un borrador de resumen y de próximo paso; citas al documento; el adjuster edita y envía; el modelo no paga ni rechaza un reclamo solo.
+**Lo que el sistema hace (requisitos funcionales):** cargar o conectar un reclamo y la póliza; proponer un resumen y el siguiente paso como borrador; citar el documento de donde sale cada dato; que el ajustador edite y envíe; y que el modelo nunca pague ni rechace un reclamo por su cuenta.
 
-No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de reclamo; poder cambiar de modelo sin rediseñar todo.
+**Cómo se tiene que comportar (requisitos no funcionales):** no inventar una cláusula de la póliza; guardar registros y tener evaluaciones; arrancar con una prueba piloto sobre un solo tipo de reclamo; poder cambiar de modelo sin rediseñar todo.
 
 **Límites:**
 
-*Inventadas.*
+*Inventados.*
 
-- Datos: un set chico de reclamos de práctica, sin datos personales real.
-- Latencia: un borrador en menos de 30 s.
-- Compliance: datos de salud o financieros solo a alto nivel; residencia de datos si el entrevistador la pone sobre la mesa.
-- Presupuesto: un equipo de adjusters, no toda la compañía.
+- Datos: un conjunto chico de reclamos de práctica, sin datos personales reales.
+- Tiempo de respuesta: un borrador en menos de 30 segundos.
+- Reglas: los datos de salud o financieros se tratan solo a grandes rasgos; si el entrevistador lo plantea, también en qué país tienen que quedar guardados los datos.
+- Alcance: un equipo de ajustadores, no toda la compañía.
 
 ## Qué suelen evaluar
 
-Si la pregunta existiera en un loop, el comentario la encuadra como *product* system design: shippear, no solo «armar un agente». En este repo, eso se parece a last-mile + evals + un piloto. No hay rúbrica, y la fuente no está verificada.
+Si esta pregunta existe en algún proceso, el comentario la presenta como diseño pensado como producto: lanzar algo que se use, no solo «armar un agente». En este sitio eso se parece a resolver los últimos detalles para que funcione en el cliente, evaluar y hacer una prueba piloto. No hay rúbrica, y la fuente no está verificada.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Qué es X para ellos, si no te la dan? (en esta práctica ya está fijada; en una entrevista real, preguntá)
-- ¿Qué modelos «nuestros» podés usar y con qué límites (contexto, tools, fine-tune sí o no)?
-- ¿Cuál es el job-to-be-done y la métrica del piloto?
-- ¿Dónde está el dato hoy y quién declara que un borrador es aceptable?
-- ¿Qué no puede hacer el sistema el día uno?
+- **¿Qué es X para ustedes?** En esta práctica ya está definida, pero en una entrevista real, si no te la dan, preguntala: diseñar sin saber qué se lanza es el error más común.
+- **¿Qué modelos «nuestros» puedo usar, y con qué límites?** Por ejemplo, cuánto texto entra en cada pedido, si pueden usar herramientas y si se pueden reentrenar con datos propios. Eso define qué es posible.
+- **¿Qué problema concreto le resuelve al ajustador, y cómo vamos a medir la prueba piloto?** Sin una métrica acordada, no hay forma de decir si salió bien.
+- **¿Dónde están hoy los datos, y quién decide que un borrador es aceptable?** Te dice con qué sistemas te tenés que conectar y quién aprueba la calidad.
+- **¿Qué no puede hacer el sistema el primer día?** Acordar los límites temprano evita sorpresas con el área legal o con los usuarios.
 
 ### Qué te pueden cambiar o repreguntar
 
 *Inventados.*
 
-- El modelo de la empresa cambia de versión a mitad del piloto y empeora un tipo de reclamo. ¿Cómo lo ves y cómo frenás el rollout?
-- Legal no quiere que el documento salga a un provider externo. ¿Qué pedís (VPC, on-prem, un modelo más chico)?
-- El adjuster no usa la herramienta. ¿Cómo medís adopción, no solo accuracy?
+- La empresa saca una versión nueva del modelo en medio de la prueba piloto y funciona peor con un tipo de reclamo. ¿Cómo te das cuenta y cómo frenás el lanzamiento?
+- El área legal no quiere que los documentos salgan hacia un proveedor externo. ¿Qué pedís: una red privada en la nube, servidores propios o un modelo más chico que corra adentro?
+- Los ajustadores no usan la herramienta. ¿Cómo medís si la adoptan, no solo si acierta?
 
 ## Para profundizar
 
@@ -79,21 +79,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Estructura: usuario → job → MVP → flujo → modelos y tools → evals → riesgos → piloto.
-- «With our models» es una constraint: mostrá que sabés usar un modelo dado (límites de contexto, tool use, dónde no alcanza) en vez de inventar uno mágico.
-- Evals antes de un write path. El primer ship es un borrador con cita, no la decisión final.
-- Un README mental: supuestos, lo que no entra, cómo lo revertís.
+- Un orden que funciona: usuario → problema que le resolvés → versión mínima → recorrido → modelos y herramientas → evaluación → riesgos → prueba piloto.
+- «Con nuestros modelos» es una restricción: mostrá que sabés trabajar con un modelo dado (cuánto texto acepta, cómo usa herramientas, dónde no alcanza) en vez de imaginar uno mágico.
+- Evaluá antes de dejar que el sistema modifique datos. Lo primero que se lanza es un borrador con citas, no la decisión final.
+- Tené en la cabeza un resumen del proyecto: qué supusiste, qué queda afuera y cómo volvés atrás si sale mal.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Fijar X, usuario y métrica del piloto.
-2. Flujo de lectura + borrador + humano; sin pago automático.
-3. Cómo entra «nuestro» modelo (RAG sobre póliza, tool de búsqueda, límites).
-4. Evals, monitoreo de una nueva versión, rollback.
-5. Plan de ship: 5 adjusters, un tipo de reclamo, una fecha de revisión.
+1. Definir X, el usuario y la métrica de la prueba piloto.
+2. Recorrido de lectura, borrador y revisión humana; sin pagos automáticos.
+3. Cómo se usa «nuestro» modelo: buscar en la póliza antes de responder, una herramienta de búsqueda y sus límites.
+4. Evaluación, cómo vigilás una versión nueva del modelo y cómo volvés a la anterior.
+5. Plan de lanzamiento: 5 ajustadores, un tipo de reclamo y una fecha para revisar los resultados.
 
 </details>
 

@@ -2,13 +2,13 @@
 
 # Agente de revisión de fraude con auditoría
 
-Práctica de system design (45–60 min) a partir de lo que AgenticPrep describe para un diseño enterprise de Anthropic: un agente de revisión de fraude con requisitos de auditoría.
+Práctica de diseño de sistemas (45 a 60 minutos) basada en lo que AgenticPrep (una guía de preparación) describe como un diseño para empresas grandes en Anthropic: un agente que revisa posibles fraudes y que tiene que dejar todo registrado para auditoría.
 
 ## La situación
 
 *Inventado para practicar.*
 
-Una empresa grande de pagos (genérica) quiere un agente que revise alertas de fraude en transferencias: mira la transacción, el historial corto de la cuenta y reglas ya existentes, y propone una decisión (dejar pasar, pedir más datos, bloquear). Auditoría exige saber, después, qué vio el agente y por qué. El equipo de riesgo no quiere que el agente bloquee solo, al menos al principio.
+Una empresa grande de pagos (genérica) quiere un agente que revise las alertas de posible fraude en transferencias: mira la transacción, el historial reciente de la cuenta y las reglas que ya existen, y propone una decisión (dejar pasar, pedir más datos o bloquear). El área de auditoría exige poder saber, después, qué vio el agente y por qué propuso lo que propuso. El equipo de riesgo no quiere que el agente bloquee nada por su cuenta, al menos al principio.
 
 ### Cómo lo ve el cliente
 
@@ -25,50 +25,50 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá el agente y el control de acceso alrededor, con trazabilidad. Cubrá lo que la fuente de prep ya nombra: **read-only / draft / write**, **aprobación humana**, **ACL** y **audit trail**.
+Diseñá el agente y el control de accesos que lo rodea, de forma que todo quede registrado. Cubrí lo que ya nombra la guía de preparación: **tres niveles de permiso (solo leer, preparar un borrador, ejecutar)**, **aprobación de una persona**, **lista de quién puede ver qué (*ACL*)** y **registro de auditoría** (*audit trail*).
 
-**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar.
+**Tiempo:** 45 a 60 minutos. Usá los primeros 8 a 10 minutos solo para preguntar.
 
 ## Qué tiene que incluir
 
-Funcionales (el recorte de permisos y el audit trail están inspirados en AgenticPrep, no en un texto oficial; el resto del flujo es inventado):
+**Lo que el sistema hace (requisitos funcionales).** Los niveles de permiso y el registro de auditoría están inspirados en AgenticPrep, no en un texto oficial; el resto del recorrido es inventado.
 
-- Ingerir una alerta y devolver un borrador de decisión con fundamentos.
-- Modos: solo leer; armar un borrador; (más adelante) ejecutar una acción.
-- Un humano de riesgo aprueba o rechaza según un umbral (monto, tipo de cliente, confianza).
-- ACL: no todos ven las mismas cuentas o sociedades.
-- Audit trail de cada decisión: inputs, tools, versión de reglas o prompt, y quién aprobó.
+- Recibir una alerta y devolver una propuesta de decisión con sus fundamentos.
+- Tres modos: solo leer; preparar un borrador; y, más adelante, ejecutar una acción.
+- Una persona del equipo de riesgo aprueba o rechaza según un límite (monto, tipo de cliente, qué tan seguro está el sistema).
+- Permisos: no todos ven las mismas cuentas o las mismas empresas del grupo.
+- Registro de auditoría de cada decisión: qué datos entraron, qué herramientas se usaron, qué versión de las reglas o de las instrucciones al modelo, y quién aprobó.
 
-No funcionales: no perder una alerta; poder reconstruir un caso meses después; no filtrar datos personales en logs de más; tiempo de respuesta útil para un analista que tiene la alerta abierta.
+**Cómo se tiene que comportar (requisitos no funcionales):** no perder ninguna alerta; poder reconstruir un caso meses después; no guardar en los registros más datos personales de los necesarios; responder a tiempo para un analista que tiene la alerta abierta.
 
 **Límites:**
 
-*Inventadas, salvo el énfasis de auditoría que sí está en la fuente.*
+*Inventados, salvo el énfasis en la auditoría, que sí está en la fuente.*
 
-- Datos: un data store de alertas casi en tiempo real; el historial largo de la cuenta puede tardar o estar incompleto.
-- Latencia: un borrador en menos de 30 s para el caso típico; si el historial no llega, el agente tiene que decirlo, no inventarlo.
-- Compliance: retención del audit trail; acceso por rol; no entrenar modelos con esos datos sin acuerdo.
-- Presupuesto: piloto en un tipo de alerta y una geografía, no todas las reglas de fraude el mes uno.
+- Datos: las alertas llegan casi al instante; el historial largo de la cuenta puede tardar o estar incompleto.
+- Tiempo de respuesta: un borrador en menos de 30 segundos en el caso típico. Si el historial no llega, el agente tiene que decirlo, no inventarlo.
+- Reglas: guardar el registro de auditoría el tiempo que exija la norma, dar acceso según el rol de cada persona y no entrenar modelos con estos datos sin un acuerdo.
+- Alcance: una prueba piloto con un tipo de alerta y un país, no todas las reglas de fraude el primer mes.
 
 ## Qué suelen evaluar
 
-En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo para ver permisos, humano en el circuito y trazabilidad, no solo «un agente que clasifica». La [plantilla de la ronda](../../README.md) pide aclarar, MVP, read / draft / write, evals y un rollout sin escritura en el core el día uno.
+En este sitio, el diseño para empresas grandes de Anthropic (según AgenticPrep) se usa justamente para practicar permisos, la intervención de una persona y el registro de todo, no solo «un agente que clasifica». La [plantilla de la ronda](../../README.md) pide aclarar, definir la versión mínima, los tres niveles de permiso, la evaluación y un lanzamiento en el que el agente no modifique los sistemas centrales el primer día.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Cuál es el costo de un falso positivo (bloquear a un cliente bueno) vs. un falso negativo?
-- ¿El agente puede bloquear, o solo recomendar, en el piloto?
-- ¿Qué sistemas de reglas ya existen y hay que respetar?
-- ¿Quién es el dueño de la decisión ante auditoría?
-- ¿Qué datos no se pueden mandar a un modelo externo?
+- **¿Qué cuesta más: bloquear a un cliente que no hizo nada, o dejar pasar un fraude?** La respuesta define qué tan estricto tiene que ser el agente y dónde ponés el límite para pedir una persona.
+- **En la prueba piloto, ¿el agente puede bloquear, o solo recomendar?** Si solo recomienda, el riesgo es mucho menor y podés lanzar antes.
+- **¿Qué reglas de fraude ya existen y hay que respetar?** El agente tiene que sumarse a lo que ya funciona, no reemplazarlo de golpe.
+- **¿Quién responde por cada decisión frente a una auditoría?** Te dice quién tiene que aprobar y qué tiene que quedar registrado.
+- **¿Qué datos no se pueden mandar a un modelo de un proveedor externo?** Puede cambiar qué modelo usás y dónde lo corrés.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Auditoría pide el rastro de una decisión de hace 90 días: ¿qué les mostrás?
-- Giro de práctica (*inventado*): legal no deja enviar datos personales a un LLM de un proveedor externo. ¿Cómo cambia el diseño?
-- Giro (*inventado*): el modelo se pone más agresivo y suben los bloqueos. ¿Cómo lo detectás y cómo volvés atrás?
+- Auditoría pide el registro de una decisión de hace 90 días: ¿qué les mostrás?
+- Giro de práctica (*inventado*): el área legal no permite mandar datos personales a un modelo de un proveedor externo. ¿Cómo cambia el diseño?
+- Giro (*inventado*): el modelo se vuelve más estricto y empiezan a subir los bloqueos. ¿Cómo te das cuenta y cómo volvés atrás?
 
 ## Para profundizar
 
@@ -81,22 +81,22 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El valor está en el control de acción, no en un clasificador suelto. El día uno: read + draft.
-- El audit trail tiene que ser inmutable a efectos prácticos (append-only, con id de alerta, hash de inputs, versión de política).
-- ACL por sociedad / tipo de alerta / rol (analista vs. lead vs. auditor de solo lectura).
-- Evals: set histórico ya etiquetado, precisión por tipo, casos adversos (dato faltante, cliente VIP, monto límite).
-- Fallback: si el modelo no está seguro o el dato no llegó, la alerta queda en cola humana, no se «decide en silencio».
+- El valor está en controlar qué acciones puede tomar el agente, no en un clasificador suelto. El primer día: leer y preparar borradores.
+- El registro de auditoría no se tiene que poder modificar en la práctica: solo se agregan entradas nuevas, cada una con el número de alerta, una huella digital (*hash*) de los datos de entrada y la versión de las reglas.
+- Permisos por empresa del grupo, por tipo de alerta y por rol (analista, jefe de analistas, auditor que solo puede leer).
+- Para evaluar: un historial de casos ya resueltos, cuántos aciertos hay por tipo de alerta, y casos difíciles (un dato que falta, un cliente muy importante, un monto justo en el límite).
+- Si el modelo no está seguro o un dato no llegó, la alerta queda en la fila de una persona; nunca se decide en silencio.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar métricas (falsos + / −) y si hay escritura en el piloto (no).
-2. Flujo: alerta → contexto (tools de lectura) → borrador → cola de aprobación → (después) write.
-3. Permisos y ACL; audit trail append-only.
-4. Evals y monitoreo de drift (tasa de bloqueos, acuerdos con el analista).
-5. Rollout: un tipo de alerta; después más reglas; la escritura, al final y con tope.
+1. Aclarar cómo se miden los dos tipos de error y si hay escritura en la prueba piloto (no la hay).
+2. El recorrido: alerta → buscar contexto con herramientas que solo leen → borrador → fila de aprobación → (más adelante) ejecutar.
+3. Permisos y registro de auditoría donde solo se agregan entradas.
+4. Evaluación y vigilancia de cambios en el comportamiento (cuántos bloqueos propone, cuántas veces coincide con el analista).
+5. Lanzamiento: un tipo de alerta; después más reglas; la ejecución, al final y con un tope.
 
 </details>
 

@@ -2,13 +2,13 @@
 
 # Servicio agéntico para cancelar una suscripción
 
-Práctica de system design (45–60 min) a partir de un ejemplo que Aced asocia a Sierra: diseñar un servicio agéntico, por ejemplo un flujo de cancelación de suscripción.
+Práctica de diseño de sistemas (45 a 60 minutos) basada en un ejemplo que la guía de Aced asocia a Sierra: diseñar un servicio con agentes, por ejemplo uno que atienda la cancelación de una suscripción.
 
 ## La situación
 
 *Inventado para practicar.*
 
-Una app de suscripción mensual (genérica) quiere un agente de voz o chat que atienda «quiero cancelar», entienda el motivo, ofrezca una alternativa si aplica (pausa, downgrade) y, si el usuario confirma, ejecute la baja. Hoy vive en un call center con un script. Legal exige que cancelar no sea más difícil que suscribirse, y que quede constancia de lo que se dijo.
+Una aplicación con suscripción mensual (genérica) quiere un agente, por voz o por chat, que atienda a quien dice «quiero cancelar»: que entienda el motivo, que ofrezca una alternativa si corresponde (pausar la suscripción o pasar a un plan más barato) y que, si el usuario confirma, haga la baja. Hoy lo resuelve un centro de atención telefónica que sigue un guion. El área legal exige que cancelar no sea más difícil que suscribirse y que quede registro de lo que se dijo.
 
 ### Cómo lo ve el cliente
 
@@ -24,48 +24,48 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diseñá el servicio agéntico. Aclará canales (chat, voz), qué tools tiene (consultar plan, aplicar un descuento, cancelar, abrir un ticket) y dónde entra un humano. El ejemplo de cancelación sí está en la fuente de prep; los detalles del flujo no.
+Diseñá el servicio con agentes. Aclará por qué canales atiende (chat, voz), qué herramientas puede usar (consultar el plan, aplicar un descuento, cancelar, abrir un reclamo) y en qué momento interviene una persona. El ejemplo de la cancelación sí está en la guía de preparación; los detalles del flujo no.
 
-**Tiempo:** 45–60 min (el loop menciona un screen de 60 min que a veces es este diseño). Los primeros 8–10 min, solo para preguntar.
+**Tiempo:** 45 a 60 minutos. El proceso que describe la guía menciona una entrevista de 60 minutos que a veces es este diseño. Usá los primeros 8 a 10 minutos solo para preguntar.
 
 ## Qué tiene que incluir
 
-*Inventados, sobre ese ejemplo.*
+*Inventado, alrededor de ese ejemplo.*
 
-Funcionales: identificar al usuario; confirmar el plan; registrar el motivo; ofrecer como máximo un camino de retención (si la política lo permite); cancelar con confirmación explícita; mandar un comprobante; esescalar a un humano si hay cobro disputado o el usuario está enojado.
+**Lo que el sistema hace (requisitos funcionales):** identificar al usuario; confirmar qué plan tiene; registrar por qué se va; ofrecer como máximo una alternativa para que se quede (si la política de la empresa lo permite); cancelar solo con una confirmación explícita; mandar un comprobante; y pasar a una persona si hay un cobro en disputa o el usuario está enojado.
 
-No funcionales: no cancelar sin confirmación; no «esconder» el botón o la tool de baja; audit trail de la conversación y de las tools; latencia de conversación aceptable; horario o fallback si el billing está caído.
+**Cómo se tiene que comportar (requisitos no funcionales):** nunca cancelar sin confirmación; no esconder la opción de darse de baja; guardar un registro de la conversación y de cada acción que tomó el agente; responder en un tiempo razonable para una conversación; tener un plan si el sistema de facturación no responde (un horario de atención o derivar a una persona).
 
 **Límites:**
 
-*Inventadas.*
+*Inventados.*
 
-- Datos: el billing tiene API de lectura; la cancelación es un endpoint idempotente. El CRM de motivos es opcional en el piloto.
-- Latencia: cada turno del agente en un par de segundos; la tool de cancelar, con timeout y reintento seguro (idempotencia).
-- Compliance: consentimiento, registro, no retener a la fuerza; cuidado con grabaciones y datos personales.
-- Presupuesto: un canal (chat) en el MVP; la voz, si entra, después.
+- Datos: el sistema de facturación permite consultar datos, y la cancelación se hace con una llamada que, si se repite, no cancela dos veces (es *idempotente*). El registro de motivos en el sistema de clientes (CRM) es opcional en la prueba piloto.
+- Tiempo de respuesta: cada respuesta del agente en un par de segundos; la acción de cancelar tiene un tiempo máximo de espera y se puede reintentar sin riesgo.
+- Reglas: pedir consentimiento, dejar registro, no retener al usuario a la fuerza, y cuidar las grabaciones y los datos personales.
+- Alcance: un solo canal (chat) en la primera versión; la voz, si entra, viene después.
 
 ## Qué suelen evaluar
 
-En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversible, las tools, el tono y el rastro de auditoría. Acá, además, la fuente es un compilado: demostrá el oficio, no «así entrevista Sierra». Ver la [plantilla](../../README.md).
+En un diseño con agentes como este suele pesar cómo manejás una acción que no se puede deshacer, qué herramientas le das al agente, el tono de la conversación y el registro para auditar. Además, la fuente es un compilado de terceros: mostrá cómo trabajás, no lo presentes como «así entrevista Sierra». Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay política de retención o hay que cancelar en el primer pedido claro?
-- ¿La identidad cómo se verifica?
-- ¿Qué pasa si el usuario dice «cancelá» en el primer mensaje?
-- ¿Quién es dueño de la política de descuentos que el agente puede ofrecer?
-- ¿Hay casos que nunca maneja el agente (fallecimiento, fraude, menor)?
+- **¿Hay una política para intentar retener al cliente, o hay que cancelar apenas lo pide claramente?** Define si el agente puede ofrecer algo y cuántas veces, y es donde más fácil se cruza el límite legal.
+- **¿Cómo se verifica que quien escribe es el dueño de la cuenta?** Cancelar la suscripción de otra persona es un error grave, así que la identificación va antes que todo.
+- **¿Qué pasa si el usuario escribe «cancelá» en el primer mensaje?** Te obliga a decidir si el agente pregunta el motivo o va directo a confirmar la baja.
+- **¿Quién decide qué descuentos puede ofrecer el agente?** Si el agente inventa un descuento, la empresa queda comprometida; tiene que haber una lista cerrada y un responsable.
+- **¿Hay casos que el agente nunca debería atender, como un fallecimiento, un fraude o un menor de edad?** Esos van directo a una persona, y conviene listarlos desde el principio.
 
 ### Qué te pueden cambiar o repreguntar
 
 *Inventados.*
 
-- El usuario confirma la baja y el billing está caído. ¿Qué hacés para no dejarlo colgado ni cancelar dos veces después?
-- El agente ofreció un descuento que no existía. ¿Cómo lo evités y cómo lo corregís?
-- Legal pide la transcripción de una baja de hace 60 días.
+- El usuario confirma la baja y el sistema de facturación no responde. ¿Qué hacés para no dejarlo sin respuesta y para no cancelar dos veces cuando el sistema vuelva?
+- El agente ofreció un descuento que no existía. ¿Cómo lo hubieras evitado y cómo lo corregís ahora?
+- El área legal pide la conversación completa de una baja de hace 60 días.
 
 ## Para profundizar
 
@@ -78,21 +78,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- La tool de cancelar es write y pide confirmación explícita en una frase del usuario, no un «ok» ambiguo.
-- Idempotencia: un cancel_token por suscripción.
-- Estados claros: identificado → motivo → oferta opcional → confirmación → ejecutado o escalado.
-- Evals: «dijo que quería cancelar y el agente lo retuvo de más», «canceló sin confirmar», «no encontró la cuenta».
+- La acción de cancelar modifica datos, así que exige que el usuario lo confirme con una frase clara, no con un «ok» ambiguo.
+- Para no cancelar dos veces: un identificador único por cada pedido de baja (un *cancel token* por suscripción), de modo que repetir la llamada no tenga efecto.
+- Pasos bien definidos: identificado → motivo → oferta opcional → confirmación → baja hecha o derivada a una persona.
+- Para evaluar, casos como: «quería cancelar y el agente insistió de más», «canceló sin confirmar», «no encontró la cuenta».
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar canal, política de retención y casos de escalamiento.
-2. Flujo de estados y tools (read plan, write cancel, write CRM).
-3. Confirmación, idempotencia, audit trail.
-4. Fallback humano y billing caído.
-5. Evals y piloto en chat.
+1. Aclarar el canal, la política de retención y los casos que van a una persona.
+2. Los pasos del flujo y las herramientas: consultar el plan, cancelar y registrar en el CRM.
+3. Confirmación, protección contra cancelaciones repetidas y registro de auditoría.
+4. Derivación a una persona y qué pasa si la facturación no responde.
+5. Evaluación y prueba piloto en chat.
 
 </details>
 
