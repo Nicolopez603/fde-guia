@@ -47,7 +47,7 @@ En 45 minutos: achicá el pedido, explicáselo a tu compañero y después a la g
 
 ## Qué suelen evaluar
 
-Si decís en voz alta qué es prioritario, si tu plan sigue en pie cuando sistemas dice que no, y si la gerenta se lleva un plan que puede repetir con sus palabras. Los criterios de práctica están en la [guía de la ronda](../../README.md#qué-evalúa); no son de ninguna empresa.
+Si decís en voz alta qué es prioritario, si tu plan sigue en pie cuando sistemas dice que no, y si la gerenta se lleva un plan que puede repetir con sus palabras. Los criterios de práctica están en la [guía de la ronda](../../README.md#que-evalua); no son de ninguna empresa.
 
 ## Para practicar más
 

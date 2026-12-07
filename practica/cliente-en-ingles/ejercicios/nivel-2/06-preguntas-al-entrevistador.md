@@ -84,7 +84,7 @@ Videos que ayudan con esta consigna:
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** FDE Club, 11/2026, según [preguntas para el entrevistador](../../../../entrevistas/README.md#preguntas-para-hacerle-vos-al-entrevistador). Esta ronda: qué se espera a 30/60/90 días; ratio código vs. cliente; cómo se mide el éxito del deploy.
+**Fuente:** la guía de FDE Club (noviembre de 2026), resumida en [cómo leer un aviso de FDE](../../../../rol/README.md#como-leer-un-aviso-de-fde). Para esta ronda sirven sobre todo tres preguntas: qué se espera de vos a los 30, 60 y 90 días; cuánto del trabajo es código y cuánto es trato con el cliente; y cómo se mide si una puesta en marcha salió bien.
 
 **Lo que reporta la fuente:** Preguntas recomendadas por el FDE Club, registradas en este repo. No son un examen de una empresa.
 

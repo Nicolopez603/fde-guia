@@ -9,7 +9,7 @@ Recursos para la primera llamada, la del reclutador. Es una charla corta: quién
 
 ## Dentro de este sitio
 
-- **Cómo leer un aviso y qué preguntar para saber si el puesto es de verdad FDE:** [qué es un FDE](../../rol/README.md#cómo-leer-un-aviso-de-fde).
+- **Cómo leer un aviso y qué preguntar para saber si el puesto es de verdad FDE:** [qué es un FDE](../../rol/README.md#como-leer-un-aviso-de-fde).
 - **Cómo es el proceso en cada empresa, para saber qué viene después de esta llamada:** [entrevistas por empresa](../../entrevistas/por-empresa.md).
 
 ## Para practicar en vivo

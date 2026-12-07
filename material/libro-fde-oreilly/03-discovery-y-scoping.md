@@ -16,14 +16,14 @@ Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (early release). Título 
 
 ## En esta página
 
-- [Discovery: mirá el trabajo](#discovery-mirá-el-trabajo)
+- [Discovery: mirá el trabajo](#discovery-mira-el-trabajo)
 - [El SOW es la spec](#el-sow-es-la-spec)
-- [La prueba en una página](#la-prueba-en-una-página)
-- [Cómo hacer pushback](#cómo-hacer-pushback)
+- [La prueba en una página](#la-prueba-en-una-pagina)
+- [Cómo hacer pushback](#como-hacer-pushback)
 - [Agente, worker o no software](#agente-worker-o-no-software)
-- [El clima que no controlás](#el-clima-que-no-controlás)
-- [Cómo usarlo en una entrevista](#cómo-usarlo-en-una-entrevista)
-- [Cómo llevarlo a tu experiencia](#cómo-llevarlo-a-tu-experiencia)
+- [El clima que no controlás](#el-clima-que-no-controlas)
+- [Cómo usarlo en una entrevista](#como-usarlo-en-una-entrevista)
+- [Cómo llevarlo a tu experiencia](#como-llevarlo-a-tu-experiencia)
 
 ## Discovery: mirá el trabajo
 

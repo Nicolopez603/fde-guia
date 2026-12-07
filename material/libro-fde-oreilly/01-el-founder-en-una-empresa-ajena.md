@@ -16,13 +16,13 @@ Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (early release). Título 
 
 ## En esta página
 
-- [Qué posee el rol](#qué-posee-el-rol)
-- [El triángulo](#el-triángulo)
+- [Qué posee el rol](#que-posee-el-rol)
+- [El triángulo](#el-triangulo)
 - [Las etapas de un engagement](#las-etapas-de-un-engagement)
 - [Tres tipos, la misma estructura](#tres-tipos-la-misma-estructura)
 - [FDE frente a los vecinos](#fde-frente-a-los-vecinos)
-- [Cómo usarlo en una entrevista](#cómo-usarlo-en-una-entrevista)
-- [Cómo llevarlo a tu experiencia](#cómo-llevarlo-a-tu-experiencia)
+- [Cómo usarlo en una entrevista](#como-usarlo-en-una-entrevista)
+- [Cómo llevarlo a tu experiencia](#como-llevarlo-a-tu-experiencia)
 
 ## Qué posee el rol
 

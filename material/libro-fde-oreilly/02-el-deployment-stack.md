@@ -17,13 +17,13 @@ Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (early release). Título 
 ## En esta página
 
 - [Las cuatro cajas](#las-cuatro-cajas)
-- [Propiedades del modelo que cambian el diseño](#propiedades-del-modelo-que-cambian-el-diseño)
+- [Propiedades del modelo que cambian el diseño](#propiedades-del-modelo-que-cambian-el-diseno)
 - [Costo, latencia y confiabilidad](#costo-latencia-y-confiabilidad)
 - [Lo que ya corren y lo que permiten](#lo-que-ya-corren-y-lo-que-permiten)
-- [Optimizar cuando la factura no está a tu nombre](#optimizar-cuando-la-factura-no-está-a-tu-nombre)
+- [Optimizar cuando la factura no está a tu nombre](#optimizar-cuando-la-factura-no-esta-a-tu-nombre)
 - [Caso de estudio: la factura](#caso-de-estudio-la-factura)
-- [Cómo usarlo en una entrevista](#cómo-usarlo-en-una-entrevista)
-- [Cómo llevarlo a tu experiencia](#cómo-llevarlo-a-tu-experiencia)
+- [Cómo usarlo en una entrevista](#como-usarlo-en-una-entrevista)
+- [Cómo llevarlo a tu experiencia](#como-llevarlo-a-tu-experiencia)
 
 ## Las cuatro cajas
 

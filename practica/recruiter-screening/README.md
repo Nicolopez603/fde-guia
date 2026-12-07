@@ -20,6 +20,8 @@ Tu presentación tiene que durar menos de 3 minutos y hablar solo de lo que impo
 
 Los niveles son una ruta de este repo, no una rúbrica de empresa.
 
+<a id="nivel-1"></a>
+
 **Nivel 1 — Básico.** Lo que vas a decir sobre vos en la primera llamada.
 
 1. [Tell me about yourself](ejercicios/nivel-1/02-tell-me-about-yourself.md)
@@ -28,6 +30,8 @@ Los niveles son una ruta de este repo, no una rúbrica de empresa.
 
 Pasá al 2 cuando: tenés una presentación corta de 60–90 s y un «tell me about yourself» de 2–3 min, en español y en inglés, que el recruiter podría repetir con sus palabras.
 
+<a id="nivel-2"></a>
+
 **Nivel 2 — Intermedio.** Explicar por qué querés ser FDE y preguntar por el rango de sueldo sin quedar atado a un número.
 
 1. [«Why you wanted to be FDE?»](ejercicios/nivel-2/03-why-fde-palantir-londres.md)
@@ -35,12 +39,16 @@ Pasá al 2 cuando: tenés una presentación corta de 60–90 s y un «tell me ab
 
 Pasá al 3 cuando: explicás por qué FDE en 90 s con un ejemplo, y pedís el rango sin dar vos un número primero, en los dos idiomas.
 
+<a id="nivel-3"></a>
+
 **Nivel 3 — Avanzado.** Explicar por qué FDE y no un puesto de ingeniero de software común (SWE), y por qué te importa lo que hace esa empresa.
 
 1. [Interest in FDSE over SWE](ejercicios/nivel-3/04-fdse-over-swe.md)
 2. [Por qué Anthropic](../behavioral-star/ejercicios/nivel-4/05-why-anthropic-ia.md): la consigna está en Behavioral; acá respondela en el formato corto de un screen
 
 Pasá al 4 cuando: en 3–4 min respondés tres cosas claras (por qué el puesto, por qué la empresa, por qué ese sector), con ejemplos concretos y verdaderos.
+
+<a id="nivel-4"></a>
 
 **Nivel 4 — Entrevista FDE.** Simulacro de un screen de 15–20 min (inventado; no es el script de una empresa).
 

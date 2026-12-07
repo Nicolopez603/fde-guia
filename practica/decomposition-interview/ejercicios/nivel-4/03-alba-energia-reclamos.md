@@ -47,7 +47,7 @@ En 45 minutos: elegí qué se resuelve primero, explicalo a tu compañero y al d
 
 ## Qué suelen evaluar
 
-Si no aceptás «un agente para todo» como plan, si ante la prohibición de legal cambiás el canal pero no el objetivo, y si el corte de luz no te hace tirar el plan: lo acomodás o lo dejás para después, explicando por qué. Los criterios están en la [guía de la ronda](../../README.md#qué-evalúa).
+Si no aceptás «un agente para todo» como plan, si ante la prohibición de legal cambiás el canal pero no el objetivo, y si el corte de luz no te hace tirar el plan: lo acomodás o lo dejás para después, explicando por qué. Los criterios están en la [guía de la ronda](../../README.md#que-evalua).
 
 ## Para practicar más
 
