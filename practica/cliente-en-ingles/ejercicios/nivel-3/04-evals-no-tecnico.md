@@ -2,11 +2,11 @@
 
 # Explicale a un stakeholder no técnico qué es un eval y por qué no deployás escritura el día uno
 
-Práctica de vocabulario last-mile / Day 2, en inglés. No está reportada con este enunciado exacto en el banco; hay preguntas vecinas (explicarle algo técnico a alguien no técnico; por qué el RAG no garantiza 100%).
+Práctica en inglés para explicar a alguien no técnico qué hace falta para que un sistema de IA funcione bien en el cliente después de lanzarlo. Esta consigna exacta no aparece en el banco de preguntas, pero hay otras parecidas: explicarle algo técnico a alguien que no es técnico, o por qué buscar en documentos antes de responder (*RAG*) no garantiza acertar el 100% de las veces.
 
 ## La situación
 
-*Inventado.* Un director de operaciones (no técnico) quiere «que el agente ya escriba en el sistema de verdad». Tenés 10–15 min en inglés para explicar qué es un eval y por qué el día uno es lectura o borrador, no escritura en el core.
+*Inventado.* Un director de operaciones, que no es técnico, quiere que el agente «ya escriba en el sistema de verdad», es decir, que modifique datos en el sistema central de la empresa. Tenés de 10 a 15 minutos, en inglés, para explicarle qué es una evaluación (un *eval*) y por qué el primer día el agente solo lee o prepara borradores, sin modificar el sistema central.
 
 ### Cómo lo ve el cliente
 
@@ -23,32 +23,37 @@ sequenceDiagram
 
 ## Qué tenés que hacer
 
-En inglés, sin jerga innecesaria: qué es un eval, qué mide, por qué un demo no alcanza, y por qué el write en el core espera un criterio (humano en el loop, un score, un piloto). Cerrá con un próximo paso.
+En inglés y sin términos técnicos innecesarios, explicá qué es una evaluación, qué mide, por qué una demostración no alcanza, y por qué para dejar que el agente modifique el sistema central hay que esperar a cumplir un criterio: que una persona revise, que la evaluación dé un puntaje acordado o que haya pasado una prueba piloto. Cerrá con un siguiente paso.
 
-**Tiempo:** 10–15 min. Grabate.
+**Tiempo:** 10 a 15 minutos. Grabate.
 
 ## Qué tiene que incluir
 
-Una analogía breve; un ejemplo de fallo si escribís el día uno; qué sería un piloto seguro; no prometer 100% de precisión.
+- Una comparación corta con algo cotidiano.
+- Un ejemplo de lo que podría salir mal si el agente modifica datos desde el primer día.
+- Cómo sería una prueba piloto segura.
+- Nada de prometer que acierta el 100% de las veces.
 
-**Límites:** 10–15 min. Inglés. Sin datos de un empleador ni de un core real. Sin métricas inventadas de «el eval dio 99%».
+**Límites:** 10 a 15 minutos, en inglés. Sin datos de un empleador ni de un sistema real, y sin números inventados del tipo «la evaluación dio 99%».
 
 ## Qué suelen evaluar
 
-Si traductís riesgo y un plan, no un paper de evals. La [plantilla](../../README.md): restate, opciones, próximo paso.
+Si traducís el riesgo a un plan que el director entienda, no si das una clase sobre evaluaciones. La [plantilla](../../README.md): reformular, opciones y siguiente paso.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- What does «write to the core» mean for you today?
-- Who approves a change, and what is the cost of a bad write?
-- What would make you comfortable going from draft to write?
+Las preguntas van en inglés, porque la conversación es en inglés.
+
+- **«What does "write to the core" mean for you today?»** (¿Qué significa para vos «escribir en el sistema central»?) Puede ser cambiar un dato menor o aprobar un pago; el riesgo es muy distinto.
+- **«Who approves a change, and what is the cost of a bad write?»** (¿Quién aprueba un cambio hoy, y qué cuesta un dato mal cargado?) Te permite hablar del riesgo con sus propios números, en vez de con los tuyos.
+- **«What would make you comfortable going from draft to write?»** (¿Qué necesitarías ver para pasar de borradores a dejarlo escribir?) Convierte el «no» en un camino acordado, con criterios que él mismo eligió.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Our vendor said the model is accurate enough.»
-- «Just put a human at the end» — ¿alcanza, y cómo lo auditás?
+- «Our vendor said the model is accurate enough» (nuestro proveedor dice que el modelo es lo bastante preciso).
+- «Just put a human at the end» (poné una persona que revise al final). ¿Alcanza con eso, y cómo dejás registro de lo que revisó?
 
 ## Para profundizar
 
@@ -60,19 +65,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Eval = un examen chico y repetible, no «probamos un par de ejemplos».
-- Día uno: leer y sugerir; escribir, con aprobación, cuando el eval y el audit lo bancan.
-- Evitá «hallucination» sin traducirlo: «it can invent a number that looks real».
+- Una evaluación es como un examen chico que se puede tomar una y otra vez, no «probamos un par de ejemplos».
+- El primer día, el agente lee y sugiere. Escribe con aprobación cuando la evaluación y el registro de lo que hace lo respaldan.
+- No digas «hallucination» sin explicarlo: «it can invent a number that looks real» (puede inventar un número que parece real).
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Restate del pedido de escritura.
-2. Qué es un eval, en una analogía.
-3. Riesgo de escribir el día uno.
-4. Piloto (read/draft → write con aprobación) y próximo paso.
+1. Repetir con tus palabras el pedido de dejarlo escribir.
+2. Qué es una evaluación, con una comparación.
+3. El riesgo de escribir desde el primer día.
+4. La prueba piloto (leer y preparar borradores, después escribir con aprobación) y el siguiente paso.
 
 </details>
 

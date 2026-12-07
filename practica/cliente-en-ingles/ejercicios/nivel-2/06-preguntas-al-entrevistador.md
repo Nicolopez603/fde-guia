@@ -2,11 +2,11 @@
 
 # Tres preguntas tuyas al cliente o al entrevistador, en inglés
 
-Práctica de cerrar una ronda con preguntas que no se responden con una búsqueda. La lista sale del FDE Club (11/2026), ya citada en este repo, no de un enunciado de una empresa.
+Práctica para cerrar una ronda con preguntas que no se responden buscando en internet. La lista sale del FDE Club (noviembre de 2026), que ya se cita en este sitio, no de una consigna de una empresa.
 
 ## La situación
 
-Cierre de una ronda con un FDE, un hiring manager o un «cliente» simulado. Te dicen: «Do you have any questions for me?» Tenés 5–8 min en inglés.
+Estás terminando una ronda con un FDE, con quien sería tu jefe (el *hiring manager*) o con un «cliente» simulado. Te dicen: «Do you have any questions for me?» (¿tenés alguna pregunta para mí?). Tenés de 5 a 8 minutos, en inglés.
 
 ### Cómo lo ve el cliente
 
@@ -23,30 +23,36 @@ sequenceDiagram
 
 ## Qué tenés que hacer
 
-Prepará y decí **tres** preguntas, en inglés, sobre 30/60/90, ratio código vs. cliente, y cómo se mide el éxito del deploy. Escuchá la respuesta y hacé una follow-up, no leas una lista.
+Prepará **tres** preguntas en inglés y hacelas: qué se espera de vos a los 30, 60 y 90 días; cuánto tiempo del puesto es programar y cuánto es estar con el cliente; y cómo miden que una implementación en un cliente salió bien. Escuchá cada respuesta y hacé una repregunta sobre lo que te dijeron, en vez de leer una lista.
 
-**Tiempo:** 5–8 min. Grabate.
+**Tiempo:** 5 a 8 minutos. Grabate.
 
 ## Qué tiene que incluir
 
-Preguntas que no estén en la home de la empresa; una follow-up por pregunta; un cierre de agradecimiento y próximo paso si aplica.
+- Preguntas cuya respuesta no esté en la página web de la empresa.
+- Una repregunta por cada pregunta.
+- Un cierre agradeciendo y, si corresponde, preguntando cuál es el siguiente paso del proceso.
 
-**Límites:** 5–8 min. Inglés. Nada de compensación en una ronda de cliente (eso es con recruiter, y con cuidado). No preguntes lo que acabás de ver en la web.
+**Límites:** 5 a 8 minutos, en inglés. En una ronda con un «cliente» no preguntes por sueldo: eso se habla con quien recluta, y con cuidado. Tampoco preguntes algo que acabás de leer en su web.
 
 ## Qué suelen evaluar
 
-Si las preguntas muestran que entendés el rol. No preguntes lo que se busca en Google. Ver [entrevistas/README](../../../../entrevistas/README.md).
+Si tus preguntas muestran que entendés el puesto. Una pregunta que se responde con Google no suma. Mirá la [guía de entrevistas](../../../../entrevistas/README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-(Estas *son* tus preguntas.) Variantes: What does success look like at 30/60/90 days? How is your week split between writing code and being with the customer? How do you measure that a deploy actually landed?
+En este ejercicio, estas *son* las preguntas que hacés. Algunas formas de decirlas:
+
+- **«What does success look like at 30, 60 and 90 days?»** (¿Cómo se ve que me va bien a los 30, 60 y 90 días?) Te dice qué esperan de vos en concreto y si lo tienen pensado.
+- **«How is your week split between writing code and being with the customer?»** (¿Cómo se reparte tu semana entre programar y estar con el cliente?) El puesto de FDE varía mucho según la empresa, y esta respuesta te dice cuál de los perfiles es en realidad.
+- **«How do you measure that a deploy actually landed?»** (¿Cómo miden que una implementación realmente prendió en el cliente?) Muestra que te importa que el cliente use lo que se construye, no solo entregarlo.
 
 ### Qué te pueden cambiar o repreguntar
 
-- La respuesta es vaga: «it depends». Pedí un ejemplo de un deploy reciente.
-- Te devuelven la pregunta: «What would *you* measure?»
+- La respuesta es vaga: «it depends» (depende). Pedí un ejemplo de una implementación reciente.
+- Te devuelven la pregunta: «What would *you* measure?» (¿y vos qué medirías?).
 
 ## Para profundizar
 
@@ -58,18 +64,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Una pregunta, escuchá, follow-up, después la otra.
-- Si ya contestaron una en la ronda, no la repitas: tené una reserva.
-- Evitá «so, what's the culture like?» como única carta.
+- Hacé una pregunta, escuchá, repreguntá, y recién después pasá a la siguiente.
+- Si una ya te la contestaron durante la ronda, no la repitas: tené una de reserva.
+- No uses «so, what's the culture like?» (¿cómo es la cultura?) como única pregunta: es demasiado general.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. 30/60/90 + follow-up.
-2. Ratio código/cliente + un ejemplo.
-3. Éxito del deploy + cómo se ve un mal landing.
+1. Los 30, 60 y 90 días, con una repregunta.
+2. El reparto entre código y cliente, con un ejemplo.
+3. Cómo miden que una implementación salió bien, y cómo se ve una que salió mal.
 
 </details>
 
