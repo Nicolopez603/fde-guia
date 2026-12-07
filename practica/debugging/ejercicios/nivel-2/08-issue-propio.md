@@ -12,9 +12,9 @@ Elegí un *issue* abierto, o uno que recuerdes, de un repositorio tuyo. **No sub
 
 ```mermaid
 flowchart LR
-  Repo["Repo tuyo\n(anonimizado)"] --> Issue["Issue / síntoma"]
-  Issue --> Vos["Vos, 30-45 min\ncomo si fuera una ronda"]
-  Vos --> Log["Log de la ronda\nsin secretos ni datos personales"]
+  Repo["Un repositorio tuyo<br/>(sin datos reales)"] --> Issue["El problema<br/>o síntoma"]
+  Issue --> Vos["Vos, 30 a 45 min,<br/>como en la entrevista"]
+  Vos --> Log["Registro del intento<br/>sin datos privados"]
 
 ```
 

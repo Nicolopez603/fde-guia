@@ -54,8 +54,8 @@ En inglés, todo el trabajo con un cliente, de principio a fin, se llama *engage
 
 ```mermaid
 flowchart TD
-  Disc["1. Averiguar<br/>qué tiene que existir"] --> Scope["2. Recortar<br/>un alcance que se pueda firmar"]
-  Scope --> Build["3. Construir<br/>agentes o procesos a medida"]
+  Disc["1. Averiguar<br/>qué tiene que existir"] --> Scope["2. Recortar<br/>un alcance firmable"]
+  Scope --> Build["3. Construir<br/>a medida"]
   Build --> Dep["4. Poner en marcha<br/>que ande sin vos mirando"]
   Dep --> Rel["5. La relación<br/>empieza antes y dura más"]
   Rel -.->|"ninguna se cierra"| Disc

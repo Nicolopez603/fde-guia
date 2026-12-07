@@ -35,7 +35,7 @@ Output: 0
 ```mermaid
 flowchart TB
   B["Reservas: 0-60, 30-90, 60-120"] --> N["La del medio se solapa con ambas"]
-  N --> O["Mínimo 2 canchas\n(0-60 y 60-120 pueden compartir)"]
+  N --> O["Mínimo: 2 canchas<br/>(0-60 y 60-120 comparten)"]
 
 ```
 

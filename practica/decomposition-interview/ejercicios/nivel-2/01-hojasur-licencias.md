@@ -19,9 +19,9 @@ No uses un cliente real ni datos de un sistema tuyo como si fueran de Hojasur. S
 
 ```mermaid
 flowchart LR
-  Emp["Empleado pide una licencia\nen el chat"] --> Bot["Asistente interno"]
-  Bot --> Bien["Cola correcta\nvacaciones, enfermedad, HO"]
-  Bot --> Mal["Cola general de consultas"]
+  Emp["Un empleado pide<br/>una licencia por chat"] --> Bot["Asistente interno"]
+  Bot --> Bien["La bandeja correcta<br/>(vacaciones, enfermedad)"]
+  Bot --> Mal["Bandeja general<br/>de consultas"]
   Mal --> RRHH["RR.HH. lo mueve a mano"]
 ```
 

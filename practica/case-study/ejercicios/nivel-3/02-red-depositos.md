@@ -16,7 +16,7 @@ flowchart LR
   DepA["Depósito A"] --> Red
   DepB["Depósito B"] --> Red
   Red -->|"entregas + costo"| Clientes["Clientes"]
-  Shock["¿Qué pasa si se cae un depósito\no se dispara la demanda?"] -.-> Red
+  Shock["¿Y si cierra un depósito<br/>o sube la demanda?"] -.-> Red
 
 ```
 

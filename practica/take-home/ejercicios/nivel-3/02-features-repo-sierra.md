@@ -12,11 +12,11 @@ Práctica de trabajo para hacer en casa basada en relatos de entrevistas en Sier
 
 ```mermaid
 flowchart LR
-  User["Usuario de soporte"] --> Ag["Agente de soporte\n(repo base + features que elijas)"]
+  User["Usuario de soporte"] --> Ag["Agente de soporte<br/>(base + mejoras tuyas)"]
   Billing["Estado de suscripción"] --> Ag
-  Ag -->|"consulta / pedido de cancelación\nsin ejecutarla solo"| User
-  Ag --> Metrics["Observabilidad y métricas"]
-  Review["Self-review de 1 h"] --> Ag
+  Ag -->|"responde; no cancela solo"| User
+  Ag --> Metrics["Registros y métricas"]
+  Review["Revisión propia de 1 h"] --> Ag
 
 ```
 

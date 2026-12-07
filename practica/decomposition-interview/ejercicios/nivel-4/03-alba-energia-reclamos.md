@@ -22,10 +22,10 @@ No uses un cliente real.
 
 ```mermaid
 flowchart TD
-  Dir["Director de experiencia"] --> A["Reclamos de facturación\nplanilla + sistema de medidores"]
-  Dir --> B["Visitas de técnicos\nse coordinan por teléfono y se pisan"]
-  Comp["Compañero de equipo"] --> Uno["Un solo agente para las dos cosas\ny que le escriba al usuario"]
-  Legal["Legal: todavía no está claro\nsi se puede mensajear al cliente"] --> Dir
+  Dir["Director de experiencia"] --> A["Reclamos de facturación<br/>(planilla y medidores)"]
+  Dir --> B["Visitas de técnicos<br/>que se superponen"]
+  Comp["Compañero de equipo"] --> Uno["Pide un solo agente<br/>que le escriba al cliente"]
+  Legal["Legales: ¿se le puede<br/>escribir al cliente?"] --> Dir
 ```
 
 ## Qué tenés que hacer
