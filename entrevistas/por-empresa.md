@@ -4,9 +4,9 @@ Cómo es el proceso de entrevista de FDE en cada empresa, ronda por ronda, segú
 
 ## Todas las empresas de un vistazo
 
-Qué tipo de ronda aparece en los relatos de cada empresa. Una marca (✓) quiere decir que al menos un candidato la contó, no que la empresa la haga siempre: los procesos cambian según el equipo y el país. El detalle y las fuentes de cada fila están más abajo.
+Qué tipo de ronda aparece en los relatos de cada empresa. Las columnas son: **Código**, programar en vivo; **Para casa**, un trabajo para hacer por tu cuenta; **Diseño**, diseño de sistemas; y **Cliente**, un caso o una conversación simulada con un cliente. Una marca (✓) quiere decir que al menos un candidato la contó, no que la empresa la haga siempre: los procesos cambian según el equipo y el país. El detalle y las fuentes de cada fila están más abajo.
 
-| Empresa | Rondas | Código en vivo | Trabajo para casa | Diseño de sistemas | Caso con cliente | Lo que la distingue |
+| Empresa | Rondas | Código | Para casa | Diseño | Cliente | Lo que la distingue |
 | --- | :---: | :---: | :---: | :---: | :---: | --- |
 | [Palantir](#palantir-fdse) | 6 | ✓ | — | — | ✓ | Te cambian los requisitos en medio del caso, y hay preguntas de comportamiento en cada ronda |
 | [Google](#google-fde) | 5 | ✓ | — | ✓ | — | Diseño de sistemas con agentes, y arreglar código usando IA |
