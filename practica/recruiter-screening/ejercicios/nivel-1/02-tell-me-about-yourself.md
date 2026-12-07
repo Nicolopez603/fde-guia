@@ -2,38 +2,42 @@
 
 # «Tell me about yourself» / «Contame un poco sobre vos mismo»
 
-Pregunta clásica documentada por , y la primera de casi cualquier screen.
+«Tell me about yourself» (contame sobre vos) es la pregunta clásica con la que arranca casi cualquier primera llamada.
 
 ## La situación
 
-Es la pregunta con la que arranca casi toda primera llamada de 10–20 min. No es lo mismo que la presentación de por qué FDE: acá contás tu recorrido profesional, con un poco más de contexto, pero solo lo que importa para este puesto.
+Es la pregunta con la que empieza casi toda primera llamada de 10 a 20 minutos. No es lo mismo que la presentación de por qué FDE: acá contás tu recorrido profesional, con un poco más de contexto, pero solo lo que importa para este puesto.
 
 ## Qué tenés que hacer
 
-2–3 min, español e inglés. Presente, pasado relevante, por qué estás acá. Grabate.
+Grabate respondiendo en 2 o 3 minutos, en español y en inglés. Contá qué hacés hoy, qué hiciste antes que tenga que ver con el puesto y por qué estás buscando este cambio.
 
-**Tiempo:** 2–3 min.
+**Tiempo:** 2 a 3 minutos.
 
 ## Qué tiene que incluir
 
-Cronología breve y selectiva; un resultado para un cliente o un equipo (sin métricas en disputa); un puente al rol. No empieces por el DNI ni por la primaria.
+- Un recorrido breve y elegido a propósito: no todo lo que hiciste, solo lo que suma para este puesto.
+- Un resultado concreto para un cliente o un equipo. Si no podés confirmar un número, no lo digas.
+- Un cierre que conecte tu historia con el puesto.
 
-**Límites:** ≤ 3 min. Sin datos personales.
+No empieces por dónde naciste ni por la escuela primaria.
+
+**Límites:** como máximo 3 minutos. No menciones datos personales de otras personas.
 
 ## Qué suelen evaluar
 
-: claridad y relevancia. El recruiter predice si vas a pasar lo técnico; no es el filtro de código.
+Que seas claro y que lo que contás tenga que ver con el puesto. Con esta respuesta el recruiter intenta adivinar si te va a ir bien en las entrevistas técnicas; no es la ronda que filtra por código.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Lo digo más técnico o más de cliente, según la empresa?
+- **¿Este puesto es más técnico o más de trato con clientes?** Si no lo sabés, preguntalo o deducilo del aviso. Según la respuesta, en tu historia conviene destacar más el código que escribiste o más el trabajo con clientes.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «OK, but why *this* company?» (pasá al why).
-- «What’s the most FDE-like thing you’ve done?» (¿qué es lo más parecido al trabajo de un FDE que hiciste?)
+- «OK, but why *this* company?» (bien, pero ¿por qué esta empresa?). Pasá a tu razón concreta para esa empresa.
+- «What’s the most FDE-like thing you’ve done?» (¿qué es lo más parecido al trabajo de un FDE que hiciste?). Tené un ejemplo listo: un problema de un cliente que resolviste con código.
 
 ## Para profundizar
 
@@ -45,19 +49,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Presente → pasado que importa → por qué ahora.
-- Distinto del pitch de 90 s: acá puede entrar un segundo ejemplo, no diez.
-- Cierre que invite a una pregunta.
+- Orden simple: qué hacés hoy, qué hiciste antes que importe, por qué ahora.
+- Es más largo que la presentación de 90 segundos: entra un segundo ejemplo, pero no diez.
+- Terminá con algo que invite a una pregunta.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Presente (rol actual, en una frase).
+1. Qué hacés hoy, en una frase.
 2. Tu recorrido, solo con lo que importa para el puesto.
-3. Un resultado.
-4. Por qué este proceso.
+3. Un resultado concreto.
+4. Por qué te interesa este proceso.
 
 </details>
 

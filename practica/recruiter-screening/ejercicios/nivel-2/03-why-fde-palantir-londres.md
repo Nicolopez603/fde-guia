@@ -2,38 +2,40 @@
 
 # «Why you wanted to be FDE?» — Palantir Londres
 
-Pregunta citada en el banco para Palantir FDE Londres, Glassdoor, 08/2026. Acá es la versión corta de un screen, no el deep-dive de hiring.
+«Why you wanted to be FDE?» (¿por qué querés ser FDE?) es una pregunta que reportó un candidato de Palantir en Londres (Glassdoor, 08/2026). Acá se practica la versión corta, para la primera llamada.
 
 ## La situación
 
-Un ingeniero o un recruiter, a veces 15 min, en un relato de Londres: experiencia, pros y contras, y preguntas que te pueden agarrar desprevenido.
+En el relato de Londres, la primera llamada la hizo un ingeniero o un recruiter y duró unos 15 minutos. Le preguntaron por su experiencia, los pros y contras de sus trabajos anteriores, y algunas preguntas que lo agarraron desprevenido.
 
 ## Qué tenés que hacer
 
-Respondé en 60–90 s, en inglés y en español: por qué FDE (o FDSE), con un ejemplo de tu trabajo cara al cliente + técnico. Una razón específica si el proceso es Palantir.
+Respondé en 60 a 90 segundos, en inglés y en español, por qué querés ser FDE (en Palantir el puesto se llama FDSE). Usá un ejemplo de tu trabajo que mezcle trato con clientes y parte técnica. Si el proceso es con Palantir, sumá una razón concreta para esa empresa.
 
-**Tiempo:** 60–90 s, más 2 min de follow-up.
+**Tiempo:** 60 a 90 segundos para la respuesta, más 2 minutos para las repreguntas.
 
 ## Qué tiene que incluir
 
-Contraste con un SWE de producto, si aplica; un ejemplo real; nada de eslóganes vacíos («me gustan los problemas difíciles» solo).
+- Si te sirve, una comparación con el puesto de ingeniero de software de producto: qué tiene el FDE que no tiene ese puesto.
+- Un ejemplo real tuyo.
+- Nada de frases vacías como «me gustan los problemas difíciles», si no van con un ejemplo.
 
-**Límites:** 60–90 s en el screen corto; hasta 2 min si te dejan. Sin métricas en disputa.
+**Límites:** de 60 a 90 segundos en la primera llamada; hasta 2 minutos si te dejan extenderte. No uses números que no puedas respaldar.
 
 ## Qué suelen evaluar
 
-Alineación con el rol. En Palantir hay relatos de rechazo por misión. No invento rúbrica.
+Si de verdad entendés el puesto y te interesa. En Palantir hay relatos de candidatos rechazados porque no compartían la misión de la empresa. No hay una rúbrica pública, así que no la inventamos.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿También va a salir «why Palantir» en el mismo bloque? (sí, en varios relatos; tené los dos.)
+- **Prepará también «why Palantir?» (¿por qué Palantir?).** En varios relatos las dos preguntas salen juntas en la misma llamada, así que conviene tener las dos respuestas listas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «Why not a solutions engineer or a consultant?»
-- Pros y contras de un trabajo anterior, en la misma llamada.
+- «Why not a solutions engineer or a consultant?» (¿por qué no un puesto de ingeniero de soluciones o de consultor?). Explicá que el FDE no solo diseña o aconseja: construye y se hace cargo del resultado.
+- En la misma llamada te pueden pedir los pros y contras de un trabajo anterior.
 
 ## Para profundizar
 
@@ -45,9 +47,9 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- FDE = delivery en el contexto del cliente, no solo vender ni solo codear.
-- Una anécdota corta gana a una definición de Wikipedia.
-- Si es Palantir, una razón específica y pública.
+- Un FDE entrega una solución funcionando dentro del cliente: no solo vende y no solo programa.
+- Una anécdota corta convence más que una definición de manual.
+- Si es Palantir, una razón concreta y pública (un proyecto, un producto, algo que dijeron).
 
 </details>
 
@@ -56,7 +58,7 @@ Videos que ayudan con esta consigna:
 
 1. Qué entendés por FDE, en una frase.
 2. Un ejemplo tuyo.
-3. Por qué ahora, y por qué esta empresa si aplica.
+3. Por qué ahora, y por qué esta empresa si ya la sabés.
 
 </details>
 

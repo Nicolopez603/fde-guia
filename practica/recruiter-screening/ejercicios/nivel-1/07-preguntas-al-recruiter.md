@@ -2,38 +2,50 @@
 
 # Tres preguntas tuyas al recruiter (fases, qué evalúa cada una, tiempo código vs. cliente)
 
-Práctica de cierre de screen, con preguntas del FDE Club (11/2026) ya citadas en este repo. No es un enunciado de una empresa.
+Cómo cerrar la primera llamada con buenas preguntas tuyas. Las preguntas salen de la guía de FDE Club (11/2026); no es una consigna de una empresa.
 
 ## La situación
 
-Cierre de un screen de 10–20 min. Te preguntan si tenés dudas. Es tu momento de entender el proceso y de dejar una buena última impresión.
+Es el final de la primera llamada, de 10 a 20 minutos. El recruiter te pregunta si tenés alguna duda. Es tu momento para entender cómo sigue el proceso y para dejar una buena última impresión.
 
 ## Qué tenés que hacer
 
-Tres preguntas, en español y en inglés: cómo es el proceso (fases), qué se evalúa en cada una, y cómo se parte el tiempo entre código y cliente. Escuchá y hacé un follow-up. Cerrá con el próximo paso.
+Practicá, en español y en inglés, tres preguntas:
 
-**Tiempo:** 5 min.
+1. Cuáles son las etapas del proceso.
+2. Qué se evalúa en cada una.
+3. Cuánto tiempo pasa un FDE escribiendo código y cuánto con clientes.
+
+Escuchá la respuesta y hacé una segunda pregunta sobre lo que te dijeron. Cerrá preguntando cuál es el próximo paso.
+
+**Tiempo:** 5 minutos.
 
 ## Qué tiene que incluir
 
-Preguntas que no estén en la web; un follow-up; no uses este bloque para negociar salario (eso es el ejercicio 6, si ya salió).
+- Preguntas cuya respuesta no esté en la web de la empresa.
+- Al menos una repregunta sobre lo que te contestaron.
+- No uses este momento para negociar sueldo (eso se practica en el [ejercicio de expectativa salarial](../nivel-2/06-expectativa-salarial.md)).
 
-**Límites:** 5 min. No preguntes lo que se busca en Google.
+**Límites:** 5 minutos. No preguntes cosas que se encuentran en Google en un minuto.
 
 ## Qué suelen evaluar
 
-Si las preguntas muestran que entendés el rol y el proceso. criterio habitual de esta ronda + FDE Club.
+Si tus preguntas muestran que entendés de qué se trata el puesto y cómo es el proceso.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-What are the stages, and what does each one evaluate? How do FDEs here split time between writing code and being with the customer? What’s the typical time between this call and the próximo paso?
+Estas son las tres preguntas, ya armadas en inglés:
+
+- «What are the stages, and what does each one evaluate?» (¿cuáles son las etapas y qué evalúa cada una?)
+- «How do FDEs here split time between writing code and being with the customer?» (¿cómo reparten el tiempo los FDE entre escribir código y estar con el cliente?)
+- «What’s the typical time between this call and the next step?» (¿cuánto suele pasar entre esta llamada y el próximo paso?)
 
 ### Qué te pueden cambiar o repreguntar
 
-- Respuesta vaga: pedí un ejemplo de un loop reciente (sin pedir que te adelanten las preguntas).
-- Te preguntan si estás en otros procesos: verdad, sin teatro.
+- Si te responden algo vago, pedí un ejemplo de un proceso reciente, sin pedir que te adelanten las preguntas.
+- Si te preguntan si estás en otros procesos, decí la verdad, sin exagerar ni dramatizar.
 
 ## Para profundizar
 
@@ -45,18 +57,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Tené una pregunta de reserva si ya cubrieron una.
-- El próximo paso (quién escribe, cuándo) cierra bien.
-- Evitá solo «what's the culture like».
+- Tené una pregunta de reserva por si ya te respondieron alguna durante la llamada.
+- Cerrar con el próximo paso (quién te escribe y cuándo) deja todo claro.
+- Evitá quedarte solo con «what's the culture like?» (¿cómo es la cultura?): es demasiado general.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Fases y qué evalúa cada una.
-2. Código vs. cliente.
-3. Tiempos / próximo paso.
+1. Las etapas y qué evalúa cada una.
+2. Cuánto es código y cuánto es cliente.
+3. Los tiempos y el próximo paso.
 
 </details>
 

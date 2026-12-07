@@ -6,13 +6,13 @@ Un *pitch* es una presentación corta y ensayada de vos mismo. Esta es la que va
 
 ## La situación
 
-Son los primeros minutos de la llamada inicial con la empresa (el *screening*). Suele hacerla un recruiter, aunque en un relato de Palantir en Londres la hizo un ingeniero y duró 15 minutos. Te piden que te presentes o te preguntan «why this role?» (¿por qué este puesto?).
+Son los primeros minutos de la primera llamada con la empresa (el *screening*). Suele hacerla un recruiter, aunque en un relato de Palantir en Londres la hizo un ingeniero y duró 15 minutos. Te piden que te presentes o te preguntan «why this role?» (¿por qué este puesto?).
 
 ## Qué tenés que hacer
 
-Grabate presentándote en 60 a 90 segundos, en español y en inglés. Grabá también una versión de 45 segundos, por si te cortan antes. No uses números que no puedas respaldar.
+Grabate presentándote en 60 a 90 segundos, una vez en español y otra en inglés. Grabá también una versión de 45 segundos, por si te interrumpen antes. No uses números que no puedas respaldar.
 
-**Tiempo:** 60 a 90 segundos por toma. Hacé 3 tomas.
+**Tiempo:** de 60 a 90 segundos por toma. Hacé 3 tomas y quedate con la mejor.
 
 ## Qué tiene que incluir
 
@@ -23,22 +23,22 @@ Grabate presentándote en 60 a 90 segundos, en español y en inglés. Grabá tam
 
 La prueba final: que el recruiter pueda repetir tu presentación con sus palabras cuando le hable de vos al equipo.
 
-**Límites:** Entre 60 y 90 segundos. Sin datos privados de clientes o empleadores. No leas tu CV en voz alta.
+**Límites:** entre 60 y 90 segundos. No menciones datos privados de clientes o de empleadores. No leas tu CV en voz alta.
 
 ## Qué suelen evaluar
 
-Que quieran conocerte más y el proceso siga. En FDE también miran si entendés el puesto y te calza. En un relato de OpenAI (02/2025), la llamada se cortó antes de tiempo y el rechazo dijo «lacked signals» (no mostró señales suficientes). Por eso conviene llevar la presentación lista aunque no te la pidan.
+Lo que busca el recruiter es que el equipo quiera conocerte y el proceso siga. En FDE también mira si entendés de qué se trata el puesto y si te calza. En un relato de OpenAI (02/2025), la llamada se cortó antes de tiempo y el rechazo decía «lacked signals» (no mostró señales suficientes). Por eso conviene llevar la presentación lista aunque no te la pidan.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Ya sé para qué empresa es, o me llama una agencia que todavía no la nombró?
+- **Averiguá para qué empresa es el puesto antes de armar tu presentación.** A veces te contacta una consultora de selección que todavía no te dijo el nombre de la empresa. Sin ese dato no podés dar una razón concreta de por qué querés trabajar ahí, así que preguntalo al principio de la llamada.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Te interrumpen a los 45 segundos.
-- «Why not stay where you are?» (¿por qué no te quedás donde estás?)
+- Te interrumpen a los 45 segundos. Por eso conviene tener la versión corta.
+- «Why not stay where you are?» (¿por qué no te quedás donde estás?). Respondé con lo que buscás, no criticando tu trabajo actual.
 
 ## Para profundizar
 
@@ -52,7 +52,7 @@ Videos que ayudan con esta consigna:
 <summary>Pistas (no es la solución)</summary>
 
 - Contá una historia, no una lista de cinco empleos.
-- El recruiter tiene que poder recomendarte adentro: dejale una frase que se recuerde y que sea verdad.
+- El recruiter tiene que poder recomendarte con el equipo: dejale una frase que se recuerde y que sea verdad.
 - En inglés, si te trabás, decilo de otra forma en vez de buscar la palabra exacta.
 
 </details>
@@ -63,7 +63,7 @@ Videos que ayudan con esta consigna:
 1. Quién sos.
 2. Tu recorrido en pocas frases: de dónde venís, qué hacés hoy y por qué este puesto.
 3. Por qué FDE.
-4. Cierre.
+4. Un cierre corto.
 
 </details>
 

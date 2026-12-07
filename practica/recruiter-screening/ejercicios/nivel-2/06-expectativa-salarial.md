@@ -2,39 +2,48 @@
 
 # Expectativa salarial: pedir la banda, sin negociar el número final en el primer call
 
-Práctica de un criterio habitual de esta ronda, no un dato reportado como pregunta de una entrevista real de FDE. Sierra (Aced) sí menciona rango salarial en un recruiter de 30 min, pero no el script de «pedí la banda».
+Cómo responder cuando te preguntan cuánto querés ganar. No es una pregunta reportada en un relato de FDE en particular: es algo que pasa en casi cualquier primera llamada. En Sierra, la guía de Aced menciona que el recruiter pregunta por el rango salarial.
 
 ## La situación
 
-En algún minuto del screen sale plata. El objetivo de esta práctica es no improvisar ni regalar un número único de entrada.
+En algún momento de la primera llamada sale el tema del sueldo. El objetivo de esta práctica es que no improvises y que no te ates a un número antes de saber cuánto paga la empresa.
 
 ## Qué tenés que hacer
 
-Ensayá, 2–3 min, en español y en inglés: agradecer la pregunta, pedir la banda del rol / nivel / ubicación, comparar en silencio con tu mínimo, y si hay overlap, seguir. No cierres una oferta en esa llamada.
+Ensayá durante 2 o 3 minutos, en español y en inglés:
 
-**Tiempo:** 2–3 min.
+1. Agradecer la pregunta.
+2. Pedir la banda salarial (el rango que tienen previsto) para ese puesto, nivel y país.
+3. Comparar en silencio con tu mínimo.
+4. Si el rango se cruza con lo que buscás, seguir adelante.
+
+No intentes cerrar una oferta en esta llamada.
+
+**Tiempo:** 2 a 3 minutos.
 
 ## Qué tiene que incluir
 
-Una frase para pedir la banda; un plan si no te la dan (dar un rango amplio, no un único número, si te aprietan); no inventar un target en USD si todavía no lo tenés pensado — ensayá la *forma*, y dejá el número para cuando lo tengas.
+- Una frase para pedir la banda.
+- Un plan por si no te la quieren dar: en ese caso, dar un rango amplio y no un número exacto.
+- Si todavía no sabés cuánto querés ganar, no inventes un número: ensayá la forma de la respuesta y dejá el número para cuando lo tengas pensado.
 
-**Límites:** 2–3 min. Este repo no fija tu número. No negocies un final acá. Transparencia de otros procesos: en general, con cuidado y verdad.
+**Límites:** 2 a 3 minutos. Este sitio no te dice cuánto pedir. No negocies el sueldo final en esta llamada. Si te preguntan por otros procesos, decí la verdad con cuidado.
 
 ## Qué suelen evaluar
 
-Un criterio habitual: solo chequear que estén en números parecidos; todavía no se negocia. El éxito del screen sigue siendo que el proceso siga.
+En esta llamada solo se chequea que lo que querés ganar y lo que paga la empresa estén en números parecidos; la negociación viene al final. Que te vaya bien acá significa que el proceso siga.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿La banda es por nivel y por país?
-- ¿Es USD, EUR o ARS, y es total comp o base?
+- **¿La banda depende del nivel y del país?** Muchas empresas pagan distinto según el país desde donde trabajás. Preguntalo para no comparar tu mínimo con un rango que no es el tuyo.
+- **¿En qué moneda es, y es solo el sueldo base o incluye bonos y acciones?** Un rango en dólares con acciones no se compara igual que un sueldo fijo en pesos.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «I need a number to continue.»
-- Una banda por debajo de tu mínimo: ensayá un «thank you, it may not be a fit» sin pelear.
+- «I need a number to continue» (necesito un número para seguir). Ahí das un rango amplio que de verdad aceptarías.
+- Te dicen una banda por debajo de tu mínimo. Ensayá un «thank you, it may not be a fit» (gracias, quizás no encajamos) sin pelear.
 
 ## Para profundizar
 
@@ -46,9 +55,9 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Pedí la banda primero.
-- Si das un rango, que sea uno en el que de verdad aceptarías.
-- El «no» cortés también se ensaya.
+- Pedí la banda antes de decir un número.
+- Si das un rango, que sea uno que de verdad aceptarías en cualquiera de sus puntas.
+- Decir que no con amabilidad también se ensaya.
 
 </details>
 
@@ -56,8 +65,8 @@ Videos que ayudan con esta consigna:
 <summary>Un esquema posible (solo la estructura)</summary>
 
 1. Agradecer.
-2. Pedir banda (nivel, país, comp).
-3. Si hay overlap, seguir; si no, no forzar.
+2. Pedir la banda (nivel, país, si incluye bonos o acciones).
+3. Si se cruza con lo que buscás, seguir; si no, no forzar.
 
 </details>
 

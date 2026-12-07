@@ -2,38 +2,40 @@
 
 # «Interest in FDSE over SWE, the company, and the sector you choose»
 
-Pregunta citada en el banco para Palantir FDSE New Grad, Glassdoor, 02/2026. Útil aunque no seas new grad: es el contraste de rol + empresa + sector.
+«Interest in FDSE over SWE, the company, and the sector you choose» (por qué FDSE y no ingeniero de software, por qué la empresa y por qué el sector que elegís) es una pregunta que reportó un candidato de Palantir (Glassdoor, 02/2026). Sirve aunque recién no te estés recibiendo: obliga a explicar el puesto, la empresa y el sector.
 
 ## La situación
 
-Recruiter o hiring de Palantir (track FDSE). Tres partes: por qué FDSE y no SWE, por qué la empresa, por qué el sector (si te lo preguntan: comercial, gov, etc.).
+Te entrevista un recruiter o tu posible jefe en Palantir, para el puesto de FDSE (así llama Palantir al FDE). La pregunta tiene tres partes: por qué FDSE y no ingeniero de software (SWE), por qué esa empresa y por qué el sector en el que querés trabajar (por ejemplo, empresas privadas o gobierno).
 
 ## Qué tenés que hacer
 
-Tres bloques de ~45–60 s, en inglés y en español. Honesto: si tu pull es el cliente y el last-mile, decilo; si un sector no te cierra, no lo finjas.
+Prepará tres respuestas de unos 45 a 60 segundos cada una, en inglés y en español. Sé honesto: si lo que te atrae es el contacto con el cliente y llevar la solución hasta que funcione en su lugar, decilo. Si un sector no te interesa, no finjas que sí.
 
-**Tiempo:** 3–4 min.
+**Tiempo:** 3 a 4 minutos en total.
 
 ## Qué tiene que incluir
 
-Un contraste FDSE vs. SWE; una razón de empresa específica; un sector (o la honestidad de «todavía lo estoy entendiendo, y esto es lo que sé»).
+- Una comparación clara entre FDSE y SWE.
+- Una razón concreta para esa empresa.
+- Un sector que te interese, o la honestidad de decir «todavía lo estoy conociendo, y esto es lo que sé».
 
-**Límites:** 3–4 min el bloque. No inventes una vocación de gobierno si no la tenés (el banco cita «por qué gobierno» en el track Gov, ~2025).
+**Límites:** 3 a 4 minutos. No inventes un interés por trabajar con gobierno si no lo tenés: en el banco de preguntas hay relatos donde preguntan «¿por qué gobierno?» (~2025).
 
 ## Qué suelen evaluar
 
-Alineación rol + misión + sector. Ver loop de Palantir.
+Si entendés el puesto, si compartís la misión de la empresa y si te interesa el sector. Más detalle en [cómo entrevista Palantir](../../../../entrevistas/por-empresa.md#palantir-fdse).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Es el track Gov o comercial?
+- **¿Te postulás al camino de gobierno o al comercial?** En Palantir hay dos caminos: el de gobierno (defensa, sector público) y el comercial (empresas privadas). Preguntá a cuál te postulás, porque cambian las preguntas sobre motivación y lo que se espera que digas del sector.
 
 ### Qué te pueden cambiar o repreguntar
 
-- «If we offered you a core SWE seat, would you take it?»
-- «What does the sector you chose look like in practice?»
+- «If we offered you a core SWE seat, would you take it?» (si te ofreciéramos un puesto de ingeniero de software en el producto, ¿lo tomarías?). Es una forma de chequear si de verdad querés ser FDSE.
+- «What does the sector you chose look like in practice?» (¿cómo es en la práctica el sector que elegiste?). Tené un ejemplo concreto.
 
 ## Para profundizar
 
@@ -45,18 +47,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- FDSE: el producto se termina en el deploy con el cliente.
-- Empresa: un hecho público, no un adjetivo.
-- Sector: un problema que te importa, no un eslogan.
+- Para un FDSE, el trabajo no termina cuando el código anda: termina cuando funciona en el cliente.
+- Para la empresa, usá un hecho público, no un adjetivo como «innovadora».
+- Para el sector, hablá de un problema que te importa, no de un eslogan.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. FDSE vs. SWE.
+1. FDSE frente a SWE.
 2. La empresa.
-3. El sector (o una pregunta honesta).
+3. El sector (o una pregunta honesta sobre él).
 
 </details>
 
