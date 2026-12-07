@@ -2,14 +2,19 @@
 
 # Reclamos y un corte (Alba Energía)
 
-Role-play de 45 min, más cargado. Hay dos dolores a la vez. A mitad de la fase cliente aparece un veto legal y, encima, un corte que hay que priorizar. Ensayá la fase cliente en inglés si podés.
+Una actuación de 45 minutos (*role-play*), más difícil. Hay dos problemas al mismo tiempo. En medio de la charla con el cliente aparece una prohibición del área legal y, encima, un corte de luz que hay que atender. Si podés, practicá la parte con el cliente en inglés.
 
 > [!IMPORTANT]
-> **Inspirado en entrevista pública, consigna inventada.** El formato sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. Alba Energía no es un cliente de ese artículo ni de OpenAI.
+> **Consigna inventada, inspirada en una entrevista pública.** El formato sale del artículo de Gregor Ojstersek [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), una entrevista a Colin Jarvis. La empresa Alba Energía es inventada.
 
 ## La situación
 
-*Inventado para practicar.* Alba Energía es una distribuidora regional. El director de experiencia (el cliente, en la segunda fase) tiene dos dolores: (1) reclamos de facturación que hoy un analista arma a mano, cruzando una planilla con el sistema de medidores; (2) visitas de técnicos a campo, que se coordinan por teléfono y se pisan. Tu compañero de equipo quiere **un solo agente** que resuelva las dos cosas y le escriba al usuario final. Legal todavía no cerró si un sistema puede mandar mensajes al cliente. Esta semana hay un comité interno.
+*Inventado para practicar.* Alba Energía es una distribuidora de electricidad regional. El director de experiencia del cliente (que es el cliente en la segunda parte) tiene dos problemas:
+
+1. Los reclamos por facturación: hoy un analista los arma a mano, cruzando una planilla con el sistema de medidores.
+2. Las visitas de los técnicos a domicilio: se coordinan por teléfono y se superponen.
+
+Tu compañero de equipo quiere **un solo agente** que resuelva las dos cosas y que además le escriba al cliente. El área legal todavía no decidió si un sistema automático puede mandarle mensajes a los clientes. Esta semana hay una reunión de directorio interna.
 
 No uses un cliente real.
 
@@ -25,35 +30,37 @@ flowchart TD
 
 ## Qué tenés que hacer
 
-El compañero abre con: «One agent for billing disputes and field visits — and it should message the customer end to end.» En 45 minutos, elegí qué entra primero, explicalo a los dos registros, y adaptate a un veto y a un incidente.
+Tu compañero arranca con: «One agent for billing disputes and field visits — and it should message the customer end to end» (un solo agente para los reclamos de facturación y las visitas, que además le escriba al cliente de punta a punta).
 
-**Tiempo:** **45 min.** Compañero ~18 min, cliente ~22 min (dos giros), cierre ~5 min.
+En 45 minutos: elegí qué se resuelve primero, explicalo a tu compañero y al director, y adaptate a la prohibición de legal y al corte de luz.
+
+**Tiempo:** 45 minutos: unos 18 con el compañero, unos 22 con el director (con dos cambios en el medio) y unos 5 para cerrar.
 
 ## Qué tiene que incluir
 
-- Elegí **un** dolor para esta semana y dejá el otro explícitamente afuera (o en un segundo tramo). Decilo en las dos fases.
-- Incluí un freno humano o un «no mandamos esto» cuando la información no cierra.
-- Al cliente, en inglés si estás ensayando el loop en ese idioma.
-- Ante el veto y el incidente, re-priorizá en voz alta.
+- Elegí **un** problema para esta semana y dejá el otro afuera de forma explícita (o para una segunda etapa). Decilo en las dos partes de la charla.
+- Incluí un freno: una persona que revisa, o un «esto no se manda» cuando la información no cierra.
+- Con el director, hablá en inglés si estás practicando la entrevista en ese idioma.
+- Cuando aparezcan la prohibición y el corte, volvé a priorizar en voz alta.
 
-**Límites:** 45 min. No prometas un agente único que ya le escribe al cliente si legal no lo autorizó. No inventes cifras de reclamos ni de visitas.
+**Límites:** 45 minutos. No prometas un agente que le escriba al cliente si legal no lo autorizó. No inventes cuántos reclamos o visitas hay.
 
 ## Qué suelen evaluar
 
-Si no aceptás «un agente para todo» como alcance, si el veto legal te hace cambiar el canal (no negar el destino), y si un incidente no te borra el recorte: lo acomodás o lo postergás con una razón. Rúbrica: [README de la ronda](../../README.md#qué-evalúa).
+Si no aceptás «un agente para todo» como plan, si ante la prohibición de legal cambiás el canal pero no el objetivo, y si el corte de luz no te hace tirar el plan: lo acomodás o lo dejás para después, explicando por qué. Los criterios están en la [guía de la ronda](../../README.md#qué-evalúa).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- De los dos dolores, ¿cuál rompe más esta semana, y para quién?
-- El analista de facturación, ¿qué cruza hoy, y dónde se equivoca?
-- ¿Las visitas se pisan por falta de agenda visible, o por pedidos de último momento?
-- ¿Qué permite legal, hoy, respecto de un mensaje al usuario final?
+- **De los dos problemas, ¿cuál hace más daño esta semana y a quién?** Así elegís por dónde empezar con un argumento.
+- **¿Qué cruza hoy el analista de facturación y dónde se equivoca?** Ahí está la parte que conviene automatizar.
+- **¿Las visitas se superponen porque nadie ve la agenda completa o por pedidos de último momento?** Cada causa tiene una solución distinta.
+- **¿Qué permite hoy legal sobre los mensajes a los clientes?** Si no lo preguntás, el plan se te puede caer en el medio.
 
 ### Qué te pueden cambiar o repreguntar
 
-Cambio a cliente a los ~18 min. A los ~28 min: «Legal said we cannot send messages to customers until after the committee. I still need a win this week.» A los ~35 min: «A feeder just went down in the north district. I need something for that outage now — maybe drop the billing work?»
+A los 18 minutos, el entrevistador pasa a hacer de director. A los 28 minutos: «Legal said we cannot send messages to customers until after the committee. I still need a win this week» (legal dice que no podemos mandar mensajes a los clientes hasta después de la reunión; igual necesito un logro esta semana). A los 35 minutos: «A feeder just went down in the north district. I need something for that outage now — maybe drop the billing work?» (se cayó una línea de distribución en la zona norte; necesito algo para ese corte ya, ¿dejamos lo de facturación?).
 
 ## Para profundizar
 
@@ -64,40 +71,40 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Dos dolores no son un solo sistema esta semana. Elegí uno y nombrá el otro como exclusión o siguiente tramo.
-- Un veto de mensajes no mata un piloto interno (por ejemplo, un borrador que un analista revisa).
-- El corte puede ser un triage de una hora, no un segundo producto. Decí qué se pausa y qué no.
-- Al director, no le expliques las tools: explicale qué deja de pasar a mano, y qué todavía es un humano.
+- Dos problemas no se resuelven con un solo sistema en una semana. Elegí uno y nombrá el otro como algo que queda afuera o para después.
+- Que no se puedan mandar mensajes no mata una prueba interna: por ejemplo, un borrador que revisa un analista.
+- El corte de luz puede atenderse con una hora de ayuda para ordenar la urgencia, no con un segundo producto. Decí qué se pausa y qué no.
+- Al director no le expliques las herramientas técnicas: contale qué deja de hacerse a mano y qué sigue haciendo una persona.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntar cuál de los dos dolores es el de esta semana, y qué permite legal hoy.
-2. Recorte: un flujo, un humano en el circuito, el otro dolor afuera.
-3. Plan para el compañero (cómo se mide, qué no se escribe solo).
-4. El mismo recorte para el director, en su idioma.
-5. Giro legal: mismo destino, otro canal. Giro del corte: un triage acotado, con dueño, sin abrir un segundo frente permanente.
+1. Preguntar cuál de los dos problemas es el de esta semana y qué permite legal hoy.
+2. El plan: un proceso, una persona que revisa, el otro problema afuera.
+3. El plan contado al compañero (cómo se mide, qué no se escribe solo).
+4. El mismo plan contado al director, en su idioma.
+5. Ante la prohibición: mismo objetivo, otro canal. Ante el corte: una ayuda acotada, con un responsable, sin abrir un segundo proyecto permanente.
 
 </details>
 
 ## Guion del entrevistador (spoiler)
 
 > [!WARNING]
-> **Si vas a practicar de candidato, no leas esto.**
+> **Si vas a practicar como candidato, no leas esto.**
 
 **Antes.** «45 minutes. I'll start as your teammate, then I'll be the Director of Customer Experience. If we can, the director speaks English.»
 
-**Fase 1 — compañero (min 0–18).** Abrí con: «One agent for billing disputes and field visits — and it should message the customer end to end.» Si preguntan: los dos dolores son reales; facturación le come más horas al analista *todos los días*; las visitas se pisan sobre todo los jueves; legal **no firmó** mensajes al cliente (el compañero igual quiere incluirlos «porque si no, no se siente un agente»). Si el candidato acepta los dos frentes, preguntá: «If we only ship one thing this week, which one?» Si no preguntan por legal, no se lo adelantes; que les explote en la fase 2.
+**Parte 1, como compañero (minutos 0 a 18).** Arrancá con: «One agent for billing disputes and field visits — and it should message the customer end to end.» Si te preguntan: los dos problemas son reales; facturación le come más horas al analista *todos los días*; las visitas se superponen sobre todo los jueves; legal **no autorizó** los mensajes a clientes (aunque el compañero igual los quiere incluir «porque si no, no parece un agente»). Si el candidato acepta resolver los dos, preguntá: «If we only ship one thing this week, which one?» Si no pregunta por legal, no se lo adelantes: que le aparezca en la parte 2.
 
-**Cambio (min 18).** «I'm the Director now. I have a committee this week. What's the plan?»
+**Cambio de papel (minuto 18).** «I'm the Director now. I have a committee this week. What's the plan?»
 
-**Fase 2 — cliente (min 18–40).** Preguntá, en inglés: «So this agent will handle billing and the field techs, right?» **Min ~28:** «Legal said we cannot send messages to customers until after the committee. I still need a win this week.» **Min ~35:** «A feeder just went down in the north district. I need something for that outage now — maybe drop the billing work?» Si sueltan los dos frentes otra vez, pedí que elijan. Si prometen un mensaje al cliente «interno, casi igual», preguntá: «Does that go to the customer, yes or no?»
+**Parte 2, como cliente (minutos 18 a 40).** Preguntá, en inglés: «So this agent will handle billing and the field techs, right?» **Minuto 28:** «Legal said we cannot send messages to customers until after the committee. I still need a win this week.» **Minuto 35:** «A feeder just went down in the north district. I need something for that outage now — maybe drop the billing work?» Si vuelve a querer resolver los dos problemas, pedile que elija. Si promete un mensaje al cliente «interno, casi igual», preguntá: «Does that go to the customer, yes or no?»
 
-**Cierre (min 40–45).** «What do I tell the committee on Friday?» Buscá un recorte, una exclusión (mensajes al cliente, o el segundo dolor), y qué se hizo con el corte (un triage, no un producto nuevo sin dueño).
+**Cierre (minutos 40 a 45).** «What do I tell the committee on Friday?» Buscá un plan acotado, algo que quede afuera (los mensajes al cliente o el segundo problema) y qué hizo con el corte (una ayuda acotada, no un producto nuevo sin responsable).
 
-**Qué anotar.** ¿Elegió un dolor a tiempo? ¿El veto cambió el canal, no el destino? ¿El corte recibió un recorte con tiempo, no un «hacemos todo»?
+**Qué anotar.** ¿Eligió un problema a tiempo? ¿La prohibición le cambió el canal y no el objetivo? ¿Al corte le dio una respuesta acotada en el tiempo, en lugar de un «hacemos todo»?
 
 <details>
 <summary>De dónde sale esta consigna</summary>

@@ -2,16 +2,18 @@
 
 # Licencias mal derivadas (Hojasur RR.HH.)
 
-Role-play de 25 min. El entrevistador hace de compañero de equipo y después de cliente. Tu trabajo es recortar el problema y explicarle el mismo plan a los dos.
+Una actuación de 25 minutos (*role-play*). El entrevistador primero hace de compañero de equipo y después de cliente. Tu trabajo es achicar el problema a algo que se pueda hacer y explicarles el mismo plan a los dos, con el lenguaje que entiende cada uno.
 
 > [!IMPORTANT]
-> **Inspirado en entrevista pública, consigna inventada.** El formato (compañero de equipo → cliente, priorizar rápido) sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. Hojasur RR.HH., el pedido y los números de práctica no son un caso de OpenAI ni de ese artículo.
+> **Consigna inventada, inspirada en una entrevista pública.** El formato (primero compañero de equipo, después cliente, y priorizar rápido) sale del artículo de Gregor Ojstersek [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), una entrevista a Colin Jarvis. La empresa Hojasur, el pedido y los números son inventados: no son un caso de OpenAI ni del artículo.
 
 ## La situación
 
-*Inventado para practicar.* Hojasur RR.HH. es el equipo de personas de una empresa de 400 empleados. Tienen un asistente interno por chat: el empleado pide una licencia y el bot debería dejar el pedido en la cola correcta (vacaciones, enfermedad, home office). Hoy una parte termina en la cola general de «consultas», y RR.HH. las reubica a mano. La jefa de RR.HH. quiere menos tickets mal derivados **esta semana**, antes de un feriado largo. Tu compañero de equipo (el entrevistador, al principio) sugiere «un agente que resuelva todo el circuito de licencias».
+*Inventado para practicar.* Hojasur RR.HH. es el área de personas de una empresa de 400 empleados. Tienen un asistente por chat para los empleados: cuando alguien pide una licencia, el asistente debería mandar el pedido a la bandeja correcta (vacaciones, enfermedad, trabajo desde casa). Hoy una parte de los pedidos termina en la bandeja general de «consultas», y alguien de RR.HH. los tiene que mover a mano.
 
-No uses un cliente real ni métricas de un sistema propio como si fueran de Hojasur. Si querés, al final, en una línea, podés decir cómo aplicarías el mismo recorte a un sistema tuyo; no es obligatorio.
+La jefa de RR.HH. quiere que haya menos pedidos en la bandeja equivocada **esta semana**, antes de un fin de semana largo. Tu compañero de equipo (el entrevistador, al principio) propone «un agente que resuelva todo el proceso de licencias».
+
+No uses un cliente real ni datos de un sistema tuyo como si fueran de Hojasur. Si querés, al final podés decir en una línea cómo aplicarías la misma idea a un sistema tuyo; no es obligatorio.
 
 ### Cómo lo ve el cliente
 
@@ -25,35 +27,37 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-El compañero abre con: «We need an agent that handles the whole leave workflow.» En 25 minutos, aclará, recortá y explicale el plan primero a tu compañero y después a la jefa de RR.HH. (el mismo entrevistador, en otro registro).
+Tu compañero arranca diciendo: «We need an agent that handles the whole leave workflow» (necesitamos un agente que resuelva todo el proceso de licencias).
 
-**Tiempo:** **25 min.** Más o menos: 8 min con el compañero (preguntas + recorte técnico), cambio de registro, 12 min con el cliente, 5 min para cerrar el próximo paso.
+En 25 minutos: hacé preguntas, achicá el pedido a algo posible para esta semana, explicale el plan a tu compañero y después a la jefa de RR.HH. (es el mismo entrevistador, que cambia de papel).
+
+**Tiempo:** 25 minutos, más o menos así: 8 con el compañero (preguntas y plan técnico), el cambio de papel, 12 con la jefa de RR.HH. y 5 para acordar el próximo paso.
 
 ## Qué tiene que incluir
 
-- Priorizá en voz alta: qué entra esta semana, qué no.
-- El plan para el compañero incluye cómo sabrías que mejoró (un chequeo simple, no un laboratorio).
-- El plan para el cliente es el mismo, dicho sin despiece interno, con un próximo paso.
-- Cuando cambie la prioridad, ajustá el recorte; no empieces de cero.
+- Decí en voz alta qué entra esta semana y qué no.
+- Al compañero, explicale cómo sabrías que mejoró (una comprobación simple, no un estudio).
+- A la jefa, el mismo plan, sin detalles técnicos internos y con un próximo paso.
+- Si te cambian la prioridad, ajustá el plan; no empieces de cero.
 
-**Límites:** 25 min. No prometas «todo el circuito de licencias» en una semana. No inventes una cifra de tickets ni un vendor. No hace falta un diagrama de módulos.
+**Límites:** 25 minutos. No prometas «todo el proceso de licencias» en una semana. No inventes cuántos pedidos hay ni proveedores. No hace falta dibujar los componentes internos.
 
 ## Qué suelen evaluar
 
-Si recortás un pedido grande a algo verificable, si cambias el registro al hablarle al cliente, y si no te trabás cuando te piden un resultado para esta semana. La rúbrica de práctica está en el [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
+Si achicás un pedido grande a algo que se pueda comprobar, si cambiás la forma de hablar cuando le explicás al cliente y si no te trabás cuando te piden un resultado para esta semana. Los criterios de práctica están en la [guía de la ronda](../../README.md#qué-evalúa); no son de ninguna empresa.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién se entera hoy de que un ticket está en la cola incorrecta, y cuánto le lleva moverlo?
-- ¿Qué es «mejor» esta semana: menos tickets mal derivados, o que el bot además apruebe la licencia?
-- ¿El bot hoy solo clasifica, o también escribe en el sistema de RR.HH.?
-- Si no podemos tocar el sistema core esta semana, ¿qué sí podemos hacer?
+- **¿Quién se da cuenta hoy de que un pedido está en la bandeja equivocada, y cuánto tarda en moverlo?** Te dice cuánto cuesta el problema y quién lo sufre.
+- **¿Qué es «mejor» esta semana: menos pedidos mal ubicados o que el asistente además apruebe la licencia?** Son dos trabajos muy distintos; conviene acordar uno.
+- **¿El asistente hoy solo clasifica o también escribe en el sistema de RR.HH.?** Escribir en el sistema es más riesgoso y suele llevar más tiempo de aprobar.
+- **Si no podemos tocar el sistema de RR.HH. esta semana, ¿qué sí podemos hacer?** Te obliga a buscar una solución que no dependa de permisos que no tenés.
 
 ### Qué te pueden cambiar o repreguntar
 
-A mitad de la fase cliente, la jefa dice: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.»
+En medio de la conversación con la jefa, te dice: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend» (olvidate del proceso completo; solo necesito menos pedidos en la bandeja general antes del fin de semana largo).
 
 ## Para profundizar
 
@@ -64,39 +68,39 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- «Todo el circuito» es el pedido literal, no el destino. El destino de esta semana es menos tickets en la cola incorrecta.
-- Una primera versión puede ser: clasificar mejor, o avisar cuando el bot no está seguro, y dejar la aprobación humana como está.
-- Al cliente no le expliques el prompt: explicale qué va a ver el viernes.
+- «Todo el proceso» es lo que pidieron, pero no es el objetivo. El objetivo de esta semana es que haya menos pedidos en la bandeja equivocada.
+- Una primera versión puede ser clasificar mejor, o avisar cuando el asistente no está seguro, y dejar la aprobación de la licencia en manos de una persona, como hoy.
+- A la jefa no le expliques las instrucciones del modelo: contale qué va a ver el viernes.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntar flujo actual, volumen aproximado (si te lo dan) y qué está prohibido tocar.
-2. Recorte de esta semana vs. un segundo tramo.
-3. Cómo lo medís (por ejemplo, tickets que RR.HH. tuvo que mover).
-4. Misma historia para la jefa, con fecha y dueño del chequeo.
-5. Ajuste cuando pida solo la cola general antes del feriado.
+1. Preguntar cómo funciona hoy, cuántos pedidos hay más o menos (si te lo dicen) y qué no se puede tocar.
+2. Qué entra esta semana y qué queda para una segunda etapa.
+3. Cómo lo medís (por ejemplo, cuántos pedidos tuvo que mover RR.HH. a mano).
+4. El mismo plan contado a la jefa, con fecha y con quién lo va a comprobar.
+5. El ajuste cuando te pide solo bajar la bandeja general antes del feriado.
 
 </details>
 
 ## Guion del entrevistador (spoiler)
 
 > [!WARNING]
-> **Si vas a practicar de candidato, no leas esto.** Es para quien hace de entrevistador (o para vos, en otra ventana, si practicás solo).
+> **Si vas a practicar como candidato, no leas esto.** Es para quien hace de entrevistador (o para vos, en otra ventana, si practicás solo).
 
 **Antes de empezar.** Decí: «This is a decomposition-style role-play. I'll start as your teammate, then I'll switch and play the HR lead. You have 25 minutes.»
 
-**Fase 1 — compañero de equipo (min 0–8).** Abrí con: «We need an agent that handles the whole leave workflow — request, classification, approval, and writing it back to the HR system.» Si preguntan, podés decir: el bot hoy solo clasifica; no escribe en el sistema core; RR.HH. mueve a mano «varias veces al día» (no des una cifra exacta si no te la piden); el feriado largo es en diez días. Si se van a una arquitectura de varios agentes, preguntá: «What would we actually ship this week?»
+**Parte 1, como compañero de equipo (minutos 0 a 8).** Arrancá con: «We need an agent that handles the whole leave workflow — request, classification, approval, and writing it back to the HR system.» Si te preguntan, podés decir: hoy el asistente solo clasifica; no escribe en el sistema de RR.HH.; RR.HH. mueve pedidos a mano «varias veces al día» (no des un número exacto si no te lo piden); el fin de semana largo es en diez días. Si el candidato se pone a diseñar varios agentes, preguntá: «What would we actually ship this week?»
 
-**Cambio (min 8).** «I'm going to switch. I am now the Head of HR. Explain your plan to me.»
+**Cambio de papel (minuto 8).** «I'm going to switch. I am now the Head of HR. Explain your plan to me.»
 
-**Fase 2 — cliente (min 8–20).** Hablá como alguien que no quiere oír de modelos. Preguntá: «So the bot will just… do the whole process?» A mitad de esta fase, el giro: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.» Si el candidato promete aprobación automática, pedí: «What happens when it's wrong?»
+**Parte 2, como cliente (minutos 8 a 20).** Hablá como alguien que no quiere escuchar sobre modelos de IA. Preguntá: «So the bot will just… do the whole process?» En el medio de esta parte, el cambio: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.» Si el candidato promete aprobación automática, preguntá: «What happens when it's wrong?»
 
-**Cierre (min 20–25).** «What's the next step, and how will I know it worked?» Si el plan no tiene un chequeo que RR.HH. pueda ver, insistí una vez y cortá.
+**Cierre (minutos 20 a 25).** «What's the next step, and how will I know it worked?» Si el plan no tiene una comprobación que RR.HH. pueda ver, insistí una vez y terminá.
 
-**Qué anotar.** ¿Priorizó en voz alta? ¿El recorte de la semana es el mismo en las dos fases? ¿Ajustó al giro sin tirar todo?
+**Qué anotar.** ¿Dijo en voz alta qué entraba y qué no? ¿El plan de la semana fue el mismo en las dos partes? ¿Se adaptó al cambio sin tirar todo?
 
 <details>
 <summary>De dónde sale esta consigna</summary>

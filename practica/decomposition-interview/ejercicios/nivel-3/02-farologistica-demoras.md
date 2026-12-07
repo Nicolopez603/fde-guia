@@ -2,16 +2,18 @@
 
 # Avisos de demora (FaroLogística)
 
-Role-play de 45 min. El entrevistador hace de compañero y después de cliente. A mitad de camino se cae un permiso. Tenés que priorizar y no tirar el plan.
+Una actuación de 45 minutos (*role-play*). El entrevistador hace primero de compañero de equipo y después de cliente. A mitad de camino te quitan un permiso que necesitabas. Tenés que priorizar sin tirar el plan.
 
 > [!IMPORTANT]
-> **Inspirado en entrevista pública, consigna inventada.** El formato sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. FaroLogística, el TMS, el pico del viernes y los números de práctica no son un caso de OpenAI ni de ese artículo.
+> **Consigna inventada, inspirada en una entrevista pública.** El formato sale del artículo de Gregor Ojstersek [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), una entrevista a Colin Jarvis. La empresa FaroLogística, su sistema, el viernes de mucho trabajo y los números son inventados.
 
 ## La situación
 
-*Inventado para practicar.* FaroLogística es un operador regional de entrega (unas 120 personas). Cuando un envío se atrasa, el cliente final llama al call center. Hoy un supervisor arma a mano una lista a partir de un export del TMS (el sistema de transporte) y de tres chats con los choferes. El champion es la gerenta de operaciones: quiere **menos llamadas enojadas antes del pico del viernes**. Tu compañero de equipo quiere «un agente que le escriba al cliente y actualice el TMS». IT todavía no aprobó escritura en el TMS.
+*Inventado para practicar.* FaroLogística es una empresa regional de envíos, con unas 120 personas. Cuando un envío se atrasa, el cliente llama al centro de atención telefónica, enojado. Hoy un supervisor arma a mano una lista con los envíos atrasados, a partir de un archivo que exporta del sistema de transporte (el *TMS*) y de tres grupos de chat con los choferes.
 
-No uses un cliente real. Si al cierre querés, en una línea, aplicar el mismo recorte a un sistema tuyo, podés; no es obligatorio.
+La gerenta de operaciones es quien impulsa el proyecto: quiere **menos llamadas enojadas antes del viernes**, que es el día de más trabajo. Tu compañero de equipo quiere «un agente que le escriba al cliente y actualice el sistema de transporte». El área de sistemas todavía no autorizó que otro programa escriba en ese sistema.
+
+No uses un cliente real. Si querés, al final podés decir en una línea cómo aplicarías la misma idea a un sistema tuyo; no es obligatorio.
 
 ### Cómo lo ve el cliente
 
@@ -25,38 +27,40 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-El compañero abre con: «Let's ship an agent that messages the customer and updates the TMS whenever a shipment slips.» En 45 minutos, recortá, explicalo al compañero y después a la gerenta, y adaptate cuando un permiso se caiga.
+Tu compañero arranca con: «Let's ship an agent that messages the customer and updates the TMS whenever a shipment slips» (hagamos un agente que le escriba al cliente y actualice el sistema cada vez que se atrasa un envío).
 
-**Tiempo:** **45 min.** Más o menos: 15–18 min con el compañero, cambio de registro, ~20 min con el cliente (giro incluido), cierre con próximo paso.
+En 45 minutos: achicá el pedido, explicáselo a tu compañero y después a la gerenta, y adaptate cuando te quiten un permiso.
+
+**Tiempo:** 45 minutos, más o menos así: 15 a 18 con el compañero, el cambio de papel, unos 20 con la gerenta (incluido el cambio de requisitos) y un cierre con el próximo paso.
 
 ## Qué tiene que incluir
 
-- Los primeros minutos, preguntas. Después, un recorte con exclusiones.
-- Al compañero: flujo, dónde entra un humano, cómo lo medís (un eval o un chequeo que operaciones pueda ver).
-- Al cliente: el mismo recorte, en su idioma, con un próximo paso (quién, cuándo).
-- Si te sacan la escritura al TMS, no prometas esa escritura «igual, un ratito».
+- Los primeros minutos, preguntas. Después, un plan acotado que diga qué queda afuera.
+- A tu compañero: el paso a paso, dónde interviene una persona y cómo vas a medir si funciona (una prueba o una comprobación que operaciones pueda ver).
+- A la gerenta: el mismo plan, en su idioma, con un próximo paso (quién hace qué y cuándo).
+- Si te quitan el permiso para escribir en el sistema, no prometas escribir igual «aunque sea un poquito».
 
-**Límites:** 45 min. El pico del viernes no se mueve. No inventes un volumen de llamadas ni un costo de tokens. No hace falta el diagrama interno de módulos.
+**Límites:** 45 minutos. El viernes no se mueve. No inventes cuántas llamadas hay ni cuánto cuesta el modelo de IA. No hace falta dibujar los componentes internos.
 
 > [!WARNING]
-> **Spoiler.** Si ya cronometraste esta consigna, hay un [ejemplo resuelto](../../ejemplos/01-farologistica-demoras.md). No lo uses como enunciado oficial.
+> **Spoiler.** Si ya hiciste este ejercicio con reloj, hay un [ejemplo resuelto](../../ejemplos/01-farologistica-demoras.md). No lo uses como consigna oficial.
 
 ## Qué suelen evaluar
 
-Si priorizás en voz alta, si el plan sobrevive un no de IT, y si el cliente se lleva un recorte que puede repetir. Rúbrica de práctica: [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
+Si decís en voz alta qué es prioritario, si tu plan sigue en pie cuando sistemas dice que no, y si la gerenta se lleva un plan que puede repetir con sus palabras. Los criterios de práctica están en la [guía de la ronda](../../README.md#qué-evalúa); no son de ninguna empresa.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién se entera hoy de una demora, y cuánto tarda en avisar?
-- ¿Qué es «mejor» para el viernes: menos llamadas, o que el TMS quede actualizado solo?
-- ¿Se puede leer el TMS? ¿Se puede escribir? ¿Hay un canal ya aprobado para hablarle al cliente?
-- Si el dato de la demora está mal, ¿quién lo corrige antes de que salga un mensaje?
+- **¿Quién se entera hoy de que un envío se atrasó y cuánto tarda en avisar?** Ahí está el retraso que genera las llamadas.
+- **¿Qué es «mejor» para el viernes: menos llamadas o que el sistema se actualice solo?** Son objetivos distintos; conviene elegir uno.
+- **¿Se puede leer el sistema de transporte? ¿Se puede escribir en él? ¿Hay un canal ya aprobado para escribirle al cliente?** Define qué podés construir antes del viernes.
+- **Si el dato del atraso está mal, ¿quién lo corrige antes de que salga un mensaje?** Un mensaje equivocado genera más llamadas, no menos.
 
 ### Qué te pueden cambiar o repreguntar
 
-A los ~20 min, el entrevistador pasa a cliente. A los ~30 min, la gerenta (avisada por IT) dice: «We can't write to the TMS this month. I still need fewer angry calls by Friday.» Un poco después: «Also, can it just text every customer automatically?»
+Más o menos a los 20 minutos, el entrevistador pasa a hacer de gerenta. A los 30 minutos, la gerenta (porque le avisó sistemas) dice: «We can't write to the TMS this month. I still need fewer angry calls by Friday» (este mes no podemos escribir en el sistema; igual necesito menos llamadas enojadas para el viernes). Un rato después: «Also, can it just text every customer automatically?» (¿y no puede mandarle un mensaje automático a todos los clientes?).
 
 ## Para profundizar
 
@@ -68,40 +72,40 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El destino de esta semana es menos llamadas enojadas, no «el agente escribe en el TMS».
-- Si no hay escritura, un piloto de solo lectura + un humano que manda el aviso sigue siendo un recorte válido.
-- «Mandarle a todos» es un riesgo de mensajes malos. Decí dónde el sistema se detiene cuando no está seguro.
-- Un eval mínimo: un set chico de demoras reales (o de práctica) y un criterio que operaciones pueda marcar: aviso a tiempo, aviso correcto, no aviso basura.
+- El objetivo de esta semana es que haya menos llamadas enojadas, no que «el agente escriba en el sistema».
+- Si no se puede escribir, una prueba donde el sistema solo lee y una persona manda el aviso sigue siendo un buen plan.
+- «Mandarle a todos» es arriesgado: un mensaje equivocado genera más enojo. Decí en qué casos el sistema se frena cuando no está seguro.
+- Una prueba mínima: un grupo chico de atrasos reales (o inventados) y un criterio que operaciones pueda marcar: el aviso salió a tiempo, fue correcto y no se mandó nada innecesario.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Destino, flujo actual (export, chats, call center) y frontera de IT.
-2. Recorte de esta semana vs. un segundo tramo (escritura al TMS, si alguna vez se aprueba).
-3. Medición y un humano en el circuito.
-4. La misma historia para la gerenta.
-5. Ajuste cuando se cae la escritura; no a «text every customer» sin un freno.
+1. El objetivo, cómo se trabaja hoy (archivo exportado, grupos de chat, centro de atención) y qué permite sistemas.
+2. Qué entra esta semana y qué queda para una segunda etapa (escribir en el sistema, si algún día lo aprueban).
+3. Cómo se mide y dónde interviene una persona.
+4. El mismo plan contado a la gerenta.
+5. El ajuste cuando te quitan el permiso para escribir, y por qué no a «mandarle a todos» sin un freno.
 
 </details>
 
 ## Guion del entrevistador (spoiler)
 
 > [!WARNING]
-> **Si vas a practicar de candidato, no leas esto.**
+> **Si vas a practicar como candidato, no leas esto.**
 
 **Antes.** «This is a 45-minute decomposition role-play. I'll start as your teammate, then I'll play the Head of Operations.»
 
-**Fase 1 — compañero (min 0–18).** Abrí con: «Let's ship an agent that messages the customer and updates the TMS whenever a shipment slips.» Si preguntan: el TMS se puede **leer** con un export diario y, a veces, una consulta puntual; la **escritura** no está aprobada (el compañero igual presiona para incluirla); los avisos hoy salen por teléfono o WhatsApp, cuando el supervisor llega; el pico es el viernes; no des una cifra de llamadas, decí «enough that the call center complains every Friday». Si el candidato no prioriza, preguntá: «If we only get one thing done before Friday, what is it?» Si se van al diseño de un agente autónomo, preguntá: «How do we know the message is right?»
+**Parte 1, como compañero (minutos 0 a 18).** Arrancá con: «Let's ship an agent that messages the customer and updates the TMS whenever a shipment slips.» Si te preguntan: el sistema de transporte se puede **leer** con un archivo diario y, a veces, con una consulta puntual; **escribir** no está aprobado (aunque el compañero insiste en incluirlo); los avisos hoy salen por teléfono o WhatsApp, cuando llega el supervisor; el día de más trabajo es el viernes. No des un número de llamadas: decí «enough that the call center complains every Friday». Si el candidato no prioriza, preguntá: «If we only get one thing done before Friday, what is it?» Si se pone a diseñar un agente que hace todo solo, preguntá: «How do we know the message is right?»
 
-**Cambio (min 18–20).** «I'm switching. I am the Head of Operations. I sponsored this. Tell me what we're doing.»
+**Cambio de papel (minutos 18 a 20).** «I'm switching. I am the Head of Operations. I sponsored this. Tell me what we're doing.»
 
-**Fase 2 — cliente (min 20–40).** Registro de negocio, no de plataforma. Preguntá: «Will my customers just get a message when something is late?» **Min ~30, giro 1:** «IT just told me we can't write to the TMS this month. I still need fewer angry calls by Friday.» **Min ~35, giro 2:** «Also, can it just text every customer automatically? I don't want my supervisors in the loop.» Si prometen escritura igual, cortá y pedí: «IT said no. What's left?»
+**Parte 2, como cliente (minutos 20 a 40).** Hablá como alguien de negocio, no de tecnología. Preguntá: «Will my customers just get a message when something is late?» **Minuto 30, primer cambio:** «IT just told me we can't write to the TMS this month. I still need fewer angry calls by Friday.» **Minuto 35, segundo cambio:** «Also, can it just text every customer automatically? I don't want my supervisors in the loop.» Si el candidato promete escribir igual, cortalo y preguntá: «IT said no. What's left?»
 
-**Cierre (min 40–45).** «What happens Friday, and how will I know it worked?» Buscá un dueño, un chequeo y una exclusión dicha en voz alta.
+**Cierre (minutos 40 a 45).** «What happens Friday, and how will I know it worked?» Buscá que haya un responsable, una comprobación y algo que quede afuera dicho en voz alta.
 
-**Qué anotar.** ¿El recorte de la semana cambió de «escribir en el TMS» a «avisar bien, con humano si hace falta»? ¿Le explicó el no de IT a la gerenta sin echarle la culpa al compañero? ¿Dijo que no a «text every customer» con una razón atada a *su* destino (llamadas por mensajes malos)?
+**Qué anotar.** ¿El plan de la semana pasó de «escribir en el sistema» a «avisar bien, con una persona si hace falta»? ¿Le explicó el no de sistemas a la gerenta sin echarle la culpa al compañero? ¿Le dijo que no a «mandarle a todos» con una razón ligada a *su* objetivo (que los mensajes malos generan llamadas)?
 
 <details>
 <summary>De dónde sale esta consigna</summary>
