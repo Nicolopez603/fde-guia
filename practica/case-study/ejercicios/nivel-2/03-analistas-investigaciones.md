@@ -2,11 +2,11 @@
 
 # Asignar analistas a investigaciones por expertise y disponibilidad
 
-Case / decomposition de 45 min. La frase entre comillas es la que reporta la fuente; el resto es un ejemplo reconstruido para practicar.
+Un caso de 45 minutos a partir de un relato de Palantir. La frase entre comillas es la que reportó el candidato; el resto está armado para practicar.
 
 ## La situación
 
-*Inventado para practicar, alrededor de esa frase.* Un equipo de investigaciones (genérico) recibe casos y tiene analistas con especialidades (por ejemplo fraude, OSINT, finanzas) y calendarios distintos. Hoy un lead asigna a mano por chat. No uses un caso real de un empleador.
+*Inventado a partir de esa frase.* Un equipo de investigaciones (genérico) recibe casos nuevos. Tiene analistas con distintas especialidades (por ejemplo fraude, investigación con fuentes públicas o finanzas) y con horarios distintos. Hoy un líder del equipo reparte los casos a mano por chat. No uses un caso real de un empleador.
 
 ### Cómo lo ve el cliente
 
@@ -21,37 +21,48 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Partí de la consigna citada. Pasala a una spec: modelos de datos, contratos de API y casos borde, como dice el banco. Aclará qué significa «expertise» y «availability» antes de diseñar.
+La consigna reportada es: «Build a system that assigns analysts to investigations based on expertise and availability» (armá un sistema que asigne analistas a investigaciones según su especialidad y disponibilidad).
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+Convertila en una especificación: qué datos se guardan, qué operaciones ofrece el sistema (sus APIs) y qué casos raros hay que contemplar. Antes de diseñar, aclará qué quieren decir con «especialidad» y con «disponibilidad».
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-Funcionales: ingresar una investigación (tema, urgencia, skills pedidos); ver analistas libres y su expertise; proponer o asignar; reasignar si alguien se enferma.
+**Lo que el sistema tiene que hacer:**
 
-No funcionales: no dejar un caso sin dueño; no asignar a alguien que no está; un lead puede override.
+- Cargar una investigación nueva, con su tema, su urgencia y las especialidades que necesita.
+- Ver qué analistas están libres y en qué se especializan.
+- Proponer o asignar un analista.
+- Reasignar el caso si alguien se enferma.
 
-**Límites:** *Inventadas.* Datos: un directorio de analistas y un tablero de casos, no necesariamente un HRIS perfecto. Latencia: asignar en el momento (segundos). Compliance: el contenido de la investigación puede ser sensible; ACL. Presupuesto: un equipo, no toda la org.
+**Condiciones que tiene que cumplir:**
+
+- Ningún caso puede quedar sin responsable.
+- No se puede asignar a alguien que no está trabajando.
+- El líder del equipo puede cambiar cualquier asignación.
+
+**Límites** (*inventados*): los datos salen de un listado de analistas y un tablero de casos, que pueden no estar perfectos. La asignación tiene que pasar en el momento, en segundos. El contenido de las investigaciones puede ser sensible, así que hay que controlar quién ve qué. Es para un equipo, no para toda la organización.
 
 ## Qué suelen evaluar
 
-La fuente pide bajar un prompt vago a spec (datos, API, bordes). Es el oficio de la decomp de Palantir. 10 min para preguntar.
+El relato pide convertir un pedido vago en una especificación concreta (datos, operaciones y casos raros). Es el centro de la *decomposition* de Palantir. Usá los primeros 10 minutos para preguntar.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Un caso puede tener varios analistas? ¿Hay un «owner»?
-- ¿Expertise es una lista fija o se infiere de casos previos?
-- ¿Availability es calendario, o también carga actual?
-- ¿La asignación es automática o una sugerencia?
-- ¿Qué pasa con un caso que no matchea a nadie?
+- **¿Un caso puede tener varios analistas? ¿Hay un responsable principal?** Cambia cómo guardás la asignación.
+- **¿La especialidad es una lista fija o se deduce de los casos que cada uno ya hizo?** Una lista fija es mucho más simple para empezar.
+- **¿La disponibilidad es solo el horario o también cuánto trabajo tiene cada uno?** Alguien puede estar en horario pero tener diez casos abiertos.
+- **¿El sistema asigna solo o sugiere y una persona decide?** Sugerir es más fácil de aceptar para el equipo y menos riesgoso.
+- **¿Qué pasa con un caso que no encaja con nadie?** Tiene que haber un camino para eso, aunque sea avisarle al líder.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Un analista clave se va al medio de un caso.
-- Llegan 20 casos a la vez (un incidente).
-- Giro (*inventado*): el lead quiere que el sistema no asigne solo, solo sugiera.
+- Un analista clave se va en medio de un caso.
+- Llegan 20 casos al mismo tiempo por un incidente grande.
+- Un cambio (*inventado*): el líder quiere que el sistema no asigne solo, sino que solo sugiera.
 
 ## Para profundizar
 
@@ -63,21 +74,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Entidades: Analyst, Skill, Investigation, Assignment, Shift/Availability.
-- APIs: POST /investigations, GET /suggestions, POST /assignments, POST /reassign.
-- Bordes: nadie disponible, skill que no existe, conflicto de horario, caso confidencial que solo puede ver un subconjunto.
-- El MVP puede ser un GET de sugerencias ranqueadas, no un asignador automático.
+- Piezas del modelo: analista, especialidad, investigación, asignación, turno o disponibilidad.
+- Operaciones: crear una investigación, pedir sugerencias, asignar, reasignar.
+- Casos raros: nadie disponible, una especialidad que no existe, choque de horarios, un caso confidencial que solo algunos pueden ver.
+- La primera versión puede ser una lista de sugerencias ordenadas, sin asignación automática.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar expertise, availability y si es auto-assign.
+1. Aclarar especialidad, disponibilidad y si asigna solo.
 2. Modelo de datos.
-3. Contratos de API.
-4. Casos borde y un recálculo.
-5. MVP y override del lead.
+3. Operaciones del sistema.
+4. Casos raros y cómo se recalcula.
+5. Primera versión y cómo interviene el líder.
 
 </details>
 

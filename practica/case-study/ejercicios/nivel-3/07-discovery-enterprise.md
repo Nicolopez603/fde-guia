@@ -2,11 +2,13 @@
 
 # Escenario enterprise: discovery, piloto, seguridad, rollout y adopción
 
-Case / discovery de 45 min a partir de lo que AgenticPrep describe para Anthropic: un escenario enterprise ambiguo.
+Un caso de 45 minutos para practicar cómo entender el problema de una empresa grande antes de proponer nada. Está armado a partir de lo que describe AgenticPrep para Anthropic: un escenario de empresa grande, a propósito poco claro.
 
 ## La situación
 
-*Inventado para practicar las etapas que sí nombra la fuente (discovery, piloto, revisión de seguridad, lanzamiento y adopción).* Una empresa de seguros (genérica) quiere «meter IA en operaciones». Hay un workflow de carga de siniestros, un sistema viejo y un equipo de seguridad que todavía no miró esto. No uses datos de un empleador real.
+*Inventado para practicar las etapas que sí nombra el relato: entender el problema, acotar una prueba, pasar la revisión de seguridad, lanzar y medir si la gente lo usa.*
+
+Una aseguradora (genérica) quiere «meter IA en operaciones». Hay un proceso de carga de siniestros, un sistema viejo y un equipo de seguridad que todavía no miró nada de esto. No uses datos de un empleador real.
 
 ### Cómo lo ve el cliente
 
@@ -22,34 +24,42 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Recorré, en este orden, lo que la fuente lista: **discovery del workflow**, **scope del piloto**, **revisión de seguridad**, **rollout** y **métricas de adopción**. No empieces por la arquitectura.
+Recorré, en este orden, las cinco etapas que lista el relato:
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+1. **Entender el proceso actual** (*discovery*): cómo se trabaja hoy y dónde se traba.
+2. **Acotar una prueba** (*piloto*): qué parte vas a resolver primero.
+3. **Revisión de seguridad:** qué va a preguntar el equipo de seguridad y cómo lo resolvés.
+4. **Lanzamiento por etapas** (*rollout*).
+5. **Cómo medir si la gente lo usa** (*adopción*).
+
+No empieces por la arquitectura.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-*Inventados una vez acotado.* Un piloto típico: el agente lee un reclamo y propone un borrador de carga; un humano confirma; no se escribe en el core el día uno.
+Una prueba concreta, una vez que acotaste el problema. Un ejemplo (*inventado*): el sistema lee un siniestro y propone un borrador de la carga; una persona lo revisa y confirma; el primer día no se escribe nada en el sistema central.
 
-**Límites:** *Inventadas.* Datos: el sistema de siniestros exporta o tiene API de lectura limitada. Seguridad va a preguntar por datos personales, logs y si el modelo es externo. Presupuesto: un tipo de siniestro, un equipo.
+**Límites** (*inventados*): del sistema de siniestros se pueden exportar datos o leerlos con permisos limitados. Seguridad va a preguntar por los datos personales, por los registros de quién hizo qué y por si el modelo de IA corre fuera de la empresa. Para empezar, un tipo de siniestro y un equipo.
 
 ## Qué suelen evaluar
 
-La fuente arma el caso alrededor de discovery, seguridad y adopción, no de un modelo. En este repo, un candidato de Anthropic recibió «wanted more discovery depth» (otro relato). Ver [plantilla](../../README.md).
+El relato arma el caso alrededor de entender el problema, la seguridad y que la gente lo use, no del modelo de IA. En otro relato, un candidato de Anthropic recibió como devolución «wanted more discovery depth» (querían que indagara más el problema). Ver la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Cuál es el workflow hoy, paso a paso, y dónde se traba?
-- ¿Qué sería un piloto que seguridad pueda aceptar?
-- ¿Qué datos no pueden salir?
-- ¿Cómo medirían adopción (uso semanal, tiempo de carga, retrabajo)?
-- ¿Quién es el sponsor y quién puede vetar?
+- **¿Cómo es hoy el proceso, paso a paso, y dónde se traba?** Sin esto no sabés qué mejorar.
+- **¿Qué prueba podría aceptar el equipo de seguridad?** Si seguridad no la aprueba, la prueba no arranca.
+- **¿Qué datos no pueden salir de la empresa?** Define si podés usar un modelo de IA externo.
+- **¿Cómo van a medir que la gente lo usa?** Por ejemplo: cuántos lo usan por semana, cuánto tarda la carga o cuántas veces hay que corregirla.
+- **¿Quién impulsa el proyecto y quién lo puede frenar?** Tenés que conocer a los dos desde el principio.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Seguridad veta el provider externo. ¿Qué piloto sobrevive?
-- El sponsor quiere un rollout a todo el país en 30 días. ¿Cómo lo frenás con un plan?
+- Seguridad no permite usar un modelo de IA de una empresa externa. ¿Qué prueba sigue siendo posible?
+- Quien impulsa el proyecto quiere lanzarlo en todo el país en 30 días. ¿Cómo lo frenás con un plan concreto?
 
 ## Para profundizar
 
@@ -61,20 +71,20 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Usá los cinco bloques de la fuente como índice de tu pizarra.
-- Adopción no es accuracy: es si el equipo lo usa y deja el Excel.
-- Seguridad: datos, acceso, retención, human-in-the-loop.
+- Usá las cinco etapas del relato como índice de lo que vas a dibujar o escribir.
+- Que la gente lo use no es lo mismo que el sistema acierte: la pregunta es si el equipo lo adopta y deja de usar su planilla de Excel.
+- Para seguridad: qué datos se usan, quién accede, cuánto tiempo se guardan y dónde interviene una persona.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Workflow actual y dolor.
-2. Scope del piloto (read + draft).
-3. Preguntas de seguridad y mitigaciones.
-4. Rollout por fases.
-5. Métricas de adopción y una fecha de revisión.
+1. Cómo es el proceso hoy y qué duele.
+2. La prueba acotada (solo leer y proponer borradores).
+3. Preguntas de seguridad y cómo las resolvés.
+4. Lanzamiento por etapas.
+5. Cómo medir que la gente lo usa y cuándo revisarlo.
 
 </details>
 

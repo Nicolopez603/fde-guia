@@ -2,11 +2,11 @@
 
 # Red de depósitos y rutas: costo, demanda y una caída
 
-Case / decomposition de 45 min a partir de un relato de Palantir: una red de depósitos y rutas, minimizar el costo cubriendo la demanda, y qué pasa si se cae un depósito o se dispara la demanda.
+Un caso de 45 minutos a partir de un relato de Palantir: una red de depósitos y rutas donde hay que gastar lo menos posible sin dejar de abastecer a nadie, y pensar qué pasa si se cae un depósito o la demanda se dispara.
 
 ## La situación
 
-*Inventado para practicar.* Una red de 6 depósitos y varias rutas de camión abastece tiendas de una región. Cada depósito tiene capacidad y un costo de salida distinto. Hoy el plan se arma a mano una vez por semana. No es un cliente real de Palantir.
+*Inventado para practicar.* Una red de 6 depósitos y varias rutas de camiones abastece a las tiendas de una región. Cada depósito tiene una capacidad y un costo de envío distinto. Hoy el plan de envíos se arma a mano una vez por semana. No es un cliente real de Palantir.
 
 ### Cómo lo ve el cliente
 
@@ -22,36 +22,50 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Hacé la decomposition: cómo modelás depósitos, rutas, capacidad y demanda; cómo proponés un plan de menor costo que cubra la demanda; y, porque la fuente lo pide, qué hacés si se cae un depósito o se dispara la demanda. Casi sin código.
+Partí el problema en piezas:
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+1. Cómo representás los depósitos, las rutas, la capacidad y lo que pide cada tienda.
+2. Cómo armás un plan que cueste lo menos posible y abastezca a todas las tiendas.
+3. Qué hacés si se cae un depósito o la demanda se dispara (esto lo pide el relato).
+
+Casi sin escribir código.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-Funcionales: representar la red; proponer un plan (qué va de dónde a dónde); marcar lo que no se puede cubrir.
+**Lo que el sistema tiene que hacer:**
 
-No funcionales: poder recalcular si se cae un nodo; explicar el trade-off costo vs. cobertura; un humano confirma el plan en el piloto.
+- Representar la red de depósitos y rutas.
+- Proponer un plan: qué sale de qué depósito hacia qué tienda.
+- Marcar lo que no se puede cubrir.
 
-**Límites:** *Inventadas.* Datos: demanda de la semana anterior más un pronóstico tosco; no es tiempo real. Latencia: un plan semanal puede tardar minutos; un recálculo por una caída, mejor en menos de unos minutos. Compliance: nada especial más que no usar datos reales de un cliente. Presupuesto: una región, no el país.
+**Condiciones que tiene que cumplir:**
+
+- Poder rearmar el plan si se cae un depósito.
+- Explicar qué se pierde y qué se gana entre gastar menos y cubrir más.
+- En la prueba, una persona confirma el plan antes de usarlo.
+
+**Límites** (*inventados*): los datos son la demanda de la semana anterior más un pronóstico aproximado; no son en tiempo real. El plan semanal puede tardar unos minutos en calcularse; rearmarlo por una caída conviene que sea rápido. No uses datos reales de un cliente. Para empezar, una región, no todo el país.
 
 ## Qué suelen evaluar
 
-Misma ronda de decomp de Palantir: aclarar, modelar, restricciones, trade-offs, y el contrafactual (cae un depósito / sube la demanda) que sí está en la fuente. 10 min para preguntar.
+Lo mismo que en el resto de esta ronda de Palantir: aclarar el problema, modelarlo, identificar las reglas, decidir con sus costos y beneficios, y responder al «¿y si pasa esto?» (se cae un depósito o sube la demanda), que sí aparece en el relato. Los primeros 10 minutos, solo preguntas.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿La demanda es diaria o semanal? ¿Se puede partir un pedido?
-- ¿Hay slas de entrega o solo costo?
-- ¿Los camiones tienen capacidad y ventanas horarias?
-- ¿«Cubrír la demanda» es duro (hard constraint) o se puede dejar un faltante?
-- ¿Quién ejecuta el plan hoy?
+- **¿La demanda es diaria o semanal? ¿Se puede dividir un pedido entre dos depósitos?** Cambia mucho cómo armás el plan.
+- **¿Hay plazos de entrega prometidos o solo importa el costo?** Si hay plazos, son una regla más que no se puede romper.
+- **¿Los camiones tienen capacidad máxima y horarios de entrega?** Son restricciones que tu plan tiene que respetar.
+- **«Abastecer a todos», ¿es obligatorio o se puede dejar algo sin cubrir?** Si se puede dejar un faltante, el problema se vuelve más flexible.
+- **¿Quién arma y ejecuta el plan hoy?** Es la persona que va a usar lo que propongas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- **Sí está en la fuente:** se cae un depósito, o se dispara la demanda. Hablá qué se reencamina, qué se recorta y cómo lo ves.
-- Giro extra (*inventado*): un depósito no puede servir a ciertas tiendas por un contrato.
+- **Esto sí aparece en el relato:** se cae un depósito o la demanda se dispara. Explicá qué se manda por otro camino, qué se deja de entregar y cómo te das cuenta a tiempo.
+- Un cambio extra (*inventado*): un depósito no puede abastecer a ciertas tiendas por un contrato.
 
 ## Para profundizar
 
@@ -63,21 +77,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Entidades: depósito, ruta (o arco), tienda, capacidad, costo, demanda, faltante.
-- Primero un modelo que un humano entienda; el solver puede ser «después», o una heurística.
-- El contrafactual es el corazón: un plan que no se puede rearmar no sirve.
-- No te vayas a un orquestador de agentes: este caso es de red y restricciones.
+- Piezas del modelo: depósito, ruta, tienda, capacidad, costo, demanda y faltante.
+- Primero, un modelo que una persona pueda entender. El cálculo óptimo puede venir después, o empezar con una regla simple.
+- La pregunta de «qué pasa si se cae un depósito» es el centro del caso: un plan que no se puede rearmar no sirve.
+- No propongas agentes de IA: este caso es de una red con reglas y capacidades.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar objetivo (costo vs. cobertura) y horizonte.
-2. Modelo de datos y restricciones duras/blandas.
-3. Cómo se arma un plan (y cómo se explica).
-4. Caída de un depósito y pico de demanda.
-5. MVP y próximo paso.
+1. Aclarar el objetivo (gastar menos o cubrir más) y cada cuánto se planifica.
+2. Modelo de datos y reglas obligatorias y flexibles.
+3. Cómo se arma el plan y cómo se explica.
+4. Qué hacer si se cae un depósito o sube la demanda.
+5. Primera versión y próximo paso.
 
 </details>
 

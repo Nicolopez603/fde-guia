@@ -2,11 +2,11 @@
 
 # Calentamiento: priorizar tickets de un soporte L1 (20–25 min)
 
-Segundo caso chico e inventado: un queue de soporte, para practicar restricciones y un criterio explícito, todavía sin giro a mitad de caso.
+Segundo caso chico e inventado: una cola de pedidos de soporte. Sirve para practicar cómo trabajar con restricciones y proponer un criterio claro, todavía sin cambios de pedido en el medio.
 
 ## La situación
 
-Un jefe de soporte (ficticio) tiene 200 tickets/día y «no saben cuál agarrar». 20–25 min, 10 de preguntas.
+El jefe de un equipo de soporte (inventado) recibe unos 200 pedidos de ayuda (*tickets*) por día, y su equipo «no sabe cuál agarrar primero».
 
 ### Cómo lo ve el cliente
 
@@ -19,34 +19,41 @@ flowchart LR
 
 ```
 
+(L1 es el primer nivel de soporte, el que recibe todo. El SLA es el tiempo máximo de respuesta que prometieron.)
+
 ## Qué tenés que hacer
 
-Aclará SLA, severidad, canales y qué pasa cuando todo es «urgente». Proponé un criterio de priorización y un piloto (un equipo, una semana). Next step.
+1. Averiguá cuánto tiempo prometieron para responder (el SLA), cómo se mide la gravedad de un pedido, por qué canales llegan y qué pasa cuando todo parece urgente.
+2. Proponé un criterio para decidir qué pedido se atiende primero.
+3. Proponé una prueba con un solo equipo durante una semana.
+4. Cerrá con el próximo paso.
 
-**Tiempo:** 20–25 min.
+**Tiempo:** 20 a 25 minutos, de los cuales los primeros 10 son solo para preguntar.
 
 ## Qué tiene que incluir
 
-Un modelo (ticket, severidad, SLA, dueño) y una regla que se pueda explicar en una frase. Qué queda afuera del piloto.
+- Un modelo con las piezas principales: pedido, gravedad, tiempo prometido y responsable.
+- Una regla de prioridad que se pueda explicar en una frase.
+- Qué queda afuera de la prueba.
 
-**Límites:** 20–25 min. Sin datos de un servicio de soporte real.
+**Límites:** 20 a 25 minutos. No uses datos de un servicio de soporte real.
 
 ## Qué suelen evaluar
 
-Criterio explícito + piloto, no un «vamos a poner IA» sin regla.
+Un criterio claro y una prueba acotada, en lugar de un «vamos a poner IA» sin ninguna regla.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Qué es un ticket «crítico» hoy?
-- ¿Hay un SLA escrito?
-- ¿Quién puede recategorizar?
-- ¿Qué pasa con los que envejecen?
+- **¿Qué hace que hoy un pedido sea «crítico»?** Si no hay una definición, la regla de prioridad no tiene sobre qué apoyarse.
+- **¿El tiempo de respuesta prometido está escrito en algún lado?** Si está escrito, es una restricción dura; si no, es algo que conviene acordar.
+- **¿Quién puede cambiar la gravedad de un pedido?** Si cualquiera puede marcar todo como urgente, la regla se rompe.
+- **¿Qué pasa con los pedidos que quedan viejos sin atender?** Una buena regla evita que queden olvidados para siempre.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, pensá un caso difícil (por ejemplo, 50 pedidos urgentes que llegan juntos por una caída del sistema) y cómo lo maneja tu regla.
 
 ## Para profundizar
 
@@ -58,16 +65,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Severidad × vencimiento del SLA es un buen piso.
-- El piloto no automatiza respuestas el día uno: solo ordena la cola.
-- Una excepción humana documentada.
+- Combinar la gravedad con cuánto falta para que venza el tiempo prometido es un buen punto de partida.
+- La prueba no tiene que responder pedidos automáticamente desde el primer día: alcanza con ordenar la cola.
+- Dejá por escrito cuándo una persona puede saltearse la regla.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Discovery. 2. Regla. 3. Piloto. 4. Next step.
+1. Preguntas para entender el problema.
+2. La regla de prioridad.
+3. La prueba acotada.
+4. El próximo paso.
 
 </details>
 

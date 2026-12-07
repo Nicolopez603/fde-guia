@@ -2,11 +2,11 @@
 
 # «A bank wants to improve its VIP contact service lines. What would you do?»
 
-Case / decomposition de 45 min (también hay una versión de role-play en inglés). La pregunta entre comillas es la que reporta Glassdoor.
+Un caso de 45 minutos a partir de un relato de Wonderful en Estambul (Glassdoor). La pregunta entre comillas es la que reportó el candidato. También hay una [versión para practicar en inglés, como conversación con el cliente](../../../cliente-en-ingles/ejercicios/nivel-3/01-banco-vip.md).
 
 ## La situación
 
-*Inventado a partir de esa frase.* Un banco (genérico, no un cliente publicado) quiere «mejorar» las líneas de contacto de clientes VIP: teléfono, y tal vez chat o un gerente de cuenta. No está dicho qué está roto (espera, calidad, horarios, un bot que no escala). Por eso hay que preguntar. Versión en inglés: [`../../cliente-en-ingles/ejercicios/01-banco-vip.md`](../../../cliente-en-ingles/ejercicios/nivel-3/01-banco-vip.md).
+*Inventado a partir de la pregunta del relato.* Un banco (genérico) quiere «mejorar» las líneas de atención para sus clientes VIP: el teléfono, y quizás el chat o el gerente de cuenta. Nadie dice qué está mal: puede ser la espera, la calidad de la atención, los horarios o un sistema automático que no deriva bien. Por eso hay que preguntar.
 
 ### Cómo lo ve el cliente
 
@@ -21,34 +21,36 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Respondé la pregunta citada. No propongas un call center nuevo en el minuto uno. Aclará qué línea, qué VIP, qué métrica y un primer paso.
+Respondé la pregunta del relato: «A bank wants to improve its VIP contact service lines. What would you do?» (un banco quiere mejorar sus líneas de atención VIP; ¿qué harías?).
 
-**Tiempo:** **45 min** (en el relato de Estambul el bloque técnico iba después de screens más cortos; acá usá el timebox de esta ronda). Los primeros **10 solo para preguntar.**
+No propongas un centro de atención nuevo en el primer minuto. Primero aclará qué línea, qué clientes cuentan como VIP, cómo se mide la mejora y cuál sería el primer paso.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar. (En el relato, esta parte venía después de un par de llamadas más cortas.)
 
 ## Qué tiene que incluir
 
-*Inventados después de tu discovery.* Un recorte posible: bajar espera en el teléfono VIP en un horario, o sacar de la línea general a un segmento, con un humano que sigue siendo dueño del caso. Nada de eso está en la fuente; es un ejemplo de alcance.
+Una propuesta acotada que salga de tus preguntas. Un ejemplo (*inventado*, no está en el relato): bajar la espera del teléfono VIP en cierto horario, o separar a un grupo de clientes de la línea general, siempre con una persona que sigue siendo responsable del caso.
 
-**Límites:** *Inventadas.* Datos: el banco rara vez te da el core el día uno; puede haber un CRM y grabaciones. Compliance: datos financieros y de identidad, fuerte. Presupuesto: una línea o un segmento, no todo el banco.
+**Límites** (*inventados*): el banco casi nunca te da acceso a sus sistemas centrales el primer día; puede haber un sistema de clientes y grabaciones de llamadas. Son datos financieros y de identidad, con controles estrictos. Empezá por una línea o un grupo de clientes, no por todo el banco.
 
 ## Qué suelen evaluar
 
-La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. Es un caso de discovery, no de arquitectura. 10 min para preguntar.
+El propio relato dice que se espera que aclares el problema con preguntas, paso a paso. Es un caso para entender el problema, no para dibujar una arquitectura. Usá los primeros 10 minutos para preguntar.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Qué es VIP para ustedes y cuántos son?
-- ¿Qué significa «improve» (espera, NPS, resolución al primer llamado, costo)?
-- ¿Cómo lo miden hoy y cuál es el número?
-- ¿Qué canales hay y cuál duele?
-- ¿Qué está prohibido (un bot que dé saldos, por ejemplo)?
+- **¿Qué es un cliente VIP para ustedes y cuántos hay?** Diez mil clientes no se atienden igual que cien.
+- **¿Qué significa «mejorar»?** Puede ser menos espera, más clientes satisfechos, resolver todo en la primera llamada o gastar menos. Cada objetivo lleva a una solución distinta.
+- **¿Cómo lo miden hoy y cuánto da?** Sin un número de partida no vas a poder mostrar que mejoró.
+- **¿Qué canales hay y cuál es el que más falla?** Así sabés por dónde empezar.
+- **¿Qué está prohibido?** Por ejemplo, que un sistema automático informe saldos. Eso limita lo que podés proponer.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* «queremos un agente de voz que resuelva el 80%». ¿Cómo bajás la expectativa y proponés un piloto?
-- *Inventado:* el horario VIP se cae los viernes. ¿Cambia el recorte?
+- Un cambio (*inventado*): «queremos un agente de voz que resuelva el 80% de las llamadas». ¿Cómo bajás esa expectativa y proponés una prueba más chica?
+- Un cambio (*inventado*): la línea VIP se cae los viernes. ¿Cambia lo que elegiste resolver primero?
 
 ## Para profundizar
 
@@ -60,20 +62,20 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- «Improve» no es un requisito. Hacelo medible.
-- Un VIP line suele fracasar por identidad, por espera, o porque el bot no escala al gerente. Preguntá cuál es.
-- Cerrá con un piloto (un segmento, un canal) y un próximo paso con fecha.
+- «Mejorar» no es un requisito: convertilo en algo que se pueda medir.
+- Una línea VIP suele fallar por la verificación de identidad, por la espera o porque el sistema automático no pasa la llamada al gerente. Preguntá cuál es el caso.
+- Cerrá con una prueba acotada (un grupo de clientes, un canal) y un próximo paso con fecha.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas (VIP, métrica, canal, prohibiciones).
-2. Cómo lo hacen hoy.
-3. Un recorte y un MVP.
-4. Riesgos (compliance, identidad).
-5. Next step.
+1. Preguntas: quién es VIP, cómo se mide, qué canal, qué está prohibido.
+2. Cómo funciona hoy.
+3. Qué parte resolvés primero y una primera versión.
+4. Riesgos: controles del banco, verificación de identidad.
+5. Próximo paso.
 
 </details>
 

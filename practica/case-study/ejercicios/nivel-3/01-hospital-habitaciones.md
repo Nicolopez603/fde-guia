@@ -2,11 +2,11 @@
 
 # Hospital: asignación de habitaciones
 
-Case / decomposition de 45 min a partir de un relato de Palantir: un hospital quiere optimizar la asignación de habitaciones; te cambian los requisitos en el medio.
+Un caso de 45 minutos a partir de un relato de Palantir: un hospital quiere organizar mejor qué paciente va a qué habitación, y en medio de la entrevista te cambian los requisitos.
 
 ## La situación
 
-*Inventado para practicar.* Un hospital general (genérico, no un cliente de Palantir) asigna camas a mano. Hay departamentos (clínica, cirugía, UTI), urgencia (electivo vs. guardia) y médicos que solo atienden en ciertos pisos o turnos. La dirección quiere menos espera en guardia y menos «camas bloqueadas» que no se usan.
+*Inventado para practicar.* Un hospital general (genérico, no un cliente de Palantir) asigna las camas a mano. Hay distintos servicios (clínica, cirugía, terapia intensiva), pacientes con distinta urgencia (operaciones programadas y guardia) y médicos que solo atienden en ciertos pisos o turnos. La dirección quiere que la gente espere menos en la guardia y que haya menos camas reservadas que nadie usa.
 
 ### Cómo lo ve el cliente
 
@@ -22,38 +22,48 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Hacé la decomposition: aclará el problema, entidades, APIs o flujos, restricciones y un MVP. Casi sin código. Dejá tiempo para cuando te cambien un requisito (eso sí está en la fuente).
+Partí el problema en piezas (la *decomposition*): aclará cuál es el problema, qué datos hay, qué operaciones o pasos necesita el sistema, qué reglas no se pueden romper y cuál sería una primera versión. Casi sin escribir código.
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.** Grabate si podés.
+Guardá tiempo para el momento en que te cambien un requisito: eso sí aparece en el relato.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar. Si podés, grabate.
 
 ## Qué tiene que incluir
 
-*Los ejes departamento / urgencia / médicos sí están en la fuente; el detalle es inventado.*
+*Que influyan el servicio, la urgencia y los médicos sí sale del relato; el resto del detalle es inventado.*
 
-Funcionales: asignar una habitación o cama a un paciente entrante; respetar departamento y, si aplica, el médico tratante; ver ocupación.
+**Lo que el sistema tiene que hacer:**
 
-No funcionales: no dejar a un paciente de UTI en una cama inadecuada; poder reasignar si cambia la urgencia; un humano de admisión confirma en el piloto (el hospital viejo no da escritura automática).
+- Asignar una cama a cada paciente que entra.
+- Respetar el servicio y, si corresponde, al médico que lo atiende.
+- Mostrar qué camas están ocupadas.
 
-**Límites:** *Inventadas.* Datos: un export o un sistema de camas con lag; no hay API de escritura al inicio. Latencia: una sugerencia en el momento de la admisión (segundos, no un batch de la noche). Compliance: datos de salud, solo a alto nivel, sin historiales reales. Presupuesto: un servicio o un piso en el piloto.
+**Condiciones que tiene que cumplir:**
+
+- Un paciente de terapia intensiva nunca puede quedar en una cama que no corresponde.
+- Si cambia la urgencia, se tiene que poder reasignar.
+- En la prueba, una persona de admisión confirma cada asignación, porque el sistema viejo del hospital no permite que otro programa escriba en él.
+
+**Límites** (*inventados*): los datos salen de un archivo exportado o de un sistema de camas que se actualiza con retraso, y al principio no se puede escribir en él. La sugerencia tiene que aparecer en el momento de la admisión (en segundos, no en un proceso de la noche). Son datos de salud: trabajá solo a alto nivel, sin historias clínicas reales. Para la prueba, un servicio o un piso.
 
 ## Qué suelen evaluar
 
-En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, restricciones y trade-offs, casi sin código, y adaptarse cuando cambian requisitos. Un candidato de Londres atribuye un rechazo, entre otras cosas, a aclarar poco. Ver [plantilla de case study](../../README.md): 10 min solo para preguntar.
+En los relatos de Palantir, esta ronda (45 a 60 minutos) pide modelar datos, operaciones, reglas y decisiones con sus costos y beneficios, casi sin código, y adaptarse cuando cambian los requisitos. Un candidato de Londres cree que lo rechazaron, entre otras cosas, por aclarar poco el problema. Ver la [guía de la ronda](../../README.md): los primeros 10 minutos, solo preguntas.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Qué es una «asignación óptima» para ellos (espera, ocupación, no mover a alguien dos veces)?
-- ¿Quién asigna hoy y qué no se puede violar (aislamiento, sexo, UTI)?
-- ¿El sistema sugiere o escribe en el HIS?
-- ¿Qué pasa con las altas del mismo día y con las camas «sucias»?
-- ¿Hay traslados entre pisos?
+- **¿Qué es una «buena asignación» para ellos?** Puede ser menos espera, más camas usadas o no mover a un paciente dos veces. Sin saber esto no podés decidir nada.
+- **¿Quién asigna hoy y qué reglas no se pueden romper?** Por ejemplo, aislamiento por infecciones, separar por sexo o reservar camas de terapia intensiva.
+- **¿El sistema solo sugiere o también escribe en el sistema del hospital?** Escribir directo es mucho más riesgoso y suele requerir permisos que al principio no hay.
+- **¿Qué pasa con los pacientes que se van ese mismo día y con las camas que todavía no se limpiaron?** Son camas que parecen libres y no lo están.
+- **¿Hay traslados entre pisos?** Cambian cuántas camas tenés disponibles en cada momento.
 
 ### Qué te pueden cambiar o repreguntar
 
-- **Giro que sí está en la fuente:** te cambian los requisitos a mitad de camino. Ejemplo de práctica (*el cambio concreto no está en la fuente*): ahora también hay que respetar aislamiento por infección, o IT no da escritura.
-- ¿Qué pasa si se llena la UTI?
+- **El cambio que sí aparece en el relato:** te cambian los requisitos a mitad de camino. Un ejemplo para practicar (*el cambio concreto no está en el relato*): ahora también hay que respetar el aislamiento por infección, o sistemas dice que no te va a dejar escribir en su sistema.
+- ¿Qué pasa si se llena terapia intensiva?
 - Un médico cambia de piso a mitad del día.
 
 ## Para profundizar
@@ -67,21 +77,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Entidades: paciente, cama/habitación, departamento, médico, turno, estado de la cama.
-- El MVP puede ser una sugerencia de 2–3 camas con razones, no un asignador automático.
-- Cuando cambie el requisito, repetí el alcance en voz alta y qué se cae del MVP.
-- No saltes a una arquitectura de microservicios en el minuto 5.
+- Piezas del modelo: paciente, cama o habitación, servicio, médico, turno, estado de la cama.
+- La primera versión puede sugerir 2 o 3 camas con el motivo de cada una, sin asignar sola.
+- Cuando te cambien el requisito, repetí en voz alta qué vas a resolver y qué deja de entrar en la primera versión.
+- No te pongas a dibujar una arquitectura compleja en el minuto 5.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas y métrica.
-2. Entidades y qué no se toca.
-3. Flujo de admisión y casos borde (UTI, aislamiento, alta).
-4. MVP sin escritura en el HIS.
-5. Adaptar al giro; próximo paso.
+1. Preguntas y cómo se va a medir el éxito.
+2. Piezas del modelo y qué no se puede tocar.
+3. El paso a paso de una admisión y los casos difíciles (terapia intensiva, aislamiento, altas).
+4. Primera versión, sin escribir en el sistema del hospital.
+5. Cómo adaptás todo al cambio de requisito, y el próximo paso.
 
 </details>
 

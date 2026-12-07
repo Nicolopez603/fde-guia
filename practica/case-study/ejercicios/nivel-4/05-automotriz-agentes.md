@@ -2,11 +2,11 @@
 
 # Automotriz: agentes de IA en varias áreas, requisitos indefinidos
 
-Case / decomposition de 45 min a partir de un relato de segunda mano sobre Google FDE: una automotriz quiere desplegar agentes de IA en varias áreas, con requisitos sin definir a propósito.
+Un caso de 45 minutos a partir de un relato de segunda mano sobre Google: una automotriz quiere usar agentes de IA en varias áreas, y los requisitos están sin definir a propósito.
 
 ## La situación
 
-*Inventado para practicar.* Una automotriz (genérica) dice «queremos agentes en toda la compañía»: postventa, fábrica, comercial, finanzas. No hay un sponsor único ni una métrica. El ejercicio es precisamente no comprar el «toda la compañía» y hacer discovery.
+*Inventado para practicar.* Una automotriz (genérica) dice «queremos agentes de IA en toda la compañía»: postventa, fábrica, ventas y finanzas. No hay una sola persona a cargo ni una forma de medir el éxito. El ejercicio consiste justamente en no aceptar el «toda la compañía» y en averiguar, preguntando, por dónde conviene empezar.
 
 ### Cómo lo ve el cliente
 
@@ -21,34 +21,34 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Tratá el caso como un discovery / decomposition, no como un diseño de diez agentes. Aclará áreas, valor, un piloto y qué queda afuera. Los requisitos indefinidos son parte de lo que la fuente reporta: tenés que preguntar.
+Tratá el caso como una tarea de entender el problema y partirlo en piezas, no como el diseño de diez agentes. Aclará qué áreas hay, dónde está el valor, cuál sería una prueba acotada y qué queda afuera. Que los requisitos estén indefinidos es parte de lo que cuenta el relato: tenés que preguntar.
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-*Inventados una vez que vos acotás.* Un piloto típico (si el entrevistador no te lleva a otro lado): un solo dominio, por ejemplo postventa (turno de taller o status de un reclamo), con un humano en el circuito y sin escritura en el sistema core el día uno.
+Una prueba concreta, una vez que acotaste el problema. Un ejemplo (*inventado*), si el entrevistador no te lleva para otro lado: una sola área, como postventa (pedir un turno en el taller o consultar cómo va un reclamo), con una persona que revisa lo que hace el agente y sin escribir en los sistemas centrales el primer día.
 
-**Límites:** *Inventadas.* Datos: sistemas viejos por área, sin un data lake. Latencia: no es el tema el día uno. Compliance: datos de clientes y de planta; no mezclarlos. Presupuesto: un piloto de unas semanas, no un roll-out nacional.
+**Límites** (*inventados*): cada área tiene sus propios sistemas viejos y no hay un lugar central con todos los datos. La velocidad de respuesta no es lo importante al principio. Hay datos de clientes y de la fábrica que no se deben mezclar. La prueba dura unas semanas; no es un lanzamiento en todo el país.
 
 ## Qué suelen evaluar
 
-La fuente dice que los requisitos vienen indefinidos a propósito: evalúa discovery, no un catálogo de agentes. Un candidato de Anthropic recibió «wanted more discovery depth» en un caso parecido (otra empresa). Ver [plantilla](../../README.md).
+El relato dice que los requisitos vienen indefinidos a propósito: lo que se evalúa es cómo averiguás el problema, no cuántos agentes se te ocurren. En otra empresa (Anthropic), un candidato recibió como devolución «wanted more discovery depth» (querían que indagara más) en un caso parecido. Ver la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Quién paga esto y qué le duele esta semana?
-- ¿Hay un área con más datos y un dueño claro?
-- ¿Qué está prohibido (chasis, precios, datos de empleados)?
-- ¿Cómo sabrían que el piloto funcionó?
-- ¿Ya intentaron un bot y qué pasó?
+- **¿Quién paga esto y qué problema le duele esta semana?** Esa persona es la que va a decidir si la prueba funcionó.
+- **¿Hay un área con más datos y un responsable claro?** Es el mejor lugar para empezar.
+- **¿Qué está prohibido?** Por ejemplo, datos de los autos, precios o datos de empleados. Define qué no podés tocar.
+- **¿Cómo sabrían que la prueba funcionó?** Sin esto, cualquier resultado se puede discutir.
+- **¿Ya probaron algún chatbot y qué pasó?** Si falló antes, conviene saber por qué.
 
 ### Qué te pueden cambiar o repreguntar
 
-- El director quiere «los cuatro pilares a la vez». ¿Cómo decís que no, con un plan?
-- *Inventado:* IT no da acceso a la planta. ¿Qué piloto sobrevive?
+- El director quiere «las cuatro áreas a la vez». ¿Cómo le decís que no, con un plan concreto?
+- Un cambio (*inventado*): sistemas no da acceso a los datos de la fábrica. ¿Qué prueba sigue siendo posible?
 
 ## Para profundizar
 
@@ -61,19 +61,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Elegí un área con un job medible y dejá el resto en un backlog visible.
-- Un mapa de «read / draft / write» por sistema te salva de prometer de más.
-- Cerrá con un piloto, una métrica y una fecha.
+- Elegí un área con una tarea que se pueda medir y dejá las demás en una lista de pendientes a la vista.
+- Para cada sistema, anotá si el agente solo puede leer, si puede proponer borradores o si puede escribir. Así no prometés de más.
+- Cerrá con una prueba, una forma de medirla y una fecha.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas de dolor, dueño y prohibiciones.
-2. Elegir un dominio y una métrica.
-3. MVP de 1–2 semanas (solo lectura).
-4. Riesgos y evals.
+1. Preguntas: qué duele, quién es el responsable, qué está prohibido.
+2. Elegir un área y cómo medir el éxito.
+3. Una primera versión de 1 o 2 semanas, que solo lee.
+4. Riesgos y cómo comprobar que responde bien.
 5. Qué no se hace ahora.
 
 </details>

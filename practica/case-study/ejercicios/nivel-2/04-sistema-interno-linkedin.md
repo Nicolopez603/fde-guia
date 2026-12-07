@@ -2,11 +2,11 @@
 
 # Decomposition de un sistema interno tipo LinkedIn
 
-Case / decomposition de 45 min. La fuente (Taro) reporta «decompose an internal LinkedIn-like system».
+Un caso de 45 minutos a partir de un relato de Palantir en Taro. El candidato reportó: «decompose an internal LinkedIn-like system» (partí en piezas un sistema interno parecido a LinkedIn).
 
 ## La situación
 
-*Inventado para practicar.* Una empresa grande quiere un directorio interno «tipo LinkedIn»: perfiles, quién conoce a quién, y poder encontrar a alguien por skill o por proyecto. No es la red pública. El relato no dice qué recorte le dieron; vos tenés que proponer uno y aclararlo.
+*Inventado para practicar.* Una empresa grande quiere un directorio interno parecido a LinkedIn: perfiles de empleados, quién trabajó con quién, y una forma de encontrar a alguien por lo que sabe hacer o por el proyecto en el que está. No es la red pública. El relato no dice qué parte le pidieron diseñar, así que vos tenés que proponer qué parte vas a resolver y decirlo en voz alta.
 
 ### Cómo lo ve el cliente
 
@@ -21,36 +21,36 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Hacé la decomposition de ese sistema interno. Elegí un recorte (por ejemplo perfiles + búsqueda + grafo de «trabajó con») y bajalo a entidades, flujos y un MVP. No intentes clonar todo LinkedIn en 45 min.
+Partí el sistema en piezas. Elegí una parte acotada (por ejemplo: perfiles, búsqueda y «quién trabajó con quién») y bajala a datos, flujos y una primera versión. No intentes copiar LinkedIn entero en 45 minutos.
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-*Inventados.* Funcionales del recorte sugerido: alta de perfil, conexiones o «trabajó en el mismo proyecto», búsqueda por nombre y skill.
+**Lo que tiene que hacer la parte que elijas** (*ejemplo inventado*): crear un perfil, registrar quién trabajó en el mismo proyecto que quién, y buscar gente por nombre y por habilidad.
 
-No funcionales: permisos (no todos ven a todos, si el cliente lo pide); una búsqueda útil en una org de miles, no de cientos de millones.
+**Condiciones:** controlar quién puede ver a quién, si el cliente lo pide, y que la búsqueda funcione bien en una empresa de miles de personas (no de cientos de millones, como LinkedIn).
 
-**Límites:** *Inventadas.* Datos: un HRIS o un export como semilla; los perfiles se completan a mano. Latencia: búsqueda en un par de segundos. Compliance: datos de empleados, sin scrapear LinkedIn de verdad. Presupuesto: un directorio interno, no un feed de ads.
+**Límites** (*inventados*): los datos iniciales salen del sistema de recursos humanos o de un archivo exportado, y cada uno completa su perfil a mano. La búsqueda tiene que responder en un par de segundos. Son datos de empleados: no se copia nada del LinkedIn real. Es un directorio interno, no una red con publicidad.
 
 ## Qué suelen evaluar
 
-Decomp Palantir: acotar un sistema enorme, modelar, no perderse en features. La frase de Taro es el prompt; el recorte lo ponés vos, en voz alta.
+En la *decomposition* de Palantir se evalúa si podés recortar un sistema enorme a algo manejable, modelarlo y no perderte en funciones de más. La frase del relato es la consigna; el recorte lo elegís vos y lo explicás.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Para qué lo quieren (encontrar expertos, onboarding, staffing)?
-- ¿Cuáles son las 3 features del día uno?
-- ¿Hay un grafo explícito o basta el organigrama?
-- ¿Quién ve qué?
-- ¿De dónde sale el dato inicial?
+- **¿Para qué lo quieren?** No es lo mismo encontrar expertos, ayudar a los que recién entran o armar equipos para proyectos. El objetivo define qué parte diseñar primero.
+- **¿Cuáles son las 3 funciones que necesitan desde el primer día?** Así acotás el problema.
+- **¿Hace falta registrar quién trabajó con quién o alcanza con el organigrama?** El organigrama ya existe; lo otro hay que construirlo.
+- **¿Quién puede ver qué?** Puede haber áreas que no deben verse entre sí.
+- **¿De dónde salen los datos al principio?** Si no hay datos, nadie va a usar el directorio.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* ahora también quieren un feed. ¿Qué entra y qué dejás afuera?
-- *Inventado:* el directorio no puede mostrar a gente de otra unidad de negocio.
+- Un cambio (*inventado*): ahora también quieren un muro de novedades. ¿Qué incluís y qué dejás afuera?
+- Un cambio (*inventado*): el directorio no puede mostrar a gente de otra unidad de negocio.
 
 ## Para profundizar
 
@@ -63,21 +63,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Decí explícitamente: «no es el LinkedIn público; el MVP es X y no es Y».
-- Entidades: Person, Profile, Skill, Project/Team, Connection o Membership.
-- Búsqueda: al principio, un índice; el grafo puede ser una segunda fase.
-- No diseñes el news feed salvo que te lo pidan.
+- Decilo explícitamente: «no es el LinkedIn público; la primera versión incluye esto y no incluye aquello».
+- Piezas del modelo: persona, perfil, habilidad, proyecto o equipo, y la relación «trabajó con».
+- Para la búsqueda alcanza al principio con un índice; registrar quién conoce a quién puede ser una segunda etapa.
+- No diseñes el muro de novedades salvo que te lo pidan.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Job-to-be-done y recorte.
-2. Entidades y permisos.
-3. Flujos: alta, búsqueda, «quién conoce a».
+1. Para qué lo quieren y qué parte vas a resolver.
+2. Piezas del modelo y quién ve qué.
+3. Flujos: crear perfil, buscar, ver quién conoce a quién.
 4. Qué queda afuera.
-5. MVP y un giro de permisos.
+5. Primera versión y qué cambia si te restringen los permisos.
 
 </details>
 

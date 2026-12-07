@@ -2,11 +2,11 @@
 
 # Red de clínicas (caso inventado, estilo Palantir hospital)
 
-Case de práctica **inventado**, copiando la forma del hospital de Palantir.
+Un caso de práctica **inventado**, con la misma forma que el [caso del hospital de Palantir](../nivel-3/01-hospital-habitaciones.md): un problema vago y un cambio de requisitos en el medio.
 
 ## La situación
 
-Una red de 4 clínicas de una ciudad mediana (escenario de práctica; no uses datos reales de ningún cliente). Tiene un sistema de turnos viejo sin API que solo exporta un CSV a la noche, un número de WhatsApp Business y 60 médicos con agendas distintas.
+Una red de 4 clínicas de una ciudad mediana (inventada; no uses datos reales). Tiene un sistema de turnos viejo, que no permite que otros programas se conecten y que solo exporta una planilla (un archivo CSV) a la noche. También tiene un número de WhatsApp Business y 60 médicos con agendas distintas. La dirección médica quiere «coordinar mejor los turnos».
 
 ### Cómo lo ve el cliente
 
@@ -22,34 +22,40 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-¿Qué construirías? Hacé la decomposition en 45 min. El giro a mitad del caso (ya escrito en el caso inventado): IT no da acceso de escritura y la dirección quiere que también se validen las coberturas de obra social.
+¿Qué construirías? Partí el problema en piezas en 45 minutos.
 
-**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+A mitad del caso aparece un cambio (ya forma parte del ejercicio): sistemas no te deja escribir en el sistema de turnos, y la dirección quiere que también se verifique la cobertura de la obra social de cada paciente.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
 ## Qué tiene que incluir
 
-Como en el caso original del repo: preguntá qué significa «ausentismo», cuánto es hoy y quién lo mide. Entidades: paciente, turno, médico, sede y cobertura. Datos con lag de 1 día. Primera versión: recordatorios y confirmaciones leyendo el CSV, sin escribir en el sistema. Fallas posibles: turnos duplicados, cambios del mismo día y un paciente que responde otra cosa.
+- Preguntá qué entienden por «ausentismo» (pacientes que no vienen al turno), cuánto es hoy y quién lo mide.
+- Las piezas del modelo: paciente, turno, médico, sede y obra social.
+- Tené en cuenta que los datos llegan con un día de atraso.
+- Una primera versión posible: mandar recordatorios y pedir confirmaciones por WhatsApp, leyendo la planilla de la noche, sin escribir en el sistema de turnos.
+- Qué puede fallar: turnos duplicados, cambios en el mismo día y pacientes que responden algo distinto de «sí» o «no».
 
-**Límites:** Datos: CSV nocturno (lag de 1 día); WhatsApp como canal. Latencia: los recordatorios salen en un batch, no hace falta tiempo real. Compliance: salud, sin historiales clínicos en el bot; sin datos reales. Presupuesto: la red de 4 sedes, un canal.
+**Límites:** los datos salen de la planilla que se exporta a la noche (con un día de atraso) y el canal es WhatsApp. Los recordatorios pueden salir todos juntos una vez por día; no hace falta tiempo real. Son datos de salud: el bot no maneja historias clínicas, y no uses datos reales. Alcance: las 4 sedes, un solo canal.
 
 ## Qué suelen evaluar
 
-Es práctica de decomp, no una ronda real. Sirve para ensayar el giro (sin escritura + un alcance extra) y no saltar a la arquitectura. Ver [plantilla](../../README.md).
+Es un caso de práctica, no una entrevista real. Sirve para ensayar cómo te adaptás al cambio (no poder escribir y sumar la obra social) y para no saltar directo a la arquitectura. Ver la [guía de la ronda](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Qué es ausentismo y quién lo mide?
-- ¿Cuánta espera telefónica hay hoy?
-- ¿El CSV incluye cancelaciones del mismo día?
-- ¿IT va a dar escritura en algún momento?
-- ¿Qué pasa si el paciente responde algo que no es sí/no?
+- **¿Qué es «ausentismo» para ellos y quién lo mide?** Es la métrica que tu propuesta tiene que mover.
+- **¿Cuánto esperan hoy los pacientes en el teléfono?** Puede ser otro problema a resolver, o la causa del ausentismo.
+- **¿La planilla de la noche incluye los turnos cancelados ese mismo día?** Si no, vas a mandar recordatorios de turnos que ya no existen.
+- **¿Sistemas va a permitir escribir en algún momento?** Define si la primera versión puede ir más allá de leer.
+- **¿Qué pasa si el paciente responde algo que no es «sí» o «no»?** Alguien tiene que leer esas respuestas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- **Ya está en el caso:** IT no da escritura, y piden validar coberturas de obra social. Adaptá el MVP (quizá la cobertura queda para una fase 2, o se valida a mano con una lista).
-- Un médico cambia la agenda después del CSV.
+- **Esto ya es parte del caso:** sistemas no te deja escribir, y piden verificar la obra social. Ajustá la primera versión: tal vez la obra social queda para una segunda etapa, o se verifica a mano con una lista.
+- Un médico cambia su agenda después de que se exportó la planilla.
 
 ## Para profundizar
 
@@ -62,19 +68,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El caso del repo ya marca el MVP: recordatorios y confirmaciones leyendo el CSV, sin escritura.
-- No prometas validar toda la obra social si no hay un padrón confiable.
-- Fallas: duplicados, cambios del mismo día, respuesta libre del paciente.
+- Una buena primera versión: recordatorios y confirmaciones leyendo la planilla, sin escribir en el sistema de turnos.
+- No prometas verificar todas las obras sociales si no hay un padrón confiable.
+- Qué puede fallar: turnos duplicados, cambios del mismo día y respuestas libres del paciente.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntar ausentismo, métrica y el CSV.
-2. Entidades y lag de 1 día.
-3. MVP de recordatorios, sin escritura.
-4. Giro: cobertura y no-write; rearmar alcance.
+1. Preguntar por el ausentismo, cómo se mide y qué trae la planilla.
+2. Piezas del modelo y el día de atraso en los datos.
+3. Primera versión: recordatorios, sin escribir en el sistema.
+4. El cambio: obra social y no poder escribir; rearmar el alcance.
 5. Riesgos y próximo paso.
 
 </details>
