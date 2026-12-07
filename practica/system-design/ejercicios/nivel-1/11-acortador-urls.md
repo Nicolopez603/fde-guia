@@ -85,7 +85,7 @@ Videos que ayudan con esta consigna:
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
-**Fuente:** Práctica general. , System Design: el caso de OpenSea, challenges de 15 min: «Design a url shortener». También aparece como problema de arranque en el [System Design Primer](https://github.com/donnemartin/system-design-primer). No está en el banco FDE de este repo como pregunta de una empresa de este mapa.
+**Fuente:** Práctica general. Las guías de diseño de sistemas lo usan como ejercicio de 15 minutos (por ejemplo, en el caso de OpenSea): «Design a url shortener». También aparece como problema de arranque en el [System Design Primer](https://github.com/donnemartin/system-design-primer). No está en el banco FDE de este repo como pregunta de una empresa de este mapa.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 

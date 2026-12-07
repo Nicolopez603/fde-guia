@@ -1,4 +1,4 @@
-[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 3 — Avanzado](../../README.md#ruta-nivel-2--4) › **02. FaroLogística**
+[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 3 — Avanzado](../../README.md#nivel-3) › **02. FaroLogística**
 
 # Avisos de demora (FaroLogística)
 

@@ -1,4 +1,4 @@
-[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 2 — Intermedio](../../README.md#ruta-nivel-2--4) › **01. Hojasur RR.HH.**
+[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 2 — Intermedio](../../README.md#nivel-2) › **01. Hojasur RR.HH.**
 
 # Licencias mal derivadas (Hojasur RR.HH.)
 

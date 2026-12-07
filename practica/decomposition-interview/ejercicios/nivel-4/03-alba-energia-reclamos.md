@@ -1,4 +1,4 @@
-[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 4 — Entrevista FDE](../../README.md#ruta-nivel-2--4) › **03. Alba Energía**
+[fde](../../../../README.md) › [Práctica](../../../README.md) › [Decomposition interview](../../README.md) › [Nivel 4 — Entrevista FDE](../../README.md#nivel-4) › **03. Alba Energía**
 
 # Reclamos y un corte (Alba Energía)
 
