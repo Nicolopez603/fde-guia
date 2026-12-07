@@ -1,25 +1,190 @@
+/* ---------- Colores y tipografía ----------
+   Un solo color de acento (índigo) sobre una base neutra: se usa para links, el ítem activo
+   del menú y los botones. Todo lo demás queda en grises para que el texto sea lo principal. */
 :root {
-  --vp-c-brand-1: #3b82f6;
-  --vp-c-brand-2: #60a5fa;
-  --vp-c-brand-3: #2563eb;
-  --vp-c-brand-soft: rgba(37, 99, 235, 0.14);
+  --vp-c-brand-1: #4338ca;
+  --vp-c-brand-2: #4f46e5;
+  --vp-c-brand-3: #4f46e5;
+  --vp-c-brand-soft: rgba(79, 70, 229, 0.1);
+
+  --vp-home-hero-name-color: var(--vp-c-text-1);
+  --vp-home-hero-image-background-image: none;
+
+  --fde-radius: 12px;
 }
 
 .dark {
-  --vp-c-brand-1: #60a5fa;
-  --vp-c-brand-2: #93c5fd;
-  --vp-c-brand-3: #3b82f6;
-  --vp-c-brand-soft: rgba(96, 165, 250, 0.16);
+  --vp-c-brand-1: #a5b4fc;
+  --vp-c-brand-2: #818cf8;
+  --vp-c-brand-3: #6366f1;
+  --vp-c-brand-soft: rgba(129, 140, 248, 0.14);
+  --vp-c-bg: #141417;
+  --vp-c-bg-alt: #0f0f12;
+  --vp-c-bg-soft: #1c1c21;
+}
+
+/* Títulos un poco más apretados, como en los sitios de documentación más prolijos. */
+.vp-doc h1 {
+  font-size: 36px;
+  line-height: 44px;
+  letter-spacing: -0.025em;
+}
+.vp-doc h2 {
+  letter-spacing: -0.02em;
+}
+.vp-doc h3 {
+  letter-spacing: -0.01em;
+}
+
+/* Texto un poco más ancho en pantallas grandes: las tablas comparativas quedaban apretadas. */
+@media (min-width: 1280px) {
+  .VPDoc.has-aside .content-container.content-container {
+    max-width: 760px;
+  }
+}
+
+/* Links: subrayado fino y suave que se marca al pasar el mouse, en vez del subrayado grueso. */
+.vp-doc a:not(.header-anchor) {
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: color-mix(in srgb, var(--vp-c-brand-1) 35%, transparent);
+  transition: text-decoration-color 0.2s, color 0.2s;
+}
+.vp-doc a:not(.header-anchor):hover {
+  text-decoration-color: currentColor;
+}
+.vp-doc a.header-anchor {
+  text-decoration: none;
+}
+
+/* ---------- Menú lateral ---------- */
+/* Las secciones principales se leen como títulos de grupo, no como un link más. */
+.VPSidebarItem.level-0.collapsible > .item > .link > .text,
+.VPSidebarItem.level-0.collapsible > .item > .text {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-2);
+}
+.VPSidebarItem.level-0.collapsible.is-active > .item > .link > .text {
+  color: var(--vp-c-brand-1);
+}
+/* La página en la que estás queda marcada con un fondo suave, no solo con color. */
+.VPSidebarItem.is-active:not(.collapsible) > .item {
+  position: relative;
+}
+.VPSidebarItem.is-active:not(.collapsible) > .item::before {
+  content: '';
+  position: absolute;
+  inset: 2px -10px;
+  border-radius: 8px;
+  background: var(--vp-c-brand-soft);
+  z-index: -1;
+}
+.VPSidebar .group + .group {
+  border-top-color: transparent;
+}
+
+/* ---------- Tablas ---------- */
+/* Bordes redondeados, encabezado con fondo y solo líneas horizontales: se leen más fácil. */
+.vp-doc table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: var(--fde-radius);
+  border-collapse: separate;
+  border-spacing: 0;
+}
+.vp-doc tr {
+  border-top: none;
+  background: transparent !important;
+}
+.vp-doc th,
+.vp-doc td {
+  border: none;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.vp-doc tr:last-child td {
+  border-bottom: none;
+}
+.vp-doc th {
+  background: var(--vp-c-bg-soft);
+  font-size: 13px;
+  color: var(--vp-c-text-2);
+}
+.vp-doc tbody tr:hover td {
+  background: var(--vp-c-default-soft);
+}
+
+/* ---------- Avisos (Nota, Atención, Importante) ---------- */
+/* Una franja de color a la izquierda deja claro de qué tipo es cada aviso. */
+.vp-doc .custom-block {
+  border-left: 3px solid transparent;
+  border-radius: 8px;
+}
+.vp-doc .custom-block.note,
+.vp-doc .custom-block.info {
+  border-left-color: var(--vp-c-text-3);
+}
+.vp-doc .custom-block.tip,
+.vp-doc .custom-block.important {
+  border-left-color: var(--vp-c-brand-2);
+}
+.vp-doc .custom-block.warning {
+  border-left-color: var(--vp-c-warning-2);
+}
+.vp-doc .custom-block.danger,
+.vp-doc .custom-block.caution {
+  border-left-color: var(--vp-c-danger-2);
+}
+.vp-doc .custom-block-title {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ---------- Portada ---------- */
+.VPHero .name {
+  letter-spacing: -0.03em;
+}
+.VPHero .text {
+  letter-spacing: -0.03em;
+  color: var(--vp-c-brand-1);
+}
+.VPHero .tagline {
+  max-width: 640px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.VPFeature .title {
+  font-size: 17px;
+}
+.VPFeature .link-text-value {
+  color: var(--vp-c-brand-1);
+}
+/* El texto del README en la portada: angosto y centrado, como una página normal. */
+.VPHome .vp-doc {
+  max-width: 760px;
+  margin: 0 auto;
+  padding-top: 40px;
+}
+/* El título, la intro y la tabla «Por dónde empezar» del README ya aparecen arriba
+   (encabezado y tarjetas), así que no se repiten. En GitHub se siguen viendo. */
+.VPHome .vp-doc h1:first-child,
+.VPHome .vp-doc h1:first-child + p,
+.VPHome .vp-doc h1:first-child + p + p,
+.VPHome .vp-doc #por-donde-empezar,
+.VPHome .vp-doc #por-donde-empezar + table {
+  display: none;
 }
 
 /* Los callouts de GitHub ya usan las clases custom-block de VitePress. */
 .vp-doc .custom-block.github-alert {
   margin-top: 16px;
-}
-
-.vp-doc table {
-  display: block;
-  overflow-x: auto;
 }
 
 /* Cada página ya trae su propio «Anterior / Siguiente» al pie (también se ve en GitHub):
