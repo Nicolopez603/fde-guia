@@ -2,7 +2,7 @@
 
 # Diálogo modelo: «The app is slow, can you fix it?»
 
-Calentamiento de la [consigna de nivel 1](../ejercicios/nivel-1/07-restate-app-lenta.md). Plantilla: permiso para preguntar → unas pocas preguntas → restate → un next step con fecha. En inglés. El stakeholder es inventado.
+Calentamiento de la [consigna de nivel 1](../ejercicios/nivel-1/07-restate-app-lenta.md). Plantilla: permiso para preguntar → unas pocas preguntas → restate → un próximo paso con fecha. En inglés. El stakeholder es inventado.
 
 > [!NOTE]
 > **Calentamiento inventado.** No es un cliente real ni un empleador. No hay métricas: no las inventes en inglés tampoco.
@@ -12,7 +12,7 @@ Calentamiento de la [consigna de nivel 1](../ejercicios/nivel-1/07-restate-app-l
 
 ## Qué evalúan
 
-Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». En un loop FDE, esta conversación es el primer filtro de cliente: calma, preguntas, un paso siguiente fechado. El inglés puede ser B2; no hace falta que sea perfecto.
+Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». En una entrevista de FDE, esta conversación es el primer filtro de cliente: calma, preguntas, un paso siguiente fechado. El inglés puede ser B2; no hace falta que sea perfecto.
 
 ## El diálogo
 
@@ -45,7 +45,7 @@ Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». E
 - Pide permiso y no diseña en la primera línea.
 - Traduce «slow» a quién, qué pantalla, desde cuándo, cómo se mide.
 - Restate con la corrección incluida («no es toda la app»).
-- Un next step con dueño implícito (vos), un entregable (perfil de 3 pantallas) y una fecha (viernes).
+- Un próximo paso con dueño implícito (vos), un entregable (perfil de 3 pantallas) y una fecha (viernes).
 - No promete el fix de la semana ni inventa un SLA.
 - Cierra con el acuerdo por escrito.
 

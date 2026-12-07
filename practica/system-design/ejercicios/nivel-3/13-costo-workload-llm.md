@@ -86,7 +86,7 @@ En system design FDE, si podés hablar de costo, latencia y falla del modelo com
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntar de quién es el número y qué ruta lo mueve.
 2. Medir: tokens y calls por ruta; si el contexto del worker crece.

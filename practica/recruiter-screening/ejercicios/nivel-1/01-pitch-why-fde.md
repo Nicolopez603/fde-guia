@@ -1,14 +1,14 @@
-[fde](../../../../README.md) › [Práctica](../../../README.md) › [Recruiter screening](../../README.md) › [Nivel 1 — Básico](../../README.md#nivel-1) › **01. Pitch Why FDE**
+[fde](../../../../README.md) › [Práctica](../../../README.md) › [Recruiter screening](../../README.md) › [Nivel 1 — Básico](../../README.md#nivel-1) › **01. Presentación corta**
 
-# Pitch Why FDE, 60–90 s
+# Presentación corta: por qué querés ser FDE (60–90 s)
 
-Práctica del pitch de entrada al screen. El texto no es un enunciado oficial de una empresa; las preguntas vecinas sí están citadas en el banco.
+Un *pitch* es una presentación corta y ensayada de vos mismo. Esta es la que vas a usar al principio de la primera llamada con un recruiter. La consigna es inventada para practicar; las preguntas parecidas que sí hicieron las empresas están en el [banco de preguntas](../../../../entrevistas/preguntas-reales.md).
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
 ## Contexto del cliente
 
-Los primeros minutos de un screen con recruiter (a veces un ingeniero, 15 min en un relato de Palantir Londres). Te piden que te presentes o «why this role».
+Son los primeros minutos de la llamada inicial con la empresa (el *screening*). Suele hacerla un recruiter, aunque en un relato de Palantir en Londres la hizo un ingeniero y duró 15 minutos. Te piden que te presentes o te preguntan «why this role?» (¿por qué este puesto?).
 
 ## Para entender la consigna
 
@@ -20,47 +20,52 @@ Los primeros minutos de un screen con recruiter (a veces un ingeniero, 15 min en
 
 ## El pedido
 
-Grabate tu pitch, 60–90 s, en español y en inglés. Una toma de 45 s por si te cortan. Sin métricas no confirmadas.
+Grabate presentándote en 60 a 90 segundos, en español y en inglés. Grabá también una versión de 45 segundos, por si te cortan antes. No uses números que no puedas respaldar.
 
 ## Requisitos
 
-Quién sos, un arco FDE-like, por qué este tipo de rol, una razón específica si hay empresa. Que el recruiter pueda repetirlo adentro.
+- **Quién sos**, en una frase.
+- **Una historia breve de tu carrera** que muestre experiencias parecidas a las de un FDE: trabajar con clientes o usuarios, y escribir código que llegó a producción.
+- **Por qué te interesa este tipo de puesto.**
+- **Una razón concreta para esa empresa**, si ya sabés cuál es.
+
+La prueba final: que el recruiter pueda repetir tu presentación con sus palabras cuando le hable de vos al equipo.
 
 ## Restricciones
 
-60–90 s. Sin PII. No recites el CV.
+Entre 60 y 90 segundos. Sin datos privados de clientes o empleadores. No leas tu CV en voz alta.
 
 ## Preguntas que deberías hacer
 
-- ¿Ya nombraron la empresa, o es un screen genérico de una agencia?
+- ¿Ya sé para qué empresa es, o me llama una agencia que todavía no la nombró?
 
 ## Qué suele evaluar el entrevistador
 
-Un criterio habitual: que quieran conocerte más y que el proceso siga. En FDE, alineación con el rol. Un relato de OpenAI (02/2025, Glassdoor 06/04/2025): un screen se cortó por «lacked signals». Llevá el pitch listo.
+Que quieran conocerte más y el proceso siga. En FDE también miran si entendés el puesto y te calza. En un relato de OpenAI (02/2025), la llamada se cortó antes de tiempo y el rechazo dijo «lacked signals» (no mostró señales suficientes). Por eso conviene llevar la presentación lista aunque no te la pidan.
 
 ## Giros y repreguntas
 
-- Corte a los 45 s.
-- «Why not stay where you are?»
+- Te interrumpen a los 45 segundos.
+- «Why not stay where you are?» (¿por qué no te quedás donde estás?)
 
 ## Tiempo
 
-60–90 s (3 tomas).
+60 a 90 segundos por toma. Hacé 3 tomas.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Una historia, no cinco empleos.
-- El recruiter tiene que poder «venderte»: dejale una frase memorable y verdadera.
-- Inglés: si te trabás, reformulá.
+- Contá una historia, no una lista de cinco empleos.
+- El recruiter tiene que poder recomendarte adentro: dejale una frase que se recuerde y que sea verdad.
+- En inglés, si te trabás, decilo de otra forma en vez de buscar la palabra exacta.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Quién sos.
-2. Un arco: de dónde venís, qué hacés hoy y por qué este rol.
+2. Tu recorrido en pocas frases: de dónde venís, qué hacés hoy y por qué este puesto.
 3. Por qué FDE.
 4. Cierre.
 
@@ -71,7 +76,7 @@ Un criterio habitual: que quieran conocerte más y que el proceso siga. En FDE, 
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Ejercicio de [`../README.md`](../../README.md). Vecinas en el banco: «Why you wanted to be FDE?» (Palantir Londres, Glassdoor, 08/2026) e «Interest in FDSE over SWE…» (02/2026). Versión cliente: [`../../cliente-en-ingles/ejercicios/03-pitch-why-fde.md`](01-pitch-why-fde.md). : pitch < 3 min, solo lo relevante (Guía de screening call, leída 27/11/2026).
+**Fuente:** Ejercicio de [`../README.md`](../../README.md). Vecinas en el banco: «Why you wanted to be FDE?» (Palantir Londres, Glassdoor, 08/2026) e «Interest in FDSE over SWE…» (02/2026). Guía de screening: presentación de menos de 3 minutos, solo lo relevante (Guía de screening call, leída 27/11/2026).
 
 **Lo que reporta la fuente:** Este ejercicio es el pitch de 60–90 s. Las preguntas de Palantir están citadas en el banco; no hay un script oficial de 90 s.
 

@@ -57,7 +57,7 @@ Alineación con la misión y con el rol. En el loop, un candidato quedó afuera 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Why Palantir (específico).
 2. Why FDSE vs. SWE.

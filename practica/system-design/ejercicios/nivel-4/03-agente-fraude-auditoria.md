@@ -47,7 +47,7 @@ Funcionales (el recorte de permisos y el audit trail están inspirados en Agenti
 - ACL: no todos ven las mismas cuentas o sociedades.
 - Audit trail de cada decisión: inputs, tools, versión de reglas o prompt, y quién aprobó.
 
-No funcionales: no perder una alerta; poder reconstruir un caso meses después; no filtrar PII en logs de más; tiempo de respuesta útil para un analista que tiene la alerta abierta.
+No funcionales: no perder una alerta; poder reconstruir un caso meses después; no filtrar datos personales en logs de más; tiempo de respuesta útil para un analista que tiene la alerta abierta.
 
 ## Restricciones
 
@@ -73,7 +73,7 @@ En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo
 ## Giros y repreguntas
 
 - Auditoría pide el rastro de una decisión de hace 90 días: ¿qué les mostrás?
-- Giro de práctica (*inventado*): legal no deja enviar PII a un LLM de un proveedor externo. ¿Cómo cambia el diseño?
+- Giro de práctica (*inventado*): legal no deja enviar datos personales a un LLM de un proveedor externo. ¿Cómo cambia el diseño?
 - Giro (*inventado*): el modelo se pone más agresivo y suben los bloqueos. ¿Cómo lo detectás y cómo volvés atrás?
 
 ## Tiempo
@@ -92,7 +92,7 @@ En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar métricas (falsos + / −) y si hay escritura en el piloto (no).
 2. Flujo: alerta → contexto (tools de lectura) → borrador → cola de aprobación → (después) write.

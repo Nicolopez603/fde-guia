@@ -56,7 +56,7 @@ Alineación rol + misión + sector. Ver loop de Palantir.
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. FDSE vs. SWE.
 2. La empresa.

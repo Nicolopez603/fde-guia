@@ -68,7 +68,7 @@ No funcionales: explicar complejidad; no mutar el input si no hace falta.
 - El único signo de puntuación es `.` al final de cada oración.
 - Tiempo objetivo: O(n) o O(n log k) por el sort de la salida, con n = largo del string.
 
-Timer de la ronda: 25–35 min si hay un segundo problema. En Palantir el tiempo es estricto (a uno lo sacaron a los 30 min, según el loop).
+Cronometrá la ronda: 25–35 min si hay un segundo problema. En Palantir el tiempo es estricto (a uno lo sacaron a los 30 min, según el loop).
 
 ## Preguntas que deberías hacer
 
@@ -100,7 +100,7 @@ El relato solo marca el tema (strings en un screen Karat). En esta ronda: códig
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Repetir enunciado + un ejemplo.
 2. Fuerza bruta (contar en un mapa).

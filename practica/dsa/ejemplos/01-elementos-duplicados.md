@@ -5,7 +5,7 @@
 Calentamiento de la [consigna de nivel 1](../ejercicios/nivel-1/11-elementos-duplicados.md). Enunciado inventado: dado un arreglo `nums` de enteros, devolver `True` si algún valor aparece al menos dos veces, si no `False`. Se parece a «Contains Duplicate»; no lo presentes como pregunta oficial de una empresa.
 
 > [!NOTE]
-> **Calentamiento inventado.** Sirve para el formato (ejemplo, fuerza bruta, enfoque, bordes, complejidad), no para afirmar que un loop FDE lo pregunta así.
+> **Calentamiento inventado.** Sirve para el formato (ejemplo, fuerza bruta, enfoque, bordes, complejidad), no para afirmar que una entrevista real de FDE lo pregunta así.
 
 > [!WARNING]
 > **Spoiler.** Intentá el problema en 15–20 min, en un editor simple o un doc, antes de mirar el set.

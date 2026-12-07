@@ -22,7 +22,7 @@ sequenceDiagram
   V->>O: Discovery + modelo mínimo
   Note over O,V: giro alrededor del minuto 20
   O->>V: Nuevo requisito / restricción
-  V->>O: Restate del cambio + ajuste + next step
+  V->>O: Restate del cambio + ajuste + próximo paso
 
 ```
 
@@ -33,11 +33,11 @@ sequenceDiagram
 
 ## El pedido
 
-En inglés: discovery, un modelo simple (entidades, restricciones), y cuando llegue el giro, incorporarlo sin empezar de cero. Plantilla: listen → restate → options → next step.
+En inglés: discovery, un modelo simple (entidades, restricciones), y cuando llegue el giro, incorporarlo sin empezar de cero. Plantilla: listen → restate → options → próximo paso.
 
 ## Requisitos
 
-Antes del giro: aclarar objetivo, urgencia vs. departamento, qué datos hay. Después del giro: reformular el cambio, decir qué se mantiene y qué no, proponer un ajuste y un next step. Sin inventar un HIS real.
+Antes del giro: aclarar objetivo, urgencia vs. departamento, qué datos hay. Después del giro: reformular el cambio, decir qué se mantiene y qué no, proponer un ajuste y un próximo paso. Sin inventar un HIS real.
 
 ## Restricciones
 
@@ -72,12 +72,12 @@ La fuente: decomposición + cambio de requisitos. En esta ronda, además, si te 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Discovery y restate.
 2. Modelo mínimo.
 3. Giro: restate + impacto.
-4. Opciones y next step.
+4. Opciones y próximo paso.
 
 </details>
 

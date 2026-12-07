@@ -57,7 +57,7 @@ El loop: alineación real, no eslóganes. Ver [plantilla](../../README.md).
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Why Anthropic (específico).
 2. Un nervio de la IA, con un ejemplo.
@@ -72,7 +72,7 @@ El loop: alineación real, no eslóganes. Ver [plantilla](../../README.md).
 
 **Fuente:** Banco: «¿Conocés Anthropic? ¿Usás Claude? ¿Por qué Anthropic? ¿Qué te pone nervioso de la IA?» — Anthropic, rol vecino no técnico, Glassdoor, 07/2026. Esta ronda suma «¿Cómo usás los modelos día a día?» como parte del mismo ejercicio. Glassdoor Anthropic FDE (también en el loop, 18/03/2026): [glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-…](https://www.glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-Interview-Questions-EI_IE8109027.0,9_KO10,35.htm). El loop avisa que se puede reprobar: por qué Anthropic de verdad, no «Claude es bueno».
 
-**Lo que reporta la fuente:** Las preguntas citadas en el banco (rol vecino, 07/2026). No son, por sí solas, prueba de que el loop FDE use el mismo texto; el loop de FDE sí marca alineación y un screen reprobable.
+**Lo que reporta la fuente:** Las preguntas citadas en el banco (rol vecino, 07/2026). No son, por sí solas, prueba de que el proceso de FDE use el mismo texto; el loop de FDE sí marca alineación y un screen reprobable.
 
 > [!WARNING]
 > Usá una situación real tuya (un proyecto, un incidente, un equipo), **sin datos de terceros** y sin cifras que no puedas respaldar. Si no tenés un número firme, contá el resultado sin cifra.

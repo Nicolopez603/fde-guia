@@ -59,7 +59,7 @@ flowchart LR
 
 ## Qué suele evaluar el entrevistador
 
-En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, exclusiones y un next step. Acá se suma si el *done* es verificable y si no te dejás empujar al agente del demo cuando un recorte más chico llega al mismo destino. No invento una rúbrica de empresa.
+En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, exclusiones y un próximo paso. Acá se suma si el *done* es verificable y si no te dejás empujar al agente del demo cuando un recorte más chico llega al mismo destino. No invento una rúbrica de empresa.
 
 ## Giros y repreguntas
 
@@ -82,7 +82,7 @@ En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntas de destino, flujo actual (planilla, export, chats) y frontera de IT.
 2. Reformular el destino en una frase del cliente.

@@ -10,7 +10,7 @@ Si podés escribir código correcto bajo tiempo, comunicar mientras pensás, y u
 2. [Two Sum](ejercicios/nivel-1/12-two-sum.md)
 3. [Paréntesis válidos](ejercicios/nivel-1/13-parentesis-validos.md)
 
-Son calentamientos inventados (tipo NeetCode easy), no un enunciado de un loop FDE. Hay una [solución explicada](ejemplos/01-elementos-duplicados.md) del primero (spoiler).
+Son calentamientos inventados (tipo NeetCode easy), no una consigna de una entrevista real de FDE. Hay una [solución explicada](ejemplos/01-elementos-duplicados.md) del primero (spoiler).
 
 ## Ruta (nivel 1 → 4)
 

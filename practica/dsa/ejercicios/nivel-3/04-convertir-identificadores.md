@@ -86,7 +86,7 @@ El relato destaca el *después*: aplicar la función a una migración real. Pesa
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Tokens + ejemplos.
 2. Implementar convert.

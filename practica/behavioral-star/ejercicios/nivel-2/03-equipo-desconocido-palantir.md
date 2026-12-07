@@ -19,7 +19,7 @@ Te preguntan por una vez que entraste a un equipo (o a un cliente) que no conoc�
 
 ## El pedido
 
-STAR de 2–3 min, español e inglés. Mostrá cómo agarraste contexto, qué pediste, y un resultado concreto. Sin PII.
+STAR de 2–3 min, español e inglés. Mostrá cómo agarraste contexto, qué pediste, y un resultado concreto. Sin datos personales.
 
 ## Requisitos
 
@@ -55,7 +55,7 @@ Si entrás en frío sin bloquearte y sin pisar a la gente que ya está. [Plantil
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 S: el equipo o el cliente, en una frase.
 T: qué te pedían sin que conocieras el terreno.

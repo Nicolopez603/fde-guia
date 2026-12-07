@@ -43,7 +43,7 @@ Situación concreta; qué te pedían a vos; qué dijiste y qué ofreciste en su 
 
 ## Qué suele evaluar el entrevistador
 
-Si podés decir que no sin pelear el ego, si el no llega temprano, si está atado al objetivo del otro y no solo a tu preferencia, y si el acuerdo no se evaporó en el chat. En un loop FDE esto puede aparecer en una ronda técnica, no solo en un bloque «behavioral». No invento rúbrica de empresa.
+Si podés decir que no sin pelear el ego, si el no llega temprano, si está atado al objetivo del otro y no solo a tu preferencia, y si el acuerdo no se evaporó en el chat. En una entrevista de FDE esto puede aparecer en una ronda técnica, no solo en un bloque «behavioral». No invento rúbrica de empresa.
 
 ## Giros y repreguntas
 
@@ -65,7 +65,7 @@ Si podés decir que no sin pelear el ego, si el no llega temprano, si está atad
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 S: quién era el stakeholder y qué estaba en vuelo.
 T: qué te pedían que excedía el alcance o se alejaba del destino.

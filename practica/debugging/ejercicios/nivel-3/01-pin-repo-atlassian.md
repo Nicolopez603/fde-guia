@@ -72,7 +72,7 @@ En el relato es extensión + tests en código ajeno, con IA. La [plantilla de de
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Correr tests y reproducir.
 2. Fix del cambio de PIN.

@@ -39,7 +39,7 @@ El compañero abre con: «We need an agent that handles the whole leave workflow
 
 - Priorizá en voz alta: qué entra esta semana, qué no.
 - El plan para el compañero incluye cómo sabrías que mejoró (un chequeo simple, no un laboratorio).
-- El plan para el cliente es el mismo, dicho sin despiece interno, con un next step.
+- El plan para el cliente es el mismo, dicho sin despiece interno, con un próximo paso.
 - Cuando cambie la prioridad, ajustá el recorte; no empieces de cero.
 
 ## Restricciones
@@ -63,7 +63,7 @@ A mitad de la fase cliente, la jefa dice: «Forget the full workflow. I just nee
 
 ## Tiempo
 
-**25 min.** Más o menos: 8 min con el compañero (preguntas + recorte técnico), cambio de registro, 12 min con el cliente, 5 min para cerrar el next step.
+**25 min.** Más o menos: 8 min con el compañero (preguntas + recorte técnico), cambio de registro, 12 min con el cliente, 5 min para cerrar el próximo paso.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -75,7 +75,7 @@ A mitad de la fase cliente, la jefa dice: «Forget the full workflow. I just nee
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntar flujo actual, volumen aproximado (si te lo dan) y qué está prohibido tocar.
 2. Recorte de esta semana vs. un segundo tramo.
@@ -98,7 +98,7 @@ A mitad de la fase cliente, la jefa dice: «Forget the full workflow. I just nee
 
 **Fase 2 — cliente (min 8–20).** Hablá como alguien que no quiere oír de modelos. Preguntá: «So the bot will just… do the whole process?» A mitad de esta fase, el giro: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.» Si el candidato promete aprobación automática, pedí: «What happens when it's wrong?»
 
-**Cierre (min 20–25).** «What's the next step, and how will I know it worked?» Si el plan no tiene un chequeo que RR.HH. pueda ver, insistí una vez y cortá.
+**Cierre (min 20–25).** «What's the próximo paso, and how will I know it worked?» Si el plan no tiene un chequeo que RR.HH. pueda ver, insistí una vez y cortá.
 
 **Qué anotar.** ¿Priorizó en voz alta? ¿El recorte de la semana es el mismo en las dos fases? ¿Ajustó al giro sin tirar todo?
 

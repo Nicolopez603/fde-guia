@@ -55,7 +55,7 @@ Criterio bajo presión y si podés discrepar sin ser un riesgo. Ver [plantilla S
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 S: la regla y el contexto.
 T: el conflicto.

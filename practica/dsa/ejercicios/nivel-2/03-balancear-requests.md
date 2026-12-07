@@ -91,7 +91,7 @@ El relato solo nombra el tema. Pesan aclarar el sticky, un criterio correcto y l
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar sticky vs. no.
 2. Caso sin sticky.

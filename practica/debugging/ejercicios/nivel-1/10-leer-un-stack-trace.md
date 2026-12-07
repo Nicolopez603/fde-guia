@@ -67,7 +67,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Leer el stack. 2. Repro mínimo. 3. Fix. 4. Causa raíz.
 
@@ -76,14 +76,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Calentamiento inventado de esta ronda. No es un relato FDE. Prepara el músculo que después usás en el notebook o en un repo ajeno.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

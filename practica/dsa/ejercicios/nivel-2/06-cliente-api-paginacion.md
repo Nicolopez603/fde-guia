@@ -84,7 +84,7 @@ El tema es un cliente usable, no un one-liner. Pesan errores y la extensión sin
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Contrato de la API.
 2. fetch_all + retries.

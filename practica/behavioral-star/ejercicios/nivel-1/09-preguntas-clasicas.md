@@ -2,7 +2,7 @@
 
 # Clásicas: tell me about yourself, fortaleza y debilidad, conflicto, fracaso, liderazgo
 
-Set de práctica de las preguntas clásicas de un screen. No son, por sí solas, un loop FDE, pero aparecen (con otras palabras) en casi cualquier screen.
+Set de práctica de las preguntas clásicas de un screen. No son, por sí solas, una entrevista real de FDE, pero aparecen (con otras palabras) en casi cualquier screen.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,7 +28,7 @@ Tell me about yourself: < 3 min, relevante al rol. Fortaleza con ejemplo. Debili
 
 ## Restricciones
 
-2–3 min por historia. Sin PII.
+2–3 min por historia. Sin datos personales.
 
 ## Preguntas que deberías hacer
 
@@ -58,7 +58,7 @@ Una sesión de 45–60 min para las cinco, o una por día.
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Pitch de 90 s.
 2. Fortaleza + debilidad.

@@ -5,7 +5,7 @@
 Calentamiento de 15–20 min, el mismo clásico de la [consigna de nivel 1](../ejercicios/nivel-1/11-acortador-urls.md). Objetivo: un MVP que se pueda dibujar y defender, no un diseño de Twitter.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. El diagrama de abajo **es la solución**; por eso está en `ejemplos/`, no en la consigna.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. El diagrama de abajo **es la solución**; por eso está en `ejemplos/`, no en la consigna.
 
 > [!WARNING]
 > **Spoiler.** Intentá la consigna en 15–20 min, en voz alta y con pizarra, antes de mirar este diseño.

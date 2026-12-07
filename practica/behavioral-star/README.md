@@ -2,7 +2,7 @@
 
 # Behavioral (STAR)
 
-En esta ronda cuentan si tus historias son concretas y tienen un resultado para un cliente o un equipo. En un loop FDE (por ejemplo Palantir) esto puede aparecer en **todas** las rondas técnicas, no solo en un bloque «behavioral».
+En esta ronda cuentan si tus historias son concretas y tienen un resultado para un cliente o un equipo. En una entrevista de FDE (por ejemplo Palantir) esto puede aparecer en **todas** las rondas técnicas, no solo en un bloque «behavioral».
 
 **STAR:** Situation (contexto), Task (qué te pedían a vos), Action (lo que hiciste, ~60% del tiempo), Result (qué cambió). Si una métrica no está confirmada, decí el resultado cualitativo y no inventes el número.
 

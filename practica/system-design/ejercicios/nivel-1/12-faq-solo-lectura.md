@@ -69,7 +69,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Job-to-be-done. 2. Flujo read-only. 3. Eval de 10 preguntas. 4. Fallback.
 
@@ -78,14 +78,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Calentamiento inventado de esta ronda. La idea de «no escribir en el core el día uno» aparece en la [plantilla](../../README.md) y en los casos de fraude/conciliación; acá se practica en chiquito. Intro a system design de apps con LLM, que suele aparecer más adelante en un recorrido de system design.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

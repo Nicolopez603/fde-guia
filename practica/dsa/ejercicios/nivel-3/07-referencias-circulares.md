@@ -85,7 +85,7 @@ El loop lo describe como un grafo con ciclos. Pesan modelar bien y un DFS/Kahn c
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Modelo del grafo.
 2. Ejemplo a mano.

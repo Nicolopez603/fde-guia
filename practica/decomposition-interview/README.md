@@ -30,7 +30,7 @@ Pasá al 3 cuando: en 25 min priorizás en voz alta, le explicás el mismo recor
 
 1. [Avisos de demora (FaroLogística)](ejercicios/nivel-3/02-farologistica-demoras.md)
 
-Pasá al 4 cuando: el cambio de prioridad no te hace tirar el plan entero, y el cliente se va con un next step concreto.
+Pasá al 4 cuando: el cambio de prioridad no te hace tirar el plan entero, y el cliente se va con un próximo paso concreto.
 
 **Nivel 4 — Entrevista FDE.** Dos dolores a la vez y un veto a mitad de ronda. 45 min.
 
@@ -46,7 +46,7 @@ Rúbrica de **práctica de este repo**, no una rúbrica oficial de OpenAI ni de 
 | --- | --- | --- |
 | Priorizar | Decís qué entra esta semana, qué queda afuera, y por qué | Querés resolver todo, o no decís el recorte en voz alta |
 | Compañero de equipo | Hablás de trade-offs, evals, riesgos y un recorte técnico | Te vas a un diseño enorme, o no decís cómo sabrías que funciona |
-| Cliente | Misma idea, en su idioma; un next step con dueño y fecha | Jerga, o un plan que el cliente no podría repetir |
+| Cliente | Misma idea, en su idioma; un próximo paso con dueño y fecha | Jerga, o un plan que el cliente no podría repetir |
 | Giro | Reformulás y ajustás; no tirás todo | Te trabás, o prometés lo que el giro acaba de prohibir |
 
 ### Las 7 señales de la guía externa
@@ -70,7 +70,7 @@ El consejo de prep de Colin, en el mismo artículo, es más amplio que esta rond
 1. **Aclarar (unos minutos):** quién duele, cómo lo hacen hoy, qué es éxito esta semana, qué está fuera. No propongas un dashboard ni una solución en los primeros dos minutos (antipatrón de la [guía de *decomposition*](https://github.com/pingananth/fde-decomp-interview-guide); ver [arriba](#las-7-señales-de-la-guía-externa)).
 2. **Recorte:** una primera versión; qué no se toca.
 3. **Fase compañero:** el cómo (flujo, tools, dónde entra un humano, cómo lo medís).
-4. **Cambio de registro:** el mismo plan, sin el despiece interno, con un next step.
+4. **Cambio de registro:** el mismo plan, sin el despiece interno, con un próximo paso.
 5. **Si te cambian la prioridad:** repetí el destino, ajustá el recorte, no reescribas todo.
 
 Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).

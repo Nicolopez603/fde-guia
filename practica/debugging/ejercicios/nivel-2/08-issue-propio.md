@@ -18,7 +18,7 @@ Un issue abierto (o uno que recuerdes) de un repo tuyo. **Sin commitear secretos
 flowchart LR
   Repo["Repo tuyo\n(anonimizado)"] --> Issue["Issue / síntoma"]
   Issue --> Vos["Vos, 30-45 min\ncomo si fuera una ronda"]
-  Vos --> Log["Log de la ronda\nsin secretos ni PII"]
+  Vos --> Log["Log de la ronda\nsin secretos ni datos personales"]
 
 ```
 
@@ -33,7 +33,7 @@ En 30–45 min, reproducí, aislá, arreglá o proponé un plan, y llená el [lo
 
 ## Requisitos
 
-Un repro; una causa raíz en una frase; un fix o un plan; nada de PII en el log.
+Un repro; una causa raíz en una frase; un fix o un plan; nada de datos personales en el log.
 
 ## Restricciones
 
@@ -50,7 +50,7 @@ Es un simulacro: aplicá la [plantilla](../../README.md). No es una ronda de una
 
 ## Giros y repreguntas
 
-Si no llega el fix, el entregable es el diagnóstico y el next step, no un rewrite.
+Si no llega el fix, el entregable es el diagnóstico y el próximo paso, no un rewrite.
 
 ## Tiempo
 
@@ -65,7 +65,7 @@ Si no llega el fix, el entregable es el diagnóstico y el next step, no un rewri
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Sintoma y repro (anonimizado).
 2. Hipótesis.
@@ -77,14 +77,14 @@ Si no llega el fix, el entregable es el diagnóstico y el next step, no un rewri
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (práctica general, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (práctica general, no sale de una entrevista real de FDE).
 
 **Fuente:** Lista de ejercicios de esta ronda en [`../README.md`](../../README.md). No hay empresa atrás.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es práctica general de este repo.
 
 > [!NOTE]
-> Práctica general, no una pregunta reportada en un loop FDE.
+> Práctica general, no una pregunta reportada en una entrevista de FDE.
 
 > [!WARNING]
 > Sin secretos, sin datos de pacientes, sin contactos de terceros.

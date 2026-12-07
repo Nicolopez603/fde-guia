@@ -20,7 +20,7 @@ sequenceDiagram
   participant V as Vos
   G->>V: A bank wants to improve its VIP contact service lines. What would you do?
   V->>G: 10 min solo preguntas y restate
-  V->>G: 5 min: dos opciones + next step
+  V->>G: 5 min: dos opciones + próximo paso
 
 ```
 
@@ -31,7 +31,7 @@ sequenceDiagram
 
 ## El pedido
 
-En **inglés**, 15 min: los primeros 10 solo preguntas y reformulación; los últimos 5, dos opciones y un next step. Usá la [plantilla](../../README.md): listen → restate → options → next step. No diseñes un call center entero en el pizarrón.
+En **inglés**, 15 min: los primeros 10 solo preguntas y reformulación; los últimos 5, dos opciones y un próximo paso. Usá la [plantilla](../../README.md): listen → restate → options → próximo paso. No diseñes un call center entero en el pizarrón.
 
 ## Requisitos
 
@@ -69,17 +69,17 @@ El relato de Estambul: aclarar un caso vago con preguntas, paso a paso. En esta 
 
 - Empezá por el dolor y el KPI, no por un IVR.
 - Restate: «If I understand correctly, VIP callers wait X, and the risk is Y.»
-- Cerrá con un next step fechado: «I'll come back on Friday with a one-page scope.»
+- Cerrá con un próximo paso fechado: «I'll come back on Friday with a one-page scope.»
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Open + permiso para preguntar.
 2. 10 min de discovery (VIP, dolor, KPI, hoy, restricciones).
 3. Restate.
-4. Dos opciones (piloto vs. alcance ancho) y un next step.
+4. Dos opciones (piloto vs. alcance ancho) y un próximo paso.
 
 </details>
 

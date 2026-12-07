@@ -76,7 +76,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Ejemplo. 2. Stack + mapa de pares. 3. Bordes.
 
@@ -85,14 +85,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Práctica general. Stacks & Queues. [NeetCode](https://neetcode.io/roadmap), Stack. No es un enunciado FDE de este repo.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

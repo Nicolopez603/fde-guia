@@ -72,7 +72,7 @@ Criterios de [esta ronda](../../README.md). En un FDE, un cliente que explota en
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Interfaz del cliente.
 2. Paginación + retries.

@@ -1,8 +1,8 @@
 [fde](../../../../README.md) › [Práctica](../../../README.md) › [Cliente en inglés](../../README.md) › [Nivel 1 — Básico](../../README.md#nivel-1) › **07. Restate: la app está lenta**
 
-# Calentamiento: «the app is slow» — listen, restate, next step (5–8 min)
+# Calentamiento: «the app is slow» — listen, restate, próximo paso (5–8 min)
 
-Role-play inventado y corto para entrenar la plantilla en inglés, con un dolor vago de una frase. No es un loop FDE.
+Role-play inventado y corto para entrenar la plantilla en inglés, con un dolor vago de una frase. No es una entrevista real de FDE.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -21,7 +21,7 @@ sequenceDiagram
   C->>V: The app is slow, can you fix it?
   V->>C: Preguntas (qué, para quién, desde cuándo, métrica)
   C->>V: Más contexto
-  V->>C: Restate + next step fechado
+  V->>C: Restate + próximo paso fechado
 
 ```
 
@@ -32,11 +32,11 @@ sequenceDiagram
 
 ## El pedido
 
-No ofrezcas una solución en el minuto uno. Preguntá qué es «slow», para quién, desde cuándo, cómo lo miden. Restate. Un next step (por ejemplo, un perfil de las 3 pantallas peores, el viernes). En inglés.
+No ofrezcas una solución en el minuto uno. Preguntá qué es «slow», para quién, desde cuándo, cómo lo miden. Restate. Un próximo paso (por ejemplo, un perfil de las 3 pantallas peores, el viernes). En inglés.
 
 ## Requisitos
 
-Un restate de 2–4 frases; una métrica pedida (p95, una pantalla, un usuario); un next step con dueño y fecha. Sin un rediseño de infra.
+Un restate de 2–4 frases; una métrica pedida (p95, una pantalla, un usuario); un próximo paso con dueño y fecha. Sin un rediseño de infra.
 
 ## Restricciones
 
@@ -70,7 +70,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Permiso para preguntar. 2. 4 preguntas. 3. Restate. 4. Next step.
 
@@ -82,17 +82,17 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
-**Fuente:** Calentamiento inventado. La [plantilla](../../README.md): listen → restate → options → next step. Primero en español si te trabás, después solo en inglés.
+**Fuente:** Calentamiento inventado. La [plantilla](../../README.md): listen → restate → options → próximo paso. Primero en español si te trabás, después solo en inglés.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 
 ---
 
-[← Anterior: Cliente en inglés](../../README.md) · [Siguiente → Pitch Why FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md)
+[← Anterior: Cliente en inglés](../../README.md) · [Siguiente → Presentación corta: por qué FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md)

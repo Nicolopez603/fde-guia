@@ -23,7 +23,7 @@ flowchart TB
 
 ### Videos
 
-1. **[Contains Duplicate - Leetcode 217 - Python](https://www.youtube.com/watch?v=3OamzN90kPg&t=75s)** (EN, ~7 min). NeetCode. Empieza en 01:15 (`t=75s`), capítulo «Drawing Explanation». Mismo tipo de problema (¿hay un valor repetido?). No es el enunciado de un loop FDE.
+1. **[Contains Duplicate - Leetcode 217 - Python](https://www.youtube.com/watch?v=3OamzN90kPg&t=75s)** (EN, ~7 min). NeetCode. Empieza en 01:15 (`t=75s`), capítulo «Drawing Explanation». Mismo tipo de problema (¿hay un valor repetido?). No es el enunciado de una entrevista real de FDE.
 2. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». El mapa de valores también aparece en otros easy de hashing. No es esta consigna.
 
 ## El pedido
@@ -75,7 +75,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Ejemplo. 2. Fuerza bruta. 3. Set. 4. Complejidad.
 
@@ -87,14 +87,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Práctica general. Referencias: [NeetCode Roadmap](https://neetcode.io/roadmap) (Arrays & Hashing) y un set de 20 LeetCode easy en Python. Se parece a «Contains Duplicate»; **no lo presentes como enunciado oficial de una empresa**.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

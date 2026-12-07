@@ -9,7 +9,7 @@ Si podés diseñar un sistema con requisitos funcionales y no funcionales (escal
 1. [Acortador de URLs (15–20 min)](ejercicios/nivel-1/11-acortador-urls.md)
 2. [FAQ con RAG de solo lectura (20–25 min)](ejercicios/nivel-1/12-faq-solo-lectura.md)
 
-Son calentamientos inventados, no un enunciado de un loop FDE. El [diseño resuelto del acortador](ejemplos/01-acortador-urls.md) tiene el diagrama de la **solución** (spoiler; intentá la consigna antes). El walkthrough de conciliación financiera, más enterprise, está en [case study](../case-study/ejemplos/01-conciliacion-finanzas.md).
+Son calentamientos inventados, no una consigna de una entrevista real de FDE. El [diseño resuelto del acortador](ejemplos/01-acortador-urls.md) tiene el diagrama de la **solución** (spoiler; intentá la consigna antes). El ejemplo resuelto de conciliación financiera, más enterprise, está en [case study](../case-study/ejemplos/01-conciliacion-finanzas.md).
 
 ## Ruta (nivel 1 → 4)
 
@@ -61,7 +61,7 @@ Pasá cuando: dos simulacros cronometrados cubren permisos, evals y un rollout c
 6. Observabilidad (traces) y riesgos (loops, alucinación, costo).
 7. Rollout: piloto, no escritura en sistemas core el día uno.
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (System design LLM). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
+Preguntas que reportaron los candidatos: [banco de preguntas](../../entrevistas/preguntas-reales.md) (System design LLM). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

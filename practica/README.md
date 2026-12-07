@@ -9,6 +9,8 @@ Acá se **practica** cada tipo de ronda, no solo se lee. Cada ronda tiene:
 - **Un ejemplo resuelto** en la mayoría, marcado como spoiler: hacé el ejercicio antes de abrirlo.
 - **Materiales** para estudiar esa ronda.
 
+Si aparece una palabra en inglés que no conocés (screen, discovery, rollout…), está en el [glosario](../rol/glosario.md).
+
 ## Las 9 rondas
 
 | Ronda | En una frase | Empezá por | Ejemplo resuelto |

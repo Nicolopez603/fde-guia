@@ -68,7 +68,7 @@ La fuente solo dice el formato. En FDE pesa no bloquearse en un repo ajeno y no 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. README + repro + stack.
 2. Mapa de 5 líneas (dónde vive el módulo).

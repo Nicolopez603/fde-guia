@@ -88,7 +88,7 @@ En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, res
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar tools, fuente de verdad y si hay escritura (no, en el MVP).
 2. Flujo: pregunta → resolver proyecto → recuperar ítems → redactar con citas → (opcional) borrador de follow-up.

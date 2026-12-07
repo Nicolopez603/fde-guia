@@ -88,10 +88,11 @@ Y cuatro para hacerle al entrevistador (guía de FDE Club, 11/2026):
 
 ## Para seguir
 
+- [Glosario](glosario.md): qué significan las palabras en inglés que vas a ver en el sitio y en las entrevistas.
 - [Cómo son las entrevistas](../entrevistas/README.md): qué preguntan las empresas y por qué rechazan.
 - [Videos sobre el rol](../material/README.md#videos-sobre-el-rol): cinco charlas resumidas, de Anthropic a Google.
 - [Libro de O'Reilly](../material/libro-fde-oreilly/README.md): notas de los tres capítulos publicados.
 
 ---
 
-[← Inicio](../README.md) · [Cómo son las entrevistas →](../entrevistas/README.md)
+[← Inicio](../README.md) · [Glosario →](glosario.md)

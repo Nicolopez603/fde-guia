@@ -27,7 +27,7 @@ Pasá al 2 cuando: otra persona podría seguir solo el README y correr los tests
 1. [Cliente de una API](ejercicios/nivel-2/04-api-client-anthropic.md)
 2. [Calidad de código + demo](ejercicios/nivel-2/05-calidad-cognition.md)
 
-Pasá al 3 cuando: el repo corre, el README alcanza, y ensayás un walkthrough de 5 min sin leer el código línea por línea.
+Pasá al 3 cuando: el repo corre, el README alcanza, y ensayás una explicación de 5 min del proyecto sin leer el código línea por línea.
 
 **Nivel 3 — Avanzado.** 4–8 h: elegir features, un agente con tools, observabilidad, y un self-review de 1 h.
 

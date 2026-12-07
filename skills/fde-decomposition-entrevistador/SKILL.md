@@ -25,6 +25,6 @@ Esta skill asume que el material de práctica está a mano (el repo `fde-publico
 - ¿Preguntó antes de proponer? ¿O saltó a una solución?
 - ¿Recortó el alcance, o quiso resolver todo el universo del cliente?
 - ¿El plan tiene un primer paso concreto y un criterio de “esto funcionó”?
-- ¿Cuando habló con el cliente, dejó de lado la jerga y dejó un next step?
+- ¿Cuando habló con el cliente, dejó de lado la jerga y dejó un próximo paso?
 
 No inventes métricas ni un “sí” del cliente que la consigna no permite. Si se traba, hacé una sola pregunta de empujón, no le armes el plan.

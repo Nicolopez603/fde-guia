@@ -90,7 +90,7 @@ Tema de intervalos, según el relato. Pesan el modelo (sweep line o sort + min-h
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Ejemplo a mano (timeline).
 2. Barrido o heap.

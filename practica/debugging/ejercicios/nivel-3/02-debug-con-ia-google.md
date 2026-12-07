@@ -68,7 +68,7 @@ El relato es breve: código ajeno + IA. En FDE (y en este repo) pesa explicar la
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Repro.
 2. Hipótesis (con o sin IA).

@@ -8,7 +8,7 @@ Práctica a partir de un relato de Cognition (09/2026): take-home con la API de 
 
 ## Contexto del cliente
 
-*Inventado para práctica, sin exigir la API de Devin* (puede no estar disponible o no querer usarla). Un entregable corto de calidad: una feature pequeña, tests, README, y un video o un walkthrough de 5 min. Si practicás con otra API de un agente de código, documentalo: no es «lo que Cognition pidió».
+*Inventado para práctica, sin exigir la API de Devin* (puede no estar disponible o no querer usarla). Un entregable corto de calidad: una feature pequeña, tests, README, y un video o un ejemplo resuelto de 5 min. Si practicás con otra API de un agente de código, documentalo: no es «lo que Cognition pidió».
 
 ## Para entender la consigna
 
@@ -70,7 +70,7 @@ El relato destaca el demo corto y el poco plazo. Los criterios de [esta ronda](.
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Alcance mínimo.
 2. Implementar + tests.

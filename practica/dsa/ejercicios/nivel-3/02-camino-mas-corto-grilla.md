@@ -98,7 +98,7 @@ Tema de grafos en Karat, según el banco. Pesan el modelo (grilla → grafo), Di
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Ejemplo a mano.
 2. Modelo: nodos = celdas permitidas, aristas 4-dir, peso = costo del destino (o el del enter).

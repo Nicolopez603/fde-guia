@@ -73,7 +73,7 @@ Criterios de [esta ronda](../../README.md) + lo que Aced atribuye: elección de 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Elegir 2–3 features y un no-goal.
 2. Implementar + tests.

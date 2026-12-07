@@ -105,7 +105,7 @@ Si terminás antes: tests extra, o una nota de complejidad. No empieces un cuart
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Timer visible. 2. P1 completo. 3. P2 completo. 4. P3 (mapa de prefijos). 5. 5 min de revisar bordes.
 

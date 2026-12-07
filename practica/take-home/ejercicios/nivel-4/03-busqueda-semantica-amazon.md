@@ -74,7 +74,7 @@ Criterios de [esta ronda](../../README.md): que corra, README, tests. La fuente 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Dataset estático + 20 queries etiquetadas a mano.
 2. Pipeline (embed + rank + specificity).

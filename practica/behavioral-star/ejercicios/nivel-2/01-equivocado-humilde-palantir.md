@@ -23,7 +23,7 @@ Contá una historia en STAR, 2–3 min, en español y después en inglés. El Re
 
 ## Requisitos
 
-Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); qué cambió; opcional, qué harías distinto. Nada de PII.
+Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); qué cambió; opcional, qué harías distinto. Nada de datos personales.
 
 ## Restricciones
 
@@ -57,7 +57,7 @@ En Palantir el behavioral está en todas las rondas técnicas (loop de este repo
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 S: contexto en una frase.
 T: qué te pedían.

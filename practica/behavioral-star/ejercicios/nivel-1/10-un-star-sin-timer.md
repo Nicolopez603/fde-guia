@@ -27,7 +27,7 @@ Primera persona; el Task es tuyo, no del grupo; las Actions en orden; un Resulta
 
 ## Restricciones
 
-Una historia, no cinco. Sin PII. No inventes un final épico.
+Una historia, no cinco. Sin datos personales. No inventes un final épico.
 
 ## Preguntas que deberías hacer
 
@@ -35,7 +35,7 @@ Una historia, no cinco. Sin PII. No inventes un final épico.
 
 ## Qué suele evaluar el entrevistador
 
-Si se entiende el arco y el Resultado. Un criterio habitual: concreto, en «yo».
+Si se entiende la historia de principio a fin y cuál fue el Resultado. Un criterio habitual: concreto, en «yo».
 
 ## Giros y repreguntas
 
@@ -54,7 +54,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 S / T / A / R / (qué haría distinto).
 
@@ -63,7 +63,7 @@ S / T / A / R / (qué haría distinto).
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Calentamiento inventado. Behavioral I y Storytelling. El set completo es el [ejercicio de clásicas](../nivel-1/09-preguntas-clasicas.md).
 
@@ -73,7 +73,7 @@ S / T / A / R / (qué haría distinto).
 > Sin métricas no confirmadas. Sin datos de terceros.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

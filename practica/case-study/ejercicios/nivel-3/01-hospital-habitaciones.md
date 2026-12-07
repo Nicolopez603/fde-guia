@@ -79,13 +79,13 @@ En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, rest
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntas y métrica.
 2. Entidades y qué no se toca.
 3. Flujo de admisión y casos borde (UTI, aislamiento, alta).
 4. MVP sin escritura en el HIS.
-5. Adaptar al giro; next step.
+5. Adaptar al giro; próximo paso.
 
 </details>
 

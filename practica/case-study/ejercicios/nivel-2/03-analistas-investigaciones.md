@@ -75,7 +75,7 @@ La fuente pide bajar un prompt vago a spec (datos, API, bordes). Es el oficio de
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar expertise, availability y si es auto-assign.
 2. Modelo de datos.

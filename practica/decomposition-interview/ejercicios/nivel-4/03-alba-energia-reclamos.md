@@ -76,7 +76,7 @@ Cambio a cliente a los ~18 min. A los ~28 min: «Legal said we cannot send messa
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntar cuál de los dos dolores es el de esta semana, y qué permite legal hoy.
 2. Recorte: un flujo, un humano en el circuito, el otro dolor afuera.

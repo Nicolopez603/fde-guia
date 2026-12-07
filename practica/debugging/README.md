@@ -15,7 +15,7 @@ Hay una [narración en voz alta y el fix](ejemplos/01-test-rojo-pensamiento-en-v
 
 Los niveles son una ruta de este repo, no una rúbrica de empresa.
 
-**Nivel 1 — Básico.** La plantilla en chiquito: reproducir, aislar, un fix mínimo, un test. 15–20 min. Calentamiento, no un loop FDE.
+**Nivel 1 — Básico.** La plantilla en chiquito: reproducir, aislar, un fix mínimo, un test. 15–20 min. Es un calentamiento: no sale de una entrevista real de FDE.
 
 1. [Test rojo mínimo](ejercicios/nivel-1/09-test-rojo-minimo.md)
 2. [Leer un stack trace](ejercicios/nivel-1/10-leer-un-stack-trace.md)

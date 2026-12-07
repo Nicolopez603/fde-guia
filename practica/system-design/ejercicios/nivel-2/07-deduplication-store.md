@@ -49,7 +49,7 @@ No funcionales: no perder un incidente real agrupándolo mal; latencia baja al c
 
 - Datos: texto ruidoso, idiomas mezclados, pocos IDs compartidos. El volumen del piloto es el de un equipo, no el de todo internet.
 - Latencia: al crear un ticket, una sugerencia de duplicado en menos de 2 s.
-- Compliance: el texto puede tener PII; el índice no se va a un repo público.
+- Compliance: el texto puede tener datos personales; el índice no se va a un repo público.
 - Presupuesto: un tipo de ítem (tickets) en el MVP.
 
 ## Preguntas que deberías hacer
@@ -87,12 +87,12 @@ El relato solo dice «deduplication store, foco en IA». En una ronda FDE de IA 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Definir duplicado y el costo de cada error.
 2. API: insert, lookup, merge, undo.
 3. Pipeline: blocking → score (híbrido) → decisión / humano.
-4. Datos e índices; PII.
+4. Datos e índices; datos personales.
 5. Evals y rollout: sugerir primero, auto-merge después.
 
 </details>

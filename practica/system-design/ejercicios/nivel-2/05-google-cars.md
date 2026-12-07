@@ -85,7 +85,7 @@ En este relato de C3 el foco reportado es clásico: datos, OOP, DB y ACID, no un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar: marketplace de alquiler, reserva en tu sistema vs. cupo del proveedor.
 2. Modelo de datos + clases y adapters.

@@ -55,7 +55,7 @@ Criterio y si podés defender un trade-off. El relato de 09/2026 habla de pregun
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. La regla en una frase.
 2. Caso open.

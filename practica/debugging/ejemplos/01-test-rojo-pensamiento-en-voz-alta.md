@@ -5,7 +5,7 @@
 Calentamiento de 15–20 min, el de la [consigna](../ejercicios/nivel-1/09-test-rojo-minimo.md): una función `slice_first(n, items)` que debería devolver los primeros `n` elementos, y un test que falla por un off-by-one. Sin IA primero. Fix mínimo, no un refactor.
 
 > [!NOTE]
-> **Calentamiento inventado.** El snippet de abajo no viene de un repo de empresa; está armado para que el walkthrough se pueda seguir. La consigna no fijaba el código, solo el síntoma (off-by-one).
+> **Calentamiento inventado.** El snippet de abajo no viene de un repo de empresa; está armado para que el ejemplo resuelto se pueda seguir. La consigna no fijaba el código, solo el síntoma (off-by-one).
 
 > [!WARNING]
 > **Spoiler.** Corré el ejercicio antes de leer el fix.

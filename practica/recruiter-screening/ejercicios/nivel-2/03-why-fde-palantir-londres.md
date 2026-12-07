@@ -56,7 +56,7 @@ Alineación con el rol. En Palantir hay relatos de rechazo por misión. No inven
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Qué entendés por FDE, en una frase.
 2. Un ejemplo tuyo.

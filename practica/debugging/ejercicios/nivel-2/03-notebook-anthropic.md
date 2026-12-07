@@ -69,7 +69,7 @@ El relato solo marca el formato (notebook, Python, open book). Pesan el diagnós
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Run all y ubicar el síntoma.
 2. Aislar la celda.

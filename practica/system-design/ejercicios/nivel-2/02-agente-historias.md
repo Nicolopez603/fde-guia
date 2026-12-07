@@ -87,7 +87,7 @@ En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar: copiloto, no publicación automática; métrica = outline aceptado + menos idas y vueltas.
 2. MVP: brief + outline + un capítulo, con comentarios.

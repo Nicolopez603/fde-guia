@@ -68,7 +68,7 @@ El relato solo nombra el deploy de un ingress. En un FDE DevOps pesa el diagnós
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Sintoma.
 2. Recorrer la cadena.

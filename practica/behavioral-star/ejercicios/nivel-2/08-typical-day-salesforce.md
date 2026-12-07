@@ -55,7 +55,7 @@ Si entendés el rol. No invento rúbrica de Salesforce.
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Semana tipo.
 2. Incendio.

@@ -75,7 +75,7 @@ Decomp Palantir: acotar un sistema enorme, modelar, no perderse en features. La 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Job-to-be-done y recorte.
 2. Entidades y permisos.

@@ -2,7 +2,7 @@
 
 # Calentamiento: Two Sum
 
-El easy clásico de un mapa de complementos. Sigue Arrays & Hashing de NeetCode. Inventado acá como práctica; el enunciado de LeetCode no es de un loop FDE.
+El easy clásico de un mapa de complementos. Sigue Arrays & Hashing de NeetCode. Inventado acá como práctica; el enunciado de LeetCode no es de una entrevista real de FDE.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -23,7 +23,7 @@ flowchart TB
 
 ### Videos
 
-1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de un loop FDE, pero el tipo coincide.
+1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de una entrevista real de FDE, pero el tipo coincide.
 
 ## El pedido
 
@@ -73,7 +73,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Ejemplo a mano. 2. Fuerza bruta. 3. Hash map. 4. Complejidad.
 
@@ -82,14 +82,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
-**Fuente:** Práctica general. [NeetCode Roadmap](https://neetcode.io/roadmap), Arrays & Hashing. Se parece a «Two Sum»; no es una pregunta reportada en un loop FDE de este repo.
+**Fuente:** Práctica general. [NeetCode Roadmap](https://neetcode.io/roadmap), Arrays & Hashing. Se parece a «Two Sum»; no es una pregunta reportada en una entrevista de FDE de este repo.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

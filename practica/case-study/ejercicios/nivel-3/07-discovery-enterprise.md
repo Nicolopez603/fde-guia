@@ -8,7 +8,7 @@ Case / discovery de 45 min a partir de lo que AgenticPrep describe para Anthropi
 
 ## Contexto del cliente
 
-*Inventado para practicar el arco que sí nombra la fuente.* Una empresa de seguros (genérica) quiere «meter IA en operaciones». Hay un workflow de carga de siniestros, un sistema viejo y un equipo de seguridad que todavía no miró esto. No uses datos de un empleador real.
+*Inventado para practicar las etapas que sí nombra la fuente (discovery, piloto, revisión de seguridad, lanzamiento y adopción).* Una empresa de seguros (genérica) quiere «meter IA en operaciones». Hay un workflow de carga de siniestros, un sistema viejo y un equipo de seguridad que todavía no miró esto. No uses datos de un empleador real.
 
 ## Para entender la consigna
 
@@ -39,7 +39,7 @@ Recorré, en este orden, lo que la fuente lista: **discovery del workflow**, **s
 
 ## Restricciones
 
-*Inventadas.* Datos: el sistema de siniestros exporta o tiene API de lectura limitada. Seguridad va a preguntar por PII, logs y si el modelo es externo. Presupuesto: un tipo de siniestro, un equipo.
+*Inventadas.* Datos: el sistema de siniestros exporta o tiene API de lectura limitada. Seguridad va a preguntar por datos personales, logs y si el modelo es externo. Presupuesto: un tipo de siniestro, un equipo.
 
 ## Preguntas que deberías hacer
 
@@ -72,7 +72,7 @@ La fuente arma el caso alrededor de discovery, seguridad y adopción, no de un m
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Workflow actual y dolor.
 2. Scope del piloto (read + draft).

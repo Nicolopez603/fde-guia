@@ -4,7 +4,7 @@
 
 Si podés aclarar un problema vago de cliente **antes** de proponer arquitectura: usuarios, datos, restricciones, MVP, métrica, y adaptarte cuando te cambian los requisitos. En los relatos FDE es la ronda que más se repite como filtro. Un candidato de Anthropic recibió «wanted more discovery depth».
 
-Timer de 45 min. Los primeros **10, solo para preguntar**.
+Cronometrá 45 min. Los primeros **10, solo para preguntar**.
 
 La *decomposition interview* de OpenAI (role-play: primero compañero de equipo, después cliente) es otra ronda, con su propia carpeta: [`../decomposition-interview/`](../decomposition-interview/README.md).
 
@@ -13,7 +13,7 @@ La *decomposition interview* de OpenAI (role-play: primero compañero de equipo,
 1. [Asignar mesas en un restaurante (20–25 min)](ejercicios/nivel-1/09-asignar-mesas.md)
 2. [Priorizar tickets de un soporte L1](ejercicios/nivel-1/10-priorizar-tickets.md)
 
-Son calentamientos inventados. Hay un [walkthrough resuelto](ejemplos/01-conciliacion-finanzas.md) del caso inventado de conciliación financiera (spoiler; cronometrá el caso antes). El enunciado está en [System design, nivel 4](../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md).
+Son calentamientos inventados. Hay un [ejemplo resuelto paso a paso](ejemplos/01-conciliacion-finanzas.md) del caso inventado de conciliación financiera (spoiler; cronometrá el caso antes). El enunciado está en [System design, nivel 4](../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md).
 
 ## Ruta (nivel 1 → 4)
 
@@ -48,7 +48,7 @@ Pasá al 4 cuando: si te cambian un requisito, reformulás y ajustás el modelo 
 1. [Red de clínicas](ejercicios/nivel-4/08-red-de-clinicas.md) (caso inventado)
 2. [Automotriz: agentes en varias áreas](ejercicios/nivel-4/05-automotriz-agentes.md)
 
-Pasá cuando: dos casos de 45 min seguidos, grabados, con 10 min de preguntas al inicio y un next step concreto al cierre.
+Pasá cuando: dos casos de 45 min seguidos, grabados, con 10 min de preguntas al inicio y un próximo paso concreto al cierre.
 
 ## Plantilla
 
@@ -59,11 +59,11 @@ Pasá cuando: dos casos de 45 min seguidos, grabados, con 10 min de preguntas al
 3. **Diseño:** entidades, APIs o exports, flujo, dónde entra un humano.
 4. **Riesgos:** duplicados, cambios del mismo día, respuestas fuera de script, compliance.
 5. **Evals:** cómo sabés que funciona (set de casos, precisión, regresiones).
-6. **Rollout:** piloto, métrica, next step con fecha.
+6. **Rollout:** piloto, métrica, próximo paso con fecha.
 
 No saltes a la arquitectura. Si te traba el arranque, el marco de cuatro pasos C.A.S.E. (aclarar, armar el flujo, marcar el hueco del producto, definir cómo lo evaluás) del [Awesome FDE Roadmap](https://github.com/pierpaolo28/Awesome-FDE-Roadmap#-the-case-framework-for-fde-interviews) sirve *después* de esos 10 minutos de preguntas, no en lugar de preguntar. Para un discovery tipo «primera semana» (por ejemplo, junto al [SOW de una página](ejercicios/nivel-3/11-sow-una-pagina.md)), la plantilla de *site survey* (relevamiento: datos, restricciones, hueco, un logro chico) está en las [Artifact Templates](https://github.com/pierpaolo28/Awesome-FDE-Roadmap#-artifact-templates-copy-paste) del mismo README: usala para practicar el artefacto, no para recitarla en la sala. Resumen y cuándo encaja en el plan: [`../../material/recursos-externos.md`](../../material/recursos-externos.md).
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Case / decomposition). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
+Preguntas que reportaron los candidatos: [banco de preguntas](../../entrevistas/preguntas-reales.md) (Case / decomposition). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

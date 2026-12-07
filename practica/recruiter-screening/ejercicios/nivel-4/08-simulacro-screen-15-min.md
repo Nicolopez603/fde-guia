@@ -52,7 +52,7 @@ Entra en 15–20 min; el pitch no se come todo; si sale plata, pedís la banda; 
 
 ## Restricciones
 
-15–20 min cronometrados. Sin PII. El número salarial, si lo das, que sea uno de verdad pensado — o ensayá solo la forma.
+15–20 min cronometrados. Sin datos personales. El número salarial, si lo das, que sea uno de verdad pensado — o ensayá solo la forma.
 
 ## Preguntas que deberías hacer
 
@@ -77,12 +77,12 @@ criterio habitual de esta ronda + plantilla de la ronda. Un relato de OpenAI: un
 
 - Timer visible.
 - Si te trabás en inglés, reformulá; no arranques el CV de cero.
-- El cierre: «What is the next step, and who should I expect to hear from?»
+- El cierre: «What is the próximo paso, and who should I expect to hear from?»
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Agenda. 2. Tell me + Why FDE. 3. Banda si sale. 4. Tres preguntas. 5. Next step.
 
@@ -91,14 +91,14 @@ criterio habitual de esta ronda + plantilla de la ronda. Un relato de OpenAI: un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (simulacro, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (simulacro, no sale de una entrevista real de FDE).
 
 **Fuente:** Simulacro inventado de esta ronda, usando la [plantilla de un screen](../../README.md). Un criterio habitual: que quieran conocerte más (Guía de screening). Piezas con fuente propia: [Tell me](../nivel-1/02-tell-me-about-yourself.md), [Pitch](../nivel-1/01-pitch-why-fde.md), [Why FDE](../nivel-2/03-why-fde-palantir-londres.md), [banda](../nivel-2/06-expectativa-salarial.md), [preguntas](../nivel-1/07-preguntas-al-recruiter.md).
 
 **Lo que reporta la fuente:** No es un relato de un screen puntual: es un simulacro armado con piezas de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

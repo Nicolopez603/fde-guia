@@ -90,7 +90,7 @@ El relato solo nombra «parsear JSON en Python». Pesan validación y bordes, no
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Fijar el schema.
 2. Parse + validación.

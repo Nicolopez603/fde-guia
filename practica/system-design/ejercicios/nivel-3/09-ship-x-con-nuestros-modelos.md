@@ -49,7 +49,7 @@ No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de
 
 *Inventadas.*
 
-- Datos: un set chico de reclamos de práctica, sin PII real.
+- Datos: un set chico de reclamos de práctica, sin datos personales real.
 - Latencia: un borrador en menos de 30 s.
 - Compliance: datos de salud o financieros solo a alto nivel; residencia de datos si el entrevistador la pone sobre la mesa.
 - Presupuesto: un equipo de adjusters, no toda la compañía.
@@ -89,7 +89,7 @@ Si la pregunta existiera en un loop, el comentario la encuadra como *product* sy
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Fijar X, usuario y métrica del piloto.
 2. Flujo de lectura + borrador + humano; sin pago automático.

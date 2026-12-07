@@ -87,7 +87,7 @@ Como system design: 45–60 min. Como take-home: ver la [consigna hermana](../..
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar: tool de ChatGPT sobre un índice propio; corpus chico.
 2. Clasificar o inferir intención; dos modos de retrieval.

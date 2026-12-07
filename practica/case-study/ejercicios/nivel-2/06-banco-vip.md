@@ -66,12 +66,12 @@ La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. E
 
 - «Improve» no es un requisito. Hacelo medible.
 - Un VIP line suele fracasar por identidad, por espera, o porque el bot no escala al gerente. Preguntá cuál es.
-- Cerrá con un piloto (un segmento, un canal) y un next step con fecha.
+- Cerrá con un piloto (un segmento, un canal) y un próximo paso con fecha.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntas (VIP, métrica, canal, prohibiciones).
 2. Cómo lo hacen hoy.

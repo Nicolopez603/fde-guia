@@ -21,7 +21,7 @@ sequenceDiagram
   D->>V: I want the agent writing to the core on day one
   V->>D: Qué es un eval, en una analogía
   V->>D: Por qué el día uno es lectura o borrador
-  V->>D: Piloto y next step
+  V->>D: Piloto y próximo paso
 
 ```
 
@@ -32,7 +32,7 @@ sequenceDiagram
 
 ## El pedido
 
-En inglés, sin jerga innecesaria: qué es un eval, qué mide, por qué un demo no alcanza, y por qué el write en el core espera un criterio (humano en el loop, un score, un piloto). Cerrá con un next step.
+En inglés, sin jerga innecesaria: qué es un eval, qué mide, por qué un demo no alcanza, y por qué el write en el core espera un criterio (humano en el loop, un score, un piloto). Cerrá con un próximo paso.
 
 ## Requisitos
 
@@ -50,7 +50,7 @@ Una analogía breve; un ejemplo de fallo si escribís el día uno; qué sería u
 
 ## Qué suele evaluar el entrevistador
 
-Si traductís riesgo y un plan, no un paper de evals. La [plantilla](../../README.md): restate, opciones, next step.
+Si traductís riesgo y un plan, no un paper de evals. La [plantilla](../../README.md): restate, opciones, próximo paso.
 
 ## Giros y repreguntas
 
@@ -71,12 +71,12 @@ Si traductís riesgo y un plan, no un paper de evals. La [plantilla](../../READM
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Restate del pedido de escritura.
 2. Qué es un eval, en una analogía.
 3. Riesgo de escribir el día uno.
-4. Piloto (read/draft → write con aprobación) y next step.
+4. Piloto (read/draft → write con aprobación) y próximo paso.
 
 </details>
 

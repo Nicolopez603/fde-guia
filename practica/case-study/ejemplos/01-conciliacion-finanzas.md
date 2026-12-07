@@ -5,7 +5,7 @@
 Caso inventado del repo (estilo de un diseño enterprise con aprobación humana, no un relato de empresa). Cómo recorrerlo en 45 min, con los primeros 10 solo para preguntar.
 
 > [!NOTE]
-> **Caso de práctica inventado.** El enunciado pide un escenario genérico y nunca datos reales de un empleador. Este walkthrough tampoco los usa. No lo presentes como un diseño que hayas shipeado.
+> **Caso de práctica inventado.** El enunciado pide un escenario genérico y nunca datos reales de un empleador. Este ejemplo resuelto tampoco los usa. No lo presentes como un diseño que hayas shipeado.
 
 > [!WARNING]
 > **Spoiler.** Si vas a practicar el caso en 45 min con timer, hacelo antes de leer el flujo de abajo. El mismo caso aparece como diseño de sistema en [`system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md`](../../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md); acá el énfasis es el case (preguntas, alcance, decisiones, piloto), no un deep dive de arquitectura.
@@ -68,7 +68,7 @@ Orden que conviene contar:
 
 ## Decisiones de control
 
-| Decisión | Propuesta en este walkthrough | Por qué |
+| Decisión | Propuesta en este ejemplo | Por qué |
 | --- | --- | --- |
 | Write al libro | Solo un humano | Está en el enunciado; no se «agiliza» en el piloto |
 | Umbral de monto | Lo pedís; si no viene, un supuesto en voz alta y un valor de piloto, no un número de una empresa | Auditoría lo va a preguntar |
@@ -94,7 +94,7 @@ Dejá dicho, en una frase cada uno:
 1. El restate y el recorte del piloto.
 2. El flujo (leer → candidato → borrador → humano → rastro).
 3. Qué no hace el agente.
-4. Cómo lo evalúan y el primer next step (por ejemplo: armar el set histórico de una sociedad y un cierre, en una fecha).
+4. Cómo lo evalúan y el primer próximo paso (por ejemplo: armar el set histórico de una sociedad y un cierre, en una fecha).
 
 Si queda tiempo, un giro típico: «el director quiere que el agente escriba el día uno». La respuesta es la misma del [diálogo de evals](../../cliente-en-ingles/ejercicios/nivel-3/04-evals-no-tecnico.md): el día uno es lectura o borrador, no write autónomo.
 

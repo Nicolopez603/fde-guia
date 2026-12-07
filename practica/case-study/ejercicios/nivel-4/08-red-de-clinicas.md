@@ -73,13 +73,13 @@ Es práctica de decomp, no una ronda real. Sirve para ensayar el giro (sin escri
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntar ausentismo, métrica y el CSV.
 2. Entidades y lag de 1 día.
 3. MVP de recordatorios, sin escritura.
 4. Giro: cobertura y no-write; rearmar alcance.
-5. Riesgos y next step.
+5. Riesgos y próximo paso.
 
 </details>
 

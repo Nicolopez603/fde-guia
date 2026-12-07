@@ -27,7 +27,7 @@ sequenceDiagram
 
 ### Videos
 
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué preguntar y cómo se prepara un loop FDE.
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué preguntar y cómo se prepara una entrevista real de FDE.
 2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=1280s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 21:20 (`t=1280s`), capítulo «Interviewing and preparation». Interviewing and preparation, incluyendo cómo se ve el proceso.
 
 ## El pedido
@@ -69,7 +69,7 @@ Si las preguntas muestran que entendés el rol. No preguntes lo que se busca en 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. 30/60/90 + follow-up.
 2. Ratio código/cliente + un ejemplo.
@@ -90,4 +90,4 @@ Si las preguntas muestran que entendés el rol. No preguntes lo que se busca en 
 
 ---
 
-[← Anterior: Pitch Why FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md) · [Siguiente → Typical day](../../../behavioral-star/ejercicios/nivel-2/08-typical-day-salesforce.md)
+[← Anterior: Presentación corta: por qué FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md) · [Siguiente → Typical day](../../../behavioral-star/ejercicios/nivel-2/08-typical-day-salesforce.md)

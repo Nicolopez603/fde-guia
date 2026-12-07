@@ -75,13 +75,13 @@ Misma ronda de decomp de Palantir: aclarar, modelar, restricciones, trade-offs, 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar objetivo (costo vs. cobertura) y horizonte.
 2. Modelo de datos y restricciones duras/blandas.
 3. Cómo se arma un plan (y cómo se explica).
 4. Caída de un depósito y pico de demanda.
-5. MVP y next step.
+5. MVP y próximo paso.
 
 </details>
 

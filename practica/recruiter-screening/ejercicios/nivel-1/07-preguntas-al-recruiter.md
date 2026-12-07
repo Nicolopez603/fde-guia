@@ -31,7 +31,7 @@ Preguntas que no estén en la web; un follow-up; no uses este bloque para negoci
 
 ## Preguntas que deberías hacer
 
-What are the stages, and what does each one evaluate? How do FDEs here split time between writing code and being with the customer? What’s the typical time between this call and the next step?
+What are the stages, and what does each one evaluate? How do FDEs here split time between writing code and being with the customer? What’s the typical time between this call and the próximo paso?
 
 ## Qué suele evaluar el entrevistador
 
@@ -56,7 +56,7 @@ Si las preguntas muestran que entendés el rol y el proceso. criterio habitual d
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Fases y qué evalúa cada una.
 2. Código vs. cliente.
@@ -77,4 +77,4 @@ Si las preguntas muestran que entendés el rol y el proceso. criterio habitual d
 
 ---
 
-[← Anterior: Pitch Why FDE](01-pitch-why-fde.md) · [Siguiente → Why FDE (Palantir Londres)](../nivel-2/03-why-fde-palantir-londres.md)
+[← Anterior: Presentación corta: por qué FDE](01-pitch-why-fde.md) · [Siguiente → Why FDE (Palantir Londres)](../nivel-2/03-why-fde-palantir-londres.md)

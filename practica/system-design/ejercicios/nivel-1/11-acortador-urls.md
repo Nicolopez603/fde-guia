@@ -2,7 +2,7 @@
 
 # Calentamiento: diseñá un acortador de URLs (15–20 min)
 
-Challenge clásico de 15 min, el primero de la lista corta que suele aparecer en las guías de System Design (caso OpenSea). Inventado para calentar; no es un loop FDE.
+Challenge clásico de 15 min, el primero de la lista corta que suele aparecer en las guías de System Design (caso OpenSea). Inventado para calentar; no sale de una entrevista real de FDE.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -70,7 +70,7 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Requisitos y MVP. 2. API. 3. Data model. 4. Flujo de lectura/escritura. 5. Un trade-off (hash vs. contador).
 
@@ -82,14 +82,14 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 <details>
 <summary>De dónde sale esta consigna</summary>
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Práctica general. , System Design: el caso de OpenSea, challenges de 15 min: «Design a url shortener». También aparece como problema de arranque en el [System Design Primer](https://github.com/donnemartin/system-design-primer). No está en el banco FDE de este repo como pregunta de una empresa de este mapa.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

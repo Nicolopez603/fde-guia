@@ -11,7 +11,7 @@ Un diseño **resuelto** del calentamiento de nivel 1 (acortador de URLs), con di
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |
-| Acortador de URLs (15–20 min) | Calentamiento inventado (práctica general, no un loop FDE) | [01](01-acortador-urls.md) |
+| Acortador de URLs (15–20 min) | Calentamiento inventado (práctica general, no una entrevista real de FDE) | [01](01-acortador-urls.md) |
 
 El case de conciliación (otro ángulo, más enterprise) está resuelto en [case study](../../case-study/ejemplos/01-conciliacion-finanzas.md).
 

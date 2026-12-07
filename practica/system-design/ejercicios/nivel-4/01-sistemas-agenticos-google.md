@@ -104,7 +104,7 @@ En los relatos FDE de system design de agentes (y en la [plantilla de esta ronda
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar usuario, métrica y si hay escritura.
 2. MVP: un depósito, solo lectura y un plan en un doc o ticket; sin escribir en el WMS.

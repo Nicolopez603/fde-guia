@@ -74,7 +74,7 @@ Los criterios de [esta ronda](../../README.md): que corra, README, tests, no env
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Alcance mínimo (3 tools, 2 queries de demo).
 2. Contrato de cada tool.

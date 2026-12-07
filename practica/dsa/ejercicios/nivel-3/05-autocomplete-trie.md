@@ -90,7 +90,7 @@ El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el fo
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. API + ejemplo.
 2. Trie + complete lex.

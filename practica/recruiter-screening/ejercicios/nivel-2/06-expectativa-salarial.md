@@ -2,7 +2,7 @@
 
 # Expectativa salarial: pedir la banda, sin negociar el número final en el primer call
 
-Práctica de un criterio habitual de esta ronda, no un dato reportado como pregunta de un loop FDE. Sierra (Aced) sí menciona rango salarial en un recruiter de 30 min, pero no el script de «pedí la banda».
+Práctica de un criterio habitual de esta ronda, no un dato reportado como pregunta de una entrevista real de FDE. Sierra (Aced) sí menciona rango salarial en un recruiter de 30 min, pero no el script de «pedí la banda».
 
 **Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
 
@@ -14,7 +14,7 @@ En algún minuto del screen sale plata. El objetivo de esta práctica es no impr
 
 ### Videos
 
-1. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=443s)** (EN, ~11 min). Farah Sharghi. Empieza en 07:23 (`t=443s`), capítulo «Strategy 1». Ex-recruiter de Google: por qué preguntan y una estrategia. No es un dato de un loop FDE; es el mismo tipo de pregunta de screen.
+1. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=443s)** (EN, ~11 min). Farah Sharghi. Empieza en 07:23 (`t=443s`), capítulo «Strategy 1». Ex-recruiter de Google: por qué preguntan y una estrategia. No sale de una entrevista real de FDE; es el mismo tipo de pregunta de screen.
 2. **[How to Answer “What Are Your Salary Expectations?”](https://www.youtube.com/watch?v=Qhr7Cy7YLrM&t=125s)** (EN, ~10 min). Harvard Business Review. Empieza en 02:05 (`t=125s`), capítulo «Strategy 1: Redirect the conversation». Otra estrategia (redirigir o dar un rango), de HBR.
 
 ## El pedido
@@ -36,7 +36,7 @@ Una frase para pedir la banda; un plan si no te la dan (dar un rango amplio, no 
 
 ## Qué suele evaluar el entrevistador
 
-Un criterio habitual: reality check, no negociación temprana. El éxito del screen sigue siendo que el proceso siga.
+Un criterio habitual: solo chequear que estén en números parecidos; todavía no se negocia. El éxito del screen sigue siendo que el proceso siga.
 
 ## Giros y repreguntas
 
@@ -57,7 +57,7 @@ Un criterio habitual: reality check, no negociación temprana. El éxito del scr
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Agradecer.
 2. Pedir banda (nivel, país, comp).
@@ -70,7 +70,7 @@ Un criterio habitual: reality check, no negociación temprana. El éxito del scr
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Trabajando con recruiters y Guía de screening (leídas 27/11/2026): si preguntan expectativa, pedir las bandas (reality check, no negociación). Negociar en serio al final: Negociando salarios. Dato vecino FDE: Sierra, Aced 11/2026, recruiter 30 min incluye rango salarial. [`../README.md`](../../README.md) marca explícitamente que este ejercicio es criterio habitual de esta ronda, no un dato de un loop FDE.
+**Fuente:** Trabajando con recruiters y Guía de screening (leídas 27/11/2026): si preguntan expectativa, pedir las bandas (para chequear que estén en números parecidos, no para negociar). Negociar en serio al final: Negociando salarios. Dato vecino FDE: Sierra, Aced 11/2026, recruiter 30 min incluye rango salarial. [`../README.md`](../../README.md) marca explícitamente que este ejercicio es criterio habitual de esta ronda, no un dato de una entrevista real de FDE.
 
 **Lo que reporta la fuente:** El criterio habitual de esta ronda (pedir bandas, no cerrar el número en el primer call). No es un enunciado de una empresa FDE.
 

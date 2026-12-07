@@ -50,7 +50,7 @@ No funcionales: no cancelar sin confirmación; no «esconder» el botón o la to
 
 - Datos: el billing tiene API de lectura; la cancelación es un endpoint idempotente. El CRM de motivos es opcional en el piloto.
 - Latencia: cada turno del agente en un par de segundos; la tool de cancelar, con timeout y reintento seguro (idempotencia).
-- Compliance: consentimiento, registro, no retener a la fuerza; cuidado con grabaciones y PII.
+- Compliance: consentimiento, registro, no retener a la fuerza; cuidado con grabaciones y datos personales.
 - Presupuesto: un canal (chat) en el MVP; la voz, si entra, después.
 
 ## Preguntas que deberías hacer
@@ -88,7 +88,7 @@ En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversi
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar canal, política de retención y casos de escalamiento.
 2. Flujo de estados y tools (read plan, write cancel, write CRM).

@@ -72,7 +72,7 @@ La fuente dice que los requisitos vienen indefinidos a propósito: evalúa disco
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Preguntas de dolor, dueño y prohibiciones.
 2. Elegir un dominio y una métrica.

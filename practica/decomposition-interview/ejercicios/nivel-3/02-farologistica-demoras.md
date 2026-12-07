@@ -40,7 +40,7 @@ El compañero abre con: «Let's ship an agent that messages the customer and upd
 
 - Los primeros minutos, preguntas. Después, un recorte con exclusiones.
 - Al compañero: flujo, dónde entra un humano, cómo lo medís (un eval o un chequeo que operaciones pueda ver).
-- Al cliente: el mismo recorte, en su idioma, con un next step (quién, cuándo).
+- Al cliente: el mismo recorte, en su idioma, con un próximo paso (quién, cuándo).
 - Si te sacan la escritura al TMS, no prometas esa escritura «igual, un ratito».
 
 ## Restricciones
@@ -64,7 +64,7 @@ A los ~20 min, el entrevistador pasa a cliente. A los ~30 min, la gerenta (avisa
 
 ## Tiempo
 
-**45 min.** Más o menos: 15–18 min con el compañero, cambio de registro, ~20 min con el cliente (giro incluido), cierre con next step.
+**45 min.** Más o menos: 15–18 min con el compañero, cambio de registro, ~20 min con el cliente (giro incluido), cierre con próximo paso.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -77,7 +77,7 @@ A los ~20 min, el entrevistador pasa a cliente. A los ~30 min, la gerenta (avisa
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Destino, flujo actual (export, chats, call center) y frontera de IT.
 2. Recorte de esta semana vs. un segundo tramo (escritura al TMS, si alguna vez se aprueba).

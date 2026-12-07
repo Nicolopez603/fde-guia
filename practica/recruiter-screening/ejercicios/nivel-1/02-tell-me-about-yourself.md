@@ -8,7 +8,7 @@ Pregunta clásica documentada por , y la primera de casi cualquier screen.
 
 ## Contexto del cliente
 
-Apertura de un screen de 10–20 min. No es el pitch Why FDE idéntico: es tu arco, recortado al rol, un poco más de contexto laboral.
+Es la pregunta con la que arranca casi toda primera llamada de 10–20 min. No es lo mismo que la presentación de por qué FDE: acá contás tu recorrido profesional, con un poco más de contexto, pero solo lo que importa para este puesto.
 
 ## Para entender la consigna
 
@@ -27,7 +27,7 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 
 ## Restricciones
 
-≤ 3 min. Sin PII.
+≤ 3 min. Sin datos personales.
 
 ## Preguntas que deberías hacer
 
@@ -40,7 +40,7 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 ## Giros y repreguntas
 
 - «OK, but why *this* company?» (pasá al why).
-- «What’s the most FDE-like thing you’ve done?»
+- «What’s the most FDE-like thing you’ve done?» (¿qué es lo más parecido al trabajo de un FDE que hiciste?)
 
 ## Tiempo
 
@@ -56,10 +56,10 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Presente (rol actual, en una frase).
-2. Arco relevante.
+2. Tu recorrido, solo con lo que importa para el puesto.
 3. Un resultado.
 4. Por qué este proceso.
 
@@ -70,7 +70,7 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 
 **Etiqueta:** Consigna original (según fuente).
 
-**Fuente:** Behavioral I, leída 27/11/2026. También en el set de [behavioral #9](../../../behavioral-star/ejercicios/nivel-1/09-preguntas-clasicas.md). No es un dato de un loop FDE puntual; es la clásica de screening.
+**Fuente:** Behavioral I, leída 27/11/2026. También en el set de [behavioral #9](../../../behavioral-star/ejercicios/nivel-1/09-preguntas-clasicas.md). No sale de una entrevista real de FDE puntual; es la clásica de screening.
 
 **Lo que reporta la fuente:** La pregunta, en un wording típico de screening. Cómo armarla para FDE es adaptación de este repo.
 
@@ -78,4 +78,4 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 
 ---
 
-[← Anterior: Recruiter screening](../../README.md) · [Siguiente → Pitch Why FDE](01-pitch-why-fde.md)
+[← Anterior: Recruiter screening](../../README.md) · [Siguiente → Presentación corta: por qué FDE](01-pitch-why-fde.md)

@@ -55,7 +55,7 @@ Coherencia y madurez. No invento rúbrica de Sierra.
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Motivación.
 2. Gap (si aplica) o continuidad.

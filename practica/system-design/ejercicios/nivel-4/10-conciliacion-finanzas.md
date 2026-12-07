@@ -51,7 +51,7 @@ No funcionales: poder reconstruir un cierre meses después; no inventar un match
 
 - Datos: extractos diarios; facturas con lag de 1–3 días; a veces falta el identificador compartido. Todo **sintético** en la práctica.
 - Latencia: un lote de un día puede correr en minutos, no hace falta tiempo real.
-- Compliance: trazabilidad para auditoría; PII de proveedores tratada con cuidado; nada de datos reales de un empleador.
+- Compliance: trazabilidad para auditoría; datos personales de proveedores tratada con cuidado; nada de datos reales de un empleador.
 - Presupuesto: una sociedad y un banco en el piloto.
 
 ## Preguntas que deberías hacer
@@ -87,7 +87,7 @@ Es un ejercicio de práctica, no una ronda real. Te sirve para ensayar lo mismo 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Aclarar tolerancia, sistemas y que no hay write.
 2. Flujo de lote: ingestión → candidatos de match (reglas + IA) → borrador → aprobación.
@@ -98,7 +98,7 @@ Es un ejercicio de práctica, no una ronda real. Te sirve para ensayar lo mismo 
 </details>
 
 > [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay un [walkthrough de case study](../../../case-study/ejemplos/01-conciliacion-finanzas.md) del mismo caso inventado (preguntas, recorte, flujo, evals). Es otro ángulo, no un deep dive de arquitectura; igual es spoiler del flujo.
+> **Spoiler.** Si ya intentaste esta consigna, hay un [ejemplo resuelto en Case study](../../../case-study/ejemplos/01-conciliacion-finanzas.md) del mismo caso inventado (preguntas, recorte, flujo, evals). Es otro ángulo, no un deep dive de arquitectura; igual es spoiler del flujo.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

@@ -13,6 +13,7 @@ Este sitio explica **qué es el rol, cómo son sus entrevistas y cómo practicar
 | --- | --- |
 | Entender qué hace un FDE y qué tipos de FDE hay | [Qué es un FDE](rol/README.md) |
 | Saber cómo entrevistan Palantir, OpenAI, Google y otras | [Cómo son las entrevistas](entrevistas/README.md) |
+| Entender las palabras en inglés que vas a escuchar (loop, onsite, discovery…) | [Glosario](rol/glosario.md) |
 | Practicar para una entrevista | [Práctica](practica/README.md) |
 | Leer más: videos, un libro, recursos gratis, un proyecto de portfolio | [Recursos](material/README.md) |
 

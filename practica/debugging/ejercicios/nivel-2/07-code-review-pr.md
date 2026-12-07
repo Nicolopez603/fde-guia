@@ -68,7 +68,7 @@ Un review en FDE mira si ves el fallo que llega a producción (validación, bord
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
 1. Qué hace el PR en una frase.
 2. Hallazgos por severidad.
