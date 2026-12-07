@@ -71,8 +71,12 @@ Acompaña la venta o el arranque de un cliente: conversaciones con la dirección
 
 Trabaja para áreas de su propia empresa, como finanzas, operaciones o atención al cliente. Su «cliente» es otra área, y el objetivo es que adopte una herramienta o un agente.
 
-- **Qué muestra el material:** nada directo. Ninguno de los procesos relevados es de un FDE interno: todas son empresas que venden un producto. El perfil sale de la pregunta *Deployed to whom?* de Allardice, que dice que no todas las organizaciones llaman FDE a lo mismo.
-- **Lectura nuestra:** si un aviso describe esto, es probable que se parezca más a un equipo de transformación o de IA aplicada interna. Las rondas no las podemos afirmar. Lo más parecido para practicar es el [case study](../practica/case-study/README.md), porque igual vas a tener que descubrir qué necesita un área que no es técnica.
+- **Qué muestra el material:** ninguno de los procesos de entrevista relevados es de un FDE interno: todas son empresas que venden un producto. El perfil sale de la pregunta *Deployed to whom?* («¿desplegado para quién?») de Allardice, que advierte que no todas las organizaciones llaman FDE a lo mismo.
+- **Qué encontramos afuera del material (diciembre de 2026):** el perfil existe, sobre todo en empresas grandes que no son tecnológicas. Dos ejemplos públicos:
+  - La aseguradora Travelers tiene un equipo central de IA que «presta» ingenieros a los equipos de negocio, como siniestros o suscripción, por un tiempo. Mientras están ahí construyen la solución y le enseñan IA al equipo. Después vuelven al equipo central y suman lo que sirve a la plataforma común. Lo contó Mojgan Lefebvre, su directora de tecnología y operaciones, en [CIO Dive](https://ciodive.com/news/enterprises-seek-help-deploy-ai-complexity-mounts/826043) (agosto de 2026).
+  - El banco Truist publicó un aviso para dirigir su función de *Forward Deployed Engineering*, cuyo trabajo es manejar la relación con las líneas de negocio del propio banco en cada despliegue ([aviso](https://freehire.me/jobs/forward-deployed-engineer-truist-bank-3c2honcu)). Es un puesto de jefatura, no de ingeniero, pero muestra que el banco arma un equipo de FDE para adentro.
+- **Lo que todavía no sabemos:** no encontramos relatos de candidatos sobre cómo son estas entrevistas, así que no podemos decir qué rondas tienen.
+- **Lectura nuestra:** el trabajo se parece mucho al del perfil externo (entender qué necesita un área que no es técnica, construir y dejar algo funcionando), pero el «cliente» no te compra nada: lo que tenés que lograr es que el área quiera usar lo que construiste y que aprenda a hacerlo sola. Para practicar, lo más útil es el [case study](../practica/case-study/README.md), porque vas a tener que descubrir qué necesita esa área.
 
 ### 4. Producto externo (clientes de un proveedor)
 
