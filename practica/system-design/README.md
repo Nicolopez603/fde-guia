@@ -61,7 +61,7 @@ Pasá cuando: dos simulacros cronometrados cubren permisos, evals y un rollout c
 6. Observabilidad (traces) y riesgos (loops, alucinación, costo).
 7. Rollout: piloto, no escritura en sistemas core el día uno.
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (System design LLM). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (System design LLM). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

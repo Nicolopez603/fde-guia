@@ -1,15 +1,15 @@
-[fde](../README.md) › [Material](README.md) › **Recursos externos**
+[fde](../README.md) › [Recursos](README.md) › **Recursos externos**
 
 # Siete recursos gratis para preparar FDE
 
-Siete repos públicos que Reyhan Merekar armó en un post de LinkedIn como lista de material gratis. Los links dieron HTTP 200 el 5/12/2026; los README, la licencia y la fecha del último commit se leyeron el 6/12/2026 (America/Buenos_Aires).
+Siete repos públicos que Reyhan Merekar armó en un post de LinkedIn como lista de material gratis. Revisados en diciembre de 2026.
 
 Esta página es un **resumen propio**: qué es cada uno, para qué ronda de este repo sirve, y en qué momento de tu preparación conviene usarlo (al empezar, mientras practicás las rondas, o cuando ya tengas un proyecto). No está copiado el contenido de esos repos. Las citas, si aparecen, son cortas.
 
 > [!WARNING]
 > El post dice que los avisos de FDE «subieron más de 1.000% este año», **sin citar fuente**. Es una afirmación del autor del post, no un dato que hayamos podido chequear. No la uses en una entrevista como si fuera un número verificado.
 
-Prioridad, en este repo: **imprescindible** (entra en la práctica de una ronda que ya tenemos), **útil** (suma, pero no reemplaza lo que ya está acá ni el curso), **opcional** (para cuando estés en un proyecto o en el día a día, no para el primer mes de entrevista).
+Prioridad, en este repo: **imprescindible** (entra en la práctica de una ronda que ya tenemos), **útil** (suma, pero no reemplaza lo que ya está acá), **opcional** (para cuando estés en un proyecto o en el día a día, no para el primer mes de entrevista).
 
 ## Vista rápida
 
@@ -91,9 +91,9 @@ Libro gratis de Richard Xu (许良), en inglés y en chino: 28 capítulos (rol, 
 ## Cómo no ahogarse
 
 1. **Al empezar:** la [guía de decomposition](#3-guía-de-decomposition) + las consignas de este repo; el [handbook #4](#4-handbook-de-entrevistas) para loops y preguntas; los [notebooks](#2-notebooks-en-colab) un rato por semana.
-2. **Mientras practicás y cursás:** notebooks y handbook en los temas del curso; el [Roadmap](#1-awesome-fde-roadmap) y el [libro de Xu](#7-the-fde-handbook) cuando toque discovery, un relevamiento o un *handoff*.
+2. **Mientras practicás:** notebooks y handbook en los temas de la ronda que estés haciendo; el [Roadmap](#1-awesome-fde-roadmap) y el [libro de Xu](#7-the-fde-handbook) cuando toque discovery, un relevamiento o un *handoff*.
 3. Los dos packs de *skills* (#5 y #6), solo si ya estás dentro de un repo o de un engagement.
 
 ---
 
-[← Material](README.md) · [Libro FDE →](libro-fde-oreilly/README.md)
+[← Recursos](README.md) · [Libro FDE →](libro-fde-oreilly/README.md)

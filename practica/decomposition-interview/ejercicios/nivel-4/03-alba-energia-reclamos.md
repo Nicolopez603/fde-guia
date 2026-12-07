@@ -6,44 +6,16 @@ Role-play de 45 min, más cargado. Hay dos dolores a la vez. A mitad de la fase 
 
 **Nivel 4 — Entrevista FDE** · [Ruta de la ronda](../../README.md#ruta-nivel-2--4)
 
-> [!NOTE]
-> **Nivel 4 — Entrevista FDE.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#ruta-nivel-2--4).
-
 > [!IMPORTANT]
 > **Inspirado en entrevista pública, consigna inventada.** El formato sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. Alba Energía no es un cliente de ese artículo ni de OpenAI.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto](#2-contexto)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar](#7-qué-suele-evaluar)
-- [8. Giros](#8-giros)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-- [Guion del entrevistador](#guion-del-entrevistador-spoiler)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Inspirado en entrevista pública, consigna inventada.
-
-**Fuente del formato:** el artículo de Ojstersek / Jarvis, citado en el [README de la ronda](../../README.md). El escenario es de práctica.
-
-## 2. Contexto
+## Contexto
 
 *Inventado para practicar.* Alba Energía es una distribuidora regional. El director de experiencia (el cliente, en la segunda fase) tiene dos dolores: (1) reclamos de facturación que hoy un analista arma a mano, cruzando una planilla con el sistema de medidores; (2) visitas de técnicos a campo, que se coordinan por teléfono y se pisan. Tu compañero de equipo quiere **un solo agente** que resuelva las dos cosas y le escriba al usuario final. Legal todavía no cerró si un sistema puede mandar mensajes al cliente. Esta semana hay un comité interno.
 
 No uses un cliente real.
 
 ## Para entender la consigna
-
-> [!NOTE]
-> El diagrama es el escenario como lo ve el cliente, **no la solución**.
 
 ### Escenario, como lo ve el cliente
 
@@ -57,39 +29,39 @@ flowchart TD
 
 ### Videos
 
-1. **[Colin Jarvis: Trust. Product. Impact.](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s)** (EN, ~40 min). Altimeter Capital, 26/11/2025. Empieza en 09:00 (`t=540s`), capítulo «FDE's Eval Driven Development», verificado el 5/12/2026.
+1. **[Colin Jarvis: Trust. Product. Impact.](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s)** (EN, ~40 min). Altimeter Capital, 26/11/2025. Empieza en 09:00 (`t=540s`), capítulo «FDE's Eval Driven Development»,
 
-## 3. El pedido
+## El pedido
 
 El compañero abre con: «One agent for billing disputes and field visits — and it should message the customer end to end.» En 45 minutos, elegí qué entra primero, explicalo a los dos registros, y adaptate a un veto y a un incidente.
 
-## 4. Requisitos
+## Requisitos
 
 - Elegí **un** dolor para esta semana y dejá el otro explícitamente afuera (o en un segundo tramo). Decilo en las dos fases.
 - Incluí un freno humano o un «no mandamos esto» cuando la información no cierra.
 - Al cliente, en inglés si estás ensayando el loop en ese idioma.
 - Ante el veto y el incidente, re-priorizá en voz alta.
 
-## 5. Restricciones
+## Restricciones
 
 45 min. No prometas un agente único que ya le escribe al cliente si legal no lo autorizó. No inventes cifras de reclamos ni de visitas.
 
-## 6. Preguntas que deberías hacer
+## Preguntas que deberías hacer
 
 - De los dos dolores, ¿cuál rompe más esta semana, y para quién?
 - El analista de facturación, ¿qué cruza hoy, y dónde se equivoca?
 - ¿Las visitas se pisan por falta de agenda visible, o por pedidos de último momento?
 - ¿Qué permite legal, hoy, respecto de un mensaje al usuario final?
 
-## 7. Qué suele evaluar
+## Qué suele evaluar
 
 Si no aceptás «un agente para todo» como alcance, si el veto legal te hace cambiar el canal (no negar el destino), y si un incidente no te borra el recorte: lo acomodás o lo postergás con una razón. Rúbrica: [README de la ronda](../../README.md#qué-evalúa).
 
-## 8. Giros
+## Giros
 
 Cambio a cliente a los ~18 min. A los ~28 min: «Legal said we cannot send messages to customers until after the committee. I still need a win this week.» A los ~35 min: «A feeder just went down in the north district. I need something for that outage now — maybe drop the billing work?»
 
-## 9. Tiempo
+## Tiempo
 
 **45 min.** Compañero ~18 min, cliente ~22 min (dos giros), cierre ~5 min.
 
@@ -130,6 +102,15 @@ Cambio a cliente a los ~18 min. A los ~28 min: «Legal said we cannot send messa
 **Cierre (min 40–45).** «What do I tell the committee on Friday?» Buscá un recorte, una exclusión (mensajes al cliente, o el segundo dolor), y qué se hizo con el corte (un triage, no un producto nuevo sin dueño).
 
 **Qué anotar.** ¿Elegió un dolor a tiempo? ¿El veto cambió el canal, no el destino? ¿El corte recibió un recorte con tiempo, no un «hacemos todo»?
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Inspirado en entrevista pública, consigna inventada.
+
+**Fuente del formato:** el artículo de Ojstersek / Jarvis, citado en el [README de la ronda](../../README.md). El escenario es de práctica.
+
+</details>
 
 ---
 

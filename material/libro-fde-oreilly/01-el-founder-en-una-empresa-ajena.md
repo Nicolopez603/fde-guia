@@ -1,4 +1,4 @@
-[Material](../README.md) › [Libro FDE](README.md) › **Capítulo 1**
+[Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 1**
 
 # Capítulo 1 — El founder en una empresa ajena
 

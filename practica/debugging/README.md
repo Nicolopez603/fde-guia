@@ -24,7 +24,7 @@ Pasá al 2 cuando: en 20 min dejás un test que fallaba y ahora pasa, y explicá
 
 **Nivel 2 — Intermedio.** Un bug o un review en un artefacto realista (notebook, JSON, un PR, un issue tuyo), 30–45 min.
 
-1. [Parsear JSON](ejercicios/nivel-2/05-parsear-json-devops.md)
+1. [Parsear JSON](../dsa/ejercicios/nivel-2/09-parsear-json.md): la consigna está en DSA; acá practicá los errores y el JSON mal formado
 2. [Bug en un notebook, a libro abierto](ejercicios/nivel-2/03-notebook-anthropic.md)
 3. [Code review de un PR](ejercicios/nivel-2/07-code-review-pr.md)
 4. [Un issue tuyo, como si fuera una ronda](ejercicios/nivel-2/08-issue-propio.md)
@@ -53,7 +53,7 @@ Pasá cuando: en 45 min tenés un mapa de 5 líneas, un repro y un cambio chico 
 4. **Testear:** un test que falle sin el fix y pase con él; regresiones.
 5. **Explicar:** causa raíz en una frase, y cómo lo vigilarías en producción (log, alerta, eval).
 
-Relatos (Palantir, Google, Anthropic, Scale, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md) y [loops](../../entrevistas/loops-por-empresa.md). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Relatos (Palantir, Google, Anthropic, Scale, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md) y [loops](../../entrevistas/loops-por-empresa.md). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

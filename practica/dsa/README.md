@@ -16,13 +16,13 @@ Son calentamientos inventados (tipo NeetCode easy), no un enunciado de un loop F
 
 Los niveles son una ruta de este repo, no una rúbrica de empresa. Los calentamientos o la práctica general están etiquetados en el archivo.
 
-**Nivel 1 — Básico.** Formato: repetir el enunciado, un ejemplo, complejidad. Problems easy de arrays, hashing y stacks (arranque de un recorrido de práctica; un entregable típico es «las 20 easy en Python»).
+**Nivel 1 — Básico.** Formato: repetir el enunciado, un ejemplo, complejidad. Problems easy de arrays, hashing y stacks.
 
 1. [Elementos duplicados](ejercicios/nivel-1/11-elementos-duplicados.md)
 2. [Two Sum](ejercicios/nivel-1/12-two-sum.md)
 3. [Paréntesis válidos](ejercicios/nivel-1/13-parentesis-validos.md)
 
-Pasá al 2 cuando: los tres, en Python, en un editor simple o un doc, en ~20–25 min cada uno, con bordes y complejidad en voz alta. Después, las 20 easy del curso (práctica general; no están como archivos acá).
+Pasá al 2 cuando: los tres, en Python, en un editor simple o un doc, en ~20–25 min cada uno, con bordes y complejidad en voz alta. Después, sumá más problemas *easy* del [roadmap de NeetCode](https://neetcode.io/roadmap).
 
 **Nivel 2 — Intermedio.** Un problema de 25–35 min al estilo de un screen FDE (strings, API, parser, balanceo). Comunicá mientras pensás.
 
@@ -59,7 +59,7 @@ Además, práctica general (no son archivos de este repo): [NeetCode roadmap](ht
 4. Complejidad final tiempo/memoria (te lo preguntan también con IA habilitada).
 5. Si hay tiempo: un test o un seguimiento a mano.
 
-No te quedes 10 minutos charlando en un coding de 30 con corte estricto. Cómo lo corren (Palantir, Google, ElevenLabs, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+No te quedes 10 minutos charlando en un coding de 30 con corte estricto. Cómo lo corren (Palantir, Google, ElevenLabs, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

@@ -13,7 +13,7 @@ La *decomposition interview* de OpenAI (role-play: primero compañero de equipo,
 1. [Asignar mesas en un restaurante (20–25 min)](ejercicios/nivel-1/09-asignar-mesas.md)
 2. [Priorizar tickets de un soporte L1](ejercicios/nivel-1/10-priorizar-tickets.md)
 
-Son calentamientos inventados. Hay un [walkthrough resuelto](ejemplos/01-conciliacion-finanzas.md) del caso inventado de conciliación financiera (spoiler; cronometrá el caso antes). El enunciado original está en [`../../entrevistas/casos-de-practica.md`](../../entrevistas/casos-de-practica.md).
+Son calentamientos inventados. Hay un [walkthrough resuelto](ejemplos/01-conciliacion-finanzas.md) del caso inventado de conciliación financiera (spoiler; cronometrá el caso antes). El enunciado está en [System design, nivel 4](../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md).
 
 ## Ruta (nivel 1 → 4)
 
@@ -63,7 +63,7 @@ Pasá cuando: dos casos de 45 min seguidos, grabados, con 10 min de preguntas al
 
 No saltes a la arquitectura. Si te traba el arranque, el marco de cuatro pasos C.A.S.E. (aclarar, armar el flujo, marcar el hueco del producto, definir cómo lo evaluás) del [Awesome FDE Roadmap](https://github.com/pierpaolo28/Awesome-FDE-Roadmap#-the-case-framework-for-fde-interviews) sirve *después* de esos 10 minutos de preguntas, no en lugar de preguntar. Para un discovery tipo «primera semana» (por ejemplo, junto al [SOW de una página](ejercicios/nivel-3/11-sow-una-pagina.md)), la plantilla de *site survey* (relevamiento: datos, restricciones, hueco, un logro chico) está en las [Artifact Templates](https://github.com/pierpaolo28/Awesome-FDE-Roadmap#-artifact-templates-copy-paste) del mismo README: usala para practicar el artefacto, no para recitarla en la sala. Resumen y cuándo encaja en el plan: [`../../material/recursos-externos.md`](../../material/recursos-externos.md).
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Case / decomposition). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Case / decomposition). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

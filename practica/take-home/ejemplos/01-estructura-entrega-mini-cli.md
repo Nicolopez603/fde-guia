@@ -4,22 +4,13 @@
 
 Calentamiento de la [consigna](../ejercicios/nivel-1/06-mini-cli.md): un CLI `validate-config` que lee un JSON con `name` (string no vacío) y `retries` (int ≥ 0), sale `0` si es válido y `1` si no, con un mensaje claro en stderr. README, tests, una máquina limpia. 60–90 min.
 
-## En esta página
-
-- [1. Qué entregar](#1-qué-entregar)
-- [2. Árbol del repo](#2-árbol-del-repo)
-- [3. README modelo (esqueleto)](#3-readme-modelo-esqueleto)
-- [4. Comportamiento del CLI](#4-comportamiento-del-cli)
-- [5. Tests mínimos](#5-tests-mínimos)
-- [6. Self-review de cierre](#6-self-review-de-cierre)
-
 > [!NOTE]
 > **Calentamiento inventado.** Esto es la estructura, no un take-home de ElevenLabs o Sierra. No hace falta una API key ni un `.env` en este ejercicio (la consigna lo dice).
 
 > [!WARNING]
 > **Spoiler.** Si vas a hacerlo en 60–90 min, hacé tu entrega primero y después compará la estructura.
 
-## 1. Qué entregar
+## Qué entregar
 
 - Un CLI que corre en una máquina limpia, con instrucciones en el README (Python o TypeScript; acá el esqueleto es Python).
 - Al menos dos tests: un config válido y uno inválido.
@@ -27,7 +18,7 @@ Calentamiento de la [consigna](../ejercicios/nivel-1/06-mini-cli.md): un CLI `va
 - Un README que dice cómo instalar, cómo correr, qué se validó, qué quedó afuera, y una decisión que tomaste.
 - Nada de secretos, ni un scope que no te pidieron (no es un validador de JSON Schema genérico).
 
-## 2. Árbol del repo
+## Árbol del repo
 
 ```
 validate-config/
@@ -41,7 +32,7 @@ validate-config/
 
 No hace falta `.env.example` si no hay secretos. Un `Makefile` es opcional; el README tiene que alcanzar.
 
-## 3. README modelo (esqueleto)
+## README modelo (esqueleto)
 
 ```markdown
 # validate-config
@@ -79,7 +70,7 @@ que dice el tipo que llegó. Preferí ser estricto y explícito antes que coerci
 
 Eso es el tono: cómo correrlo, qué entra, qué no, una decisión. En un take-home se mira claridad, tests y decisiones, no over-engineering.
 
-## 4. Comportamiento del CLI
+## Comportamiento del CLI
 
 | Entrada | Exit | stderr (idea, no un texto sagrado) |
 | --- | --- | --- |
@@ -105,11 +96,11 @@ def validate(data: dict) -> list[str]:
 
 (`bool` es subclase de `int` en Python: vale la pena nombrarlo en el README si lo contemplás.)
 
-## 5. Tests mínimos
+## Tests mínimos
 
 La consigna pide al menos dos. Mejor, cuatro cortos si llega el tiempo: válido, `name` vacío, `retries` negativo, JSON mal formado (el CLI, no solo la función).
 
-## 6. Self-review de cierre
+## Self-review de cierre
 
 Antes de entregar, en 10 min, como si fuera la hora de review de un take-home más grande:
 

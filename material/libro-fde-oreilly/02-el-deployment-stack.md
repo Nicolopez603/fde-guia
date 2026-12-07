@@ -1,4 +1,4 @@
-[Material](../README.md) › [Libro FDE](README.md) › **Capítulo 2**
+[Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 2**
 
 # Capítulo 2 — El deployment stack
 

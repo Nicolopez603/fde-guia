@@ -4,11 +4,7 @@
 
 Un diálogo modelo del calentamiento de nivel 1: el stakeholder dice «the app is slow» y vos no ofrecés una solución en el minuto uno.
 
-## En esta página
-
-- [1. En esta carpeta](#1-en-esta-carpeta)
-
-## 1. En esta carpeta
+## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |

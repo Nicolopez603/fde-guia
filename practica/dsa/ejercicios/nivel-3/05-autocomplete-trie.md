@@ -6,46 +6,11 @@ Práctica a partir de un relato de segunda mano de Google FDE (07/2026). El enun
 
 **Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
-
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Google, segunda mano, 07/2026, banco: «Autocomplete con Trie, ordenado lexicográficamente, y después escalabilidad.» Relato: [r/Karavine](https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/), en el loop.
-
-**Lo que reporta la fuente:** Autocomplete con Trie, orden lexicográfico, y después escalabilidad. No hay la API ni el corpus oficial.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
-
-## 2. Contexto del cliente
+## Contexto del cliente
 
 Live coding + follow-up de escala. El relato es de segunda mano: no lo trates como un enunciado oficial de Google.
 
 ## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
 
 ### Ejemplo de entrada y salida (no es la solución)
 
@@ -58,10 +23,10 @@ flowchart TB
 
 ### Videos
 
-1. **[Implement Trie (Prefix Tree) - Leetcode 208](https://www.youtube.com/watch?v=oobqoCJlHA0&t=113s)** (EN, ~19 min). NeetCode. Empieza en 01:53 (`t=113s`), capítulo «Drawing Explanation», verificado en los capítulos del video el 27/11/2026. Implementar un Trie, base de un autocomplete. El follow-up de escala no está en este video.
-2. **[Design Add and Search Words Data Structure - Leetcode 211 - Python](https://www.youtube.com/watch?v=BTf05gs_8iU&t=193s)** (EN, ~20 min). NeetCode. Empieza en 03:13 (`t=193s`), capítulo «Drawing Explanation», verificado en los capítulos del video el 27/11/2026. Otra estructura de Trie (agregar y buscar palabras), útil para ver variantes.
+1. **[Implement Trie (Prefix Tree) - Leetcode 208](https://www.youtube.com/watch?v=oobqoCJlHA0&t=113s)** (EN, ~19 min). NeetCode. Empieza en 01:53 (`t=113s`), capítulo «Drawing Explanation». Implementar un Trie, base de un autocomplete. El follow-up de escala no está en este video.
+2. **[Design Add and Search Words Data Structure - Leetcode 211 - Python](https://www.youtube.com/watch?v=BTf05gs_8iU&t=193s)** (EN, ~20 min). NeetCode. Empieza en 03:13 (`t=193s`), capítulo «Drawing Explanation». Otra estructura de Trie (agregar y buscar palabras), útil para ver variantes.
 
-## 3. El pedido
+## El pedido
 
 **Enunciado reconstruido (inventado).**
 
@@ -82,11 +47,11 @@ complete("", 2)    → ["app", "apple"]
 
 **Seguimiento (de la fuente, a nivel tema):** ¿cómo escala esto a millones de palabras y a muchas queries por segundo?
 
-## 4. Requisitos
+## Requisitos
 
 Trie (o una estructura que justifiques) + complete correcto. Follow-up de escala en voz alta: memoria, prefix comunes, shard, cache, un índice invertido, trade-offs.
 
-## 5. Restricciones
+## Restricciones
 
 **Constraints inventados:**
 
@@ -96,22 +61,22 @@ Trie (o una estructura que justifiques) + complete correcto. Follow-up de escala
 
 Timer: 30 min de código + 10–15 min de escala.
 
-## 6. Preguntas que deberías hacer
+## Preguntas que deberías hacer
 
 - ¿Hay que devolver la palabra exacta si el prefix es una palabra?
 - ¿Case-sensitive?
 - ¿Hay pesos / popularidad, o solo lex?
 
-## 7. Qué suele evaluar el entrevistador
+## Qué suele evaluar el entrevistador
 
 El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el follow-up no se queda en «le pongo un cache». [Plantilla](../../README.md).
 
-## 8. Giros y repreguntas
+## Giros y repreguntas
 
 - *Inventado:* devolver por popularidad y, a empate, lex.
 - «¿Qué pasa con un typo?» (solo diseño).
 
-## 9. Tiempo
+## Tiempo
 
 40–45 min.
 
@@ -131,6 +96,20 @@ El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el fo
 2. Trie + complete lex.
 3. Complejidad.
 4. Escalabilidad (memoria, QPS, cache, shard).
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Google, segunda mano, 07/2026, banco: «Autocomplete con Trie, ordenado lexicográficamente, y después escalabilidad.» Relato: [r/Karavine](https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/), en el loop.
+
+**Lo que reporta la fuente:** Autocomplete con Trie, orden lexicográfico, y después escalabilidad. No hay la API ni el corpus oficial.
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

@@ -10,14 +10,6 @@ Cómo podría verse una respuesta **fuerte** al [ejercicio de nivel 3](../ejerci
 > [!NOTE]
 > **Consigna inventada.** FaroLogística no es un cliente real. Este ejemplo tampoco usa datos de un sistema propio.
 
-## En esta página
-
-- [Minutos 0–15: compañero de equipo](#minutos-015-compañero-de-equipo)
-- [El recorte](#el-recorte)
-- [Minutos 18–45: cliente y giros](#minutos-1845-cliente-y-giros)
-- [Por qué cierra](#por-qué-cierra)
-- [Qué se vería flojo](#qué-se-vería-flojo)
-
 ## Minutos 0–15: compañero de equipo
 
 El compañero pide un agente que le escriba al cliente y actualice el TMS. Una respuesta fuerte **no empieza por el agente**. Empieza por el destino y por el flujo de hoy.

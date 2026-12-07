@@ -4,11 +4,7 @@
 
 Una narración de pensamiento en voz alta sobre el calentamiento de nivel 1 (un test rojo por off-by-one). El código de abajo es inventado para este ejemplo, en la línea de la consigna.
 
-## En esta página
-
-- [1. En esta carpeta](#1-en-esta-carpeta)
-
-## 1. En esta carpeta
+## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |

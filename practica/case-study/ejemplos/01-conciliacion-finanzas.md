@@ -4,24 +4,13 @@
 
 Caso inventado del repo (estilo de un diseño enterprise con aprobación humana, no un relato de empresa). Cómo recorrerlo en 45 min, con los primeros 10 solo para preguntar.
 
-## En esta página
-
-- [1. El caso, tal como está en el repo](#1-el-caso-tal-como-está-en-el-repo)
-- [2. Minutos 0–10: solo preguntas](#2-minutos-0–10-solo-preguntas)
-- [3. Restate y alcance del piloto](#3-restate-y-alcance-del-piloto)
-- [4. El flujo propuesto](#4-el-flujo-propuesto)
-- [5. Decisiones de control](#5-decisiones-de-control)
-- [6. Evals y riesgos](#6-evals-y-riesgos)
-- [7. Cierre de los 45 min](#7-cierre-de-los-45-min)
-- [8. Qué no hacer](#8-qué-no-hacer)
-
 > [!NOTE]
 > **Caso de práctica inventado.** El enunciado pide un escenario genérico y nunca datos reales de un empleador. Este walkthrough tampoco los usa. No lo presentes como un diseño que hayas shipeado.
 
 > [!WARNING]
 > **Spoiler.** Si vas a practicar el caso en 45 min con timer, hacelo antes de leer el flujo de abajo. El mismo caso aparece como diseño de sistema en [`system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md`](../../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md); acá el énfasis es el case (preguntas, alcance, decisiones, piloto), no un deep dive de arquitectura.
 
-## 1. El caso, tal como está en el repo
+## El caso, tal como está en el repo
 
 El área de finanzas de una empresa grande de servicios quiere un agente que concilie facturas contra extractos bancarios y proponga asientos contables, y auditoría exige trazabilidad. Límites ya escritos:
 
@@ -30,7 +19,7 @@ El área de finanzas de una empresa grande de servicios quiere un agente que con
 - Audit trail de cada decisión y de qué fuentes usó.
 - Evals: un set histórico conciliado, precisión por tipo de diferencia y casos adversos.
 
-## 2. Minutos 0–10: solo preguntas
+## Minutos 0–10: solo preguntas
 
 No dibujes el sistema todavía. Preguntas que cierran el caso (adaptadas al enunciado, no a una empresa):
 
@@ -45,7 +34,7 @@ No dibujes el sistema todavía. Preguntas que cierran el caso (adaptadas al enun
 
 Si el entrevistador no tiene un dato, inventás un supuesto **en voz alta** («asumo un cierre mensual, una sociedad, un banco, y lo corrijo si no») y seguís.
 
-## 3. Restate y alcance del piloto
+## Restate y alcance del piloto
 
 Un restate posible, en voz alta:
 
@@ -53,7 +42,7 @@ Un restate posible, en voz alta:
 
 Eso ya es una decisión de case: recorte. El resto se nombra como fase 2.
 
-## 4. El flujo propuesto
+## El flujo propuesto
 
 ```mermaid
 flowchart LR
@@ -77,7 +66,7 @@ Orden que conviene contar:
 4. **Aprobación.** Según monto y ACL (sociedad o área). Si no hay match o el score está por debajo de un umbral, va a la cola, no se «fuerza».
 5. **Audit trail.** Qué fuentes vio, qué regla o modelo, qué score, quién aprobó o rechazó, cuándo.
 
-## 5. Decisiones de control
+## Decisiones de control
 
 | Decisión | Propuesta en este walkthrough | Por qué |
 | --- | --- | --- |
@@ -87,7 +76,7 @@ Orden que conviene contar:
 | Papel de la IA | Propone candidatos, no decide | Si se equivoca, el humano tiene el borrador y el rastro |
 | Fallback | Cola de excepciones con dueño y SLA de revisión (supuesto dicho) | Un agente que se traba en silencio no sirve |
 
-## 6. Evals y riesgos
+## Evals y riesgos
 
 Evals, como pide el caso, sin cifras inventadas de precisión:
 
@@ -98,7 +87,7 @@ Evals, como pide el caso, sin cifras inventadas de precisión:
 
 Riesgos que conviene nombrar: un falso positivo que el humano aprueba de más (el umbral y el rastro importan); un sesgo a «forzar match»; permisos mal definidos entre sociedades.
 
-## 7. Cierre de los 45 min
+## Cierre de los 45 min
 
 Dejá dicho, en una frase cada uno:
 
@@ -109,7 +98,7 @@ Dejá dicho, en una frase cada uno:
 
 Si queda tiempo, un giro típico: «el director quiere que el agente escriba el día uno». La respuesta es la misma del [diálogo de evals](../../cliente-en-ingles/ejercicios/nivel-3/04-evals-no-tecnico.md): el día uno es lectura o borrador, no write autónomo.
 
-## 8. Qué no hacer
+## Qué no hacer
 
 - Arrancar por un diagrama de microservicios o por un vendor de LLM.
 - Usar datos, montos o sistemas de un empleador real (el enunciado lo prohíbe).

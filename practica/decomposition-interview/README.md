@@ -73,7 +73,7 @@ El consejo de prep de Colin, en el mismo artículo, es más amplio que esta rond
 4. **Cambio de registro:** el mismo plan, sin el despiece interno, con un next step.
 5. **Si te cambian la prioridad:** repetí el destino, ajustá el recorte, no reescribas todo.
 
-Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

@@ -9,11 +9,13 @@ const srcDir = path.resolve(vitepressRoot, '..')
 
 const FOLDER_LABELS: Record<string, string> = {
   roadmap: 'Roadmap',
-  entrevistas: 'Entrevistas',
+  rol: 'Qué es un FDE',
+  entrevistas: 'Cómo son las entrevistas',
   practica: 'Práctica',
-  portfolio: 'Portfolio',
+  portfolio: 'Proyecto de portfolio',
   openings: 'Openings',
-  material: 'Material',
+  material: 'Recursos',
+  'libro-fde-oreilly': 'Libro de O’Reilly sobre FDE',
   ingles: 'Inglés',
   pendientes: 'Pendientes',
   'recruiter-screening': 'Recruiter screening',
@@ -26,7 +28,7 @@ const FOLDER_LABELS: Record<string, string> = {
   'cliente-en-ingles': 'Cliente en inglés',
   'take-home': 'Take-home',
   ejercicios: 'Ejercicios',
-  ejemplos: 'Ejemplos',
+  ejemplos: 'Ejemplos resueltos',
   intentos: 'Log de intentos',
   'nivel-1': 'Nivel 1',
   'nivel-2': 'Nivel 2',
@@ -36,9 +38,9 @@ const FOLDER_LABELS: Record<string, string> = {
 
 const TOP_LEVEL_ORDER = [
   'roadmap',
+  'rol',
   'entrevistas',
   'practica',
-  'portfolio',
   'openings',
   'material',
   'ingles',
@@ -57,7 +59,7 @@ const PRACTICA_ORDER = [
   'take-home'
 ]
 
-const ROUND_CHILD_ORDER = ['ejemplos', 'ejercicios', 'intentos']
+const ROUND_CHILD_ORDER = ['ejercicios', 'ejemplos']
 
 function isMarkdown(name: string): boolean {
   return name.endsWith('.md')
@@ -131,11 +133,6 @@ function folderItems(relDir: string, opts?: { collapsed?: boolean; childOrder?: 
   const dirs = names.filter((name) => fs.statSync(path.join(abs, name)).isDirectory())
   const items: DefaultTheme.SidebarItem[] = []
 
-  for (const name of sortNames(files)) {
-    const rel = relDir ? `${relDir}/${name}` : name
-    items.push(fileItem(rel, name.replace(/\.md$/, '')))
-  }
-
   for (const name of sortNames(dirs, opts?.childOrder)) {
     const childRel = relDir ? `${relDir}/${name}` : name
     const childAbs = path.join(srcDir, ...childRel.split('/'))
@@ -145,6 +142,11 @@ function folderItems(relDir: string, opts?: { collapsed?: boolean; childOrder?: 
       childOrder: name === 'ejercicios' ? ['nivel-1', 'nivel-2', 'nivel-3', 'nivel-4'] : ROUND_CHILD_ORDER
     })
     const label = FOLDER_LABELS[name] ?? name
+    if (name === 'ejercicios' && !hasReadme) {
+      // Los niveles van directo debajo de la ronda: un nivel de menú menos.
+      items.push(...children)
+      continue
+    }
     if (hasReadme) {
       items.push({
         text: label,
@@ -161,13 +163,18 @@ function folderItems(relDir: string, opts?: { collapsed?: boolean; childOrder?: 
     }
   }
 
+  // Archivos sueltos (materiales, plantillas) al final, después de los niveles.
+  for (const name of sortNames(files)) {
+    const rel = relDir ? `${relDir}/${name}` : name
+    items.push(fileItem(rel, name.replace(/\.md$/, '')))
+  }
+
   return items
 }
 
 function buildSidebar(): DefaultTheme.SidebarItem[] {
   const items: DefaultTheme.SidebarItem[] = [
-    { text: 'Inicio', link: '/' },
-    { text: 'Changelog', link: '/CHANGELOG' }
+    { text: 'Inicio', link: '/' }
   ]
 
   for (const name of TOP_LEVEL_ORDER) {
@@ -176,6 +183,15 @@ function buildSidebar(): DefaultTheme.SidebarItem[] {
     const label = FOLDER_LABELS[name] ?? name
     const childOrder = name === 'practica' ? PRACTICA_ORDER : undefined
     const children = folderItems(name, { collapsed: true, childOrder })
+    if (name === 'material' && fs.existsSync(path.join(srcDir, 'portfolio', 'README.md'))) {
+      // El proyecto de portfolio vive dentro de Recursos, no como sección propia.
+      children.push({
+        text: FOLDER_LABELS.portfolio,
+        link: toUrl('portfolio/README.md'),
+        collapsed: true,
+        items: folderItems('portfolio')
+      })
+    }
     const hasReadme = fs.existsSync(path.join(abs, 'README.md'))
     items.push({
       text: label,
@@ -297,7 +313,7 @@ export default withMermaid(
   defineConfig({
     lang: 'es-AR',
     title: 'FDE',
-    description: 'Material de práctica para entrevistas de Forward Deployed Engineer: consignas, ejemplos y procesos por empresa.',
+    description: 'Qué es un Forward Deployed Engineer, cómo son sus entrevistas y cómo practicarlas, en español.',
     srcDir,
     publicDir: path.resolve(vitepressRoot, 'public'),
     srcExclude: ['site/**', 'scripts/**', 'skills/**', 'public/**', 'install.sh', 'install.ps1', '**/node_modules/**'],
@@ -370,10 +386,10 @@ export default withMermaid(
         }
       },
       nav: [
-        { text: 'Inicio', link: '/' },
-        { text: 'Práctica', link: '/practica/' },
+        { text: 'Qué es un FDE', link: '/rol/' },
         { text: 'Entrevistas', link: '/entrevistas/' },
-        { text: 'Material', link: '/material/' }
+        { text: 'Práctica', link: '/practica/' },
+        { text: 'Recursos', link: '/material/' }
       ],
       sidebar: buildSidebar(),
       docFooter: {

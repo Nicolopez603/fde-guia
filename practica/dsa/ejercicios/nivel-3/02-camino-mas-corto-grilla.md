@@ -6,46 +6,11 @@ Práctica de un problema de grafos / grilla reportado en Palantir / Karat (02/20
 
 **Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
-
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Palantir, Karat, 02/2026, banco: «Camino más corto en una grilla con pesos y celdas restringidas por nivel de acceso.» Mismas fuentes de loop que el [ejercicio 1](../nivel-2/01-palabras-en-todas-las-oraciones.md).
-
-**Lo que reporta la fuente:** Camino más corto en una grilla con pesos y celdas restringidas por nivel de acceso. No hay tablero ni reglas oficiales.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
-
-## 2. Contexto del cliente
+## Contexto del cliente
 
 Live coding, segundo problema típico de una ronda Karat (grafos). 25–35 min.
 
 ## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
 
 ### Ejemplo de entrada y salida (no es la solución)
 
@@ -58,9 +23,9 @@ flowchart TB
 
 ### Videos
 
-1. **[Network Delay Time - Dijkstra's algorithm - Leetcode 743](https://www.youtube.com/watch?v=EaphyqKU4PQ&t=277s)** (EN, ~20 min). NeetCode. Empieza en 04:37 (`t=277s`), capítulo «Drawing Explanation», verificado en los capítulos del video el 27/11/2026. Dijkstra sobre un grafo ponderado, el algoritmo típico cuando los costos de la grilla no son 1. El tablero de este video no es el de la consigna.
+1. **[Network Delay Time - Dijkstra's algorithm - Leetcode 743](https://www.youtube.com/watch?v=EaphyqKU4PQ&t=277s)** (EN, ~20 min). NeetCode. Empieza en 04:37 (`t=277s`), capítulo «Drawing Explanation». Dijkstra sobre un grafo ponderado, el algoritmo típico cuando los costos de la grilla no son 1. El tablero de este video no es el de la consigna.
 
-## 3. El pedido
+## El pedido
 
 **Enunciado reconstruido (inventado).**
 
@@ -87,13 +52,13 @@ Un camino válido: (0,0)→(0,1)→(0,2)→(1,2)→(2,2) con costo 1+3+1+1+1 = 7
 Output: 7
 ```
 
-## 4. Requisitos
+## Requisitos
 
 Funcionales: el ejemplo; start == end (devolver `cost[start]` si el acceso alcanza); sin camino → `-1`; start o end bloqueados → `-1`.
 
 No funcionales: explicar por qué no alcanza un BFS no ponderado si los costos no son uniformes.
 
-## 5. Restricciones
+## Restricciones
 
 **Constraints inventados:**
 
@@ -104,22 +69,22 @@ No funcionales: explicar por qué no alcanza un BFS no ponderado si los costos n
 
 Timer: 25–35 min.
 
-## 6. Preguntas que deberías hacer
+## Preguntas que deberías hacer
 
 - ¿El costo se suma al entrar, y start cuenta?
 - ¿4 direcciones o 8?
 - ¿Se puede pisar una celda dos veces? (en costos positivos, no conviene.)
 
-## 7. Qué suele evaluar el entrevistador
+## Qué suele evaluar el entrevistador
 
 Tema de grafos en Karat, según el banco. Pesan el modelo (grilla → grafo), Dijkstra o un algoritmo correcto, y los bordes. [Plantilla](../../README.md).
 
-## 8. Giros y repreguntas
+## Giros y repreguntas
 
 - *Inventado:* costos 0 o un atajo con level más alto.
 - «¿Qué cambia si todos los costos son 1?» (BFS).
 
-## 9. Tiempo
+## Tiempo
 
 25–35 min.
 
@@ -139,6 +104,20 @@ Tema de grafos en Karat, según el banco. Pesan el modelo (grilla → grafo), Di
 2. Modelo: nodos = celdas permitidas, aristas 4-dir, peso = costo del destino (o el del enter).
 3. Dijkstra.
 4. Bordes y complejidad O(mn log mn).
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Palantir, Karat, 02/2026, banco: «Camino más corto en una grilla con pesos y celdas restringidas por nivel de acceso.» Mismas fuentes de loop que el [ejercicio 1](../nivel-2/01-palabras-en-todas-las-oraciones.md).
+
+**Lo que reporta la fuente:** Camino más corto en una grilla con pesos y celdas restringidas por nivel de acceso. No hay tablero ni reglas oficiales.
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

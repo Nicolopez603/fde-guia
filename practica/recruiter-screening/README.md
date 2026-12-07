@@ -38,7 +38,7 @@ Pasá al 3 cuando: decís Why FDE en 90 s con un ejemplo, y pedís la banda sin 
 **Nivel 3 — Avanzado.** Contraste de rol (FDSE vs. SWE) y alineación de misión.
 
 1. [Interest in FDSE over SWE](ejercicios/nivel-3/04-fdse-over-swe.md)
-2. [Por qué Anthropic](ejercicios/nivel-3/05-why-anthropic.md)
+2. [Por qué Anthropic](../behavioral-star/ejercicios/nivel-4/05-why-anthropic-ia.md): la consigna está en Behavioral; acá respondela en el formato corto de un screen
 
 Pasá al 4 cuando: tres bloques claros (rol, empresa, sector o misión) en 3–4 min, específicos y verdaderos.
 
@@ -56,7 +56,7 @@ Pasá cuando: una toma cronometrada de 15 min, en inglés, que entra en tiempo y
 4. Si sale plata: pedí bandas, compará con tu rango mínimo, no te pelees.
 5. Cerrá con 2 o 3 preguntas que no estén en la web, y el próximo paso.
 
-Aparece al inicio de casi todos los loops (Palantir, OpenAI, Anthropic, Sierra, etc.). El inventario está en [preguntas reales](../../entrevistas/preguntas-reales.md). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Aparece al inicio de casi todos los loops (Palantir, OpenAI, Anthropic, Sierra, etc.). El inventario está en [preguntas reales](../../entrevistas/preguntas-reales.md). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

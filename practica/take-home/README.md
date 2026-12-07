@@ -51,7 +51,7 @@ Pasá cuando: el prototipo corre, hay un eval set chico, y en la defensa explic�
 5. **Notas de review:** qué harías con más tiempo.
 6. Antes de enviar: cloná en limpio y seguí el README.
 
-Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

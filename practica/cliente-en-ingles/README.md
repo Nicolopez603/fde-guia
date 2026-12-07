@@ -22,9 +22,9 @@ Pasá al 2 cuando: grabás un restate de 4 frases en inglés, sin silencio largo
 
 **Nivel 2 — Intermedio.** Piezas cortas del screen o de la ronda de cliente.
 
-1. [Pitch Why FDE, en inglés](ejercicios/nivel-2/03-pitch-why-fde.md)
+1. [Pitch Why FDE](../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md): la consigna está en Recruiter screening; acá hacela en inglés
 2. [Tres preguntas tuyas, en inglés](ejercicios/nivel-2/06-preguntas-al-entrevistador.md)
-3. [«What would a typical day look like?»](ejercicios/nivel-2/05-typical-day-salesforce.md)
+3. [«What would a typical day look like?»](../behavioral-star/ejercicios/nivel-2/08-typical-day-salesforce.md): la consigna está en Behavioral; acá hacela en inglés
 
 Pasá al 3 cuando: tres tomas seguidas del pitch o de las preguntas, solo en inglés, que se entienden a la primera (B2 alcanza si reformulás).
 
@@ -48,7 +48,7 @@ Pasá cuando: al interrumpirte, reformulás el nuevo constraint y seguís, sin p
 3. **Opciones:** dos caminos, con un trade-off cada uno (tiempo, riesgo, permisos).
 4. **Next step:** un entregable, un dueño, una fecha. «I'll come back on Friday with a one-page scope.»
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Cliente / comunicación). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Cliente / comunicación). Materiales: [`materiales.md`](materiales.md). Log: [plantilla de log](../log-de-intentos.md).
 
 ---
 

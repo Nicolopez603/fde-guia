@@ -1,4 +1,4 @@
-[fde](../../README.md) › [Material](../README.md) › **Libro FDE (O'Reilly)**
+[fde](../../README.md) › [Recursos](../README.md) › **Libro FDE (O'Reilly)**
 
 # Notas: *The Forward Deployed Engineer* (Paden Gayle)
 
@@ -60,4 +60,4 @@ La primera vez que un término en inglés aparece en un capítulo, va explicado.
 
 ---
 
-[← Material](../README.md) · [Capítulo 1 →](01-el-founder-en-una-empresa-ajena.md)
+[← Recursos](../README.md) · [Capítulo 1 →](01-el-founder-en-una-empresa-ajena.md)

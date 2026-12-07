@@ -4,24 +4,17 @@
 
 Calentamiento de la [consigna de nivel 1](../ejercicios/nivel-1/07-restate-app-lenta.md). Plantilla: permiso para preguntar → unas pocas preguntas → restate → un next step con fecha. En inglés. El stakeholder es inventado.
 
-## En esta página
-
-- [1. Qué evalúan](#1-qué-evalúan)
-- [2. El diálogo](#2-el-diálogo)
-- [3. Qué hace bien este diálogo](#3-qué-hace-bien-este-diálogo)
-- [4. Si te falta una palabra](#4-si-te-falta-una-palabra)
-
 > [!NOTE]
 > **Calentamiento inventado.** No es un cliente real ni un empleador. No hay métricas: no las inventes en inglés tampoco.
 
 > [!WARNING]
 > **Spoiler.** Grabá una toma tuya de 5–8 min antes de leer el diálogo.
 
-## 1. Qué evalúan
+## Qué evalúan
 
 Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». En un loop FDE, esta conversación es el primer filtro de cliente: calma, preguntas, un paso siguiente fechado. El inglés puede ser B2; no hace falta que sea perfecto.
 
-## 2. El diálogo
+## El diálogo
 
 **Stakeholder:** The app is slow, can you fix it?
 
@@ -47,7 +40,7 @@ Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». E
 
 **Vos:** I'll send this in writing today: scope, Friday, and that we're not changing the rest of the app in the meantime.
 
-## 3. Qué hace bien este diálogo
+## Qué hace bien este diálogo
 
 - Pide permiso y no diseña en la primera línea.
 - Traduce «slow» a quién, qué pantalla, desde cuándo, cómo se mide.
@@ -56,7 +49,7 @@ Si escuchás y reformulás, o si te vas a un plan de «vamos a cachear todo». E
 - No promete el fix de la semana ni inventa un SLA.
 - Cierra con el acuerdo por escrito.
 
-## 4. Si te falta una palabra
+## Si te falta una palabra
 
 Reformulá: «the screen where they open the day's patients» si no te sale «schedule». No te quedes en silencio. Tampoco rellenes con un número («it's probably 3 seconds») que no tenés.
 

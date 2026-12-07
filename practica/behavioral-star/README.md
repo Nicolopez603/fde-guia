@@ -56,7 +56,7 @@ Pasá al 3 cuando: las contás en inglés sin leer, con un resultado concreto (c
 
 Varía según la empresa (Palantir, Anthropic, Sierra, Cognition, Salesforce). El inventario, con fuente, está en [preguntas reales](../../entrevistas/preguntas-reales.md) (Behavioral). No hace falta memorizar el set entero antes de escribir el primer STAR.
 
-Materiales: [`materiales.md`](materiales.md). Log de intentos: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Materiales: [`materiales.md`](materiales.md). Log de intentos: [plantilla de log](../log-de-intentos.md).
 
 ---
 
