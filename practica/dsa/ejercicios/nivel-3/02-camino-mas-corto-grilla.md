@@ -41,7 +41,7 @@ Output: 7
 
 ```mermaid
 flowchart TB
-  G["Grilla 3x3, el centro está bloqueado\npor nivel de acceso"] --> P["Un camino válido:\n(0,0) (0,1) (0,2) (1,2) (2,2)"]
+  G["Grilla de 3 × 3<br/>con el centro bloqueado"] --> P["Un camino válido:<br/>(0,0) (0,1) (0,2) (1,2) (2,2)"]
   P --> C["Costo 1+3+1+1+1 = 7"]
 
 ```

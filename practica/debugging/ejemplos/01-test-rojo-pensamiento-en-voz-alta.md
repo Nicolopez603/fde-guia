@@ -1,14 +1,14 @@
 [fde](../../../README.md) › [Práctica](../../README.md) › [Debugging](../README.md) › [Ejemplos](README.md) › **Test rojo, en voz alta**
 
-# Ejemplo resuelto: un test rojo, pensado en voz alta
+# Ejemplo resuelto: una prueba que falla, pensada en voz alta
 
-Calentamiento de 15–20 min, el de la [consigna](../ejercicios/nivel-1/09-test-rojo-minimo.md): una función `slice_first(n, items)` que debería devolver los primeros `n` elementos, y un test que falla por un off-by-one. Sin IA primero. Fix mínimo, no un refactor.
+Es el calentamiento de 15 a 20 minutos de la [consigna](../ejercicios/nivel-1/09-test-rojo-minimo.md). Hay una función, `slice_first(n, items)`, que debería devolver los primeros `n` elementos de una lista, y una prueba automática (un *test*) que falla. El error es de los que en inglés se llaman *off-by-one*: el código se pasa o se queda corto por exactamente uno. La consigna pide resolverlo primero sin ayuda de IA y con el arreglo más chico posible, sin reescribir la función.
 
 > [!NOTE]
-> **Calentamiento inventado.** El snippet de abajo no viene de un repo de empresa; está armado para que el ejemplo resuelto se pueda seguir. La consigna no fijaba el código, solo el síntoma (off-by-one).
+> **El código es inventado.** No viene del repositorio de ninguna empresa; lo armamos para que el ejemplo se pueda seguir. La consigna solo describía el síntoma (el error por uno), no el código.
 
 > [!WARNING]
-> **Spoiler.** Corré el ejercicio antes de leer el fix.
+> **La solución está abajo.** Hacé el ejercicio antes de leer el arreglo.
 
 ## El código de partida (inventado)
 
@@ -21,20 +21,20 @@ def test_slice_first_three():
     assert slice_first(3, [10, 20, 30, 40]) == [10, 20, 30]
 ```
 
-El test está rojo: el slice devuelve `[10, 20, 30, 40]`.
+La prueba falla (en la jerga, «está en rojo»): esperaba `[10, 20, 30]` y la función devuelve `[10, 20, 30, 40]`.
 
-## Narración en voz alta
+## Cómo se escucha en voz alta
 
-Así se oye, más o menos, una pasada de 10–15 min (no un monólogo memorizado):
+Así suena, más o menos, una resolución de 10 a 15 minutos. No es un texto para memorizar: lo que importa es el orden de los pasos.
 
-1. **Repro, antes de tocar nada.** «Voy a correr el test tal como está. Rojo: esperaba `[10, 20, 30]` y obtuve `[10, 20, 30, 40]`. El test expresa la regla que me pidieron —los primeros `n`—, así que no lo voy a «arreglar» cambiando el assert.»
-2. **Hipótesis.** «Es un off-by-one típico. En Python `items[:n]` son los primeros `n` (el fin es exclusivo). Acá está `items[:n+1]`, que pide uno de más. También voy a mirar los bordes: `n=0`, `n=len(items)`, una lista vacía, un `n` mayor que la lista, un `n` negativo —si no está definido, lo pregunto.»
-3. **Chequeo.** «Si `n=3` y hay 4 elementos, `[:3]` es lo que el test quiere. `[:n+1]` explica el rojo exactamente. No veo otro caller en este archivo.»
-4. **Fix mínimo.** «Cambio a `return items[:n]`. Corro el test: verde. No refactorizo el nombre, no paso a un `for`, no agrego typing en este paso.»
-5. **Bordes.** «Si llego, sumo un test de `n=0` (lista vacía) y de `n=len(items)` (la lista entera). Si `n` negativo no está en el contrato, lo dejo preguntado, no lo adivino.»
-6. **Causa raíz, en una frase.** La digo al final, no la escondo en el diff.
+1. **Reproducir el error antes de tocar nada.** «Voy a correr la prueba tal como está. Falla: esperaba `[10, 20, 30]` y obtuve `[10, 20, 30, 40]`. La prueba describe lo que me pidieron, los primeros `n` elementos, así que el problema no es la prueba y no la voy a cambiar.»
+2. **Decir qué sospechás.** «Parece un error por uno. En Python, `items[:n]` ya devuelve los primeros `n` elementos, porque el número de la derecha no se incluye. Acá dice `items[:n+1]`, que pide uno de más. También quiero revisar los casos raros: `n` igual a 0, `n` igual al largo de la lista, una lista vacía, un `n` más grande que la lista y un `n` negativo. Si no está definido qué pasa con un `n` negativo, lo pregunto.»
+3. **Confirmar la sospecha.** «Con `n=3` y cuatro elementos, `[:3]` da justo lo que la prueba espera, y `[:n+1]` explica exactamente el elemento de más. En este archivo nadie más llama a esta función, así que el cambio no rompe otra cosa.»
+4. **Hacer el arreglo mínimo.** «Lo cambio por `return items[:n]` y vuelvo a correr la prueba: pasa. No le cambio el nombre a la función, no la reescribo con un bucle y no le agrego anotaciones de tipos en este paso.»
+5. **Probar los casos raros.** «Si me queda tiempo, agrego una prueba con `n=0`, que debería devolver una lista vacía, y otra con `n` igual al largo, que debería devolver la lista entera. Lo del `n` negativo, si no está definido, lo dejo como pregunta en vez de adivinar.»
+6. **Decir la causa en una frase.** Al final, en voz alta, para que no quede escondida en el cambio de código.
 
-## El fix mínimo y la causa raíz
+## El arreglo y la causa
 
 ```python
 def slice_first(n, items):
@@ -42,9 +42,9 @@ def slice_first(n, items):
     return items[:n]
 ```
 
-**Causa raíz, en una frase:** el slice usaba un fin inclusivo de más (`[:n+1]`), y en Python el fin de un slice ya es exclusivo, así que devolvía un elemento extra.
+**La causa, en una frase:** el código sumaba uno al final del recorte (`[:n+1]`), pero en Python ese final ya queda afuera, así que devolvía un elemento de más.
 
-Un segundo test, si hay tiempo:
+Una segunda prueba, si hay tiempo:
 
 ```python
 def test_slice_first_edges():
@@ -54,10 +54,10 @@ def test_slice_first_edges():
 
 ## Qué no hacer
 
-- Reescribir la función con un `for` y un `append` «para que se vea».
-- Cambiar el test para que acepte `[10, 20, 30, 40]`.
-- Arrancar pidiendo a una IA el fix, si la consigna dice sin IA primero.
-- No verbalizar el repro: el entrevistador quiere oír el orden, no solo el diff verde.
+- Reescribir toda la función con un bucle «para que se vea más trabajo».
+- Cambiar la prueba para que acepte `[10, 20, 30, 40]`: eso esconde el error en vez de arreglarlo.
+- Pedirle el arreglo a una IA de entrada, si la consigna dice que primero va sin IA.
+- Arreglarlo en silencio. El entrevistador quiere escuchar el orden en que pensaste (reproducir, sospechar, confirmar, arreglar), no solo ver que la prueba pasa.
 
 ---
 

@@ -42,7 +42,7 @@ El comportamiento no tiene una sola parada: en Palantir y ElevenLabs las pregunt
 | [Banco de preguntas reales](preguntas-reales.md) | 77 preguntas reportadas por candidatos, ordenadas por tipo de ronda |
 | [Por qué rechazan y qué elogian](por-que-rechazan.md) | Los errores que más se repiten y lo que los entrevistadores destacaron |
 
-Antes de aceptar una oferta, revisá [cómo leer un aviso de FDE](../rol/README.md#cómo-leer-un-aviso-de-fde) y las preguntas para hacerle al entrevistador.
+Antes de aceptar una oferta, revisá [cómo leer un aviso de FDE](../rol/README.md#como-leer-un-aviso-de-fde) y las preguntas para hacerle al entrevistador.
 
 ## Cómo leer las fuentes
 

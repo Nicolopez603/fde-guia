@@ -1,129 +1,129 @@
 [Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 1**
 
-# Capítulo 1 — El founder en una empresa ajena
+# Capítulo 1 — El fundador en una empresa ajena
 
-Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (early release). Título original: «The Founder Inside Someone Else's Company».
+Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (versión anticipada). Título original: «The Founder Inside Someone Else's Company» («El fundador dentro de la empresa de otro»).
 
 ## En 30 segundos
 
-- Un FDE (*Forward Deployed Engineer*) se hace cargo del resultado de punta a punta, pero en la casa de otro.
-- Te paga tu empresa. El día a día es adentro del cliente. Cuando esos dos tiran para lados distintos, decidís vos.
-- El cliente compró un demo, no una lista de requisitos. Tu trabajo empieza por sacar lo que de verdad necesitan.
-- Cinco trabajos se abren y no se cierran del todo: averiguar, recortar, construir, poner en marcha y cuidar la relación.
-- No es lo mismo que un *solutions architect* (diseña y se va), un *AI engineer* de una empresa (pone sistemas en producción en su propia casa) o un consultor (deja un informe).
+- Un FDE (*Forward Deployed Engineer*) se hace cargo de un resultado de principio a fin, pero en la casa de otro.
+- Te paga tu empresa, pero tu día a día transcurre dentro del cliente. Cuando esos dos lados tiran para lugares distintos, decidís vos.
+- El cliente compró una demo, no una lista de requisitos. Tu trabajo empieza por averiguar qué necesita de verdad.
+- Hay cinco tareas que se abren y nunca se cierran del todo: averiguar, recortar, construir, poner en marcha y cuidar la relación.
+- No es lo mismo que un arquitecto de soluciones (diseña y se va), un ingeniero de IA de la propia empresa (pone sistemas en producción, pero en su casa) o un consultor (deja un informe).
 
-**Idea central:** te hacés cargo del resultado como lo haría un founder: descubrís, recortás, construís, lo ponés en producción y das la cara, pero en un lugar que no controlás. Gayle lo llama *founder's posture*: «full ownership of an outcome on ground you do not own» — te hacés cargo del resultado en un lugar que no es tuyo (cap. 1).
+**Idea central:** te hacés cargo del resultado como lo haría el fundador de una empresa: averiguás, recortás, construís, lo ponés en producción y das la cara, pero en un lugar que no controlás. Gayle lo llama *founder's posture* («la postura del fundador»): «full ownership of an outcome on ground you do not own», es decir, hacerte cargo por completo de un resultado en un terreno que no es tuyo (cap. 1).
 
 ## En esta página
 
-- [Qué posee el rol](#qué-posee-el-rol)
-- [El triángulo](#el-triángulo)
-- [Las etapas de un engagement](#las-etapas-de-un-engagement)
-- [Tres tipos, la misma estructura](#tres-tipos-la-misma-estructura)
-- [FDE frente a los vecinos](#fde-frente-a-los-vecinos)
-- [Cómo usarlo en una entrevista](#cómo-usarlo-en-una-entrevista)
-- [Cómo llevarlo a tu experiencia](#cómo-llevarlo-a-tu-experiencia)
+- [De qué se hace cargo el rol](#de-que-se-hace-cargo-el-rol)
+- [El triángulo](#el-triangulo)
+- [Las etapas del trabajo con un cliente](#las-etapas-del-trabajo-con-un-cliente)
+- [Tres tipos de empresa, la misma estructura](#tres-tipos-de-empresa-la-misma-estructura)
+- [El FDE frente a roles parecidos](#el-fde-frente-a-roles-parecidos)
+- [Cómo usarlo en una entrevista](#como-usarlo-en-una-entrevista)
+- [Cómo llevarlo a tu experiencia](#como-llevarlo-a-tu-experiencia)
 
-## Qué posee el rol
+## De qué se hace cargo el rol
 
-El título se usa para cosas distintas: un *sales engineer* con un agente, soporte que viaja, un programador sentado cerca del cliente. El recorte útil no es la lista de skills. Es **de qué te hacés cargo**.
+El título se usa para cosas muy distintas: un ingeniero de preventa que muestra un agente, gente de soporte que viaja, un programador que se sienta cerca del cliente. Para entender el rol no sirve mirar la lista de habilidades. Sirve preguntarse **de qué te hacés cargo**.
 
-El FDE entra al ambiente del cliente, averigua qué tiene que existir, lo construye, lo pasa por seguridad, lo pone en producción y responde si funciona. Eso es el encargo del rol, lo diga o no el aviso.
+El FDE entra al entorno del cliente, averigua qué tiene que existir, lo construye, consigue que lo aprueben los de seguridad, lo pone en producción y responde por si funciona. Ese es el encargo del rol, lo diga o no el aviso.
 
-Ejemplo cotidiano: te llaman para que, el día de la apertura, la cocina de un restaurante ajeno esté sirviendo de verdad. La cocina, el personal y el permiso sanitario no son tuyos. El resultado de esa noche, sí.
+Un ejemplo cotidiano: te llaman para que, la noche de la inauguración, la cocina de un restaurante ajeno esté sirviendo de verdad. La cocina, el personal y la habilitación sanitaria no son tuyos. El resultado de esa noche, sí.
 
-**Criterio (*taste*).** Reproducir el pedido ahora es casi gratis. Lo difícil es tener clara la solución que debería existir y defenderla bajo presión. El pedido literal casi siempre es lo más rápido; no siempre es lo correcto. Dos fallas típicas: llevar la contra por deporte, o ceder enseguida —con tono experto— apenas te empujan. El ancla es el destino real del cliente, no lo que pidieron esta semana.
+**El criterio.** Hoy hacer exactamente lo que piden es casi gratis, porque escribir código se abarató. Lo difícil es tener clara la solución que debería existir y defenderla cuando te presionan. Gayle lo llama *taste* («buen gusto» o criterio). Lo que piden al pie de la letra suele ser lo más rápido, pero no siempre es lo correcto. Hay dos errores típicos: llevar la contra por deporte, o ceder enseguida, con tono de experto, apenas te empujan. Lo que te sostiene es el objetivo real del cliente, no lo que pidió esta semana.
 
-Ejemplo: te piden un letrero de neón enorme. El destino que ellos nombraron es «que entre más gente a la tienda». El letrero puede no ser el camino. Decirlo no es pelear: es anclarte a lo que ellos quieren que sea verdad.
+Por ejemplo: te piden un cartel de neón enorme. El objetivo que ellos mismos nombraron es «que entre más gente a la tienda». El cartel puede no ser el camino. Decirlo no es pelear: es atarte a lo que ellos quieren lograr.
 
-**Por qué la IA no mató el rol.** Escribir código se abarató. El valor quedó en lo que el código no decide: qué construir, qué rechazar, qué hay debajo del pedido, si es seguro contra datos ajenos, quién responde cuando falla. Una idea mala ya no muere en una estimación de seis meses. El demo de lo equivocado se ve tan bien como el de lo correcto. Ese filtro ahora es una persona.
+**Por qué la IA no mató el rol.** Escribir código se abarató, pero el valor quedó en lo que el código no decide: qué construir, qué rechazar, qué hay detrás del pedido, si es seguro usarlo con datos de otro y quién responde cuando falla. Antes, una mala idea moría sola cuando alguien estimaba que llevaba seis meses. Ahora la demo de lo equivocado se ve tan bien como la de lo correcto, así que ese filtro tiene que ser una persona.
 
-La vara de contratación, en una frase: alguien que entrarías a un equipo de ingeniería fuerte **y** que pondrías solo en una sala con el cliente más importante. Quien lleva la sala pero no llega a producción se descubre en la segunda semana.
+Lo que buscan al contratar, en una frase: alguien que sumarías a un equipo fuerte de ingeniería **y** que dejarías solo en una sala con el cliente más importante. Quien maneja bien la sala pero no llega a poner nada en producción queda en evidencia en la segunda semana.
 
 ## El triángulo
 
-Te paga el *vendor* (tu empresa: la de IA o la plataforma). El día a día es adentro del cliente. Los tres vértices —empleador, cliente, tu juicio— casi siempre están alineados y nunca son idénticos. Cuando tiran para lados distintos, el trabajo es decidir.
+Te paga tu empresa, la que vende la plataforma o el modelo de IA (en inglés, el *vendor* o proveedor). Pero tu día a día transcurre dentro del cliente. Los tres vértices (tu empleador, el cliente y tu propio criterio) casi siempre están alineados, pero nunca son idénticos. Cuando tiran para lados distintos, tu trabajo es decidir.
 
-El cliente no te contrató. Igual, su confianza decide si algo sale, y su renovación es cómo te mide tu empleador.
+El cliente no te contrató a vos. Aun así, su confianza decide si algo sale, y que renueve el contrato es la forma en que tu empleador mide tu trabajo.
 
-Ejemplo: te paga una constructora, pero trabajás en la casa de otra familia. Si la familia pide una pared que la constructora no puede sostener, alguien tiene que decirlo a tiempo. Ese alguien sos vos.
+Por ejemplo: te paga una constructora, pero trabajás en la casa de otra familia. Si la familia pide una pared que la estructura no puede sostener, alguien tiene que decirlo a tiempo. Ese alguien sos vos.
 
-## Las etapas de un engagement
+## Las etapas del trabajo con un cliente
 
-Un *engagement* es el trabajo con un cliente, de punta a punta. Gayle lo recorre como *engagement arc*: las etapas se abren en este orden. **Ninguna se cierra del todo:**
+En inglés, todo el trabajo con un cliente, de principio a fin, se llama *engagement*, y Gayle llama *engagement arc* al recorrido de sus etapas. Las etapas se abren en este orden, pero **ninguna se cierra del todo**:
 
 ```mermaid
 flowchart TD
-  Disc["1. Discovery\nAveriguá qué tiene que existir"] --> Scope["2. Alcance\nUn compromiso que puedan firmar"]
-  Scope --> Build["3. Build\nAgentes o workers a medida"]
-  Build --> Dep["4. Deploy\nQue corra en su ambiente,\ncuando vos no estás"]
-  Dep --> Rel["5. Relación\nEmpieza antes y dura más\nque el proyecto"]
-  Rel -.->|"ninguno se cierra"| Disc
+  Disc["1. Averiguar<br/>qué tiene que existir"] --> Scope["2. Recortar<br/>un alcance firmable"]
+  Scope --> Build["3. Construir<br/>a medida"]
+  Build --> Dep["4. Poner en marcha<br/>que ande sin vos mirando"]
+  Dep --> Rel["5. La relación<br/>empieza antes y dura más"]
+  Rel -.->|"ninguna se cierra"| Disc
 ```
 
-1. **Discovery.** El cliente compró un demo, no una spec. Lo que necesitan está en cabezas que no coinciden y en flujos que nadie escribió.
-2. **Alcance (*scope*).** Esa comprensión se vuelve un compromiso por escrito (el SOW: el documento de trabajo que firman; se desarrolla en el [capítulo 3](03-discovery-y-scoping.md)). El número y el plazo suelen acordarse antes de conocer del todo el ambiente.
-3. **Build.** El centro: software a medida, contra sus sistemas.
-4. **Deploy.** Que funcione en tu laptop no cuenta. Hay que entrar a sus paredes, pasar seguridad y que corra cuando no estás mirando. Acá se gana o se pierde la mayoría de los engagements.
-5. **La relación.** No tiene fecha de inicio. Se gana de a poco y se gasta de a mucho.
+1. **Averiguar** (en inglés, *discovery*). El cliente compró una demo, no una especificación. Lo que necesita está repartido en cabezas que no coinciden y en formas de trabajar que nadie escribió.
+2. **Recortar el alcance** (*scope*). Lo que entendiste se convierte en un compromiso por escrito: el SOW (*statement of work*), el documento que firman y que define el trabajo. Se explica en el [capítulo 3](03-discovery-y-scoping.md). El precio y el plazo suelen acordarse antes de conocer del todo cómo funciona el cliente.
+3. **Construir** (*build*). Es el centro: software a medida, conectado a los sistemas del cliente.
+4. **Poner en marcha** (*deploy*). Que funcione en tu computadora no cuenta. Tiene que entrar en sus sistemas, pasar los controles de seguridad y funcionar cuando no estás mirando. Acá se gana o se pierde la mayoría de los proyectos.
+5. **La relación.** No tiene fecha de inicio. La confianza se gana de a poco y se pierde de golpe.
 
-En una semana se intercalan. No hay *handoff*: no le pasás el problema a otro y te desentendés. «Alguien debería» termina en vos. No significa hacerlo todo con tus manos. Significa que lo sostenés hasta que cierra.
+En una misma semana estas etapas se mezclan. Y no existe el momento de pasarle el problema a otro y desentenderte (en inglés, el *handoff*): si algo «alguien debería hacerlo», termina siendo tuyo. Eso no significa hacer todo con tus manos. Significa que lo sostenés hasta que se resuelve.
 
-Ejemplo: no es «te dejo los planos de la cocina y me voy». Es quedarte hasta que esa cocina sirve, en *su* local, con *su* gente.
+Por ejemplo: no es «te dejo los planos de la cocina y me voy». Es quedarte hasta que esa cocina sirve, en *su* local, con *su* gente.
 
-## Tres tipos, la misma estructura
+## Tres tipos de empresa, la misma estructura
 
-| Tipo | Dónde | Qué se siente primero |
+| Tipo de empresa | Con qué trabajás | Qué lado del triángulo se siente primero |
 | --- | --- | --- |
-| Labs de IA | Sobre modelos de frontera, en clientes grandes | El vértice del empleador: el deal también demuestra la plataforma, con tu nombre |
-| Empresas de producto | La plataforma de tu compañía más lo que el producto no cubre | El vértice del cliente: compraron un resultado, no un prototipo |
-| Estilo Palantir clásico (consultoras) | A veces la plataforma ni es de tu empleador | Tu propio vértice: das la cara por un sistema que nadie del triángulo construyó |
+| Laboratorios de IA | Los modelos más avanzados, en clientes grandes | Tu empleador: cada contrato también sirve para mostrar la plataforma, y tu nombre queda asociado |
+| Empresas de producto | La plataforma de tu empresa, más lo que el producto no cubre | El cliente: compró un resultado, no un prototipo |
+| Estilo Palantir clásico, o consultoras | A veces ni siquiera la plataforma es de tu empleador | Tu propio criterio: das la cara por un sistema que nadie del triángulo construyó |
 
-En los tres, la estructura es la misma: **de qué te hacés cargo**, **de quién es el ambiente** y **quién da la cara** (vos).
+En los tres casos la estructura es la misma: **de qué te hacés cargo**, **de quién es el entorno** y **quién da la cara** (vos).
 
-## FDE frente a los vecinos
+## El FDE frente a roles parecidos
 
 ```mermaid
 flowchart TD
-  Prob["El cliente tiene un problema"] --> SA["Solutions architect"]
-  Prob --> Con["Consultant"]
-  Prob --> AI["AI engineer in-house"]
+  Prob["El cliente tiene un problema"] --> SA["Arquitecto de soluciones"]
+  Prob --> Con["Consultor"]
+  Prob --> AI["Ingeniero de IA interno"]
   Prob --> FDE["FDE"]
-  SA --> SA2["Diseña y cierra el deal.\nSi se cae al mes 3, ya está en otra cuenta"]
-  Con --> Con2["Deja un documento o un prototipo\ny se va antes de producción"]
-  AI --> AI2["Lo pone en producción,\npero en el código\nde su propia empresa"]
-  FDE --> FDE2["Entra al ambiente del cliente,\nconstruye y se queda\nhasta que funciona ahí"]
+  SA --> SA2["Diseña y cierra la venta;<br/>después pasa a otro cliente"]
+  Con --> Con2["Deja un informe o prototipo<br/>y se va antes de producción"]
+  AI --> AI2["Pone en producción,<br/>pero en su propia empresa"]
+  FDE --> FDE2["Construye en el cliente<br/>y se queda hasta que anda"]
 ```
 
-| Rol | Qué comparte con el FDE | Dónde se corta |
+| Rol | Qué comparte con el FDE | Dónde se separa |
 | --- | --- | --- |
-| **Solutions architect** | Diseño de cara al cliente, diagrama, demo | Se mide en el deal y en el diseño. Cuando el sistema se cae al mes tres, ya está en otra cuenta |
-| **AI engineer in-house** | El oficio de poner sistemas en producción | Trabaja en un código propio, con contexto acumulado y a quién preguntarle. El FDE entra sin eso |
-| **Consultant** | El diagnóstico | Entrega un documento o un prototipo y se va antes de producción |
+| **Arquitecto de soluciones** (*solutions architect*) | Diseña de cara al cliente: diagramas y demos | Lo miden por la venta y el diseño. Si el sistema se cae al tercer mes, ya está trabajando con otro cliente |
+| **Ingeniero de IA interno** (*AI engineer in-house*) | El oficio de poner sistemas en producción | Trabaja con el código de su propia empresa, con contexto acumulado y gente a quien preguntarle. El FDE entra sin nada de eso |
+| **Consultor** | El diagnóstico | Entrega un informe o un prototipo y se va antes de que llegue a producción |
 
-En un engagement de verdad, el cliente va a intentar achicarte a cada uno de esos vecinos: un deck en vez de un build, un backlog que no es el engagement, «gracias, lo implementa mi equipo». Notarlo y no aceptar que te achiquen el rol es parte del trabajo.
+En un proyecto real, el cliente va a intentar llevarte hacia cada uno de esos roles: «haceme una presentación en vez de construirlo», «anotalo en la lista de pendientes», «gracias, de acá lo implementa mi equipo». Darte cuenta y no aceptar que te achiquen el rol es parte del trabajo.
 
-**Agente, worker y el resto.** Un **agente** usa el modelo para decidir el próximo paso mientras corre: el modelo es el conductor. Un **worker** tiene un camino fijo; el modelo es un componente adentro de pasos que vos escribiste. A veces la respuesta correcta es automatización sin modelo, o no construir software: eso está en el [capítulo 3](03-discovery-y-scoping.md).
+**Agente, proceso fijo y el resto.** Un **agente** usa el modelo para decidir el próximo paso mientras está funcionando: el modelo maneja. Un **proceso fijo** (Gayle lo llama *worker*) sigue un camino que vos escribiste, y el modelo es solo una pieza dentro de esos pasos. A veces la respuesta correcta es automatizar sin ningún modelo, o directamente no construir software; eso se ve en el [capítulo 3](03-discovery-y-scoping.md).
 
-El demo pregunta: «¿puede el modelo hacer *esta clase* de cosa?». El deployment pregunta: «¿puede correr *acá*?» — su modelo de datos, sus permisos, su flujo, su tolerancia al fallo.
+La demo responde «¿el modelo puede hacer *este tipo* de cosa?». La puesta en producción responde «¿puede funcionar *acá*?», con los datos, los permisos, la forma de trabajar y la tolerancia a errores de este cliente.
 
-**Es su ambiente, el resultado es tuyo.** (*Their turf, your outcome.*) Datos, sistemas, seguridad, organigrama: son del cliente. El resultado, no. Quien pelea por cambiarles el piso gasta la confianza. Quien se pone pasivo espera un ticket que el cliente no puede armar. El tercer camino: aceptar el ambiente como es y sostener el resultado igual. Hacerte cargo sin tener el control: ahí se corta la analogía con el founder (el founder sí tiene el control).
+**El terreno es de ellos, el resultado es tuyo** (*their turf, your outcome*). Los datos, los sistemas, la seguridad y el organigrama son del cliente. El resultado, no. Quien se pelea para cambiarles las reglas gasta la confianza. Quien se queda quieto espera un pedido formal que el cliente no sabe armar. El tercer camino es aceptar el entorno como es y sostener el resultado igual. Hacerte cargo sin tener el control: ahí se termina la comparación con el fundador, porque el fundador sí tiene el control.
 
 ## Cómo usarlo en una entrevista
 
-Sirve sobre todo en **recruiter / Why FDE**, **behavioral** (hacerte cargo de punta a punta, no hay *handoff*) y **cliente en inglés**. En case y system design, usalo para no achicarte a «te armo un diagrama y me voy».
+Sirve sobre todo en la **llamada con el reclutador** («¿por qué FDE?»), en las **preguntas de comportamiento** (hacerte cargo de principio a fin, sin pasarle el problema a otro) y en la ronda de **cliente en inglés**. En el case study y en diseño de sistemas, usalo para no quedarte en «te dibujo un diagrama y me voy».
 
-Frases (ensayalas con un caso tuyo, no como recitado):
+Frases para ensayar con un caso tuyo, no para recitar:
 
-- «I own the outcome end to end — discovery through go-live — on ground I don't control.»
-- «The customer bought a demo, not a spec. My job starts by extracting what they actually need.»
-- «I'm not here to reproduce the ask one-to-one. The literal ask is always the fastest path; it isn't always the right one.»
-- «There's no handoff. If something is blocking the outcome, I stay on it until it closes.»
-- «An agent decides its próximo paso at runtime; a worker runs a route I fixed at design time.»
+- *"I own the outcome end to end — discovery through go-live — on ground I don't control."* («Me hago cargo del resultado de principio a fin, desde averiguar qué hace falta hasta ponerlo en marcha, en un terreno que no controlo.»)
+- *"The customer bought a demo, not a spec. My job starts by extracting what they actually need."* («El cliente compró una demo, no una especificación. Mi trabajo empieza por averiguar qué necesita de verdad.»)
+- *"I'm not here to reproduce the ask one-to-one. The literal ask is always the fastest path; it isn't always the right one."* («No estoy para copiar el pedido tal cual. El pedido literal siempre es el camino más rápido, pero no siempre el correcto.»)
+- *"There's no handoff. If something is blocking the outcome, I stay on it until it closes."* («No le paso el problema a otro. Si algo traba el resultado, me quedo encima hasta que se resuelve.»)
+- *"An agent decides its next step at runtime; a worker runs a route I fixed at design time."* («Un agente decide su próximo paso mientras funciona; un proceso fijo sigue un camino que yo definí al diseñarlo.»)
 
 ## Cómo llevarlo a tu experiencia
 
-Buscá en tu historial un trabajo donde te hayas hecho cargo de un resultado en un ambiente que no controlabas (el sistema, los datos y las reglas eran del cliente o de otro equipo). Recorré las etapas del *engagement* con ese caso y marcá en cuáles estuviste vos, y qué pasó después de salir a producción. Si no tenés un episodio así, armá uno de práctica y decí que es inventado. No agregues cifras ni detalles que no puedas respaldar.
+Buscá en tu historia laboral un trabajo en el que te hayas hecho cargo de un resultado en un entorno que no controlabas: el sistema, los datos y las reglas eran del cliente o de otro equipo. Recorré las cinco etapas con ese caso, marcá en cuáles estuviste y contá qué pasó después de que salió a producción. Si no tenés un episodio así, armá uno de práctica y aclará que es inventado. No agregues números ni detalles que no puedas respaldar.
 
 ---
 

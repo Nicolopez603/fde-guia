@@ -34,8 +34,8 @@ Una asignación válida (sticky para 10):
 
 ```mermaid
 flowchart TB
-  I["ids = [10, 20, 10, 30, 40], k = 2"] --> R["El 10 aparece dos veces:\nsi es sticky, va al mismo servidor"]
-  R --> O["Un assign válido: [0, 1, 0, 0, 1]\ncargas 3 y 2"]
+  I["ids = [10, 20, 10, 30, 40], k = 2"] --> R["El 10 aparece dos veces:<br/>va al mismo servidor"]
+  R --> O["Reparto: [0, 1, 0, 0, 1]<br/>3 y 2 pedidos"]
 
 ```
 

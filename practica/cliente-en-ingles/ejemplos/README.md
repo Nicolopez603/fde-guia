@@ -2,7 +2,7 @@
 
 # Ejemplos: cliente en inglés
 
-Un diálogo modelo del calentamiento de nivel 1: el stakeholder dice «the app is slow» y vos no ofrecés una solución en el minuto uno.
+Un diálogo modelo del calentamiento de nivel 1, con traducción: alguien del cliente dice *«the app is slow»* («la aplicación anda lenta») y vos, en vez de ofrecer una solución en el primer minuto, preguntás hasta entender el problema.
 
 ## En esta carpeta
 

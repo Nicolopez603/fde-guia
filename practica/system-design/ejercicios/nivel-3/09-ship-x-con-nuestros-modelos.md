@@ -14,9 +14,9 @@ Una aseguradora mediana (genérica) quiere un asistente para las personas que ev
 
 ```mermaid
 flowchart LR
-  Cliente["Cliente de seguros\n(X inventada para practicar)"] -->|"siniestro, documentos"| Copilot["Copilot de claims\n(a shipear con los modelos del lab)"]
+  Cliente["Aseguradora<br/>(inventada)"] -->|"siniestro, documentos"| Copilot["Asistente de siniestros<br/>(con modelos propios)"]
   Core["Sistemas del cliente"] --> Copilot
-  Copilot -->|"borrador / recomendación"| Ajustador["Ajustador humano"]
+  Copilot -->|"borrador / recomendación"| Ajustador["Liquidador<br/>de siniestros"]
   Ajustador -->|"aprueba o corrige"| Core
 
 ```

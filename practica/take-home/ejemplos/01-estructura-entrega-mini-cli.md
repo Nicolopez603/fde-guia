@@ -1,50 +1,51 @@
 [fde](../../../README.md) › [Práctica](../../README.md) › [Take-home](../README.md) › [Ejemplos](README.md) › **Estructura de entrega**
 
-# Ejemplo: estructura de entrega de un take-home chico
+# Ejemplo: cómo organizar la entrega de un trabajo para casa chico
 
-Calentamiento de la [consigna](../ejercicios/nivel-1/06-mini-cli.md): un CLI `validate-config` que lee un JSON con `name` (string no vacío) y `retries` (int ≥ 0), sale `0` si es válido y `1` si no, con un mensaje claro en stderr. README, tests, una máquina limpia. 60–90 min.
+Es el calentamiento de la [consigna](../ejercicios/nivel-1/06-mini-cli.md). Hay que armar un programa de línea de comandos (un CLI, *command-line interface*: algo que se corre desde la terminal) llamado `validate-config`. El programa lee un archivo JSON y controla dos campos: `name`, que tiene que ser un texto no vacío, y `retries`, que tiene que ser un número entero igual o mayor que cero. Si el archivo está bien, el programa termina con código de salida `0`; si no, termina con `1` y muestra un mensaje claro en la salida de errores (*stderr*). Además pide un README, pruebas automáticas, y que funcione en una computadora recién preparada. Tenés de 60 a 90 minutos.
 
 > [!NOTE]
-> **Calentamiento inventado.** Esto es la estructura, no un take-home de ElevenLabs o Sierra. No hace falta una API key ni un `.env` en este ejercicio (la consigna lo dice).
+> **El ejercicio es inventado.** Esto muestra cómo organizar la entrega, no es el trabajo para casa de ElevenLabs ni de Sierra. Tampoco necesitás una clave de API ni un archivo `.env` con secretos: la consigna lo aclara.
 
 > [!WARNING]
-> **Spoiler.** Si vas a hacerlo en 60–90 min, hacé tu entrega primero y después compará la estructura.
+> **La solución está abajo.** Si vas a hacerlo en 60 a 90 minutos, hacé tu entrega primero y después compará cómo la organizaste.
 
 ## Qué entregar
 
-- Un CLI que corre en una máquina limpia, con instrucciones en el README (Python o TypeScript; acá el esqueleto es Python).
-- Al menos dos tests: un config válido y uno inválido.
-- Mensajes de error en stderr, códigos de salida 0/1.
-- Un README que dice cómo instalar, cómo correr, qué se validó, qué quedó afuera, y una decisión que tomaste.
-- Nada de secretos, ni un scope que no te pidieron (no es un validador de JSON Schema genérico).
+- El programa, que tiene que andar en una computadora recién preparada siguiendo solo las instrucciones del README. Puede ser en Python o en TypeScript; acá el esqueleto está en Python.
+- Al menos dos pruebas: una con un archivo válido y otra con uno inválido.
+- Los mensajes de error en la salida de errores y los códigos de salida 0 y 1.
+- Un README que diga cómo instalarlo, cómo correrlo, qué controla, qué quedó afuera y una decisión que tomaste.
+- Nada de secretos, y nada que no te hayan pedido: no es un validador de JSON que sirva para cualquier archivo.
 
-## Árbol del repo
+## Cómo se ven las carpetas del repositorio
 
 ```
 validate-config/
   README.md
-  pyproject.toml          # o requirements.txt, uno solo
+  pyproject.toml          # o requirements.txt, pero uno solo
   src/validate_config.py
   tests/test_validate_config.py
   examples/valid.json
   examples/invalid.json
 ```
 
-No hace falta `.env.example` si no hay secretos. Un `Makefile` es opcional; el README tiene que alcanzar.
+No hace falta un `.env.example` (el archivo que muestra qué secretos configurar) porque no hay secretos. Un `Makefile` con atajos es opcional: el README solo tiene que alcanzar.
 
-## README modelo (esqueleto)
+## Un README de ejemplo
 
 ```markdown
 # validate-config
 
-CLI que valida un archivo JSON de configuración con `name` (string no vacío)
-y `retries` (entero ≥ 0). Exit 0 si es válido, 1 si no.
+Programa de línea de comandos que controla un archivo JSON de configuración:
+`name` tiene que ser un texto no vacío y `retries` un entero mayor o igual a 0.
+Termina con código 0 si el archivo es válido y con 1 si no.
 
 ## Requisitos
 
-Python 3.11+. Sin dependencias de red.
+Python 3.11 o más nuevo. No necesita conexión a internet.
 
-## Cómo correrlo en una máquina limpia
+## Cómo correrlo en una computadora recién preparada
 
 python -m venv .venv
 source .venv/bin/activate
@@ -52,35 +53,37 @@ pip install -e .
 python -m src.validate_config examples/valid.json
 python -m src.validate_config examples/invalid.json
 
-## Tests
+## Pruebas
 
-pip install -e ".[dev]"   # o pytest en requirements-dev
+pip install -e ".[dev]"   # o instalar pytest desde requirements-dev.txt
 pytest
 
-## Qué valida, y qué no
+## Qué controla y qué no
 
-Valida: archivo existe, JSON parseable, `name` string no vacío, `retries` int ≥ 0.
-Fuera de alcance: otros campos, schemas versionados, un daemon.
+Controla: que el archivo exista, que sea un JSON válido, que `name` sea un texto
+no vacío y que `retries` sea un entero mayor o igual a 0.
+Queda afuera: otros campos, versiones del formato y correrlo como servicio.
 
 ## Una decisión
 
-Retries tiene que ser un int (no un "0" en string). Lo rechazo con un mensaje
-que dice el tipo que llegó. Preferí ser estricto y explícito antes que coercionar.
+`retries` tiene que ser un número entero; el texto "0" no vale. Lo rechazo con un
+mensaje que dice qué tipo de dato llegó. Preferí ser estricto y claro antes que
+convertir el dato por mi cuenta.
 ```
 
-Eso es el tono: cómo correrlo, qué entra, qué no, una decisión. En un take-home se mira claridad, tests y decisiones, no over-engineering.
+Ese es el tono: cómo correrlo, qué incluye, qué no y una decisión explicada. En un trabajo para casa se mira que sea claro, que tenga pruebas y que las decisiones estén justificadas, no que esté sobrediseñado.
 
-## Comportamiento del CLI
+## Cómo se comporta el programa
 
-| Entrada | Exit | stderr (idea, no un texto sagrado) |
+| Entrada | Código de salida | Mensaje de error (orientativo, no tiene que ser textual) |
 | --- | --- | --- |
-| JSON válido | 0 | vacío (o un ok en stdout, si lo documentás; el pedido pide el error en stderr) |
-| Archivo inexistente | 1 | no se pudo abrir la ruta |
-| JSON roto | 1 | no es JSON válido, con la razón del parser |
-| `name` vacío o no string | 1 | `name` tiene que ser un string no vacío |
-| `retries` negativo o no int | 1 | `retries` tiene que ser un entero ≥ 0 |
+| JSON válido | 0 | Ninguno. Si querés, un «ok» en la salida normal, siempre que lo documentes |
+| El archivo no existe | 1 | No se pudo abrir el archivo |
+| El JSON está roto | 1 | No es un JSON válido, con el motivo que da Python al leerlo |
+| `name` vacío o que no es texto | 1 | `name` tiene que ser un texto no vacío |
+| `retries` negativo o que no es entero | 1 | `retries` tiene que ser un entero mayor o igual a 0 |
 
-El esqueleto de la función (no es la única implementación válida):
+Así puede verse la función que controla los datos (no es la única forma válida):
 
 ```python
 def validate(data: dict) -> list[str]:
@@ -94,20 +97,20 @@ def validate(data: dict) -> list[str]:
     return errors
 ```
 
-(`bool` es subclase de `int` en Python: vale la pena nombrarlo en el README si lo contemplás.)
+Un detalle que vale la pena contar en el README: en Python, `True` y `False` cuentan como números enteros (`bool` es un tipo particular de `int`). Por eso la función los descarta aparte; si no, `"retries": true` pasaría como válido.
 
-## Tests mínimos
+## Pruebas mínimas
 
-La consigna pide al menos dos. Mejor, cuatro cortos si llega el tiempo: válido, `name` vacío, `retries` negativo, JSON mal formado (el CLI, no solo la función).
+La consigna pide al menos dos. Si te alcanza el tiempo, mejor cuatro cortas: un archivo válido, `name` vacío, `retries` negativo y un JSON mal escrito. Esta última conviene probarla corriendo el programa entero, no solo la función.
 
-## Self-review de cierre
+## Revisión final
 
-Antes de entregar, en 10 min, como si fuera la hora de review de un take-home más grande:
+Antes de entregar, tomate 10 minutos para revisar como si fueras quien va a corregir:
 
-- ¿Corre en una máquina limpia siguiendo solo el README?
-- ¿Los tests fallan si rompés la validación a propósito?
-- ¿Hay un secreto, un `TODO` ruidoso, o un alcance de más?
-- ¿Dejaste una decisión escrita?
+- ¿Anda en una computadora recién preparada siguiendo solo el README?
+- ¿Las pruebas fallan si rompés el control a propósito? Si no fallan, no están probando nada.
+- ¿Quedó algún secreto, algún comentario `TODO` que distrae, o algo que no te pidieron?
+- ¿Dejaste escrita al menos una decisión con su porqué?
 
 ---
 

@@ -34,13 +34,13 @@ Output: ["and", "cats"]
 
 ```mermaid
 flowchart TB
-  P["Apple banana cherry. Banana apple. Apple banana lime."] --> S1["or1: apple banana cherry"]
-  P --> S2["or2: banana apple"]
-  P --> S3["or3: apple banana lime"]
-  S1 --> I["intersección en minúsculas"]
+  P["Texto con tres oraciones"] --> S1["1: apple banana cherry"]
+  P --> S2["2: banana apple"]
+  P --> S3["3: apple banana lime"]
+  S1 --> I["Las que están en las tres<br/>(en minúsculas)"]
   S2 --> I
   S3 --> I
-  I --> O["Output: apple, banana"]
+  I --> O["Resultado: apple, banana"]
 
 ```
 

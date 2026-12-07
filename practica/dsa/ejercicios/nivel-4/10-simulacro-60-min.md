@@ -12,10 +12,10 @@ Es una prueba en línea (*OA*, *online assessment*) con un reloj que no perdona.
 
 ```mermaid
 flowchart LR
-  T["60 min, reloj estricto"] --> P1["P1 easy"]
-  T --> P2["P2 easy"]
-  T --> P3["P3 medium"]
-  P3 --> Ej["Ejemplo P3: nums = [1,1,1], k = 2\nOutput: 2 subarreglos"]
+  T["60 min, reloj estricto"] --> P1["P1 fácil"]
+  T --> P2["P2 fácil"]
+  T --> P3["P3 intermedio"]
+  P3 --> Ej["P3: nums = [1,1,1], k = 2<br/>resultado: 2 subarreglos"]
 
 ```
 

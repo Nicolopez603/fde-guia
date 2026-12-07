@@ -1,111 +1,113 @@
 [fde](../README.md) › [Portfolio](README.md) › **Evals de atención al cliente**
 
-# Proyecto: evals sobre un benchmark de atención al cliente
+# Proyecto: medir y mejorar un agente de atención al cliente
 
-Un plan para armar, medir e iterar un agente de atención al cliente sobre un **benchmark público**, y poder contarlo en un *technical deep dive* (la ronda en la que te piden un problema que ya resolviste).
+Un plan para armar un agente de atención al cliente, medir qué tan bien funciona sobre una **prueba pública** y mejorarlo paso a paso. Una prueba así, con tareas fijas y una forma fija de puntuar, se llama *benchmark*. La idea es tener algo concreto que contar en el *technical deep dive*, la ronda en la que te piden que expliques en detalle un problema que ya resolviste.
 
-Sale del consejo de prep de Colin Jarvis (Global Head of FDE, OpenAI), en Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026): agarrá un benchmark práctico (por ejemplo, atención al cliente), preguntate qué palancas tenés, dónde falla y qué cambiar; acotá el problema, armá una primera versión, creá un eval para medir e iterá. Eso, dice, es el corazón del rol y también una forma de prepararse para el deep dive y el system design.
+La idea sale del consejo que da Colin Jarvis, que dirige el equipo FDE de OpenAI, en la entrevista de Gregor Ojstersek [*Inside OpenAI's Forward Deployed Engineer Role*](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (agosto de 2026). Su consejo: tomá una prueba práctica, por ejemplo de atención al cliente; preguntate qué cosas podés ajustar, dónde falla y qué cambiarías; acotá el problema, armá una primera versión, creá una forma de medirla y mejorala de a poco. Según él, eso es el corazón del rol y también una buena forma de prepararse para el *technical deep dive* y para la ronda de diseño de sistemas.
 
-Este documento es un **plan**, no un resultado corrido. No hay scores acá, y no se inventan.
+Esta página es un **plan**, no un resultado. No hay puntajes acá, y no hay que inventarlos.
 
 > [!NOTE]
-> Si ya tenés un sistema propio en producción, podés aplicar el mismo método ahí (un set fijo, una medición, una palanca por vez). Este proyecto usa un benchmark público para que el trabajo se pueda mostrar sin datos de un cliente.
+> Si ya tenés un sistema propio funcionando, podés aplicar el mismo método ahí: un conjunto fijo de casos, una medición y un cambio por vez. Este proyecto usa una prueba pública para que puedas mostrar el trabajo sin datos de ningún cliente.
 
 ## En esta página
 
-- [El benchmark](#el-benchmark)
-- [Qué vas a hacer](#qué-vas-a-hacer)
-- [Entregables](#entregables)
-- [Cuándo está terminado](#cuándo-está-terminado)
-- [Esfuerzo y costo](#esfuerzo-y-costo)
-- [Cómo contarlo en el technical deep dive](#cómo-contarlo-en-el-technical-deep-dive)
+- [La prueba pública](#la-prueba-publica)
+- [Qué vas a hacer](#que-vas-a-hacer)
+- [Qué tenés que entregar](#que-tenes-que-entregar)
+- [Cuándo está terminado](#cuando-esta-terminado)
+- [Cuánto trabajo y cuánta plata lleva](#cuanto-trabajo-y-cuanta-plata-lleva)
+- [Cómo contarlo en la entrevista](#como-contarlo-en-la-entrevista)
 - [Material relacionado](#material-relacionado)
 
-## El benchmark
+## La prueba pública
 
-**τ-bench 2** (también escrito *tau2-bench* o τ²-bench), de Sierra Research: un framework para evaluar agentes de atención al cliente que usan tools y hablan con un usuario simulado, en dominios como aerolínea, retail y telecom.
+Vamos a usar **τ-bench 2** (también escrito *tau2-bench* o τ²-bench), de Sierra Research. Es un conjunto de herramientas para evaluar agentes de atención al cliente: el agente tiene que usar herramientas (por ejemplo, consultar una reserva) y conversar con un usuario simulado por otro modelo, en rubros como aerolíneas, comercio minorista y telefonía.
 
-- Repo: [https://github.com/sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench) — comprobado el 5/12/2026 (HTTP 200; el API de GitHub lo listaba activo, último push el 4/12/2026).
-- Leaderboard público: [https://taubench.com](https://taubench.com) (HTTP 200, 5/12/2026).
-- Paper: [arXiv:2506.07982](https://arxiv.org/abs/2506.07982).
-- Blog de Sierra: [Benchmarking agents in collaborative real-world scenarios](https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios).
+- Repositorio: [sierra-research/tau2-bench](https://github.com/sierra-research/tau2-bench).
+- Tabla pública de resultados: [taubench.com](https://taubench.com).
+- Artículo académico: [arXiv:2506.07982](https://arxiv.org/abs/2506.07982).
+- Publicación de Sierra que lo presenta: [*Benchmarking agents in collaborative real-world scenarios*](https://sierra.ai/blog/benchmarking-agents-in-collaborative-real-world-scenarios).
 
-El repo original [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench) sigue en línea, pero su README avisa que esas tareas están desactualizadas y apunta al repo actual. Trabajá sobre **tau2-bench**.
+El repositorio original, [sierra-research/tau-bench](https://github.com/sierra-research/tau-bench), sigue publicado, pero su README avisa que esas tareas quedaron viejas y manda al repositorio nuevo. Trabajá con **tau2-bench**.
 
-En la versión 2.0 (release del 19/10/2026, según las [releases del repo](https://github.com/sierra-research/tau2-bench/releases)), el benchmark de texto `text-v1` cubre 6 idiomas × 3 dominios, 50 tareas fijas por celda (900 llamados a 1 trial). Eso es mucho para un primer pase de portfolio. El propio [getting started](https://github.com/sierra-research/tau2-bench/blob/main/docs/getting-started.md) muestra corridas chicas por dominio, por ejemplo:
+En la versión 2.0, publicada en octubre de 2026 según la [lista de versiones del repositorio](https://github.com/sierra-research/tau2-bench/releases), la prueba de texto completa (`text-v1`) cubre 6 idiomas y 3 rubros, con 50 tareas fijas en cada combinación: 900 conversaciones si corrés cada tarea una sola vez. Es mucho para una primera pasada. La propia [guía de inicio](https://github.com/sierra-research/tau2-bench/blob/main/docs/getting-started.md) muestra corridas chicas de un solo rubro, por ejemplo:
 
 ```bash
 tau2 run --domain airline --agent-llm gpt-4.1 --user-llm gpt-4.1 \
   --num-trials 1 --num-tasks 5
 ```
 
-Los nombres de modelo y los flags pueden cambiar: antes de correr, mirá el README y el getting started **del commit o del tag que vayas a usar**. Empezá en **texto**, no en voz: la voz pide APIs realtime y más costo.
+Este comando corre 5 tareas del rubro aerolíneas, una vez cada una, usando el mismo modelo para el agente y para el usuario simulado. Los nombres de los modelos y de las opciones pueden cambiar: antes de correr, mirá el README y la guía de inicio **de la versión exacta que vayas a usar**. Empezá con texto y no con voz, porque la voz necesita otras APIs y cuesta más.
 
 ## Qué vas a hacer
 
-1. **Acotá el problema.** Un dominio (por ejemplo `airline` o `retail`), en inglés o en español, en modo texto. Fijá un set de tareas y no lo cambies entre iteraciones (las mismas IDs, el mismo trial count). Un arranque razonable: 5 tareas para verificar que corre; después un set fijo de 15–20 (o las 50 de un dominio, si el tiempo y el presupuesto te dan). Anotá el tag o el commit del repo.
-2. **Primera versión (baseline).** Un agente lo más simple que el framework permita (el del propio repo, o un wrapper mínimo). Corré el set. Guardá el score, los traces y 5–10 fallas leídas a mano: ¿falló la tool, la política, el idioma, una alucinación, un usuario simulado difícil?
-3. **Elegí palancas.** Las que nombra el consejo de Colin, en criollo: qué podés cambiar. En este banco, típicamente: el *prompt* / la política que le das al agente, las *tools* (cómo se llaman y qué devuelven), el *retrieval* si el dominio lo usa (por ejemplo conocimiento de banca, si más adelante lo tocás), el **modelo**, y el **costo** (mismo set, menos tokens o un modelo más chico, sin tirar la calidad al piso). **Una palanca por iteración**, o no vas a saber qué movió el número.
-4. **Medí de nuevo** sobre el **mismo** set. Anotá antes / después, y lo que no mejoró.
-5. **Documentá.** Una tabla, las fallas que arreglaste, una que no pudiste, y las decisiones que no tomarías otra vez.
+1. **Acotá el problema.** Elegí un rubro (por ejemplo, aerolíneas o comercio), un idioma (inglés o castellano) y solo texto. Elegí un conjunto de tareas y no lo cambies entre una prueba y otra: las mismas tareas, la misma cantidad de repeticiones. Un buen arranque es correr 5 tareas para ver que todo funciona y después fijar un conjunto de 15 a 20 (o las 50 de un rubro, si te dan el tiempo y la plata). Anotá qué versión del repositorio usaste.
+2. **Armá una primera versión, que va a ser tu punto de partida.** Usá el agente más simple que permita la herramienta (el que trae el repositorio, o uno mínimo hecho por vos). Corré el conjunto de tareas. Guardá el puntaje, el registro paso a paso de cada conversación y entre 5 y 10 fallas leídas a mano. Para cada falla, preguntate por qué pasó: ¿falló una herramienta, el agente no siguió la política, se confundió con el idioma, inventó algo, o el usuario simulado era difícil?
+3. **Elegí qué ajustar.** Es lo que Colin llama las «palancas»: las cosas que podés cambiar. En esta prueba suelen ser: las instrucciones y la política que le das al agente; las herramientas (cómo se llaman y qué devuelven); la búsqueda de información, si el rubro la usa; el **modelo**; y el **costo** (resolver las mismas tareas con menos texto procesado o con un modelo más chico, sin que la calidad se desplome). **Cambiá una sola cosa por vez**; si no, no vas a saber qué cambio movió el resultado.
+4. **Volvé a medir** con **el mismo** conjunto de tareas. Anotá el antes y el después, y también lo que no mejoró.
+5. **Documentalo.** Una tabla con los resultados, las fallas que arreglaste, una que no pudiste arreglar y las decisiones que no volverías a tomar.
 
-No persigas el número del leaderboard como si fuera el entregable. El entregable es el **método**: acotar, medir, cambiar una cosa, volver a medir.
+No persigas el número de la tabla pública como si fuera el objetivo. Lo que mostrás es el **método**: acotar, medir, cambiar una cosa y volver a medir.
 
-## Entregables
+## Qué tenés que entregar
 
-Un repo chico (o una carpeta tuya, no hace falta que viva dentro de este repo) con:
+Un repositorio chico (o una carpeta tuya; no hace falta que esté dentro de este sitio) con:
 
-1. Un README que explique el recorte (dominio, idioma, tag de tau2-bench, tamaño del set, modelo del agente y del usuario simulado).
-2. Cómo reproducir la corrida (comandos; un `--dry-run` primero, como documenta el repo).
-3. Resultados del baseline y de cada iteración (tabla; traces o un resumen de traces, sin pegar secretos ni API keys).
-4. Un log de palancas: qué cambiaste, por qué, qué pasó.
-5. Una página corta (una a dos pantallas) para el deep dive: el problema, el recorte, el antes/después, una falla que te enseñó algo, qué harías con más tiempo.
+1. Un README que explique el recorte: rubro, idioma, versión de tau2-bench, cantidad de tareas y qué modelo usaste para el agente y para el usuario simulado.
+2. Cómo repetir la corrida: los comandos, empezando por una prueba en seco (`--dry-run`, que muestra qué haría sin gastar), como indica el repositorio.
+3. Los resultados de la primera versión y de cada cambio, en una tabla, con los registros de las conversaciones o un resumen de ellos. Nunca pegues claves de API ni otros secretos.
+4. Un registro de cambios: qué cambiaste, por qué y qué pasó.
+5. Una página corta, de una o dos pantallas, para la entrevista: el problema, el recorte, el antes y el después, una falla que te enseñó algo y qué harías con más tiempo.
 
 ## Cuándo está terminado
 
-Está **terminado para portfolio** cuando se cumple todo esto:
+Está **listo para mostrar** cuando se cumple todo esto:
 
-- El set está fijado y se puede volver a correr.
-- Hay un baseline y **al menos dos** iteraciones con una palanca distinta cada una.
-- Hay un antes/después en el mismo set, aunque la segunda iteración no haya ganado.
-- Leíste fallas a mano (no solo el número agregado).
-- Un desconocido podría repetir la corrida leyendo el README, sin escribirte.
-- No hay keys, ni datos de un cliente real, ni cifras inventadas.
+- El conjunto de tareas está fijo y se puede volver a correr.
+- Hay una primera versión y **al menos dos** cambios, cada uno sobre una cosa distinta.
+- Hay un antes y un después sobre las mismas tareas, aunque el segundo cambio no haya mejorado nada.
+- Leíste fallas a mano, además de mirar el número final.
+- Alguien que no te conoce podría repetir la corrida leyendo solo el README, sin tener que escribirte.
+- No hay claves, ni datos de un cliente real, ni números inventados.
 
-No hace falta completar las 900 tareas de `text-v1`, ni voz, ni subir al leaderboard (eso es opcional y tiene sus propias reglas en el repo).
+No hace falta correr las 900 conversaciones de `text-v1`, ni probar voz, ni subir tu resultado a la tabla pública (eso es opcional y tiene sus propias reglas en el repositorio).
 
-## Esfuerzo y costo
+## Cuánto trabajo y cuánta plata lleva
 
-**Esfuerzo (orden de magnitud, no un dato de OpenAI ni de Sierra):** el setup, un `--dry-run` y 5 tareas caben en una tarde si el entorno no se pelea. Un baseline documentado en un set fijo de 15–20 tareas, más dos iteraciones y el writeup, es más un trabajo de **varios bloques de fin de semana** que de un solo día. El set de 50 tareas de un dominio, o un idioma más, suma corridas y lectura de traces. No es un número de horas oficial.
+**Trabajo.** Es una estimación nuestra, no un dato de OpenAI ni de Sierra. Instalar todo, hacer una prueba en seco y correr 5 tareas entra en una tarde, si el entorno no da problemas. Una primera versión documentada con 15 a 20 tareas fijas, dos cambios y la explicación escrita se parece más a varios fines de semana que a un solo día. Pasar a las 50 tareas de un rubro, o sumar un idioma, agrega corridas y más registros para leer.
 
-**Costo de API:** no invento un total. Cada tarea suele involucrar al menos dos modelos (el agente y el *user simulator*), y a veces un juez. El precio depende del proveedor, del modelo, de cuántos *tokens* salgan por diálogo y de cuántas tareas × trials corras. La voz es otra tarifa. Antes de una corrida grande:
+**Plata.** No damos un total, porque depende de demasiadas cosas. Cada tarea usa por lo menos dos modelos (el agente y el usuario simulado), y a veces un tercero que hace de juez. El precio depende del proveedor, del modelo, de cuánto texto se genera en cada conversación y de cuántas tareas y repeticiones corras. La voz se cobra aparte. Antes de una corrida grande:
 
-- Mirá la página oficial de precios del proveedor el día que corras. Para OpenAI, la página redirige a [https://openai.com/business/pricing/#api](https://openai.com/business/pricing/#api) (el path `/api/pricing/` dio 308 a esa URL el 5/12/2026). Otros proveedores tienen la suya.
-- Empezá con `--dry-run` y con pocas tareas, como documenta el getting started.
-- Anotá en el README el modelo y la fecha de la corrida, no un «esto sale X dólares» sacado de memoria.
+- Mirá la página oficial de precios del proveedor el mismo día que vayas a correr. La de OpenAI es [openai.com/business/pricing](https://openai.com/business/pricing/#api), y cada proveedor tiene la suya.
+- Empezá con la prueba en seco y con pocas tareas, como indica la guía de inicio.
+- Anotá en el README qué modelo usaste y en qué fecha, en vez de un «esto sale tantos dólares» de memoria.
 
-## Cómo contarlo en el technical deep dive
+## Cómo contarlo en la entrevista
 
-En el loop que describe el artículo, una de las entrevistas onsite es un *technical deep dive* de un problema que ya resolviste. Este proyecto está pensado para esa sala (también ayuda en system design, cuando hablás de evals).
+En el proceso de OpenAI que describe el artículo, una de las entrevistas finales es el *technical deep dive* de un problema que ya resolviste. Este proyecto está pensado para esa entrevista, y también ayuda en diseño de sistemas cuando te preguntan cómo medirías la calidad.
 
-Una estructura posible, 8–12 min:
+Una forma de contarlo en 8 a 12 minutos:
 
-1. **El problema, en una frase.** Un agente de atención tiene que seguir una política, usar tools y no inventar, frente a un usuario simulado.
-2. **El recorte.** Un dominio, un set fijo, texto, este tag del benchmark. Qué dejaste afuera (voz, los otros dominios).
-3. **El baseline y las fallas.** Dos o tres modos de falla reales, no un promedio vacío.
-4. **Lo que cambiaste.** Una palanca, el efecto; otra palanca, el efecto. Incluí algo que **no** mejoró.
-5. **Cómo lo sabés.** El mismo set, el mismo criterio de éxito del benchmark, más la lectura de traces.
-6. **Qué harías en un cliente.** Cómo trasladarías el método (set de casos, palancas, no tocar todo a la vez). Sin inventar un caso real.
+1. **El problema, en una frase.** Un agente de atención al cliente tiene que seguir una política, usar herramientas y no inventar, mientras habla con un usuario simulado.
+2. **El recorte.** Un rubro, un conjunto fijo de tareas, solo texto y esta versión de la prueba. Qué dejaste afuera (la voz, los otros rubros).
+3. **La primera versión y cómo fallaba.** Dos o tres tipos de falla concretos, no solo un promedio.
+4. **Qué cambiaste.** Un cambio y su efecto, otro cambio y su efecto. Incluí algo que **no** mejoró.
+5. **Cómo sabés que mejoró.** Las mismas tareas, el mismo criterio de éxito de la prueba y la lectura de los registros.
+6. **Qué harías con un cliente real.** Cómo llevarías el mismo método: un conjunto de casos, cosas para ajustar, y no cambiar todo a la vez. Sin inventar un caso real.
 
-En inglés, un arranque posible (ensayalo con tus números, no con cifras de esta página):
+Un posible arranque en inglés, para ensayar con tus propios resultados y no con números de esta página:
 
-«I took a public customer-service benchmark, frozen a task set, and treated it like a customer problem. I shipped a thin baseline, read the failures, and moved one lever at a time. Here's what improved, what didn't, and how I'd apply the same loop if the policy and the tools were the customer's.»
+*"I took a public customer-service benchmark, froze a set of tasks, and treated it like a customer problem. I built a simple first version, read the failures, and changed one thing at a time. Here's what improved, what didn't, and how I'd use the same loop if the policy and the tools were the customer's."*
+
+(«Tomé una prueba pública de atención al cliente, fijé un conjunto de tareas y lo traté como si fuera el problema de un cliente. Armé una primera versión simple, leí las fallas y cambié una cosa por vez. Les cuento qué mejoró, qué no, y cómo usaría el mismo método si la política y las herramientas fueran las del cliente.»)
 
 ## Material relacionado
 
-- La ronda de [decomposition interview](../practica/decomposition-interview/README.md) (el otro formato que describe el mismo artículo).
-- Video de Colin Jarvis en Altimeter Capital, [FDE's Eval Driven Development](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s) (09:00, `t=540s`) y [Customer Service across Klarna and T Mobile](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=630s) (10:30, `t=630s`); capítulos verificados el 5/12/2026. Es una charla de 26/11/2025, no el artículo de agosto de 2026; complementa el tema de evals, no reemplaza el plan de arriba.
-- System design de esta carpeta, cuando el giro es calidad o costo: por ejemplo [costo de un workload de LLM](../practica/system-design/ejercicios/nivel-3/13-costo-workload-llm.md).
+- La [decomposition interview](../practica/decomposition-interview/README.md), el otro formato que describe el mismo artículo.
+- La charla de Colin Jarvis en Altimeter Capital (noviembre de 2025), anterior al artículo. Conviene ver dos partes: [desde el minuto 9](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s), sobre desarrollar guiándose por evaluaciones, y [desde el minuto 10:30](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=630s), sobre los casos de atención al cliente de Klarna y T-Mobile. Complementa el tema, no reemplaza este plan.
+- En diseño de sistemas, cuando el caso gira hacia calidad o costo: por ejemplo, el ejercicio de [calcular el costo de un uso de un modelo de lenguaje](../practica/system-design/ejercicios/nivel-3/13-costo-workload-llm.md).
 
 ---
 

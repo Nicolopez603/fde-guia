@@ -22,10 +22,10 @@ No uses un cliente real.
 
 ```mermaid
 flowchart TD
-  Dir["Director de experiencia"] --> A["Reclamos de facturación\nplanilla + sistema de medidores"]
-  Dir --> B["Visitas de técnicos\nse coordinan por teléfono y se pisan"]
-  Comp["Compañero de equipo"] --> Uno["Un solo agente para las dos cosas\ny que le escriba al usuario"]
-  Legal["Legal: todavía no está claro\nsi se puede mensajear al cliente"] --> Dir
+  Dir["Director de experiencia"] --> A["Reclamos de facturación<br/>(planilla y medidores)"]
+  Dir --> B["Visitas de técnicos<br/>que se superponen"]
+  Comp["Compañero de equipo"] --> Uno["Pide un solo agente<br/>que le escriba al cliente"]
+  Legal["Legales: ¿se le puede<br/>escribir al cliente?"] --> Dir
 ```
 
 ## Qué tenés que hacer
@@ -47,7 +47,7 @@ En 45 minutos: elegí qué se resuelve primero, explicalo a tu compañero y al d
 
 ## Qué suelen evaluar
 
-Si no aceptás «un agente para todo» como plan, si ante la prohibición de legal cambiás el canal pero no el objetivo, y si el corte de luz no te hace tirar el plan: lo acomodás o lo dejás para después, explicando por qué. Los criterios están en la [guía de la ronda](../../README.md#qué-evalúa).
+Si no aceptás «un agente para todo» como plan, si ante la prohibición de legal cambiás el canal pero no el objetivo, y si el corte de luz no te hace tirar el plan: lo acomodás o lo dejás para después, explicando por qué. Los criterios están en la [guía de la ronda](../../README.md#que-evalua).
 
 ## Para practicar más
 

@@ -10,7 +10,7 @@ Esta carpeta **no es el enunciado oficial** de OpenAI. Las consignas son inventa
 
 ## Empezá acá
 
-1. Leé [qué evalúa y cómo prepararla](#qué-evalúa) (un minuto).
+1. Leé [qué evalúa y cómo prepararla](#que-evalua) (un minuto).
 2. Pedile a alguien que haga de entrevistador con el guion (está en cada consigna, debajo de un spoiler). Si practicás solo, leé el guion en otra pestaña y cronometrá igual.
 3. Arrancá por [Hojasur RR.HH.](ejercicios/nivel-2/01-hojasur-licencias.md) (25 min). Después, [FaroLogística](ejercicios/nivel-3/02-farologistica-demoras.md) (45 min).
 
@@ -73,7 +73,7 @@ El consejo de prep de Colin, en el mismo artículo, es más amplio que esta rond
 
 ## Plantilla (en la sala)
 
-1. **Aclarar (unos minutos):** quién duele, cómo lo hacen hoy, qué es éxito esta semana, qué está fuera. No propongas un dashboard ni una solución en los primeros dos minutos (antipatrón de la [guía de *decomposition*](https://github.com/pingananth/fde-decomp-interview-guide); ver [arriba](#las-7-señales-de-la-guía-externa)).
+1. **Aclarar (unos minutos):** quién duele, cómo lo hacen hoy, qué es éxito esta semana, qué está fuera. No propongas un dashboard ni una solución en los primeros dos minutos (antipatrón de la [guía de *decomposition*](https://github.com/pingananth/fde-decomp-interview-guide); ver [arriba](#las-7-senales-de-la-guia-externa)).
 2. **Recorte:** una primera versión; qué no se toca.
 3. **Fase compañero:** el cómo (flujo, tools, dónde entra un humano, cómo lo medís).
 4. **Cambio de registro:** el mismo plan, sin el despiece interno, con un próximo paso.

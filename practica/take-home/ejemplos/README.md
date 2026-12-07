@@ -2,13 +2,13 @@
 
 # Ejemplos: take-home
 
-Una **estructura de entrega** modelo para el calentamiento de nivel 1 (el mini CLI `validate-config` de 60–90 min). No es un repo completo: es cómo se ve un entregable que se puede correr en una máquina limpia.
+Un modelo de **cómo organizar la entrega** del calentamiento de nivel 1: el pequeño programa de terminal `validate-config`, para hacer en 60 a 90 minutos. No es un repositorio completo: muestra cómo se ve una entrega que cualquiera puede correr en una computadora recién preparada.
 
 ## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |
-| Estructura de entrega del mini CLI | Calentamiento inventado | [01](01-estructura-entrega-mini-cli.md) |
+| Cómo organizar la entrega del programa `validate-config` | Calentamiento inventado | [01](01-estructura-entrega-mini-cli.md) |
 
 ---
 

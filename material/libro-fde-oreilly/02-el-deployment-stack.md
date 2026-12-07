@@ -1,169 +1,169 @@
 [Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 2**
 
-# Capítulo 2 — El deployment stack
+# Capítulo 2 — Lo que corrés en el cliente
 
-Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (early release). Título original: «The Deployment Stack».
+Paden Gayle, *The Forward Deployed Engineer*, O'Reilly (versión anticipada). Título original: «The Deployment Stack» («El conjunto de piezas de la puesta en marcha»).
 
 ## En 30 segundos
 
-- El *deployment stack* es lo que corrés en la casa del cliente, no el stack que elegirías en tu empresa.
-- Todo sistema con un modelo se arma con cuatro cajas (el *working set*): modelo, acciones, conocimiento y *runtime* (dónde corre de verdad).
-- El modelo no es un motor común: no da siempre lo mismo, tiene una mochila limitada, se cobra por uso y se equivoca con cara de seguro.
-- Costo, *latency* (cuánto tarda) y confiabilidad son números del cliente. Medí antes de bajar de modelo.
-- Preferí lo que ya tienen aprobado, aunque sea tosco, antes que un vendor nuevo que se queda meses en compras.
+- Lo que Gayle llama *deployment stack* es el conjunto de piezas que corrés en la casa del cliente, que no es el mismo que elegirías en tu propia empresa.
+- Todo sistema que usa un modelo de IA se arma con cuatro piezas: el modelo, las acciones, el conocimiento y el lugar donde corre.
+- El modelo no es una pieza común: no responde siempre lo mismo, puede leer una cantidad limitada de texto por vez, se cobra por uso y se equivoca con total seguridad.
+- El costo, la demora y la confiabilidad son números que le importan al cliente. Medí antes de cambiar a un modelo más barato.
+- Preferí lo que el cliente ya tiene aprobado, aunque sea tosco, antes que un proveedor nuevo que va a pasar meses en el área de compras.
 
-**Idea central:** no empieces por cambiar el modelo. Entendé qué está corriendo, medí qué mueve la factura, y diseñá para el ambiente del cliente.
+**Idea central:** no empieces cambiando el modelo. Entendé qué está funcionando, medí qué hace subir la factura y diseñá para el entorno del cliente.
 
 ## En esta página
 
-- [Las cuatro cajas](#las-cuatro-cajas)
-- [Propiedades del modelo que cambian el diseño](#propiedades-del-modelo-que-cambian-el-diseño)
-- [Costo, latencia y confiabilidad](#costo-latencia-y-confiabilidad)
-- [Lo que ya corren y lo que permiten](#lo-que-ya-corren-y-lo-que-permiten)
-- [Optimizar cuando la factura no está a tu nombre](#optimizar-cuando-la-factura-no-está-a-tu-nombre)
+- [Las cuatro piezas](#las-cuatro-piezas)
+- [Lo que cambia el diseño cuando hay un modelo](#lo-que-cambia-el-diseno-cuando-hay-un-modelo)
+- [Costo, demora y confiabilidad](#costo-demora-y-confiabilidad)
+- [Lo que el cliente ya usa y lo que permite](#lo-que-el-cliente-ya-usa-y-lo-que-permite)
+- [Ahorrar cuando la factura no está a tu nombre](#ahorrar-cuando-la-factura-no-esta-a-tu-nombre)
 - [Caso de estudio: la factura](#caso-de-estudio-la-factura)
-- [Cómo usarlo en una entrevista](#cómo-usarlo-en-una-entrevista)
-- [Cómo llevarlo a tu experiencia](#cómo-llevarlo-a-tu-experiencia)
+- [Cómo usarlo en una entrevista](#como-usarlo-en-una-entrevista)
+- [Cómo llevarlo a tu experiencia](#como-llevarlo-a-tu-experiencia)
 
-## Las cuatro cajas
+## Las cuatro piezas
 
-Un *stack* de producto lo elige tu equipo. Un **deployment stack** es lo que corrés adentro del cliente, y elegís mucho menos. Tiene dos mitades: **cuatro funciones que no envejecen** (el *working set*: el juego de piezas con el que el sistema trabaja) y **restricciones que heredás**. Los nombres de productos van a cambiar. Estas cajas, no.
+Las herramientas de un producto propio las elige tu equipo. Lo que corrés dentro de un cliente lo elegís mucho menos. Tiene dos partes: **cuatro funciones que no pasan de moda** (Gayle las llama *working set*, el juego de piezas con el que trabaja el sistema) y **las restricciones que heredás** del cliente. Los nombres de los productos van a cambiar; estas cuatro piezas, no.
 
 ```mermaid
 flowchart TD
-  Mod["Modelo\nla capacidad de razonar"] --> Sis["El sistema, corriendo\nen el ambiente del cliente"]
-  Acc["Acciones\ntoca sus sistemas"] --> Sis
-  Con["Conocimiento\nla información justa del cliente"] --> Sis
-  Run["Runtime\ndónde corre de verdad"] --> Sis
+  Mod["Modelo<br/>la capacidad de razonar"] --> Sis["El sistema, funcionando<br/>en el entorno del cliente"]
+  Acc["Acciones<br/>tocan sus sistemas"] --> Sis
+  Con["Conocimiento<br/>los datos justos del cliente"] --> Sis
+  Run["Dónde corre<br/>el entorno real"] --> Sis
 ```
 
-| Caja | Qué es | Qué no olvidar |
+| Pieza | Qué es | Qué no olvidar |
 | --- | --- | --- |
-| **Modelo** | La capacidad de razonar, por API | Es un servicio de afuera *metered*: te cobran por cada llamado; cuesta, tarda y puede fallar. Fijá la versión. Un upgrade «mejor en general» se prueba otra vez con **datos del cliente**. |
-| **Acciones** | Cómo una intención se vuelve un llamado a *sus* sistemas, con *sus* permisos | Acá el modelo toca cosas que se pueden romper. Es donde se concentra la review de seguridad. |
-| **Conocimiento** | Cómo llega al modelo la información justa del cliente (sus productos, sus siglas internas, sus documentos) | Esta caja no puede ser mejor que los datos que le das. Primero es un problema de gobierno (quién puede ver qué), después de búsqueda. |
-| **Runtime** | Dónde corre el código: colas, secretos, logs, reinicios | Nadie lo menciona porque no es nuevo. Es lo primero que mira operations para decidir si tu sistema forma parte de su operación o está colgado ahí, de prestado. |
+| **Modelo** | La capacidad de razonar, que usás a través de una API | Es un servicio externo que se cobra por uso: cada llamada cuesta, tarda y puede fallar. Fijá qué versión usás. Si sale una versión «mejor en general», volvé a probarla con **datos del cliente** antes de cambiar. |
+| **Acciones** | Cómo una intención se convierte en un pedido a los sistemas *del cliente*, con los permisos *del cliente* | Acá el modelo toca cosas que se pueden romper, así que es donde más mira el área de seguridad. |
+| **Conocimiento** | Cómo le llega al modelo la información justa del cliente: sus productos, sus siglas internas, sus documentos | Esta pieza nunca va a ser mejor que los datos que le des. Primero hay que resolver quién puede ver qué, y recién después cómo buscar. |
+| **Dónde corre** (*runtime*) | El lugar donde funciona el código: las colas de tareas, dónde se guardan las claves, los registros y qué pasa si se reinicia | Nadie lo menciona porque no es nuevo. Pero es lo primero que mira el equipo de operaciones para decidir si tu sistema es parte de su operación o algo colgado ahí, de prestado. |
 
-Ejemplo cotidiano: pensalo como una cocina ajena. El modelo es quien cocina. Las acciones son las manos que abren *su* heladera. El conocimiento es el recetario y las siglas de *su* menú. El runtime es esa cocina de verdad: si el gas no es el tuyo, el plato no sale.
+Un ejemplo cotidiano: pensalo como una cocina ajena. El modelo es quien cocina. Las acciones son las manos que abren *su* heladera. El conocimiento es el recetario y las abreviaturas de *su* menú. Dónde corre es la cocina misma: si el gas no funciona, el plato no sale.
 
-Tres preguntas para cualquier herramienta que te ofrezcan:
+Tres preguntas para hacerle a cualquier herramienta que te ofrezcan:
 
-1. ¿Qué cajas dice llenar? Casi todas reclaman más de una y destacan en una.
-2. ¿Qué le pide al ambiente? Acceso a datos, red, credenciales nuevas: eso es lo que va a cotizar seguridad.
-3. ¿Quién lo mantiene cuando vos te vas? Una caja llena con algo que el cliente no puede operar se vacía sola.
+1. **¿Qué piezas dice cubrir?** Casi todas dicen cubrir varias y se destacan en una.
+2. **¿Qué le pide al entorno del cliente?** Acceso a datos, a la red, claves nuevas: eso es lo que el área de seguridad va a revisar.
+3. **¿Quién la mantiene cuando vos te vas?** Una pieza cubierta con algo que el cliente no sabe operar termina abandonada.
 
-## Propiedades del modelo que cambian el diseño
+## Lo que cambia el diseño cuando hay un modelo
 
-Entendé una propiedad del modelo **solo si te cambia una decisión**. No hace falta saber cómo se entrenó ni el ranking de la semana para ponerlo en producción con cuidado.
+Conocer una característica del modelo vale la pena **solo si te cambia una decisión**. Para ponerlo en producción con cuidado no hace falta saber cómo se entrenó ni cuál encabeza el ranking de la semana.
 
 ```mermaid
 flowchart LR
-  P1["No determinismo"] --> D1["Validá la salida en código\nantes de que la use otro paso"]
-  P2["Ventana de contexto"] --> D2["Ensamblá solo lo que hace falta.\nNo reenvíes la historia entera"]
-  P3["Metered billing\nse cobra por cada uso"] --> D3["El costo se fija en el diseño\ny se ve en la factura después"]
-  P4["Fluent failure\nfalla con cara de seguro"] --> D4["Cruzá contra la fuente oficial\ny derivá lo que no cierra"]
+  P1["No responde<br/>siempre igual"] --> D1["Controlá la respuesta<br/>con código"]
+  P2["Lee poco texto<br/>por vez"] --> D2["Pasale solo<br/>lo necesario"]
+  P3["Se cobra<br/>por uso"] --> D3["El costo se decide<br/>al diseñar"]
+  P4["Se equivoca<br/>con seguridad"] --> D4["Compará con la fuente<br/>oficial del cliente"]
 ```
 
-| Propiedad | En criollo | Qué implica en el diseño |
+| Característica | Dicho simple | Qué implica en el diseño |
 | --- | --- | --- |
-| **No determinismo** | La misma pregunta no da siempre la misma respuesta | Validá la salida en código antes de que la consuma el paso de abajo. Los reintentos necesitan una regla: cuál respuesta gana. |
-| **Ventana de contexto** | La mochila del modelo: cuánto texto ve de una vez | El ensamblado de contexto es un subsistema de verdad. Si reenviás la transcripción entera, en unas semanas suben costo y latencia, y la calidad se pudre. |
-| **Metered billing** | Te cobran por cada uso, como un taxímetro: cada pedazo de texto son *tokens* | Tres decisiones: cuánto contexto lleva cada llamado, cuán larga puede ser la salida, cuántos llamados hay por cada trabajo de verdad (un ticket, un registro). |
-| **Fluent failure** | «Models fail fluently» (Gayle, cap. 2) — el modelo se equivoca con la misma seguridad y el mismo formato que cuando acierta | Pedirle «qué tan seguro estás» no alcanza: esa certeza también es texto generado. Cruzá contra la fuente oficial (*source of record*: el sistema que el cliente considera la verdad) y derivá a un humano lo que no pasa el chequeo. Evaluá con **datos del cliente**, no con un ranking público. |
+| **No responde siempre igual** (no es determinista) | La misma pregunta puede dar respuestas distintas | Controlá la respuesta con código antes de que la use el paso siguiente. Si reintentás, definí qué respuesta gana. |
+| **Lee una cantidad limitada de texto** (la «ventana de contexto») | Es como una mochila: solo entra cierta cantidad de texto por vez | Elegir qué texto le pasás es un trabajo en sí mismo. Si le reenviás la conversación entera cada vez, en unas semanas suben el costo y la demora, y la calidad empeora. |
+| **Se cobra por uso** (*metered billing*) | Como un taxímetro: cada pedazo de texto (*token*) cuesta | Hay tres decisiones: cuánto texto lleva cada llamada, qué tan larga puede ser la respuesta y cuántas llamadas hacés por cada tarea real (un reclamo, un registro). |
+| **Se equivoca con seguridad** (*fluent failure*) | «Models fail fluently» (Gayle, cap. 2): cuando se equivoca, lo hace con la misma seguridad y el mismo formato que cuando acierta | Preguntarle «¿qué tan seguro estás?» no alcanza, porque esa respuesta también es texto inventado por el modelo. Compará con la fuente oficial (el sistema que el cliente considera la verdad, en inglés *source of record*) y pasale a una persona lo que no coincida. Evaluá con **datos del cliente**, no con un ranking público. |
 
-Ejemplo: un mozo que te dice, muy seguro, «su pedido está listo», y te trajo el plato de la mesa de al lado. No hubo una alarma. Por eso no alcanza con confiar en el tono.
+Por ejemplo: un mozo que te dice, muy seguro, «acá está su pedido», y te trae el plato de la mesa de al lado. No sonó ninguna alarma. Por eso no alcanza con confiar en el tono.
 
-Las fallas se concentran donde el input menos se parece a lo que el modelo vio: jerga privada, un PDF con un sello arriba del total, un formato raro.
+Los errores se juntan donde lo que entra menos se parece a lo que el modelo vio antes: la jerga interna de una empresa, un PDF con un sello encima del total, un formato raro.
 
-## Costo, latencia y confiabilidad
+## Costo, demora y confiabilidad
 
-Los tres números son del cliente: la factura, los segundos de *sus* usuarios, el incidente en *su* día laboral. Vos hacés el trade-off y te hacés cargo.
+Los tres números son del cliente: la factura, los segundos que esperan *sus* usuarios y la caída en *su* día de trabajo. Vos elegís cómo equilibrarlos y respondés por esa elección.
 
-- **Costo.** Armá un modelo simple **antes** de que te lo pidan (suelen pedirlo en el mes dos, después de la primera factura): costo por cada trabajo de verdad (un ticket, un registro), una previsión a su volumen, y qué decisiones mueven el número. Entregarlo sin que te lo pidan convierte la sospecha en una restricción compartida.
-- **Latencia.** No es un solo número. Importa donde hay un humano esperando. Esas rutas se ingenieran fino. Lo que puede ir de noche puede ser lento. Mover trabajo de la primera categoría a la segunda suele ser la mejor decisión disponible.
-- **Confiabilidad.** Ahora tu cadena incluye un servicio de afuera, apilado sobre los sistemas del cliente. Los dos van a tener un mal día. La pregunta es si el sistema **se degrada de forma legible**: colas, un comportamiento definido cuando el modelo no está, y una ruta humana que mantenga la operación. Eso se elige meses antes, no en el medio del incidente.
+- **Costo.** Armá una cuenta simple **antes** de que te la pidan (suelen pedirla en el segundo mes, después de la primera factura): cuánto cuesta cada tarea real (un reclamo, un registro), cuánto daría con el volumen del cliente y qué decisiones mueven ese número. Si la entregás sin que te la pidan, la sospecha se convierte en un límite que acuerdan entre los dos.
+- **Demora.** No es un solo número. Importa donde hay una persona esperando, y esos caminos hay que afinarlos al máximo. Lo que puede correr de noche puede ser lento. Pasar trabajo del primer grupo al segundo suele ser la mejor decisión que tenés a mano.
+- **Confiabilidad.** Ahora tu sistema depende de un servicio externo, montado encima de los sistemas del cliente, y los dos van a tener un mal día. La pregunta es si el sistema **falla de una forma que se entienda**: con colas que guardan el trabajo pendiente, un comportamiento definido para cuando el modelo no responde y un camino manual para que la operación siga. Eso se decide meses antes, no en medio de la caída.
 
-Publicá esos números por escrito, en el diseño y en el SOW (ver [capítulo 3](03-discovery-y-scoping.md)), antes de que alguno argumente por vos.
+Dejá esos números por escrito, en el diseño y en el documento de alcance (ver [capítulo 3](03-discovery-y-scoping.md)), antes de que otro los use para discutir con vos.
 
-## Lo que ya corren y lo que permiten
+## Lo que el cliente ya usa y lo que permite
 
-Un vendor nuevo (un proveedor de afuera) son meses: compras (*procurement*), seguridad, legal. Algo ya aprobado, aunque sea tosco, puede estar en uso en días. En este orden:
+Sumar un proveedor nuevo lleva meses: compras, seguridad y legales. Algo que ya está aprobado, aunque sea tosco, puede estar funcionando en días. Por eso, en este orden:
 
-1. Usá lo que existe, aunque no lo elegirías.
-2. Extendé algo ya aprobado antes de introducir nada nuevo.
-3. Si no queda otra, introducí lo más chico y reemplazable.
+1. Usá lo que ya existe, aunque no sea lo que vos elegirías.
+2. Ampliá algo ya aprobado antes de sumar algo nuevo.
+3. Si no queda otra, sumá lo más chico y fácil de reemplazar.
 
-A veces lo restringido es el **modelo** (lista aprobada, o qué datos pueden ir a qué proveedor). Y el producto de *tu* empresa puede ser el vendor nuevo: un calendario que ignore eso es ficción con una firma.
+A veces lo que está restringido es el **modelo**: hay una lista de modelos aprobados, o reglas sobre qué datos pueden ir a qué proveedor. Y el producto de *tu* propia empresa puede ser el proveedor nuevo. Un calendario que no tenga eso en cuenta es una ficción con firma.
 
-Donde tu mapa está flaco —casi todo en el mes uno— preferí lo reversible: un conector que se pueda cambiar, un rollout de diez registros antes de diez mil. Logueá los dos lados de cada llamado que cruza la frontera. Esa visibilidad es barata en el diseño e imposible de comprar en el incidente.
+Donde todavía conocés poco (y en el primer mes es casi todo), elegí lo que se pueda deshacer: un conector que se pueda cambiar, probar con diez registros antes de pasar a diez mil. Guardá un registro de lo que sale y lo que entra en cada llamada a un sistema externo. Esa visibilidad es barata si la diseñás desde el principio e imposible de conseguir en medio de una falla.
 
-Ejemplo: en una casa ajena, no instales una cocina nueva si ya hay una que prende. Primero cociná con lo que hay. Si falta un horno, pedí el más chico que todavía sirva.
+Por ejemplo: en una casa ajena, no instales una cocina nueva si ya hay una que prende. Primero cociná con lo que hay. Si falta un horno, pedí el más chico que sirva.
 
-## Optimizar cuando la factura no está a tu nombre
+## Ahorrar cuando la factura no está a tu nombre
 
-Primero **medir**: qué número duele, de quién es, qué paso lo mueve. Después, cuatro palancas (cuatro formas de actuar sobre el costo), de menor a mayor complejidad:
+Primero **medí**: qué número duele, a quién le duele y qué paso lo mueve. Después hay cuatro formas de bajar el costo (Gayle las llama palancas), de la más simple a la más compleja:
 
 ```mermaid
 flowchart TD
-  Med["Primero: medí qué paso\nmueve la factura"] --> Filt["1. Filtrá antes del modelo\nregla, match exacto, duplicado"]
-  Filt --> Reu["2. Reusá el contexto fijo\ninstrucciones y esquemas iguales adelante"]
-  Reu --> Tok["3. Gastá menos tokens\nsolo el texto que hace falta"]
-  Tok --> RS["4. Right-size\najustá el tamaño del modelo"]
-  RS --> Para["Pará cuando el ahorro deja de ser real.\nCada palanca la hereda el cliente"]
+  Med["Primero: medí qué paso<br/>hace subir la factura"] --> Filt["1. Filtrá antes del modelo<br/>con reglas o coincidencias"]
+  Filt --> Reu["2. Reusá lo fijo<br/>al principio del texto"]
+  Reu --> Tok["3. Mandá menos texto<br/>solo lo que hace falta"]
+  Tok --> RS["4. Ajustá el tamaño<br/>del modelo a la tarea"]
+  RS --> Para["Pará cuando el ahorro<br/>deja de ser real"]
 ```
 
-1. **Filtrar antes del modelo.** Mucho volumen no necesita modelo: un match exacto, una regla, un duplicado. Suele ser la ganancia más grande, con menos complejidad.
-2. **Reusar el contexto fijo.** Instrucciones, esquemas, ejemplos estables: dejá ese prefijo idéntico, al frente, para que el proveedor pueda reutilizarlo.
-3. **Gastar menos tokens.** Si el consumidor es código, pedí salida estructurada. Que la búsqueda pase los párrafos que hacen falta, no el documento entero. Resumí estado; no reenvíes la historia.
-4. **Right-size** (ajustá el tamaño del modelo). El paso más difícil puede pedir el modelo más capaz. Clasificar, ruteo y extracción rutinaria, a menudo no. Esta palanca va al final: suma una capa de decisión.
+1. **Filtrar antes del modelo.** Mucho trabajo no necesita un modelo: una coincidencia exacta, una regla o detectar un duplicado. Suele ser el ahorro más grande, con la menor complejidad.
+2. **Reusar lo que no cambia.** Las instrucciones, los formatos y los ejemplos fijos van siempre iguales y al principio del texto, para que el proveedor pueda reaprovecharlos y cobrar menos.
+3. **Mandar menos texto.** Si la respuesta la va a leer un programa, pedila en un formato fijo y corto. Que la búsqueda le pase al modelo los párrafos que hacen falta, no el documento entero. Mandá un resumen del estado, no toda la historia.
+4. **Ajustar el tamaño del modelo** (*right-size*). El paso más difícil puede necesitar el modelo más capaz; clasificar, derivar o extraer datos de rutina, muchas veces no. Esta palanca va al final porque agrega una decisión más al sistema.
 
-Pará cuando el ahorro deja de ser real. Cada palanca es complejidad que el cliente hereda cuando te vas.
+Pará cuando el ahorro deja de ser real. Cada palanca es una complejidad que el cliente hereda cuando te vas.
 
 ## Caso de estudio: la factura
 
-Hacia el mes dos de un engagement, el *workload* de enrichment (un trabajo que enriquece registros de noche, y también atiende una ruta con gente esperando) había encarecido la factura. Finanzas la notó. El lead de ingeniería empujó a bajar de modelo en todo el pipeline.
+En el segundo mes de un proyecto, un proceso que completaba datos de registros (corría de noche y además atendía un camino donde había gente esperando) había hecho subir la factura. El área de finanzas lo notó, y el responsable de ingeniería del cliente presionó para pasar a un modelo más barato en todo el sistema.
 
-Gayle **no aceptó ese atajo**. Midió.
+Gayle **no tomó ese atajo**: primero midió.
 
 ```mermaid
 flowchart TD
-  subgraph Antes["Antes: el atajo era bajar de modelo en todos lados"]
+  subgraph Antes["Antes: el atajo era bajar de modelo en todo"]
     direction LR
-    W1["Worker nocturno\nmanda una transcripción\nque crece y nadie lee"] --> M1["Mismo modelo capaz"]
-    I1["Ruta interactiva\nun humano espera"] --> M1
+    W1["Proceso nocturno<br/>con historial gigante"] --> M1["Mismo modelo capaz"]
+    I1["Camino con gente<br/>esperando"] --> M1
     M1 --> Bill1["Factura alta"]
   end
-  subgraph Despues["Después: se midió y se tocó el contexto"]
+  subgraph Despues["Después: se midió y se recortó el texto"]
     direction LR
-    W2["Worker arma solo\nlo que cada paso precisa"] --> M2["Menos texto de entrada"]
-    I2["Ruta interactiva\nse deja como está"] --> M3["El modelo que hace falta"]
-    M2 --> Bill2["Factura más baja\nsin sacrificar a quien espera"]
+    W2["Proceso nocturno<br/>solo con lo necesario"] --> M2["Menos texto de entrada"]
+    I2["Camino con gente<br/>esperando, sin tocar"] --> M3["El modelo que hace falta"]
+    M2 --> Bill2["Factura más baja,<br/>sin hacer esperar a nadie"]
     M3 --> Bill2
   end
   Antes --> Despues
 ```
 
-Las calls caras venían del worker nocturno, que arrastraba una transcripción creciente que nadie leía. Las calls interactivas —las que les importaban a los usuarios— eran una parte chica de la factura. Lo que había que tocar era el contexto, no el modelo. Rearmó el worker para ensamblar solo lo que cada paso necesitaba, y **dejó** la ruta interactiva en el modelo que hacía falta: un modelo más lento ahí habría costado más en tickets abandonados que lo ahorrado en cómputo.
+Las llamadas caras venían del proceso nocturno, que arrastraba una conversación cada vez más larga que nadie leía. Las llamadas con gente esperando, las que les importaban a los usuarios, eran una parte chica de la factura. Lo que había que cambiar era el texto que se le pasaba al modelo, no el modelo. Gayle rearmó el proceso nocturno para que cada paso recibiera solo lo que necesitaba, y **dejó** el camino con gente esperando en el modelo que hacía falta: un modelo más lento ahí habría costado más en usuarios que abandonan que lo que se ahorraba.
 
-Cerró con una sesión con el lead: costo por registro a su volumen, los trade-offs que eligió y los que dejó quietos. El ok salió en esa llamada. La factura siguiente fue claramente más baja. (Los números exactos no los copio: importa el patrón. En una entrevista no inventes cifras de un cliente real.)
+Cerró con una reunión con el responsable de ingeniería: el costo por registro con su volumen, qué decidió cambiar y qué dejó como estaba. La aprobación salió en esa misma llamada, y la factura siguiente fue claramente más baja. (No copiamos los números exactos: lo que importa es el patrón. En una entrevista, no inventes cifras de un cliente real.)
 
-Ejemplo cotidiano: no empieces por contratar un chef más barato. Primero fijate si el turno de la noche está reenviando, en cada plato, el ticket de toda la semana.
+Un ejemplo cotidiano: no empieces por contratar un cocinero más barato. Primero fijate si el turno noche está reimprimiendo, con cada plato, la comanda de toda la semana.
 
 ## Cómo usarlo en una entrevista
 
-Es la base de **system design LLM**. Aparece en case study cuando el giro es «el costo se disparó» o «seguridad no nos deja esa base». También en **cliente en inglés**, para explicar un trade-off sin esconderte detrás del modelo.
+Es la base del **diseño de sistemas con modelos de lenguaje**. También aparece en el case study cuando el caso cambia a «el costo se disparó» o «seguridad no nos deja usar esa base de datos», y en la ronda de **cliente en inglés**, para explicar por qué elegiste algo sin esconderte detrás del modelo.
 
 Frases:
 
-- «The model is a metered external dependency. I pin the version and I re-evaluate upgrades on the customer's data, not on a public benchmark.»
-- «I wouldn't start by swapping the model. I'd measure which step dominates the bill, and whose number it is.»
-- «Interactive paths get engineered hard. Overnight work can be slow, cheaply.»
-- «Models fail fluently — a wrong answer looks exactly like a right one — so I cross-check against a source of record and route misses to a human.»
-- «I prefer what they already run, even if it's clunky, over a new vendor that will sit in procurement for months.»
+- *"The model is a metered external dependency. I pin the version and I re-evaluate upgrades on the customer's data, not on a public benchmark."* («El modelo es un servicio externo que se cobra por uso. Fijo la versión y vuelvo a evaluar cada actualización con los datos del cliente, no con un ranking público.»)
+- *"I wouldn't start by swapping the model. I'd measure which step dominates the bill, and whose number it is."* («No empezaría cambiando el modelo. Mediría qué paso pesa más en la factura y a quién le importa ese número.»)
+- *"Interactive paths get engineered hard. Overnight work can be slow, cheaply."* («Donde hay gente esperando, se afina al máximo. Lo que corre de noche puede ser lento y barato.»)
+- *"Models fail fluently — a wrong answer looks exactly like a right one — so I cross-check against a source of record and route misses to a human."* («Los modelos se equivocan con seguridad: una respuesta mal se ve igual que una bien. Por eso comparo con la fuente oficial y le paso a una persona lo que no coincide.»)
+- *"I prefer what they already run, even if it's clunky, over a new vendor that will sit in procurement for months."* («Prefiero lo que ya usan, aunque sea tosco, antes que un proveedor nuevo que va a pasar meses en compras.»)
 
 ## Cómo llevarlo a tu experiencia
 
-Pensá en un sistema con un modelo de lenguaje que hayas visto o armado: qué entraba al modelo, qué acciones podía tomar, qué conocimiento del cliente necesitaba y dónde corría. Si en una entrevista aparece el costo, hablá del método (medir qué paso domina la factura, no tocar la ruta que el usuario espera, publicar la previsión) y dejá las cifras como pendientes o usá un ejemplo de práctica claramente inventado. **No inventes la cuenta.**
+Pensá en un sistema con un modelo de lenguaje que hayas visto o armado: qué le entraba al modelo, qué acciones podía hacer, qué conocimiento del cliente necesitaba y dónde corría. Si en una entrevista sale el tema del costo, hablá del método (medir qué paso pesa más en la factura, no tocar el camino donde espera el usuario y dejar la cuenta por escrito) y dejá los números como algo a calcular, o usá un ejemplo de práctica que digas claramente que es inventado. **No inventes la cuenta.**
 
 ---
 

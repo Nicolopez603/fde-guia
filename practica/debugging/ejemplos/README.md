@@ -2,13 +2,13 @@
 
 # Ejemplos: debugging
 
-Una narración de pensamiento en voz alta sobre el calentamiento de nivel 1 (un test rojo por off-by-one). El código de abajo es inventado para este ejemplo, en la línea de la consigna.
+Cómo suena resolver en voz alta el calentamiento de nivel 1: una prueba automática que falla porque el código se pasa por uno. El código es inventado para este ejemplo, siguiendo lo que describe la consigna.
 
 ## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |
-| Test rojo mínimo (`slice_first`) | Calentamiento inventado | [01](01-test-rojo-pensamiento-en-voz-alta.md) |
+| Una prueba que falla (`slice_first`) | Calentamiento inventado | [01](01-test-rojo-pensamiento-en-voz-alta.md) |
 
 ---
 

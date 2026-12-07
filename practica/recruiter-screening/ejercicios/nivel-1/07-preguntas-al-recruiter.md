@@ -77,7 +77,7 @@ Videos que ayudan con esta consigna:
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** FDE Club, 11/2026, según [preguntas para el entrevistador](../../../../entrevistas/README.md#preguntas-para-hacerle-vos-al-entrevistador). Esta ronda: fases, qué evalúa cada una, tiempo código vs. cliente. Versión cara al cliente: [`../../cliente-en-ingles/ejercicios/06-preguntas-al-entrevistador.md`](../../../cliente-en-ingles/ejercicios/nivel-2/06-preguntas-al-entrevistador.md).
+**Fuente:** la guía de FDE Club (noviembre de 2026), resumida en [cómo leer un aviso de FDE](../../../../rol/README.md#como-leer-un-aviso-de-fde). Para esta ronda sirven sobre todo las preguntas sobre las etapas del proceso, qué evalúa cada una y cuánto del trabajo es código y cuánto es trato con el cliente. La versión para hacerle a alguien del cliente está en [preguntas al entrevistador (cliente en inglés)](../../../cliente-en-ingles/ejercicios/nivel-2/06-preguntas-al-entrevistador.md).
 
 **Lo que reporta la fuente:** Preguntas recomendadas por el FDE Club, registradas en este repo.
 

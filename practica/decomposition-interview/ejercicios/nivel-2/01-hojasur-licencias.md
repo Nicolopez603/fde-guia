@@ -19,9 +19,9 @@ No uses un cliente real ni datos de un sistema tuyo como si fueran de Hojasur. S
 
 ```mermaid
 flowchart LR
-  Emp["Empleado pide una licencia\nen el chat"] --> Bot["Asistente interno"]
-  Bot --> Bien["Cola correcta\nvacaciones, enfermedad, HO"]
-  Bot --> Mal["Cola general de consultas"]
+  Emp["Un empleado pide<br/>una licencia por chat"] --> Bot["Asistente interno"]
+  Bot --> Bien["La bandeja correcta<br/>(vacaciones, enfermedad)"]
+  Bot --> Mal["Bandeja general<br/>de consultas"]
   Mal --> RRHH["RR.HH. lo mueve a mano"]
 ```
 
@@ -44,7 +44,7 @@ En 25 minutos: hacé preguntas, achicá el pedido a algo posible para esta seman
 
 ## Qué suelen evaluar
 
-Si achicás un pedido grande a algo que se pueda comprobar, si cambiás la forma de hablar cuando le explicás al cliente y si no te trabás cuando te piden un resultado para esta semana. Los criterios de práctica están en la [guía de la ronda](../../README.md#qué-evalúa); no son de ninguna empresa.
+Si achicás un pedido grande a algo que se pueda comprobar, si cambiás la forma de hablar cuando le explicás al cliente y si no te trabás cuando te piden un resultado para esta semana. Los criterios de práctica están en la [guía de la ronda](../../README.md#que-evalua); no son de ninguna empresa.
 
 ## Para practicar más
 

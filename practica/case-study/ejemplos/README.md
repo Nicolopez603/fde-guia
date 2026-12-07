@@ -2,7 +2,7 @@
 
 # Ejemplos: case study
 
-Walkthrough resuelto, paso a paso, del **caso inventado de conciliación financiera** cuyo enunciado está en [System design, nivel 4](../../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md). Es un escenario genérico: nunca datos de un empleador.
+El **caso inventado de conciliación en finanzas**, resuelto paso a paso. El enunciado está en [system design, nivel 4](../../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md). Es un escenario genérico, sin datos de ningún empleador real.
 
 ## En esta carpeta
 

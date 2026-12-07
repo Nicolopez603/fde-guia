@@ -2,77 +2,77 @@
 
 # Ejemplo resuelto: avisos de demora (FaroLogística)
 
-Cómo podría verse una respuesta **fuerte** al [ejercicio de nivel 3](../ejercicios/nivel-3/02-farologistica-demoras.md), en 45 min. Es un ejemplo resuelto de práctica, no el enunciado oficial de una empresa.
+Así podría verse una respuesta **fuerte** al [ejercicio de nivel 3](../ejercicios/nivel-3/02-farologistica-demoras.md), en 45 minutos. Es un ejemplo de práctica, no el enunciado oficial de ninguna empresa.
 
 > [!WARNING]
-> **Spoiler.** Cronometrá la consigna antes de leer esto.
+> **La solución está abajo.** Hacé el ejercicio con reloj antes de leer esto.
 
 > [!NOTE]
-> **Consigna inventada.** FaroLogística no es un cliente real. Este ejemplo tampoco usa datos de un sistema propio.
+> **El caso es inventado.** FaroLogística no es un cliente real, y el ejemplo no usa datos de ningún sistema real.
 
-## Minutos 0–15: compañero de equipo
+## Minutos 0 a 15: el entrevistador hace de compañero de equipo
 
-El compañero pide un agente que le escriba al cliente y actualice el TMS. Una respuesta fuerte **no empieza por el agente**. Empieza por el destino y por el flujo de hoy.
+El compañero pide un agente que le escriba al cliente y que actualice el TMS, que es el sistema donde la empresa de logística maneja sus envíos (*transport management system*). Una respuesta fuerte **no arranca por el agente**: arranca por lo que se quiere lograr y por cómo se trabaja hoy.
 
-Preguntas que valen la pena (y respuestas que el guion permite):
+Preguntas que vale la pena hacer, con las respuestas que permite el guion del ejercicio:
 
-- Hoy se enteran con un export y con chats de choferes; el aviso sale cuando el supervisor llega.
-- El TMS se puede leer; la escritura **no está aprobada**, aunque el compañero quiera incluirla.
-- El viernes hay pico en el call center. No hay una cifra de llamadas: «el call center se queja todos los viernes» alcanza.
-- Todavía no hay un canal nuevo aprobado; WhatsApp y el teléfono ya se usan a mano.
+- **¿Cómo se enteran hoy de una demora?** Por un archivo que exportan del sistema y por chats con los choferes. El aviso al cliente sale recién cuando llega el supervisor.
+- **¿Qué se puede hacer con el TMS?** Se puede leer. Escribir en él **todavía no está aprobado**, aunque el compañero quiera incluirlo.
+- **¿Cuándo duele más?** Los viernes, cuando se llena el centro de atención telefónica. No hay un número de llamadas: con «el centro de atención se queja todos los viernes» alcanza.
+- **¿Por dónde se avisa?** No hay ningún canal nuevo aprobado; WhatsApp y el teléfono ya se usan a mano.
 
-Un *restate* posible, en voz alta:
+Una forma de repetir el problema con tus palabras, en voz alta:
 
-«El destino de esta semana es menos llamadas enojadas antes del viernes, no “un agente que escribe en el TMS”. Hoy el aviso llega tarde o no llega. Yo recortaría un piloto de solo lectura: detectar demoras con lo que ya se puede leer, armar un borrador de aviso, y que el supervisor lo mande. La escritura al TMS queda afuera hasta que IT la apruebe.»
+«Lo que queremos lograr esta semana es que haya menos llamadas de clientes enojados antes del viernes, no "un agente que escribe en el TMS". Hoy el aviso llega tarde o no llega. Yo haría una prueba piloto que solo lea: detectar las demoras con lo que ya se puede leer, armar un borrador del aviso y que el supervisor lo mande. Escribir en el TMS queda afuera hasta que lo apruebe el área de sistemas.»
 
-Al compañero le podés hablar del cómo:
+Con el compañero podés hablar de cómo se construye:
 
-- Una cola de «demoras candidatas» (del export o de una consulta de lectura).
-- Un borrador, no un envío automático: si el dato no cierra (chofer no confirmó, hay dos horarios), no sale.
-- Un chequeo que operaciones pueda ver: de un set chico de demoras de la semana, cuántas tuvieron aviso a tiempo y correcto, y cuántas siguieron generando una llamada evitable. No hace falta un laboratorio.
+- Una lista de «posibles demoras», armada con el archivo exportado o con una consulta de solo lectura al TMS.
+- Un borrador, no un envío automático. Si el dato no cierra (por ejemplo, el chofer no confirmó o hay dos horarios distintos), el aviso no sale.
+- Una forma de comprobar que funciona que operaciones también pueda ver: tomar un grupo chico de demoras de la semana y contar cuántas tuvieron un aviso a tiempo y correcto, y cuántas igual terminaron en una llamada que se podría haber evitado. No hace falta un laboratorio.
 
 ```mermaid
 flowchart LR
-  TMS["TMS de solo lectura\nexport o consulta"] --> Cola["Lista de demoras candidatas"]
-  Cola --> Borrador["Borrador de aviso"]
-  Borrador --> Humano["Supervisor revisa y manda"]
-  Humano --> Chequeo["Chequeo: aviso a tiempo\ny correcto, o no se mandó"]
+  TMS["TMS, solo lectura<br/>(archivo o consulta)"] --> Cola["Lista de<br/>posibles demoras"]
+  Cola --> Borrador["Borrador<br/>del aviso"]
+  Borrador --> Humano["El supervisor<br/>revisa y lo manda"]
+  Humano --> Chequeo["Control: ¿llegó a tiempo<br/>y estaba bien?"]
 ```
 
 ## El recorte
 
-| Esta semana | Después (si IT aprueba) |
+| Esta semana | Más adelante (si sistemas lo aprueba) |
 | --- | --- |
-| Leer demoras, borrador, humano manda | Escritura al TMS, y recién ahí hablar de más automatización |
+| Leer las demoras, armar el borrador y que lo mande una persona | Escribir en el TMS, y recién ahí hablar de automatizar más |
 | Un canal que ya usan (teléfono o WhatsApp) | Un canal nuevo |
-| Un set chico para chequear calidad | Un eval más formal, con más volumen |
+| Un grupo chico de casos para controlar la calidad | Una evaluación más formal, con más casos |
 
-## Minutos 18–45: cliente y giros
+## Minutos 18 a 45: el entrevistador hace de cliente, y el caso cambia
 
-Cambio de registro. A la gerenta no le expliques el export ni el modelo. Le decís lo mismo en su idioma:
+Ahora hablás con la gerenta de operaciones, así que cambiás la forma de hablar. No le expliques el archivo exportado ni el modelo: le contás lo mismo en sus términos.
 
-«Esta semana no vamos a tener un agente que le hable solo al cliente ni que le escriba al TMS. Vamos a hacer que, cuando un envío se atrase, tu supervisor reciba un borrador listo y lo mande. El viernes deberíamos ver menos llamadas del tipo “nadie me avisó”. Si el dato no está claro, no se manda: preferimos un llamado de más y no un mensaje mentiroso.»
+«Esta semana no vamos a tener un agente que le hable solo al cliente ni que modifique el TMS. Lo que vamos a lograr es que, cuando un envío se atrase, tu supervisor reciba un borrador del aviso listo para mandar. El viernes deberíamos ver menos llamadas del tipo "nadie me avisó". Si un dato no está claro, el aviso no sale: preferimos una llamada de más antes que un mensaje equivocado.»
 
-**Giro 1 (se cae la escritura).** Una respuesta floja es «lo hacemos igual, un ratito» o rearmar todo el diseño. Una fuerte es: «Eso confirma el recorte: el piloto de esta semana ya era de solo lectura. El TMS queda como está. El destino sigue siendo menos llamadas enojadas el viernes.»
+**Primer cambio: sistemas dice que no a escribir en el TMS.** Una respuesta floja es «lo hacemos igual, es un ratito» o rehacer todo el diseño. Una respuesta fuerte es: «Eso confirma el recorte: la prueba de esta semana ya era de solo lectura. El TMS queda como está, y lo que queremos lograr sigue siendo lo mismo: menos llamadas enojadas el viernes.»
 
-**Giro 2 («text every customer automatically»).** Una respuesta floja es aceptar para quedar bien. Una fuerte, atada a *su* destino: «Si mandamos todo automático, con los datos que hoy están en chats y en un export, vamos a mandar avisos incorrectos. Esas llamadas también llegan al call center, y son peores. Dejemos al supervisor en el circuito esta semana. Si el chequeo del viernes da bien, el siguiente tramo puede ser bajar cuánto interviene, no sacarlo de una.»
+**Segundo cambio: la gerenta pide *"text every customer automatically"*** («mandales un mensaje automático a todos los clientes»). Una respuesta floja es aceptar para quedar bien. Una fuerte se apoya en lo que a *ella* le importa: «Si mandamos todo automático con los datos que hoy están en chats y en un archivo exportado, vamos a mandar avisos equivocados. Esas quejas también terminan en el centro de atención, y son peores. Dejemos al supervisor en el medio esta semana. Si el control del viernes sale bien, el próximo paso puede ser que intervenga menos, pero no sacarlo de golpe.»
 
-**Cierre.** Next step concreto: «Mañana leemos el export con tu supervisor y armamos el primer set de demoras de práctica. El jueves, un piloto acotado. El viernes, miramos juntos el chequeo: avisos a tiempo, avisos malos, y si el call center notó menos llamadas de “nadie me avisó”. Yo documento lo que quedó afuera: escritura al TMS y envío automático.»
+**El cierre, con un próximo paso concreto:** «Mañana revisamos el archivo con tu supervisor y elegimos el primer grupo de demoras para probar. El jueves arrancamos una prueba chica. El viernes miramos juntos los resultados: cuántos avisos llegaron a tiempo, cuántos salieron mal, y si el centro de atención notó menos llamadas de "nadie me avisó". Yo dejo por escrito lo que quedó afuera: escribir en el TMS y el envío automático.»
 
-## Por qué cierra
+## Por qué funciona
 
-- El pedido literal («agente que escribe en el TMS») no se confunde con el destino (menos llamadas enojadas).
-- El mismo recorte se cuenta dos veces: con detalle técnico al compañero, en idioma de operaciones a la gerenta.
-- El no de IT no rompe el plan: el plan ya no dependía de esa escritura.
-- El «mandale a todos» se rechaza con el riesgo que a *ella* le importa.
-- Hay un próximo paso con fecha y un chequeo que ella puede ver.
+- **No confunde el pedido con el objetivo.** El pedido era «un agente que escribe en el TMS»; el objetivo es tener menos llamadas enojadas.
+- **Cuenta el mismo recorte dos veces:** con detalle técnico al compañero y en el idioma de operaciones a la gerenta.
+- **El «no» de sistemas no rompe el plan**, porque el plan ya no dependía de escribir en el TMS.
+- **Rechaza el «mandales a todos» con el riesgo que le importa a la gerenta**, no con un argumento técnico.
+- **Termina con un próximo paso con fecha** y un control que la gerenta puede ver.
 
-## Qué se vería flojo
+## Qué sonaría flojo
 
-- Aceptar el agente end-to-end en el minuto uno, y recién recortar cuando se cae el permiso.
-- Explicarle a la gerenta «un worker con un LLM y un tool-calling loop».
-- Prometer escritura al TMS «total, después lo vemos».
-- Cerrar sin decir cómo se va a notar el viernes que funcionó.
+- Aceptar en el primer minuto un agente que haga todo de punta a punta, y recién recortar cuando se cae el permiso.
+- Explicarle a la gerenta que vas a armar «un worker con un LLM y un tool-calling loop», es decir, jerga técnica que no le dice nada.
+- Prometer que se va a escribir en el TMS «total, después lo vemos».
+- Cerrar sin decir cómo se va a notar el viernes si funcionó.
 
 ---
 

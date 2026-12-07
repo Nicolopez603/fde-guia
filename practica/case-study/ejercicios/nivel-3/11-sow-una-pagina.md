@@ -25,12 +25,12 @@ No uses un cliente ni un empleador real. Los números de esta página son de pr�
 
 ```mermaid
 flowchart LR
-  Demo["Demo: agente que corre la operación"] --> Champion["Champion de operaciones"]
-  Champion --> FDE["FDE: hay que firmar un alcance"]
-  Deposito["Depósito y picking"] --> FDE
-  IT["IT / ERP 2014"] --> FDE
+  Demo["Demo: un agente<br/>que maneja la operación"] --> Champion["Quien te trajo<br/>(jefe de operaciones)"]
+  Champion --> FDE["FDE: hay que<br/>firmar un alcance"]
+  Deposito["Depósito y armado<br/>de pedidos"] --> FDE
+  IT["Sistemas<br/>(ERP de 2014)"] --> FDE
   Cuentas["Cuentas corrientes"] --> FDE
-  FDE --> SOW["SOW de una página\n(done, exclusiones, dependencias)"]
+  FDE --> SOW["Alcance de una página<br/>(SOW)"]
 ```
 
 ## Qué tenés que hacer
