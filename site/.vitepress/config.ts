@@ -96,7 +96,7 @@ function toUrl(relPosix: string): string {
 function collectReadmeRewrites(dir: string, prefix = ''): Record<string, string> {
   const rewrites: Record<string, string> = {}
   for (const name of listDir(dir).sort()) {
-    if (name.startsWith('.') || name === 'site' || name === 'node_modules') continue
+    if (name.startsWith('.') || name === 'site' || name === 'node_modules' || (name === 'scripts' && !prefix)) continue
     const full = path.join(dir, name)
     const rel = prefix ? `${prefix}/${name}` : name
     const stat = fs.statSync(full)
@@ -303,7 +303,7 @@ export default withMermaid(
     title: 'FDE',
     description: 'Material de práctica para entrevistas de Forward Deployed Engineer: consignas, ejemplos y procesos por empresa.',
     srcDir,
-    srcExclude: ['site/**', '**/node_modules/**'],
+    srcExclude: ['site/**', 'scripts/**', '**/node_modules/**'],
     outDir: path.join(vitepressRoot, '.vitepress/dist'),
     cleanUrls: true,
     rewrites: collectReadmeRewrites(srcDir),
