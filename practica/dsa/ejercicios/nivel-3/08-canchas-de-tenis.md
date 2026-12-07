@@ -2,19 +2,19 @@
 
 # Asignar canchas de tenis a reservas superpuestas, mínima cantidad de canchas
 
-Práctica de scheduling de intervalos reportado en Atlassian FDE (18/11/2026). El enunciado de abajo es reconstruido; no es el texto de LeetCode ni el oficial de Atlassian.
+Práctica de un problema de reservas con horarios superpuestos (*scheduling de intervalos*), reportado en una entrevista de FDE en Atlassian el 18 de noviembre de 2026. El enunciado de abajo es una reconstrucción: no es el texto de LeetCode ni el oficial de Atlassian.
 
 ## La situación
 
-Live coding de intervalos, ~30–40 min. Puede ser solo el número mínimo, o también la asignación de cada reserva a una cancha.
+Es una entrevista de programación en vivo sobre intervalos de tiempo, de unos 30 a 40 minutos. Te pueden pedir solo la cantidad mínima de canchas, o también a qué cancha va cada reserva.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Dada una lista de reservas `bookings`, cada una `[start, end)` en minutos desde las 00:00 (enteros, `start < end`), devolvé el mínimo número de canchas para que ninguna cancha tenga dos reservas que se solapen. Dos reservas se solapan si se intersectan en un intervalo de tiempo positivo; si una termina exactamente cuando empieza la otra, **no** se solapan (se puede reusar la cancha).
+Recibís una lista de reservas `bookings`. Cada reserva es un par `[start, end)`: el minuto en que empieza y el minuto en que termina, contados desde las 00:00 (números enteros, con `start < end`). Devolvé la cantidad mínima de canchas necesarias para que ninguna cancha tenga dos reservas al mismo tiempo. Dos reservas se superponen si comparten algún rato; si una termina justo cuando empieza la otra, **no** se superponen y pueden usar la misma cancha.
 
-Variante (preguntá si la quieren): además, devolvé una asignación `court_id` por reserva.
+Variante (preguntá si la quieren): además, devolvé a qué cancha (`court_id`) va cada reserva.
 
 **Ejemplos (inventados):**
 
@@ -39,37 +39,38 @@ flowchart TB
 
 ```
 
-**Tiempo:** 30–40 min.
+**Tiempo:** 30 a 40 minutos.
 
 ## Qué tiene que incluir
 
-El número mínimo correcto en los ejemplos y en un caso de total overlap. Si pedís asignación, que sea consistente con ese número.
+- La cantidad mínima correcta en los ejemplos y en un caso donde todas las reservas se superponen.
+- Si te piden la variante, que la asignación de canchas sea coherente con esa cantidad.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- `0 <= n <= 10^5` reservas
-- `0 <= start < end <= 24*60` (o un rango mayor, preguntá)
-- Timer: 30–40 min.
+- Entre 0 y 100.000 reservas.
+- Los horarios van de 0 a 1.440 minutos (un día), o un rango mayor: preguntalo.
+- Tomate 30 a 40 minutos con reloj.
 
-O(n log n) es el objetivo si n es grande.
+Si hay muchas reservas, el objetivo es O(n log n): ordenar y recorrer una vez.
 
 ## Qué suelen evaluar
 
-Tema de intervalos, según el relato. Pesan el modelo (sweep line o sort + min-heap) y el caso «termina cuando empieza la otra». [Plantilla](../../README.md).
+Según el relato, el tema son los intervalos. Pesan cómo lo modelás (recorrer la línea de tiempo marcando inicios y finales, o ordenar y usar una cola de prioridad) y que resuelvas bien el caso «una termina justo cuando empieza la otra». Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El extremo es inclusivo?
-- ¿Solo el número, o también qué reserva va a qué cancha?
-- ¿Las reservas ya vienen ordenadas?
+- **Si una reserva termina a las 10:00 y otra empieza a las 10:00, ¿se superponen?** Es el caso límite que más errores produce, y la respuesta cambia el resultado.
+- **¿Querés solo la cantidad de canchas, o también qué reserva va a qué cancha?** La segunda pide guardar más información mientras recorrés.
+- **¿Las reservas vienen ordenadas por horario?** Si ya vienen ordenadas, te ahorrás ordenar y la solución es más rápida.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Asignar también el id de cancha.
+- Asignar también el número de cancha a cada reserva.
 - «¿Y si algunas canchas solo están disponibles a la mañana?»
 
 ## Para profundizar
@@ -81,19 +82,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El mínimo es el máximo de overlaps concurrentes (sweep line).
-- Para asignar: un heap de «cancha libre a partir de end».
-- Sort por start; no reutilices si end > start de la nueva.
+- La cantidad mínima de canchas es la mayor cantidad de reservas que coinciden en un mismo momento. Se calcula recorriendo la línea de tiempo y sumando uno en cada inicio y restando uno en cada final.
+- Para asignar canchas: una cola de prioridad (*heap*) con las canchas ordenadas por el horario en que se liberan.
+- Ordená por horario de inicio, y reusá una cancha solo si se liberó antes o justo cuando empieza la reserva nueva.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Ejemplo a mano (timeline).
-2. Barrido o heap.
-3. Complejidad O(n log n).
-4. Variante de asignación.
+1. Un ejemplo a mano, dibujando la línea de tiempo.
+2. Recorrido de la línea de tiempo o cola de prioridad.
+3. Complejidad: O(n log n).
+4. La variante con asignación de canchas.
 
 </details>
 

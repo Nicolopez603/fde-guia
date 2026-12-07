@@ -2,20 +2,20 @@
 
 # Autocomplete con Trie, orden lexicográfico, después escalabilidad
 
-Práctica a partir de un relato de segunda mano de Google FDE (07/2026). El enunciado de abajo es reconstruido.
+Práctica basada en un relato de segunda mano (contado por alguien que no hizo la entrevista) sobre una entrevista de FDE en Google, de julio de 2026. El enunciado de abajo es una reconstrucción.
 
 ## La situación
 
-Live coding + follow-up de escala. El relato es de segunda mano: no lo trates como un enunciado oficial de Google.
+Es una entrevista de programación en vivo, seguida de una pregunta sobre cómo escalarlo. Como el relato es de segunda mano, no lo tomes como una consigna oficial de Google.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Implementá un autocomplete:
+Programá un autocompletado con dos operaciones:
 
-- `insert(word: str) -> None`
-- `complete(prefix: str, limit: int) -> list[str]`: hasta `limit` palabras que empiezan con `prefix`, en orden lexicográfico ascendente. Si hay empate de orden, ese es el orden (no hay ranking de popularidad en esta versión).
+- `insert(word: str) -> None`: agrega una palabra.
+- `complete(prefix: str, limit: int) -> list[str]`: devuelve hasta `limit` palabras que empiezan con `prefix`, en orden alfabético. En esta versión no hay un orden por popularidad.
 
 **Ejemplos (inventados):**
 
@@ -27,7 +27,7 @@ complete("c", 5)   → []
 complete("", 2)    → ["app", "apple"]
 ```
 
-**Seguimiento (de la fuente, a nivel tema):** ¿cómo escala esto a millones de palabras y a muchas queries por segundo?
+**Pregunta de seguimiento (el tema sale del relato):** ¿cómo escala esto a millones de palabras y a muchas consultas por segundo?
 
 ### Un ejemplo (no es la solución)
 
@@ -38,38 +38,40 @@ flowchart TB
 
 ```
 
-**Tiempo:** 40–45 min.
+**Tiempo:** 40 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Trie (o una estructura que justifiques) + complete correcto. Follow-up de escala en voz alta: memoria, prefix comunes, shard, cache, un índice invertido, trade-offs.
+- Un árbol de prefijos (*trie*: un árbol donde cada nivel es una letra y las palabras que empiezan igual comparten el mismo camino), u otra estructura que puedas justificar.
+- Un `complete` que funcione bien.
+- En la pregunta de escala, hablar en voz alta de memoria, prefijos muy consultados, repartir los datos entre varias máquinas, guardar en caché, un índice invertido, y las ventajas y desventajas de cada opción.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- Palabras `[a-z]+`, `1 <= len(word) <= 40`
-- Hasta `10^5` inserts en el live; el follow-up habla de millones.
-- `1 <= limit <= 20` en el live.
+- Palabras solo con letras minúsculas sin acentos (`[a-z]+`), de 1 a 40 letras.
+- Hasta 100.000 palabras en la parte en vivo; la pregunta de escala habla de millones.
+- `limit` entre 1 y 20 en la parte en vivo.
 
-Timer: 30 min de código + 10–15 min de escala.
+Tomate 30 minutos para el código y 10 a 15 para la escala.
 
 ## Qué suelen evaluar
 
-El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el follow-up no se queda en «le pongo un cache». [Plantilla](../../README.md).
+El relato menciona tres cosas: el árbol de prefijos, el orden alfabético y la escala. Pesan la estructura, el orden y que en la escala digas algo más que «le pongo una caché». Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay que devolver la palabra exacta si el prefix es una palabra?
-- ¿Case-sensitive?
-- ¿Hay pesos / popularidad, o solo lex?
+- **Si el prefijo ya es una palabra completa, ¿la incluyo en el resultado?** En el ejemplo, `complete("ap", 3)` incluye `"app"`, pero conviene confirmarlo.
+- **¿Distingue mayúsculas de minúsculas?** Si no, tenés que pasar todo a minúsculas al guardar y al buscar.
+- **¿Hay palabras más populares que otras, o solo importa el orden alfabético?** La popularidad cambia la estructura: tenés que guardar un peso por palabra.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* devolver por popularidad y, a empate, lex.
-- «¿Qué pasa con un typo?» (solo diseño).
+- *Inventado:* ordenar por popularidad y, si dos palabras empatan, por orden alfabético.
+- «¿Qué pasa si el usuario escribe con un error de tipeo?» (solo a nivel de diseño).
 
 ## Para profundizar
 
@@ -81,19 +83,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- En cada nodo, o bien un flag de fin de palabra, o bien guardás las palabras (caro en memoria).
-- El complete: bajar al nodo del prefix y DFS/BFS en orden de caracteres.
-- Escala: compactar nodos, shard por primer carácter, cache de prefixes calientes, no copiar todas las palabras en cada nodo si hay millones.
+- En cada nodo, o guardás una marca de «acá termina una palabra», o guardás las palabras completas (que ocupa mucha más memoria).
+- Para `complete`: bajás por el árbol hasta el nodo del prefijo y desde ahí recorrés las ramas en orden alfabético.
+- Escala: comprimir nodos que tienen un solo hijo, repartir el árbol entre máquinas según la primera letra, guardar en caché los prefijos más buscados, y no copiar todas las palabras en cada nodo si hay millones.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. API + ejemplo.
-2. Trie + complete lex.
+1. Las dos operaciones y un ejemplo.
+2. Árbol de prefijos y `complete` en orden alfabético.
 3. Complejidad.
-4. Escalabilidad (memoria, QPS, cache, shard).
+4. Escala: memoria, consultas por segundo, caché y reparto entre máquinas.
 
 </details>
 

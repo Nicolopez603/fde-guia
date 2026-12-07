@@ -2,17 +2,17 @@
 
 # Calentamiento: paréntesis válidos
 
-Problema easy del bloque Stack del [roadmap de NeetCode](https://neetcode.io/roadmap). Inventado; se parece a «Valid Parentheses».
+Un problema fácil del bloque de pilas (*Stack*) del [recorrido de NeetCode](https://neetcode.io/roadmap). El enunciado es nuestro, pero se parece a «Valid Parentheses» de LeetCode.
 
 ## La situación
 
-15–20 min, Python.
+Tenés entre 15 y 20 minutos, en Python.
 
 ## Qué tenés que hacer
 
 **Enunciado inventado.**
 
-Dado un string `s` que solo contiene `()[]{}`, devolvé `True` si está bien balanceado: cada apertura se cierra con el tipo correcto y en el orden correcto.
+Recibís un texto `s` que solo tiene los caracteres `()[]{}`. Devolvé `True` si está bien balanceado: cada símbolo que abre se cierra con el del mismo tipo y en el orden correcto.
 
 **Ejemplos (inventados):**
 
@@ -34,28 +34,30 @@ flowchart TB
 
 ```
 
-**Tiempo:** 15–20 min.
+**Tiempo:** 15 a 20 minutos.
 
 ## Qué tiene que incluir
 
-Los ejemplos; un stack. Complejidad O(n).
+- Que funcione con los ejemplos.
+- Una solución con una pila: una lista donde vas apilando lo que se abre y sacando lo de arriba cuando algo se cierra.
+- Que recorra el texto una sola vez (O(n)).
 
-**Límites:** **Constraints inventados:** `0 <= len(s) <= 10^4`, solo esos seis caracteres. Timer: 15–20 min.
+**Límites:** Restricciones inventadas: el texto tiene entre 0 y 10.000 caracteres (`0 <= len(s) <= 10^4`), y solo esos seis. Tomate 15 a 20 minutos con reloj.
 
 ## Qué suelen evaluar
 
-Si el stack te sale natural y cubrís el cierre de más y la apertura de más.
+Si usar una pila te sale de forma natural, y si cubrís los dos errores típicos: un cierre que sobra y una apertura que nunca se cierra.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El vacío es válido? (sí, acá.)
-- ¿Hay otros caracteres?
+- **¿Un texto vacío cuenta como válido?** Acá sí, pero es un caso límite que conviene confirmar antes de programar.
+- **¿Puede haber otros caracteres además de los paréntesis?** Si los hay, tenés que decidir si los ignorás o si invalidan el texto.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, agregá un caso límite o una variante chica (por ejemplo, devolver la posición del primer error). No hace falta que sea un giro de una entrevista real.
 
 ## Para profundizar
 
@@ -66,15 +68,17 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Apilá aperturas; un cierre tiene que matchear el tope.
-- Al final el stack queda vacío.
+- Apilá los símbolos que abren; cada símbolo que cierra tiene que corresponder con el que está arriba de la pila.
+- Al final, la pila tiene que quedar vacía.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Ejemplo. 2. Stack + mapa de pares. 3. Bordes.
+1. Un ejemplo a mano.
+2. La pila y un diccionario que relacione cada cierre con su apertura.
+3. Los casos límite.
 
 </details>
 

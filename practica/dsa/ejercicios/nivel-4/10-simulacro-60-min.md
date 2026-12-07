@@ -2,11 +2,11 @@
 
 # Simulacro: 3 problemas en 60 min (2 easy, 1 medium)
 
-Práctica del formato reportado en Palantir FDE Londres (HackerRank, 10/2026) y en ElevenLabs (CodeSignal, relato de Madrid): 3 ejercicios en 60 min, dos fáciles y uno más difícil. **Los tres enunciados de abajo son inventados** y no son los oficiales de esas empresas ni de esas plataformas.
+Práctica del formato que se reportó en Palantir FDE Londres (en HackerRank, octubre de 2026) y en ElevenLabs (en CodeSignal, según un relato de Madrid): tres ejercicios en 60 minutos, dos fáciles y uno más difícil. **Los tres enunciados de abajo son inventados**: no son los oficiales de esas empresas ni de esas plataformas.
 
 ## La situación
 
-OA con reloj estricto. En Palantir, a uno lo sacaron a los 30 min en un coding (loop): no te quedes charlando. En un OA no hay entrevistador: leé constraints, cubrí bordes, no dejes un easy a medias por arrancar el medium.
+Es una prueba en línea (*OA*, *online assessment*) con un reloj que no perdona. En Palantir, según el proceso que recopila este sitio, a un candidato lo cortaron a los 30 minutos en una entrevista de programación: no te quedes hablando de más. En una prueba en línea no hay entrevistador: leé bien las restricciones, cubrí los casos límite y no dejes un problema fácil a medias por empezar el difícil.
 
 ### Formato del simulacro (no es una solución)
 
@@ -21,31 +21,31 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-**Tres enunciados inventados para este simulacro.** Hacelos en un editor simple o en un doc, con timer de 60 min, en Python. No son de Palantir ni de ElevenLabs.
+**Tres enunciados inventados para este simulacro.** Resolvelos en Python, en un editor simple o en un documento, con un reloj de 60 minutos. No son de Palantir ni de ElevenLabs.
 
-**P1 — Easy (inventado). Primera letra única.**
+**P1. Fácil (inventado). Primera letra única.**
 
-Dado un string `s` de minúsculas, devolvé el índice de la primera letra que aparece una sola vez, o `-1`.
+Recibís un texto `s` en minúsculas. Devolvé la posición de la primera letra que aparece una sola vez en todo el texto, o `-1` si no hay ninguna.
 
 ```
-s = "abacabad" → 7  ('d')
+s = "abacabad" → 3  ('c')
 s = "aabb" → -1
 s = "z" → 0
 ```
 
-**P2 — Easy (inventado). Suma de pares con diferencia k.**
+**P2. Fácil (inventado). Pares con diferencia k.**
 
-Dado un arreglo de enteros `nums` (puede haber repetidos) y un `k >= 0`, cuántos pares de índices `i < j` cumplen `abs(nums[i]-nums[j]) == k`.
+Recibís una lista de enteros `nums` (puede haber repetidos) y un número `k >= 0`. Devolvé cuántos pares de posiciones `i < j` cumplen que la diferencia entre sus valores es exactamente `k` (`abs(nums[i]-nums[j]) == k`).
 
 ```
-nums = [1, 2, 3, 1], k = 1 → 2  ((1,2) y (2,3); los dos 1 con 2 cuentan uno si hay un 2)
-Cuidado: contá índices, no valores únicos.
+nums = [1, 2, 3, 1], k = 1 → 3  (posiciones (0,1), (1,2) y (1,3))
+Cuidado: contá pares de posiciones, no de valores distintos.
 nums = [1, 1, 1], k = 0 → 3
 ```
 
-**P3 — Medium (inventado). Subarreglo con suma k.**
+**P3. Intermedio (inventado). Tramos que suman k.**
 
-Dado `nums` (enteros, pueden ser negativos) y un `k`, cuántos subarreglos contiguos suman `k`. (Se *parece* a un relato de DevRev sobre «Subarray Sum Equals K»; **este enunciado no es el de esa entrevista ni el de LeetCode**.)
+Recibís `nums` (enteros, que pueden ser negativos) y un número `k`. Devolvé cuántos tramos seguidos de la lista (*subarreglos contiguos*) suman exactamente `k`. (Se *parece* a un relato de DevRev sobre el problema «Subarray Sum Equals K», pero **este enunciado no es el de esa entrevista ni el de LeetCode**.)
 
 ```
 nums = [1, 1, 1], k = 2 → 2
@@ -53,36 +53,38 @@ nums = [1, 2, 3], k = 3 → 2
 nums = [1, -1, 1], k = 1 → 3
 ```
 
-**Tiempo:** 60 min cronometrados.
+**Tiempo:** 60 minutos con reloj.
 
 ## Qué tiene que incluir
 
-Los tres, si llega; si no, dos easy perfectos > un medium a medias. Casos borde. Complejidad razonable en el medium (O(n) con un mapa de prefijos, no O(n²) si n es 10^5).
+- Los tres problemas, si te da el tiempo. Si no, dos fáciles perfectos valen más que uno intermedio a medias.
+- Los casos límite.
+- En el intermedio, una complejidad razonable: con 100.000 números, tiene que recorrer la lista una vez (O(n)) usando un diccionario de sumas acumuladas, no comparar todos los tramos posibles (O(n²)).
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- P1: `1 <= len(s) <= 10^5`
-- P2: `1 <= n <= 10^5`, valores en un rango de 32-bit
-- P3: `1 <= n <= 10^5`, enteros pueden ser negativos
-- 60 min reloj, sin IA si querés simular un OA que la prohíbe (si la habilitás, igual te tienen que cerrar los casos).
+- P1: el texto tiene entre 1 y 100.000 caracteres.
+- P2: la lista tiene entre 1 y 100.000 números, enteros de 32 bits.
+- P3: la lista tiene entre 1 y 100.000 números, que pueden ser negativos.
+- 60 minutos de reloj. Si querés simular una prueba que prohíbe la IA, no la uses; si la habilitás, igual tenés que hacer que pasen todos los casos.
 
-En FDE a veces hay IA; en un OA clásico, no. Anotá en el log cuál regla usaste.
+En algunos procesos de FDE se permite usar IA; en una prueba en línea clásica, no. Anotá en tu registro de práctica qué regla usaste.
 
 ## Qué suelen evaluar
 
-El formato: terminar bajo reloj. Challenges automáticos, reloj estricto, a menudo easy. [Plantilla](../../README.md). Motivo de rechazo en Palantir: hablar 10 min en un coding de 30.
+En este formato, lo que importa es terminar dentro del tiempo. Son problemas que corrige una máquina, con reloj estricto y casi siempre fáciles. Mirá la [plantilla](../../README.md). Un motivo de rechazo reportado en Palantir: pasarse 10 minutos hablando en una entrevista de programación de 30.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-En un OA no hay a quién preguntar: fijá supuestos y documentalos en un comentario. En un live, preguntá constraints.
+En una prueba en línea no hay a quién preguntarle: decidí tus supuestos y dejalos escritos en un comentario en el código. En una entrevista en vivo, sí preguntá por las restricciones antes de programar.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes: tests extra, o una nota de complejidad. No empieces un cuarto problema a los 58 min.
+Si terminás antes, sumá pruebas o una nota sobre la complejidad. No empieces un cuarto problema a los 58 minutos.
 
 ## Para profundizar
 
@@ -95,17 +97,21 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Orden sugerido: P1, P2, P3. Si P2 se traba a los 15 min, pasá a P3 y volvé.
-- P1: un conteo + una segunda pasada.
-- P2: un mapa de frecuencias; con k=0, combinatorio `c*(c-1)/2`.
-- P3: prefijos + mapa de cuántas veces viste `prefix-k`.
+- Orden sugerido: P1, P2, P3. Si a los 15 minutos te trabás con P2, pasá a P3 y volvé después.
+- P1: contá cuántas veces aparece cada letra y después recorré el texto otra vez buscando la primera con cuenta 1.
+- P2: un diccionario con cuántas veces aparece cada valor. Con `k=0`, por cada valor que aparece `c` veces hay `c*(c-1)/2` pares.
+- P3: mientras recorrés, llevá la suma acumulada y un diccionario con cuántas veces viste cada suma; en cada paso, buscá cuántas veces viste `suma - k`.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Timer visible. 2. P1 completo. 3. P2 completo. 4. P3 (mapa de prefijos). 5. 5 min de revisar bordes.
+1. Reloj a la vista.
+2. P1 completo.
+3. P2 completo.
+4. P3, con el diccionario de sumas acumuladas.
+5. Cinco minutos para revisar los casos límite.
 
 </details>
 

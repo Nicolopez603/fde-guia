@@ -2,27 +2,29 @@
 
 # Cliente de una API con paginación y reintentos, y después extenderlo
 
-El mismo tema que el take-home, acá en live coding. Fuente: Anthropic, AgenticPrep, s/f. El enunciado de abajo es reconstruido.
+El mismo tema que el ejercicio para hacer en casa, pero acá en programación en vivo. Fuente: Anthropic, según AgenticPrep (una guía de preparación), sin fecha. El enunciado de abajo es una reconstrucción.
 
 ## La situación
 
-Live coding 30–45 min, a veces a libro abierto. Te dan (o mockeás) una API paginada.
+Es una entrevista de programación en vivo de 30 a 45 minutos, a veces con permiso para consultar documentación. Te dan una API que devuelve los resultados por páginas, o la simulás vos.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Una API `GET /items?cursor=...` devuelve JSON:
+Una API `GET /items?cursor=...` devuelve un JSON así:
 
 ```
 { "items": [ {"id": "a"}, {"id": "b"} ], "next_cursor": "abc" | null }
 ```
 
-Implementá `fetch_all()` que recorre todas las páginas y devuelve la lista de items. Reintentá con backoff un `429` o un `5xx` transitorio (máximo 3 reintentos). Un `4xx` distinto de `429` no se retría: propagá el error.
+El `next_cursor` es una marca que indica dónde empieza la página siguiente; cuando vale `null`, no hay más páginas. Programá una función `fetch_all()` que recorra todas las páginas y devuelva la lista completa de items.
 
-**Después (el «extenderlo» de la fuente, inventado en el detalle):** agregá un `limit` opcional, o un filtro por campo, o un timeout por request, según lo que pida el entrevistador.
+Si la API responde con un error pasajero, reintentá esperando cada vez un poco más (*backoff*), con un máximo de 3 reintentos. Los errores pasajeros son el `429` (demasiados pedidos) y los `5xx` (errores del servidor). Cualquier otro error `4xx` no se reintenta: lo devolvés hacia arriba.
 
-**Ejemplo (inventado):** página 1 con `next_cursor="x"` e items `[A,B]`; página 2 con `next_cursor=null` e items `[C]` → `[A,B,C]`.
+**Después (la parte de «extenderlo» que menciona la fuente; el detalle es inventado):** agregá un `limit` opcional, un filtro por algún campo o un tiempo máximo de espera por pedido, según lo que te pida el entrevistador.
+
+**Ejemplo (inventado):** la página 1 trae los items `[A,B]` y `next_cursor="x"`; la página 2 trae `[C]` y `next_cursor=null` → el resultado es `[A,B,C]`.
 
 ### Un ejemplo (no es la solución)
 
@@ -33,37 +35,40 @@ flowchart LR
 
 ```
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Recorrer hasta cursor null; no loop infinito si el cursor no cambia; retries solo en transitorios; una extensión chica al final.
+- Recorrer páginas hasta que el cursor sea `null`.
+- No quedarse en un ciclo infinito si la API devuelve siempre el mismo cursor.
+- Reintentar solo los errores pasajeros.
+- Una extensión chica al final.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- Hasta 10^4 items, páginas de como máximo 100.
-- Timer: 30–40 min + 10 min de extensión.
-- Podés mockear el HTTP; no hace falta red.
+- Hasta 10.000 items, en páginas de 100 como máximo.
+- Tomate 30 a 40 minutos con reloj, más 10 minutos para la extensión.
+- Podés simular las respuestas de la API; no hace falta conectarse a internet.
 
 ## Qué suelen evaluar
 
-El tema es un cliente usable, no un one-liner. Pesan errores y la extensión sin reescribir todo. [Plantilla](../../README.md).
+Lo que se busca es un cliente que se pueda usar de verdad, no una solución en una línea. Pesan cómo manejás los errores y que puedas agregar la extensión sin reescribir todo. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Cursor o offset?
-- ¿Retry-After?
-- ¿Items duplicados entre páginas?
+- **¿La API pagina con un cursor o con un número de posición (*offset*)?** Cambia cómo pedís la página siguiente y qué pasa si los datos cambian mientras recorrés.
+- **Cuando la API responde 429, ¿manda un encabezado `Retry-After` que diga cuánto esperar?** Si lo manda, tenés que respetarlo en vez de usar tu propia espera.
+- **¿Puede repetirse un item entre una página y otra?** Si puede, vas a necesitar descartar duplicados por id.
 
 ### Qué te pueden cambiar o repreguntar
 
-- El cursor no avanza.
-- Un 503 intermitente.
-- Extensión: paginar en paralelo (¿se puede con cursor?).
+- El cursor deja de avanzar: la API devuelve siempre el mismo.
+- La API responde con un error 503 (servicio no disponible) de vez en cuando.
+- Extensión: pedir varias páginas en paralelo. ¿Se puede hacer cuando cada página depende del cursor de la anterior?
 
 ## Para profundizar
 
@@ -75,19 +80,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Separá «una página» de «recorrer todo».
-- Guardá el cursor visto para cortar un loop.
-- 429 ≠ 400.
+- Separá «pedir una página» de «recorrer todas».
+- Guardá los cursores que ya viste para cortar si se repiten.
+- Un 429 no es lo mismo que un 400: el primero se reintenta, el segundo no.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Contrato de la API.
-2. fetch_all + retries.
-3. Bordes.
-4. Extensión mínima.
+1. Qué devuelve la API y cómo se pide cada página.
+2. `fetch_all` con los reintentos.
+3. Casos límite.
+4. Una extensión mínima.
 
 </details>
 

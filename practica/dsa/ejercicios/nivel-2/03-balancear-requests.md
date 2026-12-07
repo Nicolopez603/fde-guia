@@ -2,22 +2,22 @@
 
 # Distribuir requests entre servidores según IDs, cantidad balanceada
 
-Práctica a partir de un relato de Palantir FDE Londres, Glassdoor, 08/2026. El enunciado de abajo es reconstruido.
+Práctica basada en un relato de una entrevista de FDE en Palantir Londres, publicado en Glassdoor en agosto de 2026. El enunciado de abajo es una reconstrucción.
 
 ## La situación
 
-Live coding o HackerRank, ~25–30 min. Aclará con preguntas si el ID se pega a un servidor.
+Es una entrevista de programación en vivo o en HackerRank (una plataforma de pruebas de programación), de unos 25 a 30 minutos. Antes de programar, preguntá si los pedidos con el mismo número de identificación tienen que ir siempre al mismo servidor.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Tenés `k` servidores numerados `0..k-1` y una lista `ids` de requests (enteros, puede haber repetidos). Asigná cada request a un servidor y devolvé un arreglo `assign` del mismo largo: `assign[i]` es el servidor del request `i`.
+Tenés `k` servidores, numerados del `0` al `k-1`, y una lista `ids` de pedidos (*requests*), cada uno identificado con un número entero; puede haber números repetidos. Asigná cada pedido a un servidor y devolvé una lista `assign` del mismo largo, donde `assign[i]` es el servidor del pedido `i`.
 
-Reglas (inventadas, fijalas con el entrevistador):
+Reglas (inventadas; acordalas con el entrevistador):
 
-1. Las cantidades de requests por servidor difieren en a lo sumo 1.
-2. Si el mismo `id` aparece más de una vez, **todas** esas apariciones van al mismo servidor (sticky), salvo que no se pueda cumplir (1); en ese caso, decilo y proponé un criterio.
+1. La cantidad de pedidos de cada servidor puede diferir, como mucho, en 1.
+2. Si el mismo `id` aparece más de una vez, **todas** sus apariciones van al mismo servidor (a esto se le dice asignación *sticky*, «pegajosa»), salvo que eso haga imposible cumplir la regla 1. En ese caso, decilo y proponé un criterio.
 
 **Ejemplo (inventado):**
 
@@ -39,38 +39,40 @@ flowchart TB
 
 ```
 
-**Tiempo:** 25–35 min.
+**Tiempo:** 25 a 35 minutos.
 
 ## Qué tiene que incluir
 
-Cumplir el balance; definir sticky; tests mentales de k=1, k > n, todos los ids iguales.
+- Que cumpla el equilibrio entre servidores.
+- Que dejes clara la regla de qué pasa con los ids repetidos.
+- Que pruebes mentalmente los casos límite: un solo servidor (`k=1`), más servidores que pedidos, y todos los ids iguales.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- `1 <= k <= 10^4`
-- `1 <= len(ids) <= 10^5`
-- ids en un rango de 32-bit.
+- Entre 1 y 10.000 servidores (`1 <= k <= 10^4`).
+- Entre 1 y 100.000 pedidos (`1 <= len(ids) <= 10^5`).
+- Los ids son enteros de 32 bits.
 
-Timer: 25–35 min.
+Tomate 25 a 35 minutos con reloj.
 
 ## Qué suelen evaluar
 
-El relato solo nombra el tema. Pesan aclarar el sticky, un criterio correcto y los bordes. [Plantilla](../../README.md).
+El relato solo nombra el tema. Pesan que aclares la regla de los ids repetidos, que elijas un criterio correcto y que cubras los casos límite. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El mismo ID tiene que ir siempre al mismo servidor?
-- ¿El orden de `assign` tiene que seguir el de `ids`?
-- ¿Hay capacidad máxima por servidor?
+- **¿El mismo id tiene que ir siempre al mismo servidor?** Es la pregunta que define el problema: sin esa regla alcanza con repartir en ronda; con ella, tenés que agrupar.
+- **¿La lista que devuelvo tiene que respetar el orden de los pedidos?** Normalmente sí, y te obliga a guardar la posición de cada pedido.
+- **¿Cada servidor tiene una capacidad máxima?** Si la tiene, aparece otra restricción que puede chocar con las demás.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* llega un stream (no una lista) y tenés que ir asignando online.
-- «¿Cómo lo harías con consistent hashing?» (solo diseño, si hay tiempo).
+- *Inventado:* los pedidos ya no llegan en una lista completa sino de a uno, como un flujo continuo (*stream*), y tenés que ir asignando a medida que llegan.
+- «¿Cómo lo harías con *consistent hashing*?» Es una técnica para repartir datos entre servidores de forma que, si se agrega o se saca un servidor, se muevan pocos datos. Solo a nivel de diseño, si sobra tiempo.
 
 ## Para profundizar
 
@@ -82,19 +84,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Si no hay sticky, alcanza un round-robin o un `i % k` y después ajustar.
-- Con sticky, agrupá por id, ordená grupos por tamaño, y andá llenando el servidor más vacío (o un greedy).
-- Todos los ids iguales y k>1: no podés sticky + balance; aclaralo.
+- Sin la regla de ids repetidos, alcanza con repartir en ronda (el pedido `i` va al servidor `i % k`).
+- Con la regla, agrupá los pedidos por id, ordená los grupos de mayor a menor y andá poniendo cada grupo en el servidor más vacío (una estrategia *greedy*, que toma la mejor decisión en cada paso).
+- Si todos los ids son iguales y hay más de un servidor, no se pueden cumplir las dos reglas a la vez: decilo.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar sticky vs. no.
-2. Caso sin sticky.
-3. Caso con sticky (grupos).
-4. Bordes.
+1. Aclarar si los ids repetidos van juntos o no.
+2. Resolver el caso sin esa regla.
+3. Resolver el caso con esa regla (por grupos).
+4. Casos límite.
 
 </details>
 

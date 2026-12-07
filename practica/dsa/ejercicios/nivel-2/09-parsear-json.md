@@ -2,23 +2,29 @@
 
 # Parsear JSON en Python (y, aparte, un ingress si podés)
 
-Práctica del coding challenge de un loop DevOps anónimo (r/cscareerquestionsEU, 09/10/2026). El enunciado de abajo es reconstruido. El ingress está en debugging; acá el núcleo es el parser.
+Práctica del ejercicio de programación de un proceso de selección para un perfil DevOps (infraestructura y despliegues), contado de forma anónima en r/cscareerquestionsEU (un foro de Reddit) el 9 de octubre de 2026. El enunciado de abajo es una reconstrucción. La parte de configurar la entrada de tráfico al clúster (el *ingress*) está en la ronda de debugging; acá lo central es leer y validar el JSON.
 
 ## La situación
 
-Coding challenge de un loop con perfil DevOps. 30–45 min para el parser. Si te queda tiempo o es un simulacro largo, sumá el ingress en papel.
+Es el ejercicio de programación de un proceso para un perfil DevOps. Tenés 30 a 45 minutos para leer y validar el JSON. Si te sobra tiempo, o si lo usás como simulacro largo, sumá la parte del *ingress* en papel.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Escribí `parse_events(raw: str) -> list[dict]` que acepta un string JSON con una lista de eventos:
+Programá `parse_events(raw: str) -> list[dict]`, una función que recibe un texto en formato JSON con una lista de eventos:
 
 ```
 {"events": [ {"id": "e1", "type": "deploy", "ok": true, "retries": 0} ]}
 ```
 
-Reglas (inventadas): `id` (str no vacío) y `type` (str) son obligatorios; `ok` es bool y default `False` si falta; `retries` es int `>= 0` y default `0`. Si el JSON está mal formado, o no hay clave `events`, o un evento no cumple, lanzá un error que diga *qué* falló (no un stack mudo). No reimplementes el parser de JSON: usá la stdlib y validá.
+Reglas (inventadas):
+
+- `id` (un texto no vacío) y `type` (un texto) son obligatorios.
+- `ok` es verdadero o falso, y vale `False` si no viene.
+- `retries` es un entero mayor o igual a 0, y vale `0` si no viene.
+
+Si el JSON está mal escrito, si falta la clave `events` o si un evento no cumple las reglas, la función tiene que dar un error que diga *qué* falló, no un error genérico que no explica nada. No programes tu propio lector de JSON: usá el que viene con Python y validá encima.
 
 **Ejemplos (inventados):**
 
@@ -40,36 +46,36 @@ flowchart TB
 
 ```
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Caso feliz, lista vacía, defaults, JSON roto, id vacío, tipo inesperado (`retries` como string). Mensajes de error útiles.
+Que resuelva el caso normal, la lista vacía, los valores por defecto, el JSON mal escrito, el id vacío y un tipo inesperado (por ejemplo, `retries` como texto). Y que los mensajes de error sirvan para entender qué pasó.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- Hasta 10^4 eventos, payload que entra en memoria.
-- Solo stdlib.
-- Timer: 30–45 min. Ingress: aparte, si podés, con el ejercicio de debugging.
+- Hasta 10.000 eventos, y el texto entra entero en memoria.
+- Solo la biblioteca estándar de Python, sin instalar paquetes.
+- Tomate 30 a 45 minutos con reloj. La parte del *ingress* va aparte, si podés, con el ejercicio de debugging.
 
 ## Qué suelen evaluar
 
-El relato solo nombra «parsear JSON en Python». Pesan validación y bordes, no un parser a mano. [Plantilla](../../README.md).
+El relato solo dice «leer un JSON en Python». Pesan la validación y los casos límite, no escribir un lector de JSON a mano. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El schema es fijo?
-- ¿Campos de más: error o se ignoran?
-- ¿Un evento inválido tumba todo o se salta?
+- **¿La forma de los datos es siempre la misma, o puede cambiar?** Si puede cambiar, la validación tiene que ser más flexible.
+- **Si un evento trae campos que no están en las reglas, ¿es un error o se ignoran?** Las dos opciones son razonables; lo importante es acordarlo antes de programar.
+- **Si un evento es inválido, ¿falla todo el lote o se saltea ese evento y se sigue?** Cambia cómo informás los errores y qué devuelve la función.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Un campo a veces string y a veces lista.
-- «¿Y un archivo de 200 MB?» (estrategia, no el archivo).
+- Un campo que a veces viene como texto y a veces como lista.
+- «¿Y si el archivo pesa 200 MB?» (la estrategia, no hace falta programarla).
 
 ## Para profundizar
 
@@ -81,19 +87,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- json.loads + validación explícita.
-- Tests de inválido, vacío, default, tipo chino.
-- No reimplementes JSON.
+- `json.loads` para leer el texto, y después validar cada campo de forma explícita.
+- Pruebas con datos inválidos, con la lista vacía, con valores por defecto y con un tipo raro.
+- No programes tu propio lector de JSON.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Fijar el schema.
-2. Parse + validación.
-3. Tests.
-4. Si hay tiempo: checklist del ingress.
+1. Acordar la forma de los datos.
+2. Leer el JSON y validar.
+3. Pruebas.
+4. Si hay tiempo: la lista de pasos para revisar el *ingress*.
 
 </details>
 

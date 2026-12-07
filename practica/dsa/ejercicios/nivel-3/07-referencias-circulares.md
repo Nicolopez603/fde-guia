@@ -2,17 +2,17 @@
 
 # Detectar referencias circulares entre celdas de una planilla
 
-Práctica a partir de un screen técnico de Sierra (Aced, 2026): un grafo con ciclos. El enunciado de abajo es reconstruido.
+Práctica basada en una entrevista técnica inicial de Sierra (según la guía de Aced, 2026): un grafo con ciclos. El enunciado de abajo es una reconstrucción.
 
 ## La situación
 
-Screen de 60 min (puede ser este problema u otro). Grafos: aristas = «esta celda depende de esta otra».
+Es una entrevista técnica inicial de 60 minutos, que puede ser este problema u otro. Se trata de un grafo donde cada flecha significa «esta celda depende de esta otra», como en una planilla de cálculo.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Te dan un mapa `formulas: dict[str, list[str]]` donde la clave es una celda (`"A1"`) y el valor es la lista de celdas de las que depende. Las celdas que son un valor literal no aparecen, o aparecen con lista vacía. Devolvé `True` si existe al menos un ciclo, si no `False`. Opcional (si hay tiempo): devolvé un ciclo de ejemplo.
+Recibís un diccionario `formulas: dict[str, list[str]]`: cada clave es una celda (por ejemplo, `"A1"`) y su valor es la lista de celdas de las que depende su fórmula. Las celdas que tienen un valor fijo no aparecen, o aparecen con una lista vacía. Devolvé `True` si hay al menos una referencia circular (un *ciclo*: una celda que, siguiendo las dependencias, termina dependiendo de sí misma) y `False` si no. Opcional, si te sobra tiempo: devolvé un ciclo de ejemplo.
 
 **Ejemplos (inventados):**
 
@@ -37,35 +37,37 @@ flowchart LR
 
 ```
 
-**Tiempo:** 30–40 min.
+**Tiempo:** 30 a 40 minutos.
 
 ## Qué tiene que incluir
 
-Detectar ciclo (incluido un self-loop `A1 → A1`). Celdas mencionadas solo como dependencia también son nodos. Opcional: un ciclo.
+- Detectar ciclos, incluido el de una celda que depende de sí misma (`A1 → A1`).
+- Tratar también como nodos a las celdas que solo aparecen como dependencia de otra.
+- Opcional: devolver un ciclo.
 
 **Límites:**
 
-**Constraints inventados:**
+**Restricciones inventadas:**
 
-- Hasta `10^4` celdas, grado de salida acotado (por ejemplo 20).
-- Timer: 30–40 min (queda margen en un screen de 60).
+- Hasta 10.000 celdas, y cada una depende de pocas otras (por ejemplo, 20 como máximo).
+- Tomate 30 a 40 minutos con reloj; en una entrevista de 60 te queda margen.
 
 ## Qué suelen evaluar
 
-El loop lo describe como un grafo con ciclos. Pesan modelar bien y un DFS/Kahn correcto, no un ensayo sobre Excel. [Plantilla](../../README.md).
+El proceso lo describe como un problema de grafos con ciclos. Pesan que lo modeles bien y que uses un recorrido en profundidad (*DFS*) o el algoritmo de Kahn de forma correcta, no que des una charla sobre Excel. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Self-loop es ciclo? (sí, en esta versión.)
-- ¿Hay que devolver el ciclo o solo un booleano?
-- ¿Las referencias pueden ser a otra hoja?
+- **¿Una celda que depende de sí misma cuenta como ciclo?** En esta versión sí; confirmarlo evita olvidarte de ese caso.
+- **¿Tengo que devolver el ciclo o alcanza con decir si hay uno?** Devolver el ciclo pide guardar el camino recorrido, que es más trabajo.
+- **¿Una celda puede depender de una celda de otra hoja?** Si puede, el nombre de la celda tiene que incluir la hoja para no confundir nodos.
 
 ### Qué te pueden cambiar o repreguntar
 
-- Devolver *todas* las celdas que participan de un ciclo.
-- «¿Cómo lo harías incremental cuando el usuario edita una fórmula?»
+- Devolver *todas* las celdas que forman parte de algún ciclo.
+- «¿Cómo lo harías para no recalcular todo cada vez que el usuario edita una fórmula?»
 
 ## Para profundizar
 
@@ -76,18 +78,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Grafo dirigido: arista A→B si A depende de B (o al revés, pero sé consistente).
-- DFS con colores (blanco/gris/negro) o topological sort de Kahn.
-- Self-loop: `A1` en su propia lista.
+- Un grafo con dirección: una flecha de A a B si A depende de B (o al revés, pero siempre igual).
+- Un recorrido en profundidad que marca cada celda con tres estados (sin visitar, en el camino actual, terminada), o el algoritmo de Kahn, que va sacando las celdas que no dependen de nadie.
+- Ciclo de una sola celda: `A1` aparece en su propia lista.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Modelo del grafo.
-2. Ejemplo a mano.
-3. DFS o Kahn.
+1. El modelo del grafo.
+2. Un ejemplo a mano.
+3. Recorrido en profundidad o Kahn.
 4. Opcional: reconstruir un ciclo.
 
 </details>

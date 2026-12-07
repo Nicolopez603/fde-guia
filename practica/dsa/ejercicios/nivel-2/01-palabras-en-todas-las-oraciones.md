@@ -2,17 +2,17 @@
 
 # Palabras que aparecen en todas las oraciones de un párrafo
 
-Práctica de un problema de strings reportado en Palantir / Karat (02/2026). El enunciado de abajo es reconstruido.
+Práctica de un problema de texto que alguien reportó en una entrevista de Palantir hecha a través de Karat (una empresa que hace entrevistas técnicas para otras), en febrero de 2026. El enunciado de abajo es una reconstrucción.
 
 ## La situación
 
-Live coding (Karat o similar), 30–45 min para este problema (a veces son dos en la misma ronda). El entrevistador o la plataforma te dan un enunciado de strings. Comunicá mientras pensás.
+Es una entrevista de programación en vivo (en Karat o una plataforma parecida), y tenés 30 a 45 minutos para este problema; a veces hay dos problemas en la misma ronda. El entrevistador o la plataforma te dan un enunciado sobre manejo de texto. Contá lo que vas pensando mientras programás.
 
 ## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Dado un párrafo `paragraph` (string) con una o más oraciones terminadas en `.`, devolvé la lista de palabras que aparecen en **todas** las oraciones. Una palabra se compara en minúsculas. Ignorá oraciones vacías (por ejemplo, un `.` extra). El orden de salida: lexicográfico ascendente. No repitas una palabra en la salida.
+Recibís un párrafo `paragraph` (un texto) con una o más oraciones, cada una terminada en punto. Devolvé la lista de palabras que aparecen en **todas** las oraciones. Las palabras se comparan en minúsculas. Ignorá las oraciones vacías (por ejemplo, un punto de más). Devolvé las palabras ordenadas alfabéticamente y sin repetir.
 
 **Ejemplos (inventados):**
 
@@ -44,42 +44,42 @@ flowchart TB
 
 ```
 
-**Tiempo:** 25–35 min (o 30–60 min la ronda completa).
+**Tiempo:** 25 a 35 minutos para este problema (la ronda completa dura entre 30 y 60).
 
 ## Qué tiene que incluir
 
-Funcionales: el caso feliz de los ejemplos; párrafo de una sola oración; ninguna palabra en común; mayúsculas/minúsculas; oraciones vacías.
+**Casos que tiene que resolver:** el caso normal de los ejemplos; un párrafo de una sola oración; oraciones sin ninguna palabra en común; mayúsculas y minúsculas mezcladas; oraciones vacías.
 
-No funcionales: explicar complejidad; no mutar el input si no hace falta.
+**Además:** explicar la complejidad, y no modificar el texto de entrada si no hace falta.
 
 **Límites:**
 
-**Constraints inventados para practicar** (no oficiales):
+**Restricciones inventadas para practicar** (no son oficiales):
 
-- `1 <= len(paragraph) <= 10^5`
-- Palabras de letras inglesas `[A-Za-z]+`, separadas por un espacio.
-- El único signo de puntuación es `.` al final de cada oración.
-- Tiempo objetivo: O(n) o O(n log k) por el sort de la salida, con n = largo del string.
+- El párrafo tiene entre 1 y 100.000 caracteres (`1 <= len(paragraph) <= 10^5`).
+- Las palabras están formadas solo por letras sin acentos (`[A-Za-z]+`) y separadas por un espacio.
+- El único signo de puntuación es el punto al final de cada oración.
+- Objetivo de tiempo: que recorra el texto una vez (O(n), con n el largo del texto), más lo que cueste ordenar el resultado.
 
-Cronometrá la ronda: 25–35 min si hay un segundo problema. En Palantir el tiempo es estricto (a uno lo sacaron a los 30 min, según el loop).
+Tomate el tiempo: 25 a 35 minutos si hay un segundo problema. En Palantir el tiempo es estricto: según el proceso que recopila este sitio, a un candidato lo cortaron a los 30 minutos.
 
 ## Qué suelen evaluar
 
-El relato solo marca el tema (strings en un screen Karat). En esta ronda: código correcto, bordes, complejidad, comunicar. Ver [plantilla](../../README.md). No invento rúbrica de Palantir.
+El relato solo dice el tema: manejo de texto en una entrevista inicial con Karat. En esta ronda pesan que el código funcione, los casos límite, la complejidad y que expliques lo que hacés. Mirá la [plantilla](../../README.md). No hay una rúbrica de Palantir.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Las palabras son case-insensitive?
-- ¿Hay comas u otra puntuación?
-- ¿El orden de salida importa?
-- ¿Una palabra repetida en la misma oración cuenta una vez por oración?
+- **¿Da igual si una palabra está en mayúscula o en minúscula?** Si no lo preguntás, «Apple» y «apple» pueden quedar como palabras distintas y el resultado sale mal.
+- **¿Puede haber comas u otros signos además del punto?** Cambia cómo separás las palabras.
+- **¿Importa el orden de la lista que devuelvo?** Si importa, tenés que ordenar al final, y eso suma a la complejidad.
+- **Si una palabra se repite dentro de la misma oración, ¿cuenta una sola vez?** Te confirma que alcanza con un conjunto por oración en vez de contar repeticiones.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* «¿Y si además te pido las que aparecen en al menos k oraciones?»
-- Palabras con apóstrofe o guion (si relajás el constraint).
+- *Inventado:* «¿Y si ahora te pido las palabras que aparecen en al menos k oraciones?»
+- Palabras con apóstrofo o con guion (si aflojás la restricción de solo letras).
 
 ## Para profundizar
 
@@ -91,19 +91,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Split por `.`, tokenizar, un set por oración, intersección, sort.
-- Cuidado con el último split vacío.
-- Lowercase antes de comparar.
+- Separá el texto por puntos, partí cada oración en palabras, armá un conjunto por oración, quedate con las palabras que están en todos los conjuntos (la *intersección*) y ordená.
+- Cuidado con el pedazo vacío que queda después del último punto.
+- Pasá todo a minúsculas antes de comparar.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Repetir enunciado + un ejemplo.
-2. Fuerza bruta (contar en un mapa).
-3. Sets + intersección.
-4. Bordes y complejidad.
+1. Repetir el enunciado con tus palabras y hacer un ejemplo.
+2. Fuerza bruta (contar las palabras en un diccionario).
+3. Conjuntos e intersección.
+4. Casos límite y complejidad.
 
 </details>
 

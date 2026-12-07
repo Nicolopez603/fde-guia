@@ -2,17 +2,17 @@
 
 # Calentamiento: Two Sum
 
-El easy clásico de un mapa de complementos. Sigue Arrays & Hashing de NeetCode. Inventado acá como práctica; el enunciado de LeetCode no es de una entrevista real de FDE.
+El problema fácil clásico que se resuelve guardando, para cada número, el que le falta para llegar a la suma (el *complemento*). Es el siguiente del bloque de arreglos y tablas hash de NeetCode. Lo usamos para practicar; el enunciado de LeetCode no sale de una entrevista real de FDE.
 
 ## La situación
 
-15–25 min, Python, editor simple. Es el segundo easy de la ruta.
+Tenés entre 15 y 25 minutos, en Python y en un editor simple. Es el segundo problema fácil del recorrido.
 
 ## Qué tenés que hacer
 
 **Enunciado inventado.**
 
-Dado `nums` y un `target`, devolvé los **índices** de dos números distintos que sumen `target`. Hay exactamente una solución. No uses el mismo elemento dos veces. El orden de los dos índices no importa.
+Recibís una lista `nums` y un número `target`. Devolvé las **posiciones** (índices) de dos números distintos de la lista que sumen `target`. Siempre hay exactamente una solución. No podés usar el mismo elemento dos veces, y no importa en qué orden devuelvas los dos índices.
 
 **Ejemplos (inventados):**
 
@@ -31,28 +31,29 @@ flowchart TB
 
 ```
 
-**Tiempo:** 15–25 min.
+**Tiempo:** 15 a 25 minutos.
 
 ## Qué tiene que incluir
 
-Los ejemplos; O(n) con un mapa valor→índice (no la fuerza bruta O(n²) como solución final).
+- Que funcione con los ejemplos.
+- Una solución que recorra la lista una sola vez (O(n)) usando un diccionario que guarde cada valor con su posición. La fuerza bruta, que prueba todos los pares (O(n²)), la podés mencionar, pero no como solución final.
 
-**Límites:** **Constraints inventados:** `2 <= len(nums) <= 10^5`. Timer: 15–25 min.
+**Límites:** Restricciones inventadas: la lista tiene entre 2 y 100.000 elementos (`2 <= len(nums) <= 10^5`). Tomate 15 a 25 minutos con reloj.
 
 ## Qué suelen evaluar
 
-Plantilla de la ronda: mapa de complementos y bordes (dos iguales).
+Según la plantilla de la ronda: que se te ocurra guardar los complementos en un diccionario y que cubras los casos límite, como dos números iguales.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay siempre una solución? (sí, en esta versión.)
-- ¿Puedo devolver cualquier par si hubiera más de uno? (acá hay uno solo.)
+- **¿Siempre hay una solución?** En esta versión sí. Si no la hubiera, tendrías que decidir qué devolver.
+- **Si hubiera más de un par posible, ¿puedo devolver cualquiera?** Acá hay uno solo, pero preguntarlo muestra que pensás en los casos que el enunciado no cubre.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, agregá un caso límite o una variante chica (por ejemplo, qué pasa si la lista ya viene ordenada). No hace falta que sea un giro de una entrevista real.
 
 ## Para profundizar
 
@@ -63,15 +64,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Mientras recorres, buscá `target - nums[i]` en el mapa de ya vistos.
-- No pises el índice actual.
+- Mientras recorrés la lista, buscá `target - nums[i]` en el diccionario de números que ya viste.
+- Fijate que no termines usando el mismo índice dos veces.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Ejemplo a mano. 2. Fuerza bruta. 3. Hash map. 4. Complejidad.
+1. Un ejemplo a mano.
+2. La fuerza bruta.
+3. La solución con diccionario.
+4. La complejidad.
 
 </details>
 
