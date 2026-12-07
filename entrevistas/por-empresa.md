@@ -2,6 +2,26 @@
 
 Cómo es el proceso de entrevista de FDE en cada empresa, ronda por ronda, según lo que cuentan los candidatos. En inglés, al conjunto de entrevistas de un proceso se le dice *loop*; por eso lo vas a ver en algunos relatos. Cada empresa tiene un resumen; tocá «Ver las rondas» para abrir el detalle. Las fuentes de todas las empresas, con tipo, fecha y enlace, están juntas al final, en [Fuentes](#fuentes).
 
+## Todas las empresas de un vistazo
+
+Qué tipo de ronda aparece en los relatos de cada empresa. Una marca (✓) quiere decir que al menos un candidato la contó, no que la empresa la haga siempre: los procesos cambian según el equipo y el país. El detalle y las fuentes de cada fila están más abajo.
+
+| Empresa | Rondas | Código en vivo | Trabajo para casa | Diseño de sistemas | Caso con cliente | Lo que la distingue |
+| --- | :---: | :---: | :---: | :---: | :---: | --- |
+| [Palantir](#palantir-fdse) | 6 | ✓ | — | — | ✓ | Te cambian los requisitos en medio del caso, y hay preguntas de comportamiento en cada ronda |
+| [Google](#google-fde) | 5 | ✓ | — | ✓ | — | Diseño de sistemas con agentes, y arreglar código usando IA |
+| [OpenAI](#openai-fde) | 5 | ✓ | ✓ | ✓ | ✓ | Un trabajo de una semana que después defendés frente al equipo |
+| [Anthropic](#anthropic-fde-applied-ai) | 6 | ✓ | — | ✓ | ✓ | Construir con Claude en vivo; el primer llamado ya puede dejarte afuera |
+| [Scale AI](#scale-ai) | 4 | ✓ | — | ✓ | — | Encontrar errores en un repositorio enorme |
+| [Sierra](#sierra-agent-engineer) | 4 | ✓ | ✓ | ✓ | — | Presentar tu agente a un público no técnico |
+| [ElevenLabs](#elevenlabs) | 5 | ✓ | — | ✓ | ✓ | Esperan que tomes las decisiones por tu cuenta, sin que te guíen |
+| [Wonderful](#wonderful) | 6 | ✓ | — | — | ✓ | Para el puesto más cercano a ventas, una conversación simulada con la dirección de una empresa |
+| [Atlassian](#atlassian) | 4 | ✓ | — | ✓ | — | Programar con IA dentro de un repositorio que ya existe |
+| [Salesforce](#salesforce-agentforce-fde) | 5 | ✓ | — | ✓ | ✓ | Conocer su plataforma pesa tanto como el código |
+| [Perfil DevOps](#fde-con-perfil-devops-empresa-sin-nombrar) | 4 | ✓ | — | ✓ | ✓ | Infraestructura: poner en marcha un servicio en Kubernetes |
+| [C3 AI](#c3-ai-senior-fde) | 5 | ✓ | — | ✓ | — | Pide referencias antes de la llamada final |
+| [DevRev y HappyRobot](#devrev-y-happyrobot-relatos-de-latam) | 3 relatos | ✓ | ✓ | ✓ | — | Relatos de Latinoamérica; en HappyRobot, un trabajo para casa de unas 15 horas |
+
 ## Palantir (FDSE)
 
 Palantir dice oficialmente que el loop se arma a medida de cada candidato. Los relatos coinciden en las piezas: coding, decomposition, learning y hiring manager, con unos 15 a 20 minutos de behavioral metidos en cada ronda técnica.
