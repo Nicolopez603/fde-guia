@@ -1,8 +1,8 @@
 [fde](../../../README.md) › [Práctica](../../README.md) › [Decomposition interview](../README.md) › **Ejemplos**
 
-# Ejemplos (spoiler)
+# Ejemplos: decomposition interview
 
-Walkthroughs resueltos de esta ronda. Hacé el ejercicio con timer **antes** de abrirlos.
+Casos de esta ronda resueltos paso a paso. Hacé el ejercicio con reloj **antes** de abrirlos, porque muestran la solución.
 
 1. [Avisos de demora (FaroLogística)](01-farologistica-demoras.md) — nivel 3.
 

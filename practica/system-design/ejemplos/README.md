@@ -2,7 +2,7 @@
 
 # Ejemplos: system design
 
-Un diseño **resuelto** del calentamiento de nivel 1 (acortador de URLs), con diagrama de la solución. Vive acá, no en la consigna, para no spoilear.
+El calentamiento de nivel 1 (un acortador de links) **resuelto**, con el diagrama de la solución. Está acá y no en la consigna para que no veas la respuesta antes de intentarlo.
 
 > [!WARNING]
 > Los diagramas de las consignas muestran el escenario como lo ve el cliente. El diagrama de **solución** está solo en esta carpeta.

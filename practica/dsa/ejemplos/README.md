@@ -2,13 +2,13 @@
 
 # Ejemplos: DSA / live coding
 
-Una solución explicada, con complejidad, del calentamiento de nivel 1 (¿hay elementos duplicados?). El enunciado es inventado, al estilo de un easy de hashing.
+La solución explicada del calentamiento de nivel 1 (¿hay elementos duplicados en una lista?), con cuánto tarda y cuánta memoria usa cada versión. El enunciado es inventado, al estilo de un problema fácil de los que se resuelven anotando lo que ya viste.
 
 ## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |
-| Elementos duplicados | Calentamiento inventado (tipo Contains Duplicate; no es un enunciado FDE) | [01](01-elementos-duplicados.md) |
+| Elementos duplicados | Calentamiento inventado, parecido al problema «Contains Duplicate» de LeetCode; no lo preguntó ninguna empresa de FDE | [01](01-elementos-duplicados.md) |
 
 ---
 
