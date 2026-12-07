@@ -68,7 +68,7 @@ Cubre LLM, *prompts*, RAG, agentes y MCP, evals, producción, system design, beh
 
 Un pack de *skills* para Claude Code, pensado para el trabajo en el cliente: contexto, discovery, alcance, cómo hablar del valor, un POC, integración, triage y una retrospectiva. Se apoya en un repo de operaciones tuyo (git), no en un servicio externo.
 
-**Cuándo usarlo.** Opcional. No es material de entrevista de la primera semana. Si ya usás Claude Code en un proyecto (Henry, un proyecto final, un trabajo con un cliente), puede ordenar notas y no perder el hilo. Revisá el README: el pack no se actualiza desde mayo de 2026.
+**Cuándo usarlo.** Opcional. No es material de entrevista de la primera semana. Si ya usás Claude Code en un proyecto (un proyecto final, o un trabajo con un cliente), puede ordenar notas y no perder el hilo. Revisá el README: el pack no se actualiza desde mayo de 2026.
 
 ## 6. Skills de rpraharaj
 

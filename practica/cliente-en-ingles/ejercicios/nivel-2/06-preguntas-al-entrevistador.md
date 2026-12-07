@@ -80,7 +80,7 @@ Preguntas que no estén en la home de la empresa; una follow-up por pregunta; un
 
 ## 7. Qué suele evaluar el entrevistador
 
-Si las preguntas muestran que entendés el rol. Silver: no preguntes lo que se busca en Google. Ver [entrevistas/README](../../../../entrevistas/README.md).
+Si las preguntas muestran que entendés el rol. No preguntes lo que se busca en Google. Ver [entrevistas/README](../../../../entrevistas/README.md).
 
 ## 8. Giros y repreguntas
 

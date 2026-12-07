@@ -28,7 +28,7 @@ Mini take-home inventado para practicar el criterio de entrega: que corra, READM
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Calentamiento inventado. Criterios de [esta ronda](../../README.md) y de Silver (calidad, README, que se pueda correr). El plazo de 4–16 h que Silver atribuye a los take-homes no aplica acá: es un calentamiento de 60–90 min.
+**Fuente:** Calentamiento inventado. Criterios de [esta ronda](../../README.md) (calidad, README, que se pueda correr). El plazo de 4–16 h que algunas guías atribuyen a los take-homes no aplica acá: es un calentamiento de 60–90 min.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 

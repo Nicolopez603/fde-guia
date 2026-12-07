@@ -101,4 +101,4 @@ R: confianza o un entregable.
 
 ---
 
-[← Anterior: Clásicas Silver](../nivel-1/09-clasicas-silver.md) · [Siguiente → Equivocado / humilde](01-equivocado-humilde-palantir.md)
+[← Anterior: Preguntas clásicas](../nivel-1/09-preguntas-clasicas.md) · [Siguiente → Equivocado / humilde](01-equivocado-humilde-palantir.md)

@@ -9,7 +9,7 @@ En esta ronda cuentan si tus historias son concretas y tienen un resultado para 
 ## Empezá acá
 
 1. Escribí [un único STAR, sin timer](ejercicios/nivel-1/10-un-star-sin-timer.md).
-2. Grabá las [cinco clásicas](ejercicios/nivel-1/09-clasicas-silver.md) (presentación, fortaleza/debilidad, conflicto, fracaso, liderazgo), 2–3 min cada una, en español; después en inglés.
+2. Grabá las [cinco clásicas](ejercicios/nivel-1/09-preguntas-clasicas.md) (presentación, fortaleza/debilidad, conflicto, fracaso, liderazgo), 2–3 min cada una, en español; después en inglés.
 
 Plantilla corta abajo.
 
@@ -20,7 +20,7 @@ Los niveles son una ruta de este repo, no una rúbrica de empresa. [Pasá al sig
 **Nivel 1 — Básico.** Formato STAR, por escrito y en voz alta.
 
 1. [Un STAR sin timer](ejercicios/nivel-1/10-un-star-sin-timer.md)
-2. [Clásicas de Silver](ejercicios/nivel-1/09-clasicas-silver.md)
+2. [Clásicas](ejercicios/nivel-1/09-preguntas-clasicas.md)
 
 Pasá al 2 cuando: un STAR escrito de una página y las cinco clásicas en español, de 2–3 min, grabadas.
 

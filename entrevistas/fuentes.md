@@ -26,7 +26,6 @@ Siete repos públicos que Reyhan Merekar armó en un post de LinkedIn (links che
 - [34 preguntas a líderes de FDE de Ramp, OpenAI, Nominal y Dataland](https://sameer-goel.com/forward-deployed-engineer/questions/) — Sameer Goel, panel de SPC, 28/05/2026
 - [Forward Deployed Engineer a pie de calle](https://javisantana.com/fde/) — javisantana.com, 18/09/2026
 - [Is the FDE role becoming less desirable?](https://blog.pragmaticengineer.com/is-the-fde-role-becoming-less-desirable/) — The Pragmatic Engineer, 27/03/2026
-- [Cómo contrata Silver.dev a FDEs](https://silver.dev/forward-deployed-engineers) — silver.dev
 - [FDE, AI Agents (aviso)](https://laburen.com/en/careers/forward-deployed-engineer-ai-agents) — Laburen, 20/08/2026
 - [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) — Gregor Ojstersek, 15/8/2026, entrevista a Colin Jarvis (Global Head of FDE, OpenAI). Parte del artículo es de suscriptores pagos.
 - [Colin Jarvis: Trust. Product. Impact.](https://www.youtube.com/watch?v=cBD7_R-Cizg) — Altimeter Capital, 26/11/2025 (~40 min). Capítulos verificados el 5/12/2026.

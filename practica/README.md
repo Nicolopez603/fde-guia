@@ -42,8 +42,7 @@ Al final, el foco pasa a procesos completos (caso, coding, diseño, comportamien
 
 ## Fuentes de los niveles
 
-La progresión se apoya en [Interview Ready](https://docs.silver.dev/interview-ready) (recruiter y behavioral primero; live coding easy; system design más adelante; challenges de 15 vs. 45 min), el [roadmap de NeetCode](https://neetcode.io/roadmap), el [System Design Primer](https://github.com/donnemartin/system-design-primer) y [Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction). Cómo Silver arma los procesos: [`../silver-dev/README.md`](../silver-dev/README.md).
-
+La progresión se apoya en un recorrido de práctica de entrevistas (recruiter y behavioral primero; live coding easy; system design más adelante; challenges de 15 vs. 45 min), el [roadmap de NeetCode](https://neetcode.io/roadmap), el [System Design Primer](https://github.com/donnemartin/system-design-primer) y [Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction). 
 Registrá cada sesión en `intentos/` de la ronda. Si te vas a la solución sin preguntar, o te trabás en silencio, anotalo: es lo que las fuentes marcan como motivo de rechazo. Ver [`../entrevistas/por-que-rechazan.md`](../entrevistas/por-que-rechazan.md).
 
 ---

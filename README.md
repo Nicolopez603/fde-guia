@@ -35,7 +35,28 @@ Cada ronda tiene cuatro niveles (de básico a entrevista real), materiales y, en
 - [Entrevistas](entrevistas/README.md): cómo son los procesos por empresa, preguntas reales con fuente, por qué rechazan a los candidatos y casos de práctica.
 - [Material](material/README.md): resúmenes de videos y artículos sobre el rol, [siete recursos gratuitos externos](material/recursos-externos.md) y [notas de estudio de un libro](material/libro-fde-oreilly/README.md).
 - [Portfolio](portfolio/README.md): un proyecto de evals sobre un benchmark público, para tener algo concreto que contar.
-- [Silver.dev](silver-dev/README.md) y [Curso Henry](curso-henry/README.md): qué ofrecen dos programas de preparación de la región, descritos desde sus páginas públicas.
+
+## Cómo instalarlo
+
+```bash
+# La más corta (hace falta Node)
+npx degit Nicolopez603/fde-publico fde
+
+# Con git
+git clone https://github.com/Nicolopez603/fde-publico.git fde
+
+# Sin git ni Node: el script baja el archivo del repo
+curl -fsSL https://fde-publico.vercel.app/install.sh | bash
+```
+
+El script deja el material en `./fde`. Podés pasar otro directorio. Si esa carpeta ya existe, agregá `--force` para reemplazarla (solo si parece una instalación previa de este repo). Si usás Cursor o Claude Code, también podés copiar las skills de la carpeta `skills/`:
+
+```bash
+curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills cursor
+curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills claude
+```
+
+Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-publico.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
 
 ## Cómo leer las etiquetas
 

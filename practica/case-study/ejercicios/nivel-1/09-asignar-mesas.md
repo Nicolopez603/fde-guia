@@ -63,7 +63,7 @@ flowchart LR
 
 1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Mock FDE de un problema vago: los primeros minutos son aclarar alcance. El tema no es un restaurante.
 2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements», verificado en los capítulos del video el 27/11/2026. Cómo bajar un pedido a requisitos, aunque el video sea de system design.
-3. **[System Design I - Preview de Interview Ready](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Silver-dev. Preview en español del formato de una ronda de diseño.
+3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español del formato de una ronda de diseño.
 
 ## 3. El pedido
 

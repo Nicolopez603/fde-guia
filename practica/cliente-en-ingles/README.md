@@ -2,7 +2,7 @@
 
 # Cliente en inglés
 
-Si podés sostener una conversación con un stakeholder en inglés: escuchar, reformular el problema, ofrecer opciones con trade-offs y cerrar un next step. No es un examen de IELTS; es el tramo donde se ve si podés estar delante del cliente. Nivel declarado: **B2** (professional working proficiency, perfil al 26/11/2026). El módulo 4 de Henry (client-facing) es el 6–23/4/2027; no esperes a abril para practicar.
+Si podés sostener una conversación con un stakeholder en inglés: escuchar, reformular el problema, ofrecer opciones con trade-offs y cerrar un next step. No es un examen de IELTS; es el tramo donde se ve si podés estar delante del cliente. Nivel declarado: **B2** (professional working proficiency, perfil al 26/11/2026). El módulo 4 de un curso (client-facing) es el 6–23/4/2027; no esperes a abril para practicar.
 
 ## Empezá acá
 

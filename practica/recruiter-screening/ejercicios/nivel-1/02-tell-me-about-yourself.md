@@ -2,7 +2,7 @@
 
 # «Tell me about yourself» / «Contame un poco sobre vos mismo»
 
-Pregunta clásica documentada por Silver, y la primera de casi cualquier screen.
+Pregunta clásica documentada por , y la primera de casi cualquier screen.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,9 +28,9 @@ Pregunta clásica documentada por Silver, y la primera de casi cualquier screen.
 
 **Etiqueta:** Consigna original (según fuente).
 
-**Fuente:** Silver.dev, [Behavioral I](https://docs.silver.dev/interview-ready/hiring-manager-screening/behavioral-preguntas-clasicas), leída 27/11/2026. También en el set de [behavioral #9](../../../behavioral-star/ejercicios/nivel-1/09-clasicas-silver.md). No es un dato de un loop FDE puntual; es la clásica de screening.
+**Fuente:** Behavioral I, leída 27/11/2026. También en el set de [behavioral #9](../../../behavioral-star/ejercicios/nivel-1/09-preguntas-clasicas.md). No es un dato de un loop FDE puntual; es la clásica de screening.
 
-**Lo que reporta la fuente:** La pregunta, en el wording que Silver enseña. Cómo armarla para FDE es adaptación de este repo.
+**Lo que reporta la fuente:** La pregunta, en un wording típico de screening. Cómo armarla para FDE es adaptación de este repo.
 
 > [!IMPORTANT]
 > El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
@@ -62,7 +62,7 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 
 ## 5. Restricciones
 
-≤ 3 min (Silver). Sin PII.
+≤ 3 min. Sin PII.
 
 ## 6. Preguntas que deberías hacer
 
@@ -70,7 +70,7 @@ Cronología breve y selectiva; un resultado para un cliente o un equipo (sin mé
 
 ## 7. Qué suele evaluar el entrevistador
 
-Silver: claridad y relevancia. El recruiter predice si vas a pasar lo técnico; no es el filtro de código.
+: claridad y relevancia. El recruiter predice si vas a pasar lo técnico; no es el filtro de código.
 
 ## 8. Giros y repreguntas
 

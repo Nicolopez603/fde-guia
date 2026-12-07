@@ -61,7 +61,7 @@ flowchart LR
 
 1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. Framework para bajar un «Google Cars» a requisitos, entidades y un diseño que funcione.
 2. **[System Design Interview: Design Ticketmaster w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=fhdPyoO6aXI&t=156s)** (EN, ~59 min). Hello Interview. Empieza en 02:36 (`t=156s`), capítulo «Requirements», verificado en los capítulos del video el 27/11/2026. Ejemplo de un producto con catálogo, búsqueda y reserva (Ticketmaster). No es un buscador de autos; sirve para ver el arranque.
-3. **[System Design I - Preview de Interview Ready](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Silver-dev. Preview en español del formato de system design en Interview Ready.
+3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español del formato de system design en un recorrido de práctica de entrevistas.
 
 ## 3. El pedido
 

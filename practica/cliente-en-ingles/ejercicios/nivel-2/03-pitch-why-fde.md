@@ -81,7 +81,7 @@ Quién sos, qué hiciste que se parezca a FDE (cliente + técnico), por qué est
 
 ## 7. Qué suele evaluar el entrevistador
 
-En un screen, si el pitch es corto, creíble y relevante para el rol. Silver: < 3 min, solo lo relevante. Ver [plantilla de cliente](../../README.md) y recruiter.
+En un screen, si el pitch es corto, creíble y relevante para el rol. En general, menos de 3 min, solo lo relevante. Ver [plantilla de cliente](../../README.md) y recruiter.
 
 ## 8. Giros y repreguntas
 

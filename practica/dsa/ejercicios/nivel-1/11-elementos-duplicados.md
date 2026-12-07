@@ -2,7 +2,7 @@
 
 # Calentamiento: ¿hay elementos duplicados?
 
-Problema easy de Arrays & Hashing, el primer bloque del [roadmap de NeetCode](https://neetcode.io/roadmap) y del arranque de Strings & Arrays en Interview Ready. Inventado para este repo; no es una pregunta FDE.
+Problema easy de Arrays & Hashing, el primer bloque del [roadmap de NeetCode](https://neetcode.io/roadmap) y del arranque de Strings & Arrays en un recorrido de práctica de entrevistas. Inventado para este repo; no es una pregunta FDE.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,7 +28,7 @@ Problema easy de Arrays & Hashing, el primer bloque del [roadmap de NeetCode](ht
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Práctica general. Referencias: [NeetCode Roadmap](https://neetcode.io/roadmap) (Arrays & Hashing) y las 20 LeetCode easy en Python que propone Silver. Se parece a «Contains Duplicate»; **no lo presentes como enunciado oficial de una empresa**.
+**Fuente:** Práctica general. Referencias: [NeetCode Roadmap](https://neetcode.io/roadmap) (Arrays & Hashing) y un set de 20 LeetCode easy en Python. Se parece a «Contains Duplicate»; **no lo presentes como enunciado oficial de una empresa**.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 

@@ -2,9 +2,9 @@
 
 # Recruiter screening
 
-El primer llamado: si hay match suficiente para seguir (motivación, comunicación, expectativa vs. banda) y si el recruiter puede «venderte» adentro. El criterio que publica Silver es que quieran conocerte más y que el proceso siga. No es el filtro de código.
+El primer llamado: si hay match suficiente para seguir (motivación, comunicación, expectativa vs. banda) y si el recruiter puede «venderte» adentro. El criterio habitual es que quieran conocerte más y que el proceso siga. No es el filtro de código.
 
-En FDE también filtra alineación con el rol. Un relato de OpenAI (screen de 30 min) se cortó antes por «lacked signals»: llevá las historias listas aunque no te las pidan. Fuente: [Guía de screening](https://docs.silver.dev/interview-ready/recruiter-screening/guia-de-screening) y [Trabajando con recruiters](https://docs.silver.dev/interview-ready/recruiter-screening/trabajando-con-recruiters) (leídas 27/11/2026). Loops: [`../../entrevistas/loops-por-empresa.md`](../../entrevistas/loops-por-empresa.md).
+En FDE también filtra alineación con el rol. Un relato de OpenAI (screen de 30 min) se cortó antes por «lacked signals»: llevá las historias listas aunque no te las pidan. Fuente: relatos de candidatos y guías públicas de screening (leídas 27/11/2026). Loops: [`../../entrevistas/loops-por-empresa.md`](../../entrevistas/loops-por-empresa.md).
 
 ## Empezá acá
 
@@ -14,7 +14,7 @@ En FDE también filtra alineación con el rol. Un relato de OpenAI (screen de 30
 
 Primero en español, después en inglés. Grabá una toma tuya antes de mirar nada más.
 
-Pitch de menos de 3 minutos, solo lo relevante para el rol. Si preguntan expectativa salarial, pedí las bandas (reality check, no negociación). Negociar en serio es al final: [Negociando salarios](https://docs.silver.dev/interview-ready/manejando-ofertas/negociando-salarios).
+Pitch de menos de 3 minutos, solo lo relevante para el rol. Si preguntan expectativa salarial, pedí las bandas (reality check, no negociación). Negociar en serio es al final: Negociando salarios.
 
 ## Ruta (nivel 1 → 4)
 
@@ -28,7 +28,7 @@ Los niveles son una ruta de este repo, no una rúbrica de empresa.
 
 Pasá al 2 cuando: pitch de 60–90 s y un tell me de 2–3 min, en español y en inglés, que un recruiter podría repetir adentro.
 
-**Nivel 2 — Intermedio.** Why FDE y el reality check de banda (criterio de Silver, no un dato de un loop FDE).
+**Nivel 2 — Intermedio.** Why FDE y el reality check de banda (criterio habitual de esta ronda, no un dato de un loop FDE).
 
 1. [«Why you wanted to be FDE?»](ejercicios/nivel-2/03-why-fde-palantir-londres.md)
 2. [Expectativa salarial: pedir la banda](ejercicios/nivel-2/06-expectativa-salarial.md)

@@ -113,7 +113,7 @@ No funcionales:
 
 ## 7. Qué suele evaluar el entrevistador
 
-En los relatos FDE de system design de agentes (y en la [plantilla de esta ronda](../../README.md)) pesa: aclarar antes de dibujar; orquestación vs. un solo agente; guardrails y permisos; qué pasa cuando el modelo falla; observabilidad (traces, loops, costo); un rollout chico. Silver, en [System design meta](https://docs.silver.dev/interview-ready/system-design-interviews/system-design-meta), marca comunicación, sistemas complejos y bases teóricas. No hay una rúbrica oficial de Google en este repo.
+En los relatos FDE de system design de agentes (y en la [plantilla de esta ronda](../../README.md)) pesa: aclarar antes de dibujar; orquestación vs. un solo agente; guardrails y permisos; qué pasa cuando el modelo falla; observabilidad (traces, loops, costo); un rollout chico. , en System design meta, marca comunicación, sistemas complejos y bases teóricas. No hay una rúbrica oficial de Google en este repo.
 
 ## 8. Giros y repreguntas
 

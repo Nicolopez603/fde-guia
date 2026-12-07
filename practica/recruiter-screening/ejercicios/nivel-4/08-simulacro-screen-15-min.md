@@ -28,7 +28,7 @@ Simulacro inventado que une las piezas de esta ronda (pitch, tell me, Why FDE, b
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (simulacro, no es un loop FDE).
 
-**Fuente:** Simulacro inventado de esta ronda, usando la [plantilla de un screen](../../README.md). Criterio de Silver: que quieran conocerte más ([Guía de screening](https://docs.silver.dev/interview-ready/recruiter-screening/guia-de-screening)). Piezas con fuente propia: [Tell me](../nivel-1/02-tell-me-about-yourself.md), [Pitch](../nivel-1/01-pitch-why-fde.md), [Why FDE](../nivel-2/03-why-fde-palantir-londres.md), [banda](../nivel-2/06-expectativa-salarial.md), [preguntas](../nivel-1/07-preguntas-al-recruiter.md).
+**Fuente:** Simulacro inventado de esta ronda, usando la [plantilla de un screen](../../README.md). Un criterio habitual: que quieran conocerte más (Guía de screening). Piezas con fuente propia: [Tell me](../nivel-1/02-tell-me-about-yourself.md), [Pitch](../nivel-1/01-pitch-why-fde.md), [Why FDE](../nivel-2/03-why-fde-palantir-londres.md), [banda](../nivel-2/06-expectativa-salarial.md), [preguntas](../nivel-1/07-preguntas-al-recruiter.md).
 
 **Lo que reporta la fuente:** No es un relato de un screen puntual: es un simulacro armado con piezas de esta ronda.
 
@@ -95,7 +95,7 @@ Entra en 15–20 min; el pitch no se come todo; si sale plata, pedís la banda; 
 
 ## 7. Qué suele evaluar el entrevistador
 
-Criterio de Silver + plantilla de la ronda. Un relato de OpenAI: un screen se cortó por «lacked signals» — llevá las historias listas.
+criterio habitual de esta ronda + plantilla de la ronda. Un relato de OpenAI: un screen se cortó por «lacked signals» — llevá las historias listas.
 
 ## 8. Giros y repreguntas
 

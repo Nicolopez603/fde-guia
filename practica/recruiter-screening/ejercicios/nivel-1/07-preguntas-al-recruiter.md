@@ -59,7 +59,7 @@ Preguntas que no estén en la web; un follow-up; no uses este bloque para negoci
 
 ## 5. Restricciones
 
-5 min. Silver: no preguntes lo que se busca en Google.
+5 min. No preguntes lo que se busca en Google.
 
 ## 6. Preguntas que deberías hacer
 
@@ -67,7 +67,7 @@ What are the stages, and what does each one evaluate? How do FDEs here split tim
 
 ## 7. Qué suele evaluar el entrevistador
 
-Si las preguntas muestran que entendés el rol y el proceso. Criterio de Silver + FDE Club.
+Si las preguntas muestran que entendés el rol y el proceso. criterio habitual de esta ronda + FDE Club.
 
 ## 8. Giros y repreguntas
 

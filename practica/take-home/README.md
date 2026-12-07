@@ -2,7 +2,7 @@
 
 # Take-home
 
-Si entregás algo que se puede correr en una máquina limpia, con README, tests y decisiones escritas, en el tiempo que te dieron. Silver describe take-homes de unas 4–16 h (cifra de Silver) y una hora de review. Fuente: [Guía de takehomes](https://docs.silver.dev/interview-ready/takehomes/guia-de-takehomes).
+Si entregás algo que se puede correr en una máquina limpia, con README, tests y decisiones escritas, en el tiempo que te dieron. Se suelen describir take-homes de unas 4–16 h (cifra habitual en esas guías) y una hora de review. 
 
 Si no corre, no lo mandes.
 

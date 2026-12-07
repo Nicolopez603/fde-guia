@@ -2,7 +2,7 @@
 
 # Calentamiento: diseñá un acortador de URLs (15–20 min)
 
-Challenge clásico de 15 min, el primero de la lista corta que Silver publica en la guía de System Design (caso OpenSea). Inventado para calentar; no es un loop FDE.
+Challenge clásico de 15 min, el primero de la lista corta que suele aparecer en las guías de System Design (caso OpenSea). Inventado para calentar; no es un loop FDE.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,7 +28,7 @@ Challenge clásico de 15 min, el primero de la lista corta que Silver publica en
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Práctica general. Silver, [System Design: el caso de OpenSea](https://docs.silver.dev/interview-ready/system-design-interviews/open-sea), challenges de 15 min: «Design a url shortener». También aparece como problema de arranque en el [System Design Primer](https://github.com/donnemartin/system-design-primer). No está en el banco FDE de este repo como pregunta de una empresa de este mapa.
+**Fuente:** Práctica general. , System Design: el caso de OpenSea, challenges de 15 min: «Design a url shortener». También aparece como problema de arranque en el [System Design Primer](https://github.com/donnemartin/system-design-primer). No está en el banco FDE de este repo como pregunta de una empresa de este mapa.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
@@ -62,7 +62,7 @@ flowchart LR
 
 1. **[Beginner System Design Interview: Design Bitly w/ a Ex-Meta Staff Engineer](https://www.youtube.com/watch?v=iUU4O1sWtJA&t=215s)** (EN, ~60 min). Hello Interview. Empieza en 03:35 (`t=215s`), capítulo «Requirements», verificado en los capítulos del video el 27/11/2026. Breakdown del mismo clásico (acortador / Bitly), arrancando por requisitos. No afirmamos que sea una pregunta FDE.
 2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. El framework de 45 min (requisitos → diseño → deep dive), en ~14 min.
-3. **[System Design I - Preview de Interview Ready](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Silver-dev. Preview en español de cómo Silver presenta una ronda de system design (sin capítulos; el video entero dura ~4 min).
+3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español de cómo se presenta una ronda de system design (sin capítulos; el video entero dura ~4 min).
 
 ## 3. El pedido
 
@@ -85,7 +85,7 @@ Funcionales del MVP: acortar, redirigir, un slug único. No funcionales: un orde
 
 ## 7. Qué suele evaluar el entrevistador
 
-Hello Interview: un diseño que cumple los requisitos, no un deep dive de multi-región. Silver: entregar un whiteboard. [Plantilla](../../README.md).
+Hello Interview: un diseño que cumple los requisitos, no un deep dive de multi-región. Entregar un whiteboard. [Plantilla](../../README.md).
 
 ## 8. Giros y repreguntas
 

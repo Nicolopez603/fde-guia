@@ -28,7 +28,7 @@ Práctica del pitch de entrada al screen. El texto no es un enunciado oficial de
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Ejercicio de [`../README.md`](../../README.md). Vecinas en el banco: «Why you wanted to be FDE?» (Palantir Londres, Glassdoor, 08/2026) e «Interest in FDSE over SWE…» (02/2026). Versión cliente: [`../../cliente-en-ingles/ejercicios/03-pitch-why-fde.md`](../../../cliente-en-ingles/ejercicios/nivel-2/03-pitch-why-fde.md). Silver: pitch < 3 min, solo lo relevante ([Guía de screening call](https://docs.silver.dev/interview-ready/recruiter-screening/guia-de-screening), leída 27/11/2026).
+**Fuente:** Ejercicio de [`../README.md`](../../README.md). Vecinas en el banco: «Why you wanted to be FDE?» (Palantir Londres, Glassdoor, 08/2026) e «Interest in FDSE over SWE…» (02/2026). Versión cliente: [`../../cliente-en-ingles/ejercicios/03-pitch-why-fde.md`](../../../cliente-en-ingles/ejercicios/nivel-2/03-pitch-why-fde.md). : pitch < 3 min, solo lo relevante (Guía de screening call, leída 27/11/2026).
 
 **Lo que reporta la fuente:** Este ejercicio es el pitch de 60–90 s. Las preguntas de Palantir están citadas en el banco; no hay un script oficial de 90 s.
 
@@ -71,7 +71,7 @@ Quién sos, un arco FDE-like, por qué este tipo de rol, una razón específica 
 
 ## 7. Qué suele evaluar el entrevistador
 
-Criterio de Silver: que quieran conocerte más y que el proceso siga. En FDE, alineación con el rol. Un relato de OpenAI (02/2025, Glassdoor 06/04/2025): un screen se cortó por «lacked signals». Llevá el pitch listo.
+Un criterio habitual: que quieran conocerte más y que el proceso siga. En FDE, alineación con el rol. Un relato de OpenAI (02/2025, Glassdoor 06/04/2025): un screen se cortó por «lacked signals». Llevá el pitch listo.
 
 ## 8. Giros y repreguntas
 

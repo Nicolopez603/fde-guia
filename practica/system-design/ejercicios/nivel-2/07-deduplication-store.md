@@ -61,7 +61,7 @@ flowchart LR
 
 1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. Cómo plantear un store con requisitos y un diseño inicial, sin irte a un paper.
 2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem», verificado en los capítulos del video el 27/11/2026. Guía corta de ByteByteGo para entender el problema antes de dibujar.
-3. **[System design meta - Preview de Interview Ready](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Silver-dev. Cómo se evalúa la ronda, en español (preview de Silver).
+3. **[System design meta - Preview de system design](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Cómo se evalúa la ronda, en español (preview).
 
 ## 3. El pedido
 

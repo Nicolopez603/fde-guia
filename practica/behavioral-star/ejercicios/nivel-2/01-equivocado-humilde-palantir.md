@@ -71,7 +71,7 @@ Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); q
 
 ## 7. Qué suele evaluar el entrevistador
 
-En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Silver: historias concretas, en primera persona. No invento rúbrica de Palantir.
+En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Historias concretas, en primera persona. No invento rúbrica de Palantir.
 
 ## 8. Giros y repreguntas
 

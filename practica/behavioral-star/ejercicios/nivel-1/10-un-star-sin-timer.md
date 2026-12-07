@@ -2,7 +2,7 @@
 
 # Calentamiento: un único STAR, por escrito, sin timer
 
-El primer ladrillo de Interview Ready (Behavioral I–III). Inventado como ejercicio de formato, no como pregunta de una empresa. Sin métricas en disputa.
+El primer ladrillo de un recorrido de práctica de entrevistas (Behavioral I–III). Inventado como ejercicio de formato, no como pregunta de una empresa. Sin métricas en disputa.
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,7 +28,7 @@ El primer ladrillo de Interview Ready (Behavioral I–III). Inventado como ejerc
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Calentamiento inventado. Silver: [Behavioral I](https://docs.silver.dev/interview-ready/hiring-manager-screening/behavioral-preguntas-clasicas) y [Storytelling](https://docs.silver.dev/interview-ready/hiring-manager-screening/behavioral-storytelling). El set completo es el [ejercicio de clásicas](../nivel-1/09-clasicas-silver.md).
+**Fuente:** Calentamiento inventado. Behavioral I y Storytelling. El set completo es el [ejercicio de clásicas](../nivel-1/09-preguntas-clasicas.md).
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
@@ -73,7 +73,7 @@ Una historia, no cinco. Sin PII. No inventes un final épico.
 
 ## 7. Qué suele evaluar el entrevistador
 
-Si se entiende el arco y el Resultado. Criterio de Silver: concreto, en «yo».
+Si se entiende el arco y el Resultado. Un criterio habitual: concreto, en «yo».
 
 ## 8. Giros y repreguntas
 
@@ -100,4 +100,4 @@ S / T / A / R / (qué haría distinto).
 
 ---
 
-[← Anterior: Behavioral STAR](../../README.md) · [Siguiente → Clásicas Silver](09-clasicas-silver.md)
+[← Anterior: Behavioral STAR](../../README.md) · [Siguiente → Preguntas clásicas](09-preguntas-clasicas.md)

@@ -2,7 +2,7 @@
 
 # DSA y live coding
 
-Si podés escribir código correcto bajo tiempo, comunicar mientras pensás, y usar o no usar IA según las reglas. Silver describe live coding de 45–60 min y challenges automáticos (HackerRank, CodeSignal, etc.) como filtro temprano, a menudo nivel easy, con reloj estricto. Fuentes: [Automated challenges](https://docs.silver.dev/interview-ready/live-coding/automated-challenges).
+Si podés escribir código correcto bajo tiempo, comunicar mientras pensás, y usar o no usar IA según las reglas. Se suelen describir live coding de 45–60 min y challenges automáticos (HackerRank, CodeSignal, etc.) como filtro temprano, a menudo nivel easy, con reloj estricto. Fuentes: Automated challenges.
 
 ## Empezá acá
 
@@ -16,7 +16,7 @@ Son calentamientos inventados (tipo NeetCode easy), no un enunciado de un loop F
 
 Los niveles son una ruta de este repo, no una rúbrica de empresa. Los calentamientos o la práctica general están etiquetados en el archivo.
 
-**Nivel 1 — Básico.** Formato: repetir el enunciado, un ejemplo, complejidad. Problems easy de arrays, hashing y stacks (arranque de Interview Ready; el entregable de Silver es «las 20 easy en Python»).
+**Nivel 1 — Básico.** Formato: repetir el enunciado, un ejemplo, complejidad. Problems easy de arrays, hashing y stacks (arranque de un recorrido de práctica; un entregable típico es «las 20 easy en Python»).
 
 1. [Elementos duplicados](ejercicios/nivel-1/11-elementos-duplicados.md)
 2. [Two Sum](ejercicios/nivel-1/12-two-sum.md)
@@ -49,7 +49,7 @@ Pasá al 4 cuando: en 40–45 min llegás a un algoritmo correcto, complejidad, 
 
 Pasá cuando: terminás los dos easy y dejás un medium con un enfoque correcto (aunque no esté perfecto), dentro de la hora, al menos dos veces.
 
-Además, práctica general (no son archivos de este repo): [NeetCode roadmap](https://neetcode.io/roadmap) y [Tech Interview Handbook](https://www.techinterviewhandbook.org/coding-interview-study-plan/). Útiles para las 20 easy de Silver (entregable al 20/12). Un problema tipo «Subarray Sum Equals K» se *parece* a un relato de DevRev; el enunciado de LeetCode no es el oficial de esa empresa.
+Además, práctica general (no son archivos de este repo): [NeetCode roadmap](https://neetcode.io/roadmap) y [Tech Interview Handbook](https://www.techinterviewhandbook.org/coding-interview-study-plan/). Útiles para un set de 20 ejercicios easy (entregable al 20/12). Un problema tipo «Subarray Sum Equals K» se *parece* a un relato de DevRev; el enunciado de LeetCode no es el oficial de esa empresa.
 
 ## Plantilla (45–60 min)
 

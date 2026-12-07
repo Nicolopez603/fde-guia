@@ -9,8 +9,6 @@ const srcDir = path.resolve(vitepressRoot, '..')
 
 const FOLDER_LABELS: Record<string, string> = {
   roadmap: 'Roadmap',
-  'silver-dev': 'Silver.dev',
-  'curso-henry': 'Curso Henry',
   entrevistas: 'Entrevistas',
   practica: 'Práctica',
   portfolio: 'Portfolio',
@@ -38,8 +36,6 @@ const FOLDER_LABELS: Record<string, string> = {
 
 const TOP_LEVEL_ORDER = [
   'roadmap',
-  'silver-dev',
-  'curso-henry',
   'entrevistas',
   'practica',
   'portfolio',
@@ -96,7 +92,7 @@ function toUrl(relPosix: string): string {
 function collectReadmeRewrites(dir: string, prefix = ''): Record<string, string> {
   const rewrites: Record<string, string> = {}
   for (const name of listDir(dir).sort()) {
-    if (name.startsWith('.') || name === 'site' || name === 'node_modules' || (name === 'scripts' && !prefix)) continue
+    if (name.startsWith('.') || name === 'site' || name === 'node_modules' || name === 'skills' || (name === 'scripts' && !prefix)) continue
     const full = path.join(dir, name)
     const rel = prefix ? `${prefix}/${name}` : name
     const stat = fs.statSync(full)
@@ -303,7 +299,8 @@ export default withMermaid(
     title: 'FDE',
     description: 'Material de práctica para entrevistas de Forward Deployed Engineer: consignas, ejemplos y procesos por empresa.',
     srcDir,
-    srcExclude: ['site/**', 'scripts/**', '**/node_modules/**'],
+    publicDir: path.resolve(vitepressRoot, 'public'),
+    srcExclude: ['site/**', 'scripts/**', 'skills/**', 'public/**', 'install.sh', 'install.ps1', '**/node_modules/**'],
     outDir: path.join(vitepressRoot, '.vitepress/dist'),
     cleanUrls: true,
     rewrites: collectReadmeRewrites(srcDir),

@@ -77,7 +77,7 @@ Retries tiene que ser un int (no un "0" en string). Lo rechazo con un mensaje
 que dice el tipo que llegó. Preferí ser estricto y explícito antes que coercionar.
 ```
 
-Eso es el tono: cómo correrlo, qué entra, qué no, una decisión. Silver (code quality meta) mira claridad, tests y decisiones, no over-engineering.
+Eso es el tono: cómo correrlo, qué entra, qué no, una decisión. En un take-home se mira claridad, tests y decisiones, no over-engineering.
 
 ## 4. Comportamiento del CLI
 

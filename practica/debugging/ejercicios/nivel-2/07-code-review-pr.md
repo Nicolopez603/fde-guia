@@ -2,7 +2,7 @@
 
 # Code review de un PR con un bug sutil
 
-Práctica de review, en el formato que un comentario asocia a OpenAI (code review) y que Silver describe en su guía de take-homes. No hay un PR oficial.
+Práctica de review, en el formato que un comentario asocia a OpenAI (code review) y que Se suelen describir en su guía de take-homes. No hay un PR oficial.
 
 **Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
 
@@ -28,9 +28,9 @@ Práctica de review, en el formato que un comentario asocia a OpenAI (code revie
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** OpenAI: comentario en Reddit, 12/04/2026, r/csMajors, code review y dos heaps: [reddit.com/r/csMajors/comments/1sjubsj/…](https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/). Silver: [Code reviewing](https://docs.silver.dev/interview-ready/takehomes/code-reviewing). El README de esta ronda mezcla ambos formatos.
+**Fuente:** OpenAI: comentario en Reddit, 12/04/2026, r/csMajors, code review y dos heaps: [reddit.com/r/csMajors/comments/1sjubsj/…](https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/). Code reviewing. El README de esta ronda mezcla ambos formatos.
 
-**Lo que reporta la fuente:** Problemas estilo code review (comentario de OpenAI, 04/2026). Silver publica una guía de cómo se evalúa un review. No hay un enunciado de un PR de OpenAI.
+**Lo que reporta la fuente:** Problemas estilo code review (comentario de OpenAI, 04/2026). Hay una guía pública de cómo se evalúa un review. No hay un enunciado de un PR de OpenAI.
 
 > [!IMPORTANT]
 > El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
@@ -79,7 +79,7 @@ Al menos un bug real o un riesgo; un comentario accionable; un test que propondr
 
 ## 7. Qué suele evaluar el entrevistador
 
-Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía de Silver.
+Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía.
 
 ## 8. Giros y repreguntas
 

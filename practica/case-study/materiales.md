@@ -4,8 +4,6 @@ Links chequeados el 27/11/2026.
 
 | Recurso | Tipo | Gratis/pago | Por qué te sirve | Chequeo |
 | --- | --- | --- | --- | --- |
-| [Procesos de entrevistas — Silver](https://docs.silver.dev/interview-ready/recruiter-screening/procesos-de-entrevistas) | Guía (ES) | Incluida en IR | El «challenge de perfil» de Silver es el primo de esta ronda | 200 |
-| [Cómo se diseñan los procesos](https://docs.silver.dev/interview-ready/recruiter-screening/diseno-de-entrevistas) | Guía (ES) | Incluida en IR | Dónde cae el challenge de perfil en Seed-A vs. B+ | 200 |
 | [Preparar entrevistas FDE](https://www.fdemadrid.com/recursos/preparar-entrevistas-fde) — FDE Club, 10/11/2026 | Guía (ES) | Gratis (web) | En español; también salen de acá las preguntas para el entrevistador | 200 |
 | [Sundeep Teki, FDE interviews 2026](https://www.sundeepteki.org/advice/the-definitive-guide-to-forward-deployed-engineer-interviews-in-2026) | Guía | Gratis (web) | Cierra con impacto para el cliente, no solo lo técnico | 200 |
 | [Aced, FDE Interview 2026 guide](https://www.aced.io/blog/forward-deployed-engineer-interview-the-definitive-2026-guide-fde) | Guía | Gratis (web); es sitio de prep (compilado, no relato puntual) | Útil para practicar el formato; no es prueba de que pregunten así | no rechequeado en este lote; está en la guía de entrevistas |
@@ -29,6 +27,5 @@ Herramientas reales para **practicar** esta ronda (pizarra, coding pad, mocks co
 | [Aced](https://www.aced.io/) (antes Exponent) | AI interviewer y mocks entre pares (lo dice la home) | Precio no anotado. `/mocks` devolvió 404 en este chequeo; vinculo solo la home | Mocks de FDE, behavioral y take-home; no afirmamos el precio ni un cupo gratis | 200 (solo la home) |
 | [interviewing.io](https://interviewing.io/) | Mocks con ingenieros | Precio no anotado. En este chequeo, `/mock-interviews` y `/pricing` devolvieron 404; vinculo solo la home | Mocks reales; sirve para system design, coding o behavioral según el slot | 200 (solo la home) |
 | [Pramp](https://www.pramp.com/) | Practice Mock Interviews | No invento si es gratis ni el precio (la home y el dashboard dieron 200) | Mocks con pares, útil para live coding, behavioral o un pitch | 200 |
-| [Interview Ready (docs)](https://docs.silver.dev/interview-ready) | Programa / docs (ES) | Incluida en IR (precio no verificado) | Lecciones y previews en español del formato de cada ronda | 200 |
 
 Un case FDE se parece más a un mock de discovery que a un coding pad. Aced e interviewing.io son el formato más cercano; Excalidraw sirve para bajar el modelo a un dibujo.

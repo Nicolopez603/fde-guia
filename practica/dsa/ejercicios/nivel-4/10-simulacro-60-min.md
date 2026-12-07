@@ -119,7 +119,7 @@ En un OA no hay a quién preguntar: fijá supuestos y documentalos en un comenta
 
 ## 7. Qué suele evaluar el entrevistador
 
-El formato: terminar bajo reloj. Silver: challenges automáticos, reloj estricto, a menudo easy. [Plantilla](../../README.md). Motivo de rechazo en Palantir: hablar 10 min en un coding de 30.
+El formato: terminar bajo reloj. Challenges automáticos, reloj estricto, a menudo easy. [Plantilla](../../README.md). Motivo de rechazo en Palantir: hablar 10 min en un coding de 30.
 
 ## 8. Giros y repreguntas
 

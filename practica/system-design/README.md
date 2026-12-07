@@ -2,7 +2,7 @@
 
 # System design (incluye apps LLM y agentes)
 
-Si podés diseñar un sistema con requisitos funcionales y no funcionales (escala, permisos, evals, fallback humano), comunicarlo y cambiar de enfoque cuando te mueven una restricción. En FDE de IA el foco suele ser **sistemas agénticos o RAG**, no un diseño de Twitter clásico. Silver lo marca como más importante en Serie B+ y con el seniority. Fuente: [System design meta](https://docs.silver.dev/interview-ready/system-design-interviews/system-design-meta).
+Si podés diseñar un sistema con requisitos funcionales y no funcionales (escala, permisos, evals, fallback humano), comunicarlo y cambiar de enfoque cuando te mueven una restricción. En FDE de IA el foco suele ser **sistemas agénticos o RAG**, no un diseño de Twitter clásico. Suele pesar más en Serie B+ y con el seniority. 
 
 ## Empezá acá
 

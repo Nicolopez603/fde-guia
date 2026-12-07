@@ -6,7 +6,7 @@ Videos sobre el rol de FDE, notas de estudio de *The Forward Deployed Engineer* 
 
 ## Recursos externos (siete repos)
 
-Resumen propio de siete repositorios públicos (roadmap, notebooks, guía de *decomposition*, handbook de entrevistas, dos packs de *skills* para Claude Code y un libro gratis de *handoff*). Prioridad, para qué ronda sirven y cuándo usarlos en el plan (Silver hasta el 25/1; Henry del 26/1 al 23/4/2027): [`recursos-externos.md`](recursos-externos.md).
+Resumen propio de siete repositorios públicos (roadmap, notebooks, guía de *decomposition*, handbook de entrevistas, dos packs de *skills* para Claude Code y un libro gratis de *handoff*). Prioridad, para qué ronda sirven y cuándo usarlos: [`recursos-externos.md`](recursos-externos.md).
 
 ## Libro (O'Reilly, early release)
 
@@ -84,4 +84,4 @@ Los cinco coinciden: el rol nació en Palantir, creció con la IA y existe por e
 
 ---
 
-[← Portfolio](../portfolio/README.md) · [Siguiente → Silver.dev](../silver-dev/README.md)
+[← Portfolio](../portfolio/README.md) · [Inicio →](../README.md)

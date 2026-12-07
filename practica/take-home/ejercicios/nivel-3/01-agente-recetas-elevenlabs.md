@@ -74,7 +74,7 @@ No funcionales: README, cómo setear la API key (sin commitearla), al menos un t
 
 ## 5. Restricciones
 
-Timebox de práctica: 4–8 h (en FDE se reportan take-homes de 4–15 h; Silver atribuye 4–16 h, no verificado). Sin secretos en el repo. Modelo a elección, documentado.
+Timebox de práctica: 4–8 h (en FDE se reportan take-homes de 4–15 h; algunas guías atribuyen 4–16 h, no verificado). Sin secretos en el repo. Modelo a elección, documentado.
 
 ## 6. Preguntas que deberías hacer
 

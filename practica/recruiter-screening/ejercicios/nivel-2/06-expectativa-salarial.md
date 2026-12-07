@@ -2,7 +2,7 @@
 
 # Expectativa salarial: pedir la banda, sin negociar el número final en el primer call
 
-Práctica de un criterio de **Silver**, no un dato reportado como pregunta de un loop FDE. Sierra (Aced) sí menciona rango salarial en un recruiter de 30 min, pero no el script de «pedí la banda».
+Práctica de un criterio habitual de esta ronda, no un dato reportado como pregunta de un loop FDE. Sierra (Aced) sí menciona rango salarial en un recruiter de 30 min, pero no el script de «pedí la banda».
 
 **Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
 
@@ -28,9 +28,9 @@ Práctica de un criterio de **Silver**, no un dato reportado como pregunta de un
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
 
-**Fuente:** Silver, [Trabajando con recruiters](https://docs.silver.dev/interview-ready/recruiter-screening/trabajando-con-recruiters) y [Guía de screening](https://docs.silver.dev/interview-ready/recruiter-screening/guia-de-screening) (leídas 27/11/2026): si preguntan expectativa, pedir las bandas (reality check, no negociación). Negociar en serio al final: [Negociando salarios](https://docs.silver.dev/interview-ready/manejando-ofertas/negociando-salarios). Dato vecino FDE: Sierra, Aced 11/2026, recruiter 30 min incluye rango salarial. [`../README.md`](../../README.md) marca explícitamente que este ejercicio es criterio de Silver, no un dato de un loop FDE.
+**Fuente:** Trabajando con recruiters y Guía de screening (leídas 27/11/2026): si preguntan expectativa, pedir las bandas (reality check, no negociación). Negociar en serio al final: Negociando salarios. Dato vecino FDE: Sierra, Aced 11/2026, recruiter 30 min incluye rango salarial. [`../README.md`](../../README.md) marca explícitamente que este ejercicio es criterio habitual de esta ronda, no un dato de un loop FDE.
 
-**Lo que reporta la fuente:** El criterio de Silver (pedir bandas, no cerrar el número en el primer call). No es un enunciado de una empresa FDE.
+**Lo que reporta la fuente:** El criterio habitual de esta ronda (pedir bandas, no cerrar el número en el primer call). No es un enunciado de una empresa FDE.
 
 > [!IMPORTANT]
 > Sin cifras que no puedas respaldar: si no tenés un número firme, usá un resultado cualitativo. Sin datos de terceros.
@@ -59,7 +59,7 @@ Una frase para pedir la banda; un plan si no te la dan (dar un rango amplio, no 
 
 ## 5. Restricciones
 
-2–3 min. Este repo no fija tu número. No negocies un final acá. Transparencia de otros procesos: según Silver, con cuidado y verdad.
+2–3 min. Este repo no fija tu número. No negocies un final acá. Transparencia de otros procesos: en general, con cuidado y verdad.
 
 ## 6. Preguntas que deberías hacer
 
@@ -68,7 +68,7 @@ Una frase para pedir la banda; un plan si no te la dan (dar un rango amplio, no 
 
 ## 7. Qué suele evaluar el entrevistador
 
-Criterio de Silver: reality check, no negociación temprana. El éxito del screen sigue siendo que el proceso siga.
+Un criterio habitual: reality check, no negociación temprana. El éxito del screen sigue siendo que el proceso siga.
 
 ## 8. Giros y repreguntas
 

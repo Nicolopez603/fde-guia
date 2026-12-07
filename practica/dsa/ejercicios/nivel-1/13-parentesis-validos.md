@@ -2,7 +2,7 @@
 
 # Calentamiento: paréntesis válidos
 
-Easy de Stack, el bloque que Interview Ready pone después de Strings & Arrays (7/12–20/12) y que NeetCode pone en Stack. Inventado; se parece a «Valid Parentheses».
+Easy de Stack, el bloque que un recorrido de práctica de entrevistas pone después de Strings & Arrays (7/12–20/12) y que NeetCode pone en Stack. Inventado; se parece a «Valid Parentheses».
 
 **Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
 
@@ -28,7 +28,7 @@ Easy de Stack, el bloque que Interview Ready pone después de Strings & Arrays (
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Práctica general. Silver: Stacks & Queues. [NeetCode](https://neetcode.io/roadmap), Stack. No es un enunciado FDE de este repo.
+**Fuente:** Práctica general. Stacks & Queues. [NeetCode](https://neetcode.io/roadmap), Stack. No es un enunciado FDE de este repo.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 

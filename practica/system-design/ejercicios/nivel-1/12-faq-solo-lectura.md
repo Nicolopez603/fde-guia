@@ -28,7 +28,7 @@ Puente inventado entre un diseño clásico y el mundo FDE: un bot que **solo lee
 
 **Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
 
-**Fuente:** Calentamiento inventado de esta ronda. La idea de «no escribir en el core el día uno» aparece en la [plantilla](../../README.md) y en los casos de fraude/conciliación; acá se practica en chiquito. Intro a system design de apps con LLM, que Silver ubica más adelante en su recorrido.
+**Fuente:** Calentamiento inventado de esta ronda. La idea de «no escribir en el core el día uno» aparece en la [plantilla](../../README.md) y en los casos de fraude/conciliación; acá se practica en chiquito. Intro a system design de apps con LLM, que suele aparecer más adelante en un recorrido de system design.
 
 **Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
 
@@ -62,7 +62,7 @@ flowchart LR
 
 1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=47s)** (EN, ~11 min). DataInterview. Empieza en 00:47 (`t=47s`), capítulo «What RAG is», verificado en los capítulos del video el 27/11/2026. Qué es un RAG y un caso de asistente sobre documentación, cercano a un FAQ de solo lectura.
 2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation», verificado en los capítulos del video el 27/11/2026. Follow-up de evaluación, útil para el eval informal de esta consigna.
-3. **[System design meta - Preview de Interview Ready](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Silver-dev. Preview en español de cómo se evalúa una ronda de system design (~3 min, sin capítulos).
+3. **[System design meta - Preview de system design](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Preview en español de cómo se evalúa una ronda de system design (~3 min, sin capítulos).
 
 ## 3. El pedido
 
