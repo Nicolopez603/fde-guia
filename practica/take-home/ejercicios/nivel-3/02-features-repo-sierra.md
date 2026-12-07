@@ -2,11 +2,11 @@
 
 # Take-home: features en un repo de soporte agéntico + review
 
-Práctica de take-home a partir de relatos de Sierra. Hay más de un formato reportado; esta consigna reconstruye un entregable de práctica sin unificarlos como si fueran el mismo examen oficial.
+Práctica de trabajo para hacer en casa basada en relatos de entrevistas en Sierra. Se reportó más de un formato; esta consigna arma una entrega de práctica sin hacer de cuenta que todos esos relatos son el mismo examen oficial.
 
 ## La situación
 
-*Inventado.* Un cliente ficticio (una fintech chica) quiere un agente de soporte que pueda consultar el estado de una suscripción y tomar un pedido de cancelación (sin ejecutarla solo). Te dan (o armás) un repo base con un esqueleto y una API key de un modelo.
+*Inventado.* Un cliente ficticio (una empresa financiera chica) quiere un agente de soporte que pueda consultar el estado de una suscripción y registrar un pedido de cancelación, sin ejecutar la baja por su cuenta. Te dan (o armás vos) un repositorio base con una estructura inicial y una clave para usar un modelo de IA.
 
 ### Cómo lo ve el cliente
 
@@ -22,34 +22,34 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Elegí un conjunto chico de features, implementalas, documentá cómo correrlo, y dejá notas de observabilidad y métricas (qué loguearías, qué alertarías). Después hacé un self-review de 1 h como si te lo preguntaran en una call.
+Elegí unas pocas funciones para agregar, programalas, explicá cómo correr el proyecto y dejá notas sobre cómo vigilarías el sistema en funcionamiento: qué registrarías y ante qué cosas pondrías una alerta. Después, dedicá una hora a revisar tu propia entrega como si te la preguntaran en una llamada.
 
-**Tiempo:** 4 h + 1 h de self-review, como práctica.
+**Tiempo:** 4 horas, más 1 hora de revisión, como práctica.
 
 ## Qué tiene que incluir
 
-Funcionales: al menos dos features de punta a punta; el agente no ejecuta un side effect irreversible sin confirmación.
+**Lo que tiene que hacer:** al menos dos funciones completas de punta a punta; y el agente nunca hace algo que no se pueda deshacer sin pedir confirmación.
 
-No funcionales: README, tests, nada de keys en git, una página o un doc de métricas.
+**Además:** README, pruebas, ninguna clave en el repositorio, y una página o documento con qué medirías.
 
-**Límites:** Timebox de práctica: 4 h de implementación + 1 h de review (el plazo de 4 h está en el README de la ronda, no en el párrafo de Aced transcrito en el loop). Sin datos de un cliente real.
+**Límites:** ponete un tope de 4 horas para programar y 1 hora para revisar. El plazo de 4 horas sale del README de la ronda, no del texto de la guía de Aced que se cita en el proceso. Sin datos de un cliente real.
 
 ## Qué suelen evaluar
 
-Criterios de [esta ronda](../../README.md) + lo que Aced atribuye: elección de features y observabilidad. No es rúbrica oficial de Sierra.
+Los criterios de [esta ronda](../../README.md), más lo que la guía de Aced menciona para Sierra: qué funciones elegís hacer y cómo pensás la vigilancia del sistema. No es una rúbrica oficial de Sierra.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Cuántas features son «suficientes»?
-- ¿Hay que hospedarlo?
-- ¿La review es del código, del diseño, o de las métricas?
+- **¿Cuántas funciones son «suficientes»?** Sin un número, es fácil querer hacer todo y no terminar nada.
+- **¿Tiene que estar publicado en internet?** Publicarlo suma trabajo y conviene saberlo antes de arrancar.
+- **¿En la revisión van a mirar el código, el diseño o las métricas?** Te dice qué preparar para la llamada.
 
 ### Qué te pueden cambiar o repreguntar
 
-- En la review te preguntan: «¿cómo sabés que el agente no canceló de más?».
-- El plazo se acaba: ¿qué recortás?
+- En la revisión te preguntan: «¿cómo sabés que el agente no canceló suscripciones que no debía?».
+- Se acaba el tiempo: ¿qué recortás?
 
 ## Para profundizar
 
@@ -62,19 +62,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Pocas features bien cerradas ganan a un agente «completo» a medias.
-- Audit log de las acciones propuestas.
-- El self-review: qué está débil y qué testearías mañana.
+- Pocas funciones bien terminadas valen más que un agente «completo» a medias.
+- Un registro de cada acción que el agente propuso.
+- En tu revisión: qué quedó débil y qué probarías mañana.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Elegir 2–3 features y un no-goal.
-2. Implementar + tests.
-3. Observabilidad.
-4. Self-review escrito de 1 página.
+1. Elegir 2 o 3 funciones, y una cosa que decidís no hacer.
+2. Programar y probar.
+3. Cómo vigilarías el sistema.
+4. Una revisión escrita de una página.
 
 </details>
 

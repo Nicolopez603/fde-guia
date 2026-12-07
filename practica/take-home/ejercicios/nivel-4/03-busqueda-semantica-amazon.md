@@ -2,11 +2,11 @@
 
 # Take-home: búsqueda semántica sobre productos de Amazon
 
-El mismo tema que el ejercicio de system design, pero acá el entregable es un repo que corre, no un diseño en pizarra. Fuente: OpenAI, 05/2026.
+El mismo tema que el ejercicio de diseño de sistemas, pero acá lo que entregás es un repositorio que funciona, no un diseño en la pizarra. Fuente: OpenAI, mayo de 2026.
 
 ## La situación
 
-*Inventado para práctica.* Un corpus chico de productos (título, categoría, atributos, texto). Queries de distinto nivel de intención: vagas («algo para correr») y específicas (marca + talle + uso). El usuario llega desde un chat tipo ChatGPT.
+*Inventado para practicar.* Tenés un conjunto chico de productos (título, categoría, características y descripción). Llegan búsquedas con distinto nivel de precisión: vagas («algo para correr») y precisas (marca, talle y uso). El usuario llega desde un chat como ChatGPT.
 
 ### Cómo lo ve el cliente
 
@@ -22,35 +22,35 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Implementá un prototipo que, dada una query, devuelva productos ranqueados y un criterio de cuán específica fue la intención. Entregá README, cómo correrlo, tests o un eval set chico. Defendé el trade-off de recall vs. precisión. Si no corre, no lo envíes.
+Programá un prototipo que, a partir de una búsqueda, devuelva productos ordenados y una indicación de qué tan precisa era la intención del usuario. Entregá un README que explique cómo correrlo, y pruebas o un conjunto chico de búsquedas de evaluación. Preparate para defender la decisión de fondo: traer muchas opciones para no perderte ninguna buena (*recall*) o traer pocas pero muy acertadas (*precisión*). Si no funciona, no lo entregues.
 
-**Tiempo:** 8–15 h de práctica + una defensa de 30–45 min (simulacro).
+**Tiempo:** 8 a 15 horas de práctica, más una defensa simulada de 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Funcionales: endpoint o CLI de búsqueda; un score o una etiqueta de especificidad; al menos un caso vago y uno específico documentados.
+**Lo que tiene que hacer:** una forma de buscar (un servicio web o un programa de terminal); un puntaje o una etiqueta que diga qué tan precisa fue la búsqueda; y al menos un caso vago y uno preciso documentados.
 
-No funcionales: README, reproducibilidad, un eval informal (10–20 queries). Sin scrapear Amazon en vivo si no hace falta: un dataset estático alcanza.
+**Además:** un README, que cualquiera pueda repetir tus resultados, y una evaluación simple con 10 a 20 búsquedas. No hace falta copiar datos de Amazon en vivo: alcanza con un conjunto de datos fijo.
 
-**Límites:** Timebox de práctica: 8–15 h (en FDE se reportan 4–15 h; un relato de OpenAI habla de un take-home de un mes: no unifiques esos plazos como si fueran el mismo). Sin keys en git. No uses un dump masivo de Amazon.
+**Límites:** ponete un tope de 8 a 15 horas. En FDE se reportan trabajos para casa de 4 a 15 horas, y un relato de OpenAI habla de uno de un mes: no los mezcles como si fueran el mismo plazo. Ninguna clave en el repositorio, y no uses una copia masiva del catálogo de Amazon.
 
 ## Qué suelen evaluar
 
-Criterios de [esta ronda](../../README.md): que corra, README, tests. La fuente suma la defensa de especificidad según intención. No invento la rúbrica de OpenAI.
+Los criterios de [esta ronda](../../README.md): que funcione, que tenga README y pruebas. La fuente suma la defensa de cómo ajustás la precisión según la intención. No hay una rúbrica de OpenAI.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay un dataset provisto?
-- ¿Hay que hospedarlo?
-- ¿La defensa es una call o un escrito?
-- ¿Qué métrica les importa?
+- **¿Me dan un conjunto de datos, o lo armo yo?** Si lo armás vos, tenés que explicar cómo y por qué lo elegiste.
+- **¿Tiene que estar publicado en internet?** Cambia cuánto tiempo le dedicás a la instalación.
+- **¿La defensa es una llamada o un documento escrito?** Te dice si preparar una demostración en vivo o un texto.
+- **¿Qué número les importa más: que aparezca el producto correcto, que no aparezca nada irrelevante, o la velocidad?** Esa respuesta define cómo ajustás el sistema.
 
 ### Qué te pueden cambiar o repreguntar
 
-- En la defensa: una query ambigua y otra que parece específica pero el catálogo no tiene match.
-- «¿Cómo lo evalúas cuando no hay labels?»
+- En la defensa: una búsqueda ambigua, y otra que parece precisa pero no tiene ningún producto que coincida en el catálogo.
+- «¿Cómo lo evaluás si no tenés búsquedas con la respuesta correcta ya marcada?»
 
 ## Para profundizar
 
@@ -63,17 +63,17 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Un eval set de 20 queries bien elegidas vale más que un modelo grande mal medido.
-- Separá retrieval, ranking y la etiqueta de intención.
-- Documentá fallos, no solo el happy path.
+- Un conjunto de 20 búsquedas bien elegidas vale más que un modelo grande mal medido.
+- Separá tres partes: encontrar candidatos, ordenarlos y etiquetar la intención.
+- Documentá los casos en que falla, no solo los que salen bien.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Dataset estático + 20 queries etiquetadas a mano.
-2. Pipeline (embed + rank + specificity).
+1. Un conjunto de datos fijo y 20 búsquedas marcadas a mano.
+2. El recorrido: convertir a vectores, ordenar y medir la precisión.
 3. README y cómo correrlo.
 4. Notas para la defensa.
 
