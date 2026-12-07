@@ -1,10 +1,13 @@
 # Entrevistas por empresa
 
-Cómo es el proceso de entrevista de FDE en cada empresa, ronda por ronda, según lo que cuentan los candidatos. En inglés, al conjunto de entrevistas de un proceso se le dice *loop*; por eso lo vas a ver en algunos relatos. Las fuentes van al final de cada empresa, con tipo, fecha y enlace.
+Cómo es el proceso de entrevista de FDE en cada empresa, ronda por ronda, según lo que cuentan los candidatos. En inglés, al conjunto de entrevistas de un proceso se le dice *loop*; por eso lo vas a ver en algunos relatos. Cada empresa tiene un resumen; tocá «Ver las rondas» para abrir el detalle. Las fuentes de todas las empresas, con tipo, fecha y enlace, están juntas al final, en [Fuentes](#fuentes).
 
 ## Palantir (FDSE)
 
 Palantir dice oficialmente que el loop se arma a medida de cada candidato. Los relatos coinciden en las piezas: coding, decomposition, learning y hiring manager, con unos 15 a 20 minutos de behavioral metidos en cada ronda técnica.
+
+<details>
+<summary>Ver las rondas (6)</summary>
 
 1. **Recruiter.** Por qué Palantir, por qué FDSE y hasta por qué estudiaste sistemas. En el track de gobierno, también por qué querés trabajar con gobierno. En relatos de 2026 este primer screen lo hizo un ingeniero, no fue técnico y en Londres duró 15 minutos: tu experiencia, pros y contras de tus trabajos anteriores y preguntas que te pueden agarrar desprevenido.
 2. **Coding screen (Karat o propio, 30 a 60 min).** Dos problemas de strings, arrays o grafos, o un ejercicio de OOD en Python. El tiempo es estricto: a uno lo sacaron de la plataforma a los 30 minutos. En Londres (10/2026) fue un HackerRank de 3 preguntas en 60 minutos, dos tipo LeetCode fácil y una media.
@@ -13,21 +16,14 @@ Palantir dice oficialmente que el loop se arma a medida de cada candidato. Los r
 5. **Learning (45 min más behavioral).** Te dan un schema y documentación que no conocés, y tenés que implementar funciones en el momento.
 6. **Hiring manager (60 min).** Deep dive de tu experiencia más una parte técnica que se parece al learning. Uno de los candidatos quedó afuera por alineación con la misión.
 
-Fuentes:
-
-- Relato propio, 12/02/2026. Reddit r/InterviewCoderHQ, new grad: https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/
-- Relato propio, 15/03/2026. Reddit r/InterviewCoderHQ, Karat, decomp y behavioral: https://www.reddit.com/r/InterviewCoderHQ/comments/1ruqmm3/palantir_swe_interview_breakdown/
-- Relato propio, fines de 2025, fecha aproximada. Reddit r/csMajors, FDSE Gov, loop completo: https://www.reddit.com/r/csMajors/comments/1plags8/palantir_fdse_full_interview_loop_process/
-- Relato propio, 23/06/2025. Taro, sin oferta, «decompose an internal LinkedIn-like system»: https://www.jointaro.com/interviews/companies/palantir/experiences/forward-deployed-software-engineer-united-states-june-23-2025-no-offer-neutral-781aeeb7/
-- Oficial, vigente. Palantir Getting Hired: https://www.palantir.com/careers/getting-hired/
-- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección Palantir). Resume decomposition, *re-engineering*, learning y behavioral; no es un relato de primera mano. Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
-- Relato propio, 27/08/2026. Reddit r/csMajors, FDE, sin oferta: https://www.reddit.com/r/csMajors/comments/1vziug7/interview_experience_with_palantir_fde_aug_2026/
-- Glassdoor, relatos propios (original leído), 23/08, 30/10 y 19/11/2026. FDE en Londres, HackerRank y balanceo de requests: https://www.glassdoor.es/Entrevista/Palantir-Technologies-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE236375.0,21_KO22,47.htm
-- Glassdoor, relatos propios (original leído), 17/02/2026 y 28/09/2026. FDSE New Grad: recruiter, técnica, learning y decomp, hiring manager: https://www.glassdoor.com.ar/Entrevista/Palantir-Technologies-Forward-Deployed-Software-Engineer-New-Grad-Preguntas-entrevistas-EI_IE236375.0,21_KO22,65.htm
+</details>
 
 ## Google (FDE)
 
 Google no publica el loop de FDE. Hay varios relatos de 2026 y coinciden en tres cosas: diseño de agentes, coding de DSA con preguntas abiertas después y Googleyness.
+
+<details>
+<summary>Ver las rondas (5)</summary>
 
 1. **Recruiter técnico.** Screening inicial.
 2. **Diseño de sistemas agénticos (alrededor de 1 h).** Orquestación, guardrails, qué hacés si un agente entra en loop, monitoreo y humano en el circuito. Otro relato: diseñar un agente creativo de escritura de historias. Según Blind (06/2026), la ronda RRK es system design con mucho foco en sistemas agénticos aplicados, y en otro relato podías elegir un enfoque de workflow o uno enterprise.
@@ -35,18 +31,14 @@ Google no publica el loop de FDE. Hay varios relatos de 2026 y coinciden en tres
 4. **Debugging con herramientas de IA.** Según Eric Tech: te dan código existente y lo arreglás usando IA.
 5. **Googleyness y behavioral.** Cómo sos como persona y cómo resolviste problemas reales de negocio.
 
-Fuentes:
-
-- Relato propio, 17/04/2026. Reddit r/interviews: https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/
-- Relato de segunda mano (Chill Interview), 07/2026. Blind: https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4
-- Relato de segunda mano, 07/2026. Reddit r/Karavine, automotriz y Trie: https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/
-- Video, relato propio, 08/10/2026. Eric Tech: https://www.youtube.com/watch?v=D0eHUcbOpUk
-- Blind, respuesta anónima, pregunta 02/06/2026, respuesta 28/06. GenAI FDE L5, «coding is standard, and rrk is system design but focus heavily on applied agentic system»: https://www.teamblind.com/post/google-cloud-genai-forward-deployed-engineer-l5-what-do-they-actually-ask-tq1ilmve
-- Blind, relato propio, 28/08/2026. FDE III, LeetCode medio y diseño GenAI: https://www.teamblind.com/post/google-fde-forward-deployed-engineer-interview-3018l4ni
+</details>
 
 ## OpenAI (FDE)
 
 OpenAI publica una guía general para todos los roles, no una específica de FDE. El relato más completo es de mayo de 2026.
+
+<details>
+<summary>Ver las rondas (5)</summary>
 
 1. **Recruiter o hiring manager.** Experiencia, motivación y lo último que sacó OpenAI. En un relato de 02/2025 el screen de 30 minutos se cortó 17 minutos antes y el rechazo fue por «lacked signals»: «For the first time I didn't receive a single question that allowed me to show alignment to the role». Llevá tus historias listas aunque no te las pidan.
 2. **Take-home (1 semana).** Búsqueda semántica sobre productos de Amazon para que ChatGPT la use. Se entrega el código y una app andando.
@@ -54,21 +46,14 @@ OpenAI publica una guía general para todos los roles, no una específica de FDE
 4. **Coding con IA habilitada.** Un LeetCode fácil de varios pasos. Igual te preguntan por la complejidad en tiempo y en memoria. Un comentario de 04/2026 suma muchas repreguntas, problemas estilo code review y DSA aplicado a casos prácticos, por ejemplo uno que se resolvía con dos heaps.
 5. **Onsite (4 a 6 h).** Un panel de unas 4 personas más el hiring manager, que mira la misma solución desde distintos ángulos.
 
-Fuentes:
-
-- Relato propio, 05/2026. Aced vía toptechtransition: https://experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09
-- Oficial, vigente. OpenAI Interview Guide: https://openai.com/interview-guide/
-- Glassdoor, rol vecino (AI Deployment Engineer), 08/2025. Citado por fdeinterviewprep, con la pregunta «¿por qué fallarías en 6 meses?»: https://fdeinterviewprep.com/companies/openai
-- Glassdoor, relato propio (original leído), 06/04/2025, entrevista 02/2025. FDE por referido, screen recortado y rechazo: https://www.glassdoor.com/Interview/OpenAI-Forward-Deployed-Engineer-Interview-Questions-EI_IE2210885.0,6_KO7,32.htm
-- Comentario en Reddit, anecdótico, 12/04/2026. r/csMajors, code review y dos heaps: https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/
-- Comentario anónimo sin verificar (dice ser ex SA de OpenAI), 05/2026. Coding práctico (conectar APIs, tareas chicas de infra), product system design («how would you ship x with our models») y take-homes de 4 a 8 horas, nivel prototipo y con README claro: https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/
-- Oficial, sin datos de entrevistas, 22/10/2026. What FDE means at OpenAI: https://openai.com/index/forward-deployed-engineering-means/
-- Palabra de Colin Jarvis (Global Head of FDE, OpenAI), 15/8/2026, en Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer). Describe un proceso que arranca con un llamado de recruiter y una entrevista más detallada con un manager o tech lead de FDE; el onsite tiene unas 4 entrevistas: system design, un technical deep dive de un problema que ya resolviste, una *decomposition interview* (role-play: el entrevistador primero hace de compañero de equipo y después de cliente; hay que priorizar rápido y explicar la solución a cada uno), y values/culture más hiring manager. Es otra descripción, de otra fecha, que el relato de 05/2026: no se elige una como «el» loop oficial. La práctica de ese formato está en [`../practica/decomposition-interview/`](../practica/decomposition-interview/README.md). El consejo de prep (un benchmark de atención al cliente, palancas, eval, iterar) está en [`../portfolio/evals-atencion-al-cliente.md`](../portfolio/evals-atencion-al-cliente.md).
-- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección OpenAI). Resume formas de loop que *varían por equipo* (relatos de candidatos, confianza media-baja). Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
+</details>
 
 ## Anthropic (FDE / Applied AI)
 
 Anthropic no publica el loop. Lo oficial es que no se usa IA en entrevistas en vivo ni en take-homes salvo que lo indiquen. Los relatos varían bastante entre sí.
+
+<details>
+<summary>Ver las rondas (6)</summary>
 
 1. **Recruiter (se puede reprobar).** Misión: por qué Anthropic de verdad, no «Claude es bueno».
 2. **Screen técnico práctico.** Python o TypeScript, sin DSA. Por ejemplo, un cliente de API con paginación y reintentos que después extendés.
@@ -77,45 +62,42 @@ Anthropic no publica el loop. Lo oficial es que no se usa IA en entrevistas en v
 5. **Diseño enterprise.** Un agente de revisión de fraude con auditoría. Se espera ver read-only, draft o write, aprobación humana, ACL y audit trail.
 6. **Valores (1 h).** Entrevistadores no técnicos. Valoran que discrepes con argumentos, no que actúes alineado.
 
-Fuentes:
-
-- Relato propio, sin fecha y anónimo, s/f. AgenticPrep Discuss: https://agenticprep.ai/discuss
-- Relato de segunda mano (Chill Interview), 06/07/2026. r/OfferEngineering, análisis de datos, SQL y XFN: https://www.reddit.com/r/OfferEngineering/comments/1upc38m/anthropic_jun_2026_forward_deployed_engineerfde/
-- Glassdoor, relato propio (original leído), 18/03/2026. Sin oferta, 4 semanas, 6 etapas: recruiter, hiring manager, coding de agentes (sumar tool calls a un agent loop), roleplay o ML system design con un cliente imaginario, bug fixing en Python en un notebook a libro abierto y culture fit. Dice que el listón técnico fue bajo, que los entrevistadores fueron dispares y que parecía haber una rúbrica oculta: https://www.glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-Interview-Questions-EI_IE8109027.0,9_KO10,35.htm
-- Glassdoor, rol vecino (Solutions Architect), 12/11/2026. 20 días; el screen de HR fue sobre todo de ética y seguridad de IA, y recomienda leer los ensayos de Dario: https://www.glassdoor.com/Interview/Anthropic-Interview-Questions-E8109027.htm
-- Oficial, 10/07/2025. Uso de IA por candidatos: https://www.anthropic.com/candidate-ai-guidance
-- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección Anthropic). Separa lo oficial de lo reportado (esto último, confianza baja). Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
+</details>
 
 ## Scale AI
 
 Un relato completo con oferta en Aced y 4 relatos cortos en Glassdoor. El proceso fue largo y con el mismo listón que SWE, y el rol se definió al final.
+
+<details>
+<summary>Ver las rondas (4)</summary>
 
 1. **OA difícil.** Assessment online.
 2. **Recruiter, screen no técnico y coding por teléfono.** Tres llamadas antes del onsite.
 3. **Onsite de 5 partes.** Credo (valores), coding, system design, debuggear un repo gigante y hiring manager.
 4. **Variante corta (Glassdoor, 03/2026).** Recruiter, otra llamada de 30 minutos con recruiter y 45 minutos de live coding con un ingeniero del equipo. Otro relato con oferta (06/2025) habla de 3 o 4 rondas con 6 o 7 entrevistas, no muy difíciles en lo técnico pero muy variadas.
 
-Fuentes:
-
-- Relato propio (con oferta), entrevista 08/2025, publicado 17/08/2026. Aced: https://www.aced.io/guides/scale-ai-forward-deployed-engineer-interview/experiences
-- Glassdoor, relatos propios (original leído), 08/2024, 25/06/2025 y 24/03/2026. https://www.glassdoor.es/Entrevista/Scale-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE1656849.0,5_KO6,31.htm
+</details>
 
 ## Sierra (Agent Engineer)
 
 La guía de Aced compila relatos. Sierra anunció en 2026 que cambia el screen de coding por system design y que prueba debugging con agentes de IA.
+
+<details>
+<summary>Ver las rondas (4)</summary>
 
 1. **Recruiter (30 min).** Motivación, lenguajes y rango salarial.
 2. **Screen técnico (60 min).** Detectar referencias circulares en una planilla, es decir, un grafo con ciclos. O diseñar un servicio agéntico, como un flujo de cancelación de suscripción.
 3. **Take-home.** Un agente de soporte para un cliente ficticio, con una key de OpenAI. Elegís qué features hacer y respondés preguntas de observabilidad y métricas.
 4. **Onsite.** Debugging de TypeScript y React (60 min), presentación del agente más un tema técnico para público no técnico, y hiring manager.
 
-Fuentes:
-
-- Compilado por sitio de prep, 11/2026. Aced: https://www.aced.io/guides/sierra-agent-engineer-interview
+</details>
 
 ## ElevenLabs
 
 Tiene FDE en Argentina. En Glassdoor hay relatos cortos y con experiencias malas. La guía de Aced da más detalle.
+
+<details>
+<summary>Ver las rondas (5)</summary>
 
 1. **Recruiter o fit call.** Proyectos y autonomía.
 2. **Coding challenge (CodeSignal, 60 min).** 3 ejercicios: los 2 primeros fáciles y el último difícil, según un relato de Madrid.
@@ -123,14 +105,14 @@ Tiene FDE en Argentina. En Glassdoor hay relatos cortos y con experiencias malas
 4. **Caso con cliente en Excalidraw.** Discovery primero y después una solución que se pueda adoptar (según Aced).
 5. **Founder o CTO.** Proyectos que lideraste vos (según Aced).
 
-Fuentes:
-
-- Glassdoor, relatos propios, 10/2025 y 08/04/2026. https://www.glassdoor.com.ar/Entrevista/ElevenLabs-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE9081894.0,10_KO11,36.htm
-- Compilado por sitio de prep, 11/2026. Aced: https://www.aced.io/guides/elevenlabs-forward-deployed-engineer-interview
+</details>
 
 ## Wonderful
 
 Es lo más parecido a una consultora de agentes, como Laburen. Hay relatos de agosto a noviembre de 2026 de Milán, Singapur, Roma y Estambul, ninguno de Argentina. Varios se quejan de un proceso largo y desordenado.
+
+<details>
+<summary>Ver las rondas (6)</summary>
 
 1. **HR.** Charla sobre tu experiencia.
 2. **Técnica (alrededor de 1 h).** Simulación de un proyecto.
@@ -139,27 +121,28 @@ Es lo más parecido a una consultora de agentes, como Laburen. Hay relatos de ag
 5. **Variante de Estambul (FDE, 08/2026).** 30 minutos con una persona de hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso: «A bank wants to improve its VIP contact service lines. What would you do?». Lo rechazaron 3 días después sin explicación.
 6. **Variante de Roma (10/2026, rol no indicado).** Recruiter, técnica en vivo, case study, demo de producto y reuniones con el CTO y el General Manager. Pasó lo técnico y lo rechazaron por «seniority» y actitud hacia la cultura después de unos 11 minutos con el GM.
 
-Fuentes:
-
-- Glassdoor, relatos propios, 19/11/2026 y 25/11/2026. https://www.glassdoor.ca/Interview/Wonderful-Interview-Questions-E10999007.htm
-- Glassdoor, relatos propios (original leído), 18/08, 28/10 y 09/11/2026. Estambul, Roma y un caso de decomposition: https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm
+</details>
 
 ## Atlassian
 
 Un relato reciente y muy concreto.
+
+<details>
+<summary>Ver las rondas (4)</summary>
 
 1. **Discusión de proyectos.** En profundidad: qué hiciste vos, trade-offs y desafíos.
 2. **Coding con IA en un repo existente (HackerRank).** Validar el cambio de PIN de seguridad, después impedir que se reusen los últimos 3 PIN y agregar tests unitarios desde cero.
 3. **System design de IA aplicada.** Un asistente enterprise que responde sobre proyectos, riesgos y bloqueos con datos de varias herramientas.
 4. **DSA.** Asignar canchas de tenis a reservas minimizando la cantidad de canchas (scheduling de intervalos).
 
-Fuentes:
-
-- Relato propio, 18/11/2026. LeetCode Discuss: https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/
+</details>
 
 ## Salesforce (Agentforce FDE)
 
 Varios relatos de 12/2025 a 10/2026 en Reddit y Glassdoor, todos anecdóticos. Coinciden en un HackerRank con una parte de prompts y en que pesa conocer la plataforma Salesforce.
+
+<details>
+<summary>Ver las rondas (5)</summary>
 
 1. **Recruiter.** Screen corto. En un relato duró 3 minutos.
 2. **Director o manager técnico (30 min).** Tu proyecto actual, un problema de producción que hayas tenido y algunas preguntas de system design.
@@ -167,30 +150,28 @@ Varios relatos de 12/2025 a 10/2026 en Reddit y Glassdoor, todos anecdóticos. C
 4. **Ronda final.** Según la invitación: mostrar un proyecto, recorrer un escenario de cliente y behavioral. Un candidato con oferta tuvo una ronda con un FDE senior sobre cómo armaría un agente y otra con un Director que fue casi charla. En otro relato, 2 managers te aprietan sobre tu experiencia, IA agéntica y la plataforma Salesforce.
 5. **Conceptos de LLM (relato con oferta en Europa).** RAG, bases vectoriales, agentes de Agentforce y Prompt Builder. Recomienda estar al día con Agentforce Voice y A2A.
 
-Fuentes:
-
-- Relato propio, Reddit, 05/12/2025. Rechazado sin motivo: https://www.reddit.com/r/SalesforceDeveloper/comments/1pesfwp/agentforce_forward_deployed_engineer_interview/
-- Comentario en Reddit, con oferta, 10/12/2025. Europa, conceptos de LLM y el ejecutivo optimista: https://www.reddit.com/r/salesforce/comments/1pit3hy/agentforce_forward_deployed_engineer_final/
-- Hilo de Reddit con comentarios propios, 17/10/2026. Ronda final y oferta: https://www.reddit.com/r/salesforce/comments/1x8gwyh/salesforce_forward_deployed_engineer_aiagentforce/
-- Glassdoor, relatos propios (original leído), 27/08/2026 y 12/10/2026. Chicago, 4 rondas: https://www.glassdoor.es/Entrevista/Salesforce-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE11159.0,10_KO11,36.htm
-- Hilo de Blind, 09 a 11/2025. https://www.teamblind.com/post/salesforce-forward-deployed-engineer-interview-hvwc5kcr
+</details>
 
 ## FDE con perfil DevOps (empresa sin nombrar)
 
 Un solo comentario anónimo en Reddit, pero es el loop más parecido a tu background: Python más Kubernetes.
+
+<details>
+<summary>Ver las rondas (4)</summary>
 
 1. **Coding challenge.** Parsear JSON en Python y hacer el deploy de un ingress en Kubernetes.
 2. **Técnica sobre un proyecto tuyo.** Más parecida a system design.
 3. **Técnica con un cliente.** Una entrevista técnica en formato de cara al cliente.
 4. **Caso de consultoría.** Al final del proceso.
 
-Fuentes:
-
-- Comentario en Reddit, anecdótico, 09/10/2026. r/cscareerquestionsEU: https://www.reddit.com/r/cscareerquestionsEU/comments/1x1nuyb/forward_deployed_engineer_interviews/
+</details>
 
 ## C3 AI (Senior FDE)
 
 Un relato con oferta, de unas 6 semanas, más un comentario corto.
+
+<details>
+<summary>Ver las rondas (5)</summary>
 
 1. **Screen con el líder del equipo de FDE.** Por qué C3, por qué FDE, fortalezas y áreas de mejora.
 2. **Coding.** Un LeetCode medio con hash maps. Otro comentario cuenta una primera entrevista con IA y después un CodePair de sliding window y hash map.
@@ -198,39 +179,40 @@ Un relato con oferta, de unas 6 semanas, más un comentario corto.
 4. **Behavioral de trayectoria.** Por ejemplo, cómo te describiría tu manager.
 5. **Referencias y hiring manager.** Dos referencias y una llamada final con el hiring manager.
 
-Fuentes:
-
-- Relato propio, con oferta, 15/08/2026. Reddit r/OfferEngineering: https://www.reddit.com/r/OfferEngineering/comments/1vopzug/c3_ai_senior_forward_deployed_engineer_fde/
+</details>
 
 ## DevRev y HappyRobot (relatos de LatAm)
 
 Los únicos relatos de FDE que encontré desde Argentina y México. Todos son de Glassdoor y anecdóticos.
 
+<details>
+<summary>Ver los relatos (3)</summary>
+
 1. **DevRev, Buenos Aires (con oferta, publicado 07/2026).** Screening, 2 entrevistas técnicas y 1 o 2 behavioral. Una de las técnicas fue un LeetCode medio de arrays. El proceso tarda un mes y la oferta, otro mes más.
 2. **DevRev, otros países (2026).** DSA con hash map más preguntas de evals de LLM, system design, un behavioral de cara al cliente y otro general. En el rol de Applied AI, la segunda técnica fue toda sobre IA, por ejemplo diseñar un deduplication store.
 3. **HappyRobot (take-home, 06 a 08/2026).** Screening y un take-home grande con su plataforma de agentes de voz. A un candidato le llevó unas 15 horas. Un relato de Ciudad de México dice que le preguntaron si estaba dispuesto a trabajar tarde y los fines de semana, y que no le quisieron dar el rango salarial.
 
-Fuentes:
-
-- Glassdoor, relatos propios (original leído), 15/06, 16/07 y 13/08/2026. DevRev FDE: https://www.glassdoor.com.ar/Entrevista/DevRev-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE5463314.0,6_KO7,32.htm
-- Glassdoor, relatos propios (original leído), 01/08, 16/08 y 26/08/2026. HappyRobot FDE: https://www.glassdoor.es/Entrevista/HappyRobot-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE10675490.0,10_KO11,36.htm
+</details>
 
 ## Postman, Ramp, Cognition
 
 Datos sueltos, cada uno de una o dos personas.
 
+<details>
+<summary>Ver los relatos (3)</summary>
+
 1. **Postman (08 a 10/2025).** Hiring manager y 3 onsite: un case study de diseño, después codear una parte de esa solución, y behavioral sobre incertidumbre y equipos del cliente.
 2. **Ramp (11/2025).** Talent, screens técnicos y onsite con preguntas situacionales. El líder de FDE de Ramp dice que suman una etapa extra para ver si sabés comunicar.
 3. **Cognition (09/2026).** Recruiter con preguntas de criterio y un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.
 
-Fuentes:
-
-- Glassdoor, 08 a 10/2025. Postman: https://www.glassdoor.es/Entrevista/Postman-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE1926052.0,7_KO8,33.htm
-- Relato propio, 12/11/2025. Ramp en Taro: https://www.jointaro.com/interviews/companies/ramp/experiences/forward-deployed-engineer-united-states-november-12-2025-no-offer-positive-3c59378d/
-- Panel, palabra del líder, 28/05/2026. Ramp, OpenAI, Nominal y Dataland (índice): https://sameer-goel.com/forward-deployed-engineer/questions/
-- Relato propio, 09/2026. Cognition: https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b
+</details>
 
 ## Un handbook de noviembre de 2026
+
+Comparación de lo que está en esta página con un handbook público de noviembre de 2026. Sirve para ver qué coincide y qué no; no hace falta para entender las entrevistas.
+
+<details>
+<summary>Ver la comparación</summary>
 
 Resumen propio, a partir de bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook) (`topics/12-companies.md`, CC BY 4.0; actualizado el 3/11/2026, release `v2026.11`). El PDF de 113 páginas está en los [releases](https://github.com/bicced/ai-engineer-interview-handbook/releases/latest/download/ai-engineer-fde-interview-handbook.pdf) (comprobado el 6/12/2026). Los loops se leyeron en el Markdown; no hace falta transcribir el PDF. No pisa los relatos de arriba: es otra fuente, compilada, que a veces coincide y a veces no cubre lo mismo.
 
@@ -246,6 +228,104 @@ Diferencias: *decomposition* y *learning* ya estaban en nuestra lista, con más 
 
 La lista completa de los siete recursos, con prioridad y cuándo usarlos en el plan, está en [`../material/recursos-externos.md`](../material/recursos-externos.md).
 
----
+</details>
 
+## Fuentes
+
+Agrupadas por empresa. «Relato propio» es un candidato contando su entrevista; «segunda mano» y «compilado» son sitios que resumen relatos de otros.
+
+**Palantir (FDSE)**
+
+- Relato propio, 12/02/2026. Reddit r/InterviewCoderHQ, new grad: https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/
+- Relato propio, 15/03/2026. Reddit r/InterviewCoderHQ, Karat, decomp y behavioral: https://www.reddit.com/r/InterviewCoderHQ/comments/1ruqmm3/palantir_swe_interview_breakdown/
+- Relato propio, fines de 2025, fecha aproximada. Reddit r/csMajors, FDSE Gov, loop completo: https://www.reddit.com/r/csMajors/comments/1plags8/palantir_fdse_full_interview_loop_process/
+- Relato propio, 23/06/2025. Taro, sin oferta, «decompose an internal LinkedIn-like system»: https://www.jointaro.com/interviews/companies/palantir/experiences/forward-deployed-software-engineer-united-states-june-23-2025-no-offer-neutral-781aeeb7/
+- Oficial, vigente. Palantir Getting Hired: https://www.palantir.com/careers/getting-hired/
+- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección Palantir). Resume decomposition, *re-engineering*, learning y behavioral; no es un relato de primera mano. Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
+- Relato propio, 27/08/2026. Reddit r/csMajors, FDE, sin oferta: https://www.reddit.com/r/csMajors/comments/1vziug7/interview_experience_with_palantir_fde_aug_2026/
+- Glassdoor, relatos propios (original leído), 23/08, 30/10 y 19/11/2026. FDE en Londres, HackerRank y balanceo de requests: https://www.glassdoor.es/Entrevista/Palantir-Technologies-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE236375.0,21_KO22,47.htm
+- Glassdoor, relatos propios (original leído), 17/02/2026 y 28/09/2026. FDSE New Grad: recruiter, técnica, learning y decomp, hiring manager: https://www.glassdoor.com.ar/Entrevista/Palantir-Technologies-Forward-Deployed-Software-Engineer-New-Grad-Preguntas-entrevistas-EI_IE236375.0,21_KO22,65.htm
+
+**Google (FDE)**
+
+- Relato propio, 17/04/2026. Reddit r/interviews: https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/
+- Relato de segunda mano (Chill Interview), 07/2026. Blind: https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4
+- Relato de segunda mano, 07/2026. Reddit r/Karavine, automotriz y Trie: https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/
+- Video, relato propio, 08/10/2026. Eric Tech: https://www.youtube.com/watch?v=D0eHUcbOpUk
+- Blind, respuesta anónima, pregunta 02/06/2026, respuesta 28/06. GenAI FDE L5, «coding is standard, and rrk is system design but focus heavily on applied agentic system»: https://www.teamblind.com/post/google-cloud-genai-forward-deployed-engineer-l5-what-do-they-actually-ask-tq1ilmve
+- Blind, relato propio, 28/08/2026. FDE III, LeetCode medio y diseño GenAI: https://www.teamblind.com/post/google-fde-forward-deployed-engineer-interview-3018l4ni
+
+**OpenAI (FDE)**
+
+- Relato propio, 05/2026. Aced vía toptechtransition: https://experiences.toptechtransition.com/e/openai-forward-deployed-engineer-interview-0b9c09
+- Oficial, vigente. OpenAI Interview Guide: https://openai.com/interview-guide/
+- Glassdoor, rol vecino (AI Deployment Engineer), 08/2025. Citado por fdeinterviewprep, con la pregunta «¿por qué fallarías en 6 meses?»: https://fdeinterviewprep.com/companies/openai
+- Glassdoor, relato propio (original leído), 06/04/2025, entrevista 02/2025. FDE por referido, screen recortado y rechazo: https://www.glassdoor.com/Interview/OpenAI-Forward-Deployed-Engineer-Interview-Questions-EI_IE2210885.0,6_KO7,32.htm
+- Comentario en Reddit, anecdótico, 12/04/2026. r/csMajors, code review y dos heaps: https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/
+- Comentario anónimo sin verificar (dice ser ex SA de OpenAI), 05/2026. Coding práctico (conectar APIs, tareas chicas de infra), product system design («how would you ship x with our models») y take-homes de 4 a 8 horas, nivel prototipo y con README claro: https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/
+- Oficial, sin datos de entrevistas, 22/10/2026. What FDE means at OpenAI: https://openai.com/index/forward-deployed-engineering-means/
+- Palabra de Colin Jarvis (Global Head of FDE, OpenAI), 15/8/2026, en Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer). Describe un proceso que arranca con un llamado de recruiter y una entrevista más detallada con un manager o tech lead de FDE; el onsite tiene unas 4 entrevistas: system design, un technical deep dive de un problema que ya resolviste, una *decomposition interview* (role-play: el entrevistador primero hace de compañero de equipo y después de cliente; hay que priorizar rápido y explicar la solución a cada uno), y values/culture más hiring manager. Es otra descripción, de otra fecha, que el relato de 05/2026: no se elige una como «el» loop oficial. La práctica de ese formato está en [`../practica/decomposition-interview/`](../practica/decomposition-interview/README.md). El consejo de prep (un benchmark de atención al cliente, palancas, eval, iterar) está en [`../portfolio/evals-atencion-al-cliente.md`](../portfolio/evals-atencion-al-cliente.md).
+- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección OpenAI). Resume formas de loop que *varían por equipo* (relatos de candidatos, confianza media-baja). Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
+
+**Anthropic (FDE / Applied AI)**
+
+- Relato propio, sin fecha y anónimo, s/f. AgenticPrep Discuss: https://agenticprep.ai/discuss
+- Relato de segunda mano (Chill Interview), 06/07/2026. r/OfferEngineering, análisis de datos, SQL y XFN: https://www.reddit.com/r/OfferEngineering/comments/1upc38m/anthropic_jun_2026_forward_deployed_engineerfde/
+- Glassdoor, relato propio (original leído), 18/03/2026. Sin oferta, 4 semanas, 6 etapas: recruiter, hiring manager, coding de agentes (sumar tool calls a un agent loop), roleplay o ML system design con un cliente imaginario, bug fixing en Python en un notebook a libro abierto y culture fit. Dice que el listón técnico fue bajo, que los entrevistadores fueron dispares y que parecía haber una rúbrica oculta: https://www.glassdoor.com/Interview/Anthropic-Forward-Deployed-Engineer-Interview-Questions-EI_IE8109027.0,9_KO10,35.htm
+- Glassdoor, rol vecino (Solutions Architect), 12/11/2026. 20 días; el screen de HR fue sobre todo de ética y seguridad de IA, y recomienda leer los ensayos de Dario: https://www.glassdoor.com/Interview/Anthropic-Interview-Questions-E8109027.htm
+- Oficial, 10/07/2025. Uso de IA por candidatos: https://www.anthropic.com/candidate-ai-guidance
+- Compilación (CC BY 4.0), actualizada 3/11/2026. bicced, [AI Engineer / FDE Interview Handbook](https://github.com/bicced/ai-engineer-interview-handbook/blob/main/topics/12-companies.md) (`topics/12-companies.md`, sección Anthropic). Separa lo oficial de lo reportado (esto último, confianza baja). Contraste en [Un handbook de noviembre de 2026](#un-handbook-de-noviembre-de-2026).
+
+**Scale AI**
+
+- Relato propio (con oferta), entrevista 08/2025, publicado 17/08/2026. Aced: https://www.aced.io/guides/scale-ai-forward-deployed-engineer-interview/experiences
+- Glassdoor, relatos propios (original leído), 08/2024, 25/06/2025 y 24/03/2026. https://www.glassdoor.es/Entrevista/Scale-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE1656849.0,5_KO6,31.htm
+
+**Sierra (Agent Engineer)**
+
+- Compilado por sitio de prep, 11/2026. Aced: https://www.aced.io/guides/sierra-agent-engineer-interview
+
+**ElevenLabs**
+
+- Glassdoor, relatos propios, 10/2025 y 08/04/2026. https://www.glassdoor.com.ar/Entrevista/ElevenLabs-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE9081894.0,10_KO11,36.htm
+- Compilado por sitio de prep, 11/2026. Aced: https://www.aced.io/guides/elevenlabs-forward-deployed-engineer-interview
+
+**Wonderful**
+
+- Glassdoor, relatos propios, 19/11/2026 y 25/11/2026. https://www.glassdoor.ca/Interview/Wonderful-Interview-Questions-E10999007.htm
+- Glassdoor, relatos propios (original leído), 18/08, 28/10 y 09/11/2026. Estambul, Roma y un caso de decomposition: https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm
+
+**Atlassian**
+
+- Relato propio, 18/11/2026. LeetCode Discuss: https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/
+
+**Salesforce (Agentforce FDE)**
+
+- Relato propio, Reddit, 05/12/2025. Rechazado sin motivo: https://www.reddit.com/r/SalesforceDeveloper/comments/1pesfwp/agentforce_forward_deployed_engineer_interview/
+- Comentario en Reddit, con oferta, 10/12/2025. Europa, conceptos de LLM y el ejecutivo optimista: https://www.reddit.com/r/salesforce/comments/1pit3hy/agentforce_forward_deployed_engineer_final/
+- Hilo de Reddit con comentarios propios, 17/10/2026. Ronda final y oferta: https://www.reddit.com/r/salesforce/comments/1x8gwyh/salesforce_forward_deployed_engineer_aiagentforce/
+- Glassdoor, relatos propios (original leído), 27/08/2026 y 12/10/2026. Chicago, 4 rondas: https://www.glassdoor.es/Entrevista/Salesforce-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE11159.0,10_KO11,36.htm
+- Hilo de Blind, 09 a 11/2025. https://www.teamblind.com/post/salesforce-forward-deployed-engineer-interview-hvwc5kcr
+
+**FDE con perfil DevOps (empresa sin nombrar)**
+
+- Comentario en Reddit, anecdótico, 09/10/2026. r/cscareerquestionsEU: https://www.reddit.com/r/cscareerquestionsEU/comments/1x1nuyb/forward_deployed_engineer_interviews/
+
+**C3 AI (Senior FDE)**
+
+- Relato propio, con oferta, 15/08/2026. Reddit r/OfferEngineering: https://www.reddit.com/r/OfferEngineering/comments/1vopzug/c3_ai_senior_forward_deployed_engineer_fde/
+
+**DevRev y HappyRobot (relatos de LatAm)**
+
+- Glassdoor, relatos propios (original leído), 15/06, 16/07 y 13/08/2026. DevRev FDE: https://www.glassdoor.com.ar/Entrevista/DevRev-Forward-Deployed-Engineer-Preguntas-entrevistas-EI_IE5463314.0,6_KO7,32.htm
+- Glassdoor, relatos propios (original leído), 01/08, 16/08 y 26/08/2026. HappyRobot FDE: https://www.glassdoor.es/Entrevista/HappyRobot-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE10675490.0,10_KO11,36.htm
+
+**Postman, Ramp, Cognition**
+
+- Glassdoor, 08 a 10/2025. Postman: https://www.glassdoor.es/Entrevista/Postman-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE1926052.0,7_KO8,33.htm
+- Relato propio, 12/11/2025. Ramp en Taro: https://www.jointaro.com/interviews/companies/ramp/experiences/forward-deployed-engineer-united-states-november-12-2025-no-offer-positive-3c59378d/
+- Panel, palabra del líder, 28/05/2026. Ramp, OpenAI, Nominal y Dataland (índice): https://sameer-goel.com/forward-deployed-engineer/questions/
+- Relato propio, 09/2026. Cognition: https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b
+
+---
 [← Cómo son las entrevistas](README.md) · [Banco de preguntas reales →](preguntas-reales.md)
