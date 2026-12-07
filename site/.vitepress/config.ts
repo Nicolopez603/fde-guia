@@ -209,6 +209,48 @@ function buildSidebar(): DefaultTheme.SidebarItem[] {
   return items
 }
 
+// Encabezado y tarjetas de la portada. Repiten lo que dice el README (intro y «Por dónde empezar»):
+// si cambia el README, actualizar también esto.
+const HOME_FRONTMATTER = {
+  layout: 'home',
+  hero: {
+    name: 'Forward Deployed Engineer',
+    text: 'explicado en español',
+    tagline:
+      'Un FDE es un ingeniero de software que trabaja pegado al cliente: entiende su problema, construye la solución dentro de sus sistemas y se queda a cargo hasta que funciona. Acá vas a encontrar qué es el rol, cómo son sus entrevistas y cómo practicarlas, gratis.',
+    actions: [
+      { theme: 'brand', text: 'Empezar por el rol', link: '/rol/' },
+      { theme: 'alt', text: 'Ir a practicar', link: '/practica/' }
+    ]
+  },
+  features: [
+    {
+      title: '1 · Entender el rol',
+      details: 'Qué hace un FDE en el día a día y los cuatro perfiles que hay. Con un glosario de las palabras en inglés que vas a escuchar.',
+      link: '/rol/',
+      linkText: 'Qué es un FDE'
+    },
+    {
+      title: '2 · Conocer las entrevistas',
+      details: 'Cómo entrevistan Palantir, OpenAI, Google, Anthropic y otras, ronda por ronda, según lo que cuentan los candidatos.',
+      link: '/entrevistas/',
+      linkText: 'Cómo son las entrevistas'
+    },
+    {
+      title: '3 · Practicar',
+      details: 'Nueve tipos de ronda con ejercicios en cuatro niveles, de básico a entrevista real, y ejemplos resueltos.',
+      link: '/practica/',
+      linkText: 'Ir a Práctica'
+    },
+    {
+      title: '4 · Seguir leyendo',
+      details: 'Videos, un libro, recursos gratis y un proyecto de portfolio para mostrar en las entrevistas.',
+      link: '/material/',
+      linkText: 'Ver Recursos'
+    }
+  ]
+}
+
 const MD_LINK_RE = /(!?\[(?:[^\]]|\\.)*\]\()(<?)([^)\s>]+)(>?)((?:\s+"[^"]*")?\))/g
 
 function rewriteDirectoryLinks(code: string, filePath: string): string {
@@ -327,10 +369,30 @@ export default withMermaid(
     rewrites: collectReadmeRewrites(srcDir),
     ignoreDeadLinks: false,
     lastUpdated: false,
+    transformPageData(pageData) {
+      // La portada es el README del repo (tiene que seguir leyéndose bien en GitHub),
+      // así que el encabezado visual y las tarjetas se agregan acá y no en el Markdown.
+      if (pageData.relativePath === 'index.md') {
+        pageData.frontmatter = { ...HOME_FRONTMATTER, ...pageData.frontmatter }
+      }
+    },
     markdown: {
       gfmAlerts: true,
       theme: { light: 'github-light', dark: 'github-dark' },
       config(md) {
+        // VitePress 1.6 no traduce los títulos de los avisos de GitHub (> [!NOTE]): los pasamos al castellano.
+        const ALERT_TITLES: Record<string, string> = {
+          NOTE: 'Nota', TIP: 'Consejo', INFO: 'Info', IMPORTANT: 'Importante',
+          WARNING: 'Atención', CAUTION: 'Cuidado', DANGER: 'Cuidado'
+        }
+        const alertOpen = md.renderer.rules.github_alert_open
+        if (alertOpen) {
+          md.renderer.rules.github_alert_open = (tokens, idx, options, env, self) => {
+            const meta = tokens[idx].meta as { title: string }
+            if (ALERT_TITLES[meta.title]) meta.title = ALERT_TITLES[meta.title]
+            return alertOpen(tokens, idx, options, env, self)
+          }
+        }
         const escapeHtmlToken = (tokens: { content: string }[], idx: number) => {
           const content = tokens[idx].content
           const escaped = escapeUnknownHtmlTags(content)
@@ -353,7 +415,10 @@ export default withMermaid(
     mermaid: {
       theme: 'neutral'
     },
-    head: [['meta', { name: 'robots', content: 'noindex, nofollow' }]],
+    head: [
+      ['meta', { name: 'robots', content: 'noindex, nofollow' }],
+      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }]
+    ],
     vite: {
       plugins: [directoryLinkPlugin()],
       resolve: {
@@ -369,6 +434,7 @@ export default withMermaid(
     },
     themeConfig: {
       siteTitle: 'FDE',
+      logo: '/logo.svg',
       appearance: 'dark',
       outline: { level: [2, 3], label: 'En esta página' },
       search: {
