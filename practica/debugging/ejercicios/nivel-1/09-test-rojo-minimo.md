@@ -2,11 +2,11 @@
 
 # Calentamiento: un test unitario rojo (off-by-one)
 
-15–20 min para aplicar la plantilla en un fallo obvio: reproducir, fix mínimo, el test pasa, causa raíz en una frase. Inventado.
+Un ejercicio inventado de 15 a 20 minutos para aplicar la plantilla de la ronda con un error fácil de ver: reproducir el error, hacer el arreglo más chico posible, ver que la prueba pase y explicar la causa en una frase.
 
 ## La situación
 
-Te pasan (o armás) una función `slice_first(n, items)` que debería devolver los primeros `n` elementos, y un test que falla por un off-by-one. Sin IA primero, si podés.
+Te pasan (o armás vos) una función `slice_first(n, items)` que debería devolver los primeros `n` elementos de una lista, y una prueba automática que falla. El error es del tipo «me pasé o me faltó uno» (en inglés, *off-by-one*). Si podés, resolvelo primero sin ayuda de IA.
 
 ### Cómo lo ve el cliente
 
@@ -20,33 +20,34 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Reproducí el rojo, arreglá el mínimo, dejá el test verde y escribí la causa raíz en una frase. No refactors de más.
+Hacé fallar la prueba vos mismo (que «quede en rojo»), cambiá lo mínimo para arreglarlo, comprobá que la prueba pase («quede en verde») y escribí en una frase cuál era la causa de fondo. No reorganices el código más allá de lo necesario.
 
-**Tiempo:** 15–20 min.
+**Tiempo:** 15 a 20 minutos.
 
 ## Qué tiene que incluir
 
-Un test que fallaba y ahora pasa; el fix en el código, no en el test (salvo que el test esté mal, y entonces lo decís).
+- Una prueba que antes fallaba y ahora pasa.
+- El arreglo hecho en el código, no en la prueba. La excepción es que la prueba esté mal; en ese caso, lo decís.
 
-**Límites:** 15–20 min. Un archivo o dos. Sin secretos.
+**Límites:** 15 a 20 minutos, uno o dos archivos, y nada de contraseñas ni claves en el código.
 
 > [!WARNING]
 > **Spoiler.** Si ya intentaste esta consigna, hay una [narración en voz alta y el fix](../../ejemplos/01-test-rojo-pensamiento-en-voz-alta.md). Reproducí el rojo antes.
 
 ## Qué suelen evaluar
 
-Si seguís la plantilla y no reescribís todo.
+Si seguís los pasos de la plantilla y si resistís la tentación de reescribir todo.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El test expresa la regla correcta?
-- ¿Hay otros callers?
+- **¿La prueba refleja la regla correcta?** A veces lo que está mal es la prueba, y arreglar el código para que pase empeora las cosas.
+- **¿Hay otras partes del código que usan esta función?** Si las hay, tu arreglo las puede afectar, y conviene revisarlas.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, agregá un caso límite o una pregunta de seguimiento chica (por ejemplo, qué pasa si `n` es negativo). No hace falta que sea un giro de una entrevista real.
 
 ## Para profundizar
 
@@ -58,16 +59,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Corré el test antes de tocar nada.
-- Off-by-one típico: `<= n` vs. `< n`, o slices inclusivos.
-- Un segundo test del borde `n=0` y `n=len`.
+- Corré la prueba antes de tocar nada.
+- Errores típicos de «me pasé por uno»: usar `<= n` en vez de `< n`, o confundir dónde empieza y dónde termina un rango.
+- Sumá una segunda prueba para los extremos: `n=0` y `n` igual al largo de la lista.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Repro. 2. Hipótesis. 3. Fix mínimo. 4. Causa raíz.
+1. Reproducir el error.
+2. Una hipótesis de por qué pasa.
+3. El arreglo mínimo.
+4. La causa de fondo en una frase.
 
 </details>
 

@@ -2,11 +2,11 @@
 
 # Bug fixing en un notebook de Python, a libro abierto
 
-Práctica de 30–45 min a partir de un relato de Anthropic FDE en Glassdoor (18/03/2026): bug fixing en Python en un notebook, a libro abierto.
+Práctica de 30 a 45 minutos basada en un relato de una entrevista de FDE en Anthropic, publicado en Glassdoor el 18 de marzo de 2026: arreglar errores en Python dentro de un *notebook* (un documento que mezcla código y resultados, como Jupyter), con permiso para consultar documentación.
 
 ## La situación
 
-*Inventado.* Armá o pedí un notebook con un pipeline simple (lectura de un CSV, una transformación, un plot o un score) y un bug sutil (un filtro mal puesto, un setting with copy, un off-by-one, un dtype). A libro abierto: podés buscar docs.
+*Inventado.* Armá, o pedí, un *notebook* con un proceso simple: leer un archivo CSV, transformar los datos y hacer un gráfico o calcular un puntaje. En algún lado hay un error difícil de ver: un filtro mal puesto, un cambio que se aplica sobre una copia en vez de sobre los datos originales (el aviso *SettingWithCopy* de pandas), un «me pasé por uno» o un tipo de dato equivocado. Podés buscar en la documentación.
 
 ### Cómo lo ve el cliente
 
@@ -21,32 +21,35 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Encontrá el bug, arreglalo en el notebook y dejá constancia de qué lo causaba. No reescribas el análisis de cero si no hace falta.
+Encontrá el error, arreglalo en el *notebook* y dejá escrito qué lo causaba. No rehagas el análisis desde cero si no hace falta.
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Repro en el notebook; fix; una celda o un markdown que explique la causa. Si hay un assert o un resultado esperado, que quede bien.
+- El error reproducido en el *notebook*.
+- El arreglo.
+- Una celda de texto que explique la causa.
+- Si hay una comprobación automática o un resultado esperado, que ahora dé bien.
 
-**Límites:** 30–45 min, a libro abierto. Sin datos reales de clientes. Python.
+**Límites:** 30 a 45 minutos, con documentación a mano y en Python. Nada de datos reales de clientes.
 
 ## Qué suelen evaluar
 
-El relato solo marca el formato (notebook, Python, open book). Pesan el diagnóstico y la claridad, no un leetcode. Ver [plantilla](../../README.md).
+El relato solo describe el formato: *notebook*, Python y documentación permitida. Pesan cómo llegás al diagnóstico y qué tan claro lo explicás; no es un problema de algoritmos tipo LeetCode. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay un resultado esperado o un test?
-- ¿Puedo instalar paquetes?
-- ¿El notebook es el entregable?
+- **¿Hay un resultado esperado o una prueba contra la que comparar?** Sin eso, no sabés cuándo terminaste.
+- **¿Puedo instalar paquetes?** Si no, tenés que arreglarlo con lo que ya está instalado.
+- **¿Lo que entrego es el *notebook* mismo?** Te dice dónde tiene que quedar el arreglo y la explicación.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* el bug solo aparece con un NaN o con una fila vacía.
-- Te piden que dejes un test fuera del notebook.
+- *Inventado:* el error solo aparece cuando hay un valor vacío (`NaN`) o una fila vacía.
+- Te piden que dejes una prueba automática fuera del *notebook*.
 
 ## Para profundizar
 
@@ -58,19 +61,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Corré todo de arriba a abajo antes de editar.
-- Isolá la celda que ya no coincide con el esperado.
-- Cuidado con estado escondido entre celdas.
+- Ejecutá todas las celdas de arriba a abajo antes de cambiar nada.
+- Encontrá la primera celda cuyo resultado ya no coincide con lo esperado.
+- Ojo con el estado escondido: variables que quedaron de ejecutar celdas en otro orden.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Run all y ubicar el síntoma.
-2. Aislar la celda.
-3. Fix + una nota de causa raíz.
-4. Volver a correr de cero.
+1. Ejecutar todo y ubicar dónde se ve el problema.
+2. Aislar la celda que lo causa.
+3. Arreglar y dejar una nota con la causa.
+4. Volver a ejecutar todo desde cero.
 
 </details>
 

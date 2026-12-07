@@ -2,11 +2,11 @@
 
 # Diagnosticar un issue tuyo como si fuera una ronda
 
-Práctica general, **no reportada como pregunta FDE**: tomá un issue de un repo tuyo y loguealo como una ronda de 30–45 min.
+Práctica general, **no reportada como pregunta de FDE**: tomá un problema pendiente (un *issue*) de un repositorio tuyo y resolvelo como si fuera una ronda de 30 a 45 minutos, registrándolo.
 
 ## La situación
 
-Un issue abierto (o uno que recuerdes) de un repo tuyo. **Sin commitear secretos, datos de pacientes ni credenciales.** Si el issue tiene datos de un cliente, anonimizá o no lo subas al log.
+Elegí un *issue* abierto, o uno que recuerdes, de un repositorio tuyo. **No subas contraseñas, claves, datos de pacientes ni credenciales.** Si el problema tiene datos de un cliente, quitales todo lo que identifique a alguien, o no los anotes en el registro.
 
 ### Cómo lo ve el cliente
 
@@ -20,30 +20,33 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-En 30–45 min, reproducí, aislá, arreglá o proponé un plan, y llená el [log de intentos](../../../log-de-intentos.md) como si hubiera un entrevistador.
+En 30 a 45 minutos, reproducí el problema, aislalo y arreglalo, o proponé un plan para arreglarlo. Completá el [registro de intentos](../../../log-de-intentos.md) como si hubiera un entrevistador mirando.
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Un repro; una causa raíz en una frase; un fix o un plan; nada de datos personales en el log.
+- Una forma de reproducir el problema.
+- La causa de fondo en una frase.
+- Un arreglo o un plan.
+- Ningún dato personal en el registro.
 
-**Límites:** 30–45 min. Este repo no es el lugar para código sensible. Si aparecen métricas, que sean reales: no las inventes.
+**Límites:** 30 a 45 minutos. Este repositorio no es el lugar para código sensible. Si aparecen números, que sean reales: no los inventes.
 
 ## Qué suelen evaluar
 
-Es un simulacro: aplicá la [plantilla](../../README.md). No es una ronda de una empresa.
+Es un simulacro: aplicá la [plantilla](../../README.md). No es una ronda de ninguna empresa.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Puedo reproducirlo en local sin datos reales?
-- ¿Cuál es el síntoma vs. la causa?
+- **¿Lo puedo reproducir en mi computadora sin usar datos reales?** Si no, tenés que inventar datos de prueba antes de empezar.
+- **¿Qué es lo que se ve (el síntoma) y qué es lo que lo causa?** Separarlos evita arreglar el síntoma y dejar la causa viva.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si no llega el fix, el entregable es el diagnóstico y el próximo paso, no un rewrite.
+Si no llegás al arreglo, lo que entregás es el diagnóstico y el siguiente paso, no una reescritura.
 
 ## Para profundizar
 
@@ -55,18 +58,18 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Tratalo como código ajeno: no asumas que recordás el módulo.
-- El log importa más que «ya lo arreglé una vez».
+- Tratalo como código de otra persona: no des por hecho que te acordás de cómo funciona.
+- El registro importa más que «esto ya lo arreglé una vez».
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Sintoma y repro (anonimizado).
-2. Hipótesis.
-3. Fix o plan.
-4. Log de la ronda.
+1. El síntoma y cómo reproducirlo (sin datos que identifiquen a nadie).
+2. Una hipótesis.
+3. El arreglo o el plan.
+4. El registro de la ronda.
 
 </details>
 

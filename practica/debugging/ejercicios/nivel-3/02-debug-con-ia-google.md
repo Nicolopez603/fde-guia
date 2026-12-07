@@ -2,11 +2,11 @@
 
 # Arreglar código existente usando IA y explicar la causa
 
-Práctica de debugging con herramientas de IA, a partir del relato de Eric Tech sobre una ronda de Google FDE.
+Práctica de encontrar y arreglar errores con ayuda de herramientas de IA, basada en el relato de Eric Tech (un creador de contenido) sobre una ronda de FDE en Google.
 
 ## La situación
 
-*Inventado.* Elegí un script o un servicio chico (por ejemplo un parser, o un agent loop que llama una tool) con un bug real que vos hayas introducido. En el simulacro podés usar un asistente de IA. El punto de la fuente es que la IA está permitida; igual tenés que entender el arreglo.
+*Inventado.* Elegí un programa o un servicio chico (por ejemplo, uno que lee un formato de texto, o un agente que llama a una herramienta en un ciclo) y metele vos un error real. En el simulacro podés usar un asistente de IA. Lo que marca el relato es que la IA está permitida; aun así, tenés que entender el arreglo.
 
 ### Cómo lo ve el cliente
 
@@ -20,32 +20,35 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Reproducí el fallo, usá IA si querés, llegá a un fix, y explicá la causa raíz como si el entrevistador te apagara el asistente después.
+Reproducí el error, usá IA si querés, llegá a un arreglo y explicá la causa de fondo como si después el entrevistador te sacara el asistente y te pidiera explicarlo solo.
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Un fallo reproducible; un fix mínimo; una explicación en una frase; un test o un repro que quede verde.
+- Un error que se pueda reproducir.
+- El arreglo más chico posible.
+- Una explicación en una frase.
+- Una prueba, o una forma de reproducirlo, que ahora pase.
 
-**Límites:** Timer 30–45 min. No pegues código secreto. Si la IA alucina un fix, vos sos dueño de lo que entregás.
+**Límites:** 30 a 45 minutos con reloj. No pegues código secreto en el asistente. Si la IA inventa un arreglo que no funciona, la responsabilidad de lo que entregás es tuya.
 
 ## Qué suelen evaluar
 
-El relato es breve: código ajeno + IA. En FDE (y en este repo) pesa explicar la causa, no solo pegar el parche. Ver [plantilla](../../README.md).
+El relato es breve: código de otra persona e IA permitida. En FDE (y en este sitio) pesa que expliques la causa, no solo que pegues el arreglo. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Puedo usar cualquier modelo?
-- ¿Hay tests?
-- ¿El criterio es el fix, la explicación, o ambos?
+- **¿Puedo usar cualquier modelo de IA?** Algunas empresas solo permiten el propio, y conviene saberlo antes de empezar.
+- **¿Hay pruebas automáticas?** Son tu forma de comprobar que el arreglo funciona, con o sin IA.
+- **¿Me evalúan por el arreglo, por la explicación o por las dos cosas?** Te dice dónde poner el tiempo si no llegás a todo.
 
 ### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* el entrevistador pregunta «¿qué hubiera pasado en producción?» y «¿cómo lo vigilarías?».
-- La IA sugiere un refactor grande. ¿Lo aceptás?
+- *Inventado:* el entrevistador pregunta «¿qué hubiera pasado en producción?» y «¿cómo lo vigilarías para enterarte si vuelve a pasar?».
+- La IA te sugiere reorganizar mucho código. ¿Aceptás?
 
 ## Para profundizar
 
@@ -57,19 +60,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Pedile a la IA que proponga hipótesis, no el parche a ciegas.
-- Un test que falle antes y pase después te salva la explicación.
-- Si no entendés el fix, no lo entregues.
+- Pedile a la IA que te proponga posibles causas, no que te dé el arreglo a ciegas.
+- Una prueba que falle antes del arreglo y pase después te deja la explicación servida.
+- Si no entendés el arreglo, no lo entregues.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Repro.
-2. Hipótesis (con o sin IA).
-3. Fix mínimo + test.
-4. Causa raíz y un monitor.
+1. Reproducir el error.
+2. Posibles causas (con o sin IA).
+3. El arreglo mínimo y una prueba.
+4. La causa de fondo y cómo lo vigilarías.
 
 </details>
 

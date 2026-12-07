@@ -2,11 +2,11 @@
 
 # Un ingress que no rutea (mismo relato DevOps)
 
-Práctica inspirada en la segunda parte del mismo loop DevOps: deploy de un ingress en Kubernetes. El manifiesto oficial no está.
+Práctica basada en la segunda parte del mismo proceso DevOps del [ejercicio de leer JSON](../../../dsa/ejercicios/nivel-2/09-parsear-json.md): poner en marcha un *ingress* en Kubernetes, que es la pieza que recibe el tráfico web de afuera y lo dirige al servicio que corresponde dentro del clúster. El archivo de configuración original no está disponible.
 
 ## La situación
 
-*Inventado.* Un Service existe, pero el Ingress no rutea (404, 502, o no entra tráfico). Si no tenés cluster, hacelo en papel o con un YAML de ejemplo y una checklist de diagnóstico.
+*Inventado.* En el clúster existe un *Service* (el punto de acceso interno a la aplicación), pero el *Ingress* no le hace llegar el tráfico: devuelve 404 (no encontrado), 502 (error de la puerta de entrada) o directamente no entra nada. Si no tenés un clúster, hacelo en papel o con un archivo YAML de ejemplo y una lista de pasos de diagnóstico.
 
 ### Cómo lo ve el cliente
 
@@ -21,32 +21,34 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Diagnosticá por qué no rutea y proponé el cambio mínimo (anotación, path, service name, TLS, clase de ingress). Explicá cómo lo verificarías.
+Averiguá por qué el tráfico no llega y proponé el cambio mínimo: puede ser una anotación, la ruta, el nombre del servicio, el certificado (*TLS*) o la clase de *ingress*. Explicá cómo comprobarías que quedó funcionando.
 
-**Tiempo:** 30–45 min.
+**Tiempo:** 30 a 45 minutos.
 
 ## Qué tiene que incluir
 
-Un diagnóstico ordenado (DNS/host, class, service, endpoints, probes) y un fix mínimo. Si es en papel, el YAML antes/después.
+- Un diagnóstico en orden, siguiendo el recorrido del tráfico: el dominio y el *host*, la clase de *ingress*, el servicio, los *endpoints* (las direcciones de los contenedores que reciben el tráfico) y los chequeos de salud (*probes*).
+- Un arreglo mínimo.
+- Si lo hacés en papel, el YAML antes y después.
 
-**Límites:** 30–45 min. Si no hay cluster, no finjas que lo corriste. Sin secrets de un cluster real en el repo.
+**Límites:** 30 a 45 minutos. Si no tenés clúster, no hagas de cuenta que lo probaste. No subas al repositorio claves de un clúster real.
 
 ## Qué suelen evaluar
 
-El relato solo nombra el deploy de un ingress. En un FDE DevOps pesa el diagnóstico sistemático. Ver [plantilla](../../README.md).
+El relato solo dice «hacer el deploy de un ingress». En un puesto de FDE con perfil DevOps pesa diagnosticar con método, paso por paso. Mirá la [plantilla](../../README.md).
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Hay un Ingress Controller?
-- ¿Cuál es el síntoma (404, 502, timeout)?
-- ¿Puedo mirar logs y endpoints?
+- **¿Hay un *Ingress Controller* instalado?** Es el programa que hace funcionar los *ingress*; sin él, la configuración existe pero nadie la aplica.
+- **¿Cuál es el síntoma exacto: 404, 502 o que la conexión no responde?** Cada uno apunta a un tramo distinto del recorrido.
+- **¿Puedo ver los registros (*logs*) y los *endpoints*?** Sin eso, el diagnóstico es a ciegas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- El Service apunta al port equivocado.
-- Hay dos ingress class y el tuyo no tiene controller.
+- El *Service* apunta a un puerto equivocado.
+- Hay dos clases de *ingress* y la tuya no tiene un *controller* que la atienda.
 
 ## Para profundizar
 
@@ -57,19 +59,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Orden: Ingress object → class/controller → rules/host/path → Service → Endpoints → app.
-- kubectl describe y logs del controller suelen alcanzar.
-- No reescribas todo el manifiesto.
+- Un orden que funciona: el objeto *Ingress* → su clase y su *controller* → las reglas de dominio y ruta → el *Service* → los *endpoints* → la aplicación.
+- Con `kubectl describe` y los registros del *controller* suele alcanzar.
+- No reescribas toda la configuración.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Sintoma.
-2. Recorrer la cadena.
-3. Fix mínimo.
-4. Cómo lo verificarías (curl, describe).
+1. El síntoma.
+2. Recorrer la cadena paso por paso.
+3. El arreglo mínimo.
+4. Cómo lo comprobarías (con `curl` y `kubectl describe`).
 
 </details>
 

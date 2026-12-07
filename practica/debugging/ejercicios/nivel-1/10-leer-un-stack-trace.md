@@ -2,11 +2,11 @@
 
 # Calentamiento: leer un stack trace y señalar la línea
 
-15–20 min: te dan un traceback (Python o el lenguaje que uses) y tenés que decir *dónde* y *por qué*, antes de pegar el parche. Inventado.
+Un ejercicio inventado de 15 a 20 minutos: te dan el detalle de un error, el listado de funciones que se estaban ejecutando cuando el programa falló (el *stack trace*, o *traceback* en Python), y tenés que decir *dónde* y *por qué* falló antes de proponer un arreglo.
 
 ## La situación
 
-Un script de 20–40 líneas rompe al procesar una lista vacía o un None. Tenés el stack trace y el archivo.
+Un programa corto (*script*) de 20 a 40 líneas falla cuando recibe una lista vacía o un valor nulo (`None`). Tenés el detalle del error y el archivo.
 
 ### Cómo lo ve el cliente
 
@@ -22,29 +22,30 @@ flowchart TB
 
 ## Qué tenés que hacer
 
-Señalá el frame que importa, la causa raíz, y el fix mínimo. Un test o un repro de una línea.
+Señalá cuál de las líneas del detalle importa (cada línea es un *frame*: una función que se estaba ejecutando), cuál es la causa de fondo y cuál es el arreglo más chico. Dejá una prueba, o una línea que reproduzca el error.
 
-**Tiempo:** 15–20 min.
+**Tiempo:** 15 a 20 minutos.
 
 ## Qué tiene que incluir
 
-No te quedes en el último frame si el error nació arriba. Una frase de causa.
+- No te quedes con la última línea del detalle si el error se originó antes.
+- Una frase que explique la causa.
 
-**Límites:** 15–20 min. Sin un monorepo.
+**Límites:** 15 a 20 minutos, con un programa chico, no un repositorio enorme.
 
 ## Qué suelen evaluar
 
-Si leés el stack con método, no si adivinás.
+Si leés el detalle del error con método, en vez de adivinar.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿Es un dato vacío esperado o un bug de un caller?
+- **¿Que llegue una lista vacía es algo esperable, o es un error de la función que la está mandando?** Si es esperable, el arreglo va acá; si no, el problema está en quien llama a la función, y arreglarlo acá solo lo esconde.
 
 ### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, agregá un caso límite o una pregunta de seguimiento chica. No hace falta que sea un giro de una entrevista real.
 
 ## Para profundizar
 
@@ -56,16 +57,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El frame de *tu* código, no el de la stdlib.
-- Reproducí con el input mínimo (lista vacía, None).
-- Guard clause vs. arreglar al caller: decí por qué.
+- Buscá la línea del detalle que corresponde a *tu* código, no a la biblioteca estándar de Python.
+- Reproducí el error con el dato más chico posible (lista vacía, `None`).
+- Decí por qué elegís una de estas dos opciones: frenar el caso raro al principio de la función (una *guard clause*), o arreglar a quien la llama.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Leer el stack. 2. Repro mínimo. 3. Fix. 4. Causa raíz.
+1. Leer el detalle del error.
+2. Reproducirlo con lo mínimo.
+3. Arreglarlo.
+4. La causa de fondo.
 
 </details>
 

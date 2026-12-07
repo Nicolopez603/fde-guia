@@ -2,11 +2,11 @@
 
 # Code review de un PR con un bug sutil
 
-Práctica de review, en el formato que un comentario asocia a OpenAI (code review) y que Se suelen describir en su guía de take-homes. No hay un PR oficial.
+Práctica de revisión de código (*code review*), en el formato que un comentario de Reddit asocia a OpenAI. Para cómo se evalúa una revisión, hay una guía pública citada abajo. No existe un pedido de cambios (*PR*) oficial de OpenAI.
 
 ## La situación
 
-*Inventado.* Te pasan un PR corto (un tool de un agente que no valida el input, un off-by-one, o una race). Tenés que comentar como en un review, no reescribir todo.
+*Inventado.* Te pasan un pedido de cambios corto (un *pull request*, o *PR*): por ejemplo, una herramienta de un agente que no revisa los datos que recibe, un error de «me pasé por uno», o dos procesos que se pisan al usar el mismo dato al mismo tiempo (una *condición de carrera*). Tenés que comentar como en una revisión real, no reescribirlo.
 
 ### Cómo lo ve el cliente
 
@@ -21,31 +21,34 @@ flowchart LR
 
 ## Qué tenés que hacer
 
-Hacé el review: qué está mal, qué riesgo hay, qué test falta, y qué cambiarías. Priorizá hallazgos. No es un nitpick de estilo por 20 minutos.
+Hacé la revisión: qué está mal, qué riesgo trae, qué prueba falta y qué cambiarías. Empezá por lo más grave. No es pasarte 20 minutos marcando detalles de estilo.
 
-**Tiempo:** 20–40 min.
+**Tiempo:** 20 a 40 minutos.
 
 ## Qué tiene que incluir
 
-Al menos un bug real o un riesgo; un comentario accionable; un test que propondrías. Sé explícito si algo te parece bien.
+- Al menos un error real o un riesgo.
+- Un comentario que el autor pueda resolver con una acción concreta.
+- Una prueba que propondrías.
+- Si algo te parece bien, decilo también.
 
-**Límites:** 20–40 min. Un PR de pocas decenas de líneas. Sin secretos.
+**Límites:** 20 a 40 minutos, un pedido de cambios de unas pocas decenas de líneas y nada de contraseñas o claves.
 
 ## Qué suelen evaluar
 
-Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía.
+En FDE, una revisión sirve para ver si detectás el error que llegaría a producción: datos sin validar, casos límite, una herramienta de un agente sin controles. Mirá la [plantilla](../../README.md) y la guía.
 
 ## Para practicar más
 
 ### Preguntas que conviene hacer
 
-- ¿El criterio es encontrar el bug, o también el diseño?
-- ¿Puedo correr los tests?
+- **¿Me piden encontrar el error, o también opinar sobre el diseño?** Cambia en qué ponés el tiempo y qué tan profundo comentás.
+- **¿Puedo correr las pruebas?** Si podés, confirmás tus sospechas en vez de suponerlas.
 
 ### Qué te pueden cambiar o repreguntar
 
-- El autor dice que «el modelo ya valida». ¿Qué respondés?
-- Hay un problema de concurrencia además del off-by-one.
+- El autor dice que «el modelo ya valida los datos». ¿Qué le respondés?
+- Además del «me pasé por uno», hay un problema de procesos que se pisan.
 
 ## Para profundizar
 
@@ -57,19 +60,19 @@ Videos que ayudan con esta consigna:
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Leé primero el test (o su ausencia) y la firma pública.
-- Un tool de agente que no valida input es un hallazgo de alto impacto.
-- Ordená los comentarios por severidad.
+- Leé primero la prueba (o fijate si no hay) y la definición de la función que usan otros.
+- Una herramienta de un agente que no valida lo que recibe es un hallazgo grave.
+- Ordená los comentarios de más grave a menos grave.
 
 </details>
 
 <details>
 <summary>Un esquema posible (solo la estructura)</summary>
 
-1. Qué hace el PR en una frase.
-2. Hallazgos por severidad.
-3. Test que falta.
-4. Qué aprobarías con cambios.
+1. Qué hace el pedido de cambios, en una frase.
+2. Los hallazgos, de más grave a menos grave.
+3. La prueba que falta.
+4. Qué cambios pedirías para aprobarlo.
 
 </details>
 
