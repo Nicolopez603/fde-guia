@@ -342,6 +342,15 @@ function prepareMarkdown(code: string, filePath: string): string {
     .join('')
 }
 
+// En la portada del sitio, el título, la intro y la tabla «Por dónde empezar» del README ya están
+// en el encabezado y las tarjetas (HOME_FRONTMATTER). Se sacan acá para no repetirlos; en GitHub siguen.
+function trimHomeReadme(code: string): string {
+  let out = code
+  const note = out.indexOf('> [!NOTE]')
+  if (out.startsWith('# ') && note > 0) out = out.slice(note)
+  return out.replace(/^## Por dónde empezar\n[\s\S]*?(?=^## )/m, '')
+}
+
 function directoryLinkPlugin() {
   return {
     name: 'fde-dir-readme-links',
@@ -350,7 +359,8 @@ function directoryLinkPlugin() {
       const file = id.split('?')[0]
       if (!file.endsWith('.md')) return
       if (!file.startsWith(srcDir)) return
-      const next = prepareMarkdown(code, file)
+      const source = file === path.join(srcDir, 'README.md') ? trimHomeReadme(code) : code
+      const next = prepareMarkdown(source, file)
       if (next !== code) return next
     }
   }
