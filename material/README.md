@@ -25,7 +25,7 @@ Todo lo que sirve para profundizar después de practicar: videos sobre el rol, n
 
 ## Videos sobre el rol
 
-Resumen de **cinco videos sobre el rol**: qué dice cada uno y para qué te sirve. Los sueldos y porcentajes que aparecen son lo que dice cada orador, no datos que hayamos comprobado.
+Resumen de **cinco videos sobre el rol**: qué dice cada uno y para qué te sirve. Dejamos afuera las cifras que los oradores dan sin fuente (sueldos, porcentajes, montos de contratos).
 
 ### Comparación
 
@@ -44,7 +44,6 @@ Resumen de **cinco videos sobre el rol**: qué dice cada uno y para qué te sirv
 - **Cuándo hace falta un FDE:** solo cuando vendés algo muy técnico a un comprador que no lo es, como pasaba con Foundry, la plataforma de datos de Palantir. Herramientas como GitHub o Datadog las usan ingenieros, que se arreglan solos; Rippling, Jira o Slack las configura el propio cliente.
 - **Qué se vende:** un **resultado** para el cliente, no software ni horas de trabajo.
 - **La trampa:** si cada FDE construye todo desde cero para cada cliente, la empresa no tiene un equipo de FDE sino una fábrica de software a medida. En el modelo FDE se arma la solución con piezas que ya ofrece la plataforma. Lo que es propio de ese cliente queda en su instalación; lo que le sirve a otros clientes vuelve a la plataforma.
-- **Las cifras:** los montos promedio de contrato que menciona (por ejemplo, USD 4 millones en Palantir) los dice de memoria, sin fuente ni fecha. Sirven para entender su argumento, no como un dato comprobado.
 - **Su definición:** «A FDE is nothing more than a customer-facing software engineer» («un FDE no es más que un ingeniero de software que trabaja de cara al cliente»), en el minuto 16:59.
 
 Momentos para ir directo: [01:47](https://www.youtube.com/watch?v=KwhgfwOSToQ&t=107s), el caso de Foundry; [04:03](https://www.youtube.com/watch?v=KwhgfwOSToQ&t=243s), el cuadro que cruza tipo de comprador y tipo de producto; [07:19](https://www.youtube.com/watch?v=KwhgfwOSToQ&t=439s), la trampa de la fábrica de software a medida; [16:56](https://www.youtube.com/watch?v=KwhgfwOSToQ&t=1016s), el perfil que buscan.
@@ -55,7 +54,7 @@ Momentos para ir directo: [01:47](https://www.youtube.com/watch?v=KwhgfwOSToQ&t=
 
 Agrupa lo que hay que saber en tres partes: ingeniería de software de verdad; IA aplicada (usar APIs de modelos, búsqueda en documentos propios o RAG, agentes y evaluaciones); y trato con clientes (bajar a tierra un pedido vago, hablar en el idioma del cliente y hacerte cargo de punta a punta). Dice que la tercera es la que más gente deja afuera. Para llegar propone hacer dos o tres proyectos completos, desde construir hasta dejar algo funcionando para alguien; practicar explicarle cosas a gente no técnica; y postularse también a empresas de IA más chicas. En el CV recomienda mostrar que te hiciste cargo de algo de punta a punta y que el impacto se puede medir.
 
-Sobre la entrevista, según Tim: son unas 5 rondas en 3 a 6 semanas. Dice que el caso ambiguo de 45 minutos es la ronda que menos gente aprueba, cerca del 40%, y la que más pesa. **Es su cifra y no la pudimos comprobar**, igual que el aumento de «más de 1.000%» en avisos que menciona. También estima a ojo que la entrevista es mitad criterio y mitad técnica. Su consejo: aclarar el problema antes de resolverlo, y usar el método STAR para las preguntas de comportamiento.
+Sobre la entrevista, según Tim: son unas 5 rondas en 3 a 6 semanas, y el caso ambiguo de 45 minutos es la ronda que más pesa. Su consejo: aclarar el problema antes de resolverlo, y usar el método STAR para las preguntas de comportamiento.
 
 <h3 id="caleb-curry">Caleb Curry — qué es un FDE</h3>
 
@@ -75,9 +74,9 @@ Propone tres preguntas para leer cualquier aviso:
 
 <h3 id="eric-tech">Eric Tech — la oferta de Google</h3>
 
-[Video en YouTube](https://www.youtube.com/watch?v=D0eHUcbOpUk), con subtítulos automáticos. Es un relato personal. Se presenta como ingeniero con siete años de experiencia en Amazon y Microsoft, y cuenta que Google le ofreció un puesto de FDE de nivel senior (L5) por USD 530 mil al año, sumando sueldo, acciones y bonos, y que lo rechazó. **Todo eso es lo que cuenta él**; no lo pudimos comprobar. El video también está auspiciado por DataCamp.
+[Video en YouTube](https://www.youtube.com/watch?v=D0eHUcbOpUk), con subtítulos automáticos. Es un relato personal. Se presenta como ingeniero con experiencia en Amazon y Microsoft, y cuenta por qué rechazó una oferta de Google para ser FDE. El video también está auspiciado por DataCamp.
 
-Habla de cuatro grupos de habilidades: ingeniería de software, integración de IA, infraestructura y consultoría. Cita un estudio del MIT de 2025 según el cual alrededor del 95% de las empresas no obtuvo un retorno real de la IA; es su cita, no la contrastamos. El proceso de Google que describe tiene ejercicios tipo LeetCode, arreglar código existente con ayuda de IA, diseño de sistemas y preguntas de comportamiento con el método STAR. Dice que dará más detalle en una segunda parte.
+Habla de cuatro grupos de habilidades: ingeniería de software, integración de IA, infraestructura y consultoría. El proceso de Google que describe tiene ejercicios tipo LeetCode, arreglar código existente con ayuda de IA, diseño de sistemas y preguntas de comportamiento con el método STAR. Dice que dará más detalle en una segunda parte.
 
 Por qué dijo que no, según él: el puesto era presencial, siente que el rol está sobrevalorado y duda de que dure, y lo compara con lo que pasó con el *prompt engineering* (el oficio de escribir instrucciones para modelos) en 2023. A favor reconoce que da experiencia real, que se aprende de gente con más experiencia y que se trabaja con personas y problemas de negocio.
 
@@ -88,7 +87,7 @@ Por qué dijo que no, según él: el puesto era presencial, siente que el rol es
 
 ### Lo que tienen en común
 
-Los cinco coinciden en que el rol nació en Palantir, creció con la IA y existe porque hay una distancia grande entre una demo y un sistema que funciona de verdad en un cliente. El FDE es un ingeniero que habla con el cliente y se hace cargo del resultado. Los sueldos y porcentajes de los videos son de Estados Unidos y de cada orador: sirven como referencia, no como promesa.
+Los cinco coinciden en que el rol nació en Palantir, creció con la IA y existe porque hay una distancia grande entre una demo y un sistema que funciona de verdad en un cliente. El FDE es un ingeniero que habla con el cliente y se hace cargo del resultado.
 
 ---
 

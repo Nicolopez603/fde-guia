@@ -106,4 +106,4 @@ Videos que ayudan con esta consigna:
 
 ---
 
-[← Anterior: Ship X con nuestros modelos](09-ship-x-con-nuestros-modelos.md) · [Siguiente → Agente de fraude](../nivel-4/03-agente-fraude-auditoria.md)
+[← Anterior: Asistente para una empresa grande](04-asistente-enterprise-atlassian.md) · [Siguiente → Agente de fraude](../nivel-4/03-agente-fraude-auditoria.md)

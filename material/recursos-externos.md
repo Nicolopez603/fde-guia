@@ -6,9 +6,6 @@ Siete repositorios públicos que Reyhan Merekar juntó en una publicación de Li
 
 Esta página es un **resumen nuestro**: qué es cada uno, para qué ronda de este sitio sirve y en qué momento de la preparación conviene usarlo (al empezar, mientras practicás las rondas o cuando ya tengas un proyecto). No copiamos el contenido de esos repositorios; si hay alguna cita, es corta.
 
-> [!WARNING]
-> La publicación dice que los avisos de FDE «subieron más de 1.000% este año», **sin decir de dónde sale el número**. Es una afirmación del autor, no un dato que hayamos podido comprobar. No lo uses en una entrevista como si fuera un número verificado.
-
 Los ordenamos por prioridad:
 
 - **Imprescindible:** se usa directamente en la práctica de una ronda de este sitio.

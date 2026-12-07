@@ -119,4 +119,4 @@ Videos que ayudan con esta consigna:
 
 ---
 
-[← Anterior: Búsqueda semántica](06-busqueda-semantica-amazon.md) · [Siguiente → Ship X con nuestros modelos](09-ship-x-con-nuestros-modelos.md)
+[← Anterior: Búsqueda semántica](06-busqueda-semantica-amazon.md) · [Siguiente → Costo de un sistema con modelos](13-costo-workload-llm.md)
