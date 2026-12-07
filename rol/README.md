@@ -23,39 +23,41 @@ Si cada FDE construye todo desde cero para cada cliente, la empresa no tiene una
 
 ## Las distintas formas de ser FDE
 
-El título es el mismo, pero el trabajo cambia mucho según la empresa. Estos cuatro perfiles son una forma de ordenarlo (no es una clasificación oficial, y muchos puestos mezclan dos):
+El título es el mismo, pero el trabajo cambia mucho según la empresa. Ninguna fuente del sitio propone una clasificación oficial. Estos cuatro perfiles son una forma de ordenar lo que cuentan los [loops por empresa](../entrevistas/loops-por-empresa.md) y los [videos sobre el rol](../material/README.md#videos-sobre-el-rol), y muchos puestos mezclan dos. En cada perfil se aclara qué sale del material y qué es lectura nuestra.
+
+Los cuatro salen de cruzar dos preguntas que ya están en el material:
+
+- **¿Cuánto es código y cuánto es cliente?** Es una de las preguntas para el entrevistador de la guía de FDE Club. Separa los perfiles 1 y 2.
+- **¿*Deployed to whom*, a quién atendés?** Es una de las tres preguntas de Simon Allardice (Accenture). Separa los perfiles 3 y 4.
 
 ### 1. Más cerca del código
 
-Pasa la mayor parte del tiempo construyendo: integraciones, pipelines de datos, agentes, código que entra en los sistemas del cliente. Es un ingeniero de software completo que además habla con el cliente.
+Pasa la mayor parte del tiempo construyendo: integraciones, agentes y código que entra en los sistemas del cliente. Es un ingeniero de software completo que además habla con el cliente. Es la definición de Kevin Bai: «a customer-facing software engineer».
 
-- **Dónde aparece:** Palantir (FDSE), OpenAI, Google, Sierra (Agent Engineer).
-- **Señales en el aviso:** «build», «production», lenguajes y stack concretos, take-home técnico.
-- **Rondas que más pesan:** [DSA / live coding](../practica/dsa/README.md), [system design](../practica/system-design/README.md), [debugging](../practica/debugging/README.md), [take-home](../practica/take-home/README.md).
+- **Qué muestra el material:** los loops de [Palantir](../entrevistas/loops-por-empresa.md#palantir-fdse), [Google](../entrevistas/loops-por-empresa.md#google-fde), [OpenAI](../entrevistas/loops-por-empresa.md#openai-fde), [Sierra](../entrevistas/loops-por-empresa.md#sierra-agent-engineer), [Scale AI](../entrevistas/loops-por-empresa.md#scale-ai), [Atlassian](../entrevistas/loops-por-empresa.md#atlassian) y [C3 AI](../entrevistas/loops-por-empresa.md#c3-ai-senior-fde) tienen coding, system design, debugging o take-home en casi todas las rondas. Scale AI, por ejemplo, pide el mismo listón que para SWE.
+- **Rondas que más pesan:** [DSA / live coding](../practica/dsa/README.md), [system design](../practica/system-design/README.md), [debugging](../practica/debugging/README.md) y [take-home](../practica/take-home/README.md).
 
 ### 2. Más cerca de ventas
 
-Acompaña la venta o el arranque de un cliente: demos, pilotos, descubrir casos de uso con la dirección de la empresa y proponer próximos pasos. Escribe código, pero menos y más orientado a mostrar valor rápido. A veces el puesto se llama *Deployment Strategist*, *Solutions Engineer* o *Pre-sales Engineer*.
+Acompaña la venta o el arranque de un cliente: conversaciones con la dirección, descubrir casos de uso, pilotos y próximos pasos. Escribe código, pero menos y más orientado a mostrar valor rápido.
 
-- **Dónde aparece:** Wonderful (Deployment Strategist), Salesforce (Agentforce FDE), startups de agentes que venden a empresas grandes.
-- **Señales en el aviso:** «stakeholders», «executive», «use cases», «ROI», «demos».
-- **Rondas que más pesan:** [case study](../practica/case-study/README.md), [cliente en inglés](../practica/cliente-en-ingles/README.md), [recruiter screening](../practica/recruiter-screening/README.md).
+- **Qué muestra el material:** en [Wonderful](../entrevistas/loops-por-empresa.md#wonderful), el puesto de *Deployment Strategist* se entrevista con una conversación simulada con la dirección de una empresa: guiarla, explorar casos de uso y proponer próximos pasos. Una variante suma una demo de producto. En [Salesforce](../entrevistas/loops-por-empresa.md#salesforce-agentforce-fde) hay código (Python y SQL fáciles), pero también preguntan cómo convencerías a un cliente y pesa conocer la plataforma que se vende.
+- **Lectura nuestra:** Salesforce mezcla este perfil con el anterior. Es el único caso con relatos además de Wonderful, así que hay poca evidencia para este perfil.
+- **Rondas que más pesan:** [case study](../practica/case-study/README.md), [cliente en inglés](../practica/cliente-en-ingles/README.md) y [recruiter screening](../practica/recruiter-screening/README.md).
 
 ### 3. Producto interno (clientes dentro de la misma empresa)
 
-Trabaja para equipos de su propia empresa: finanzas, operaciones, atención al cliente. Su «cliente» es otra área, y el objetivo es que adopte una herramienta o un agente (por ejemplo, un asistente para conciliar facturas). Se parece al trabajo de transformación digital, con más código y más responsabilidad sobre el resultado.
+Trabaja para áreas de su propia empresa, como finanzas, operaciones o atención al cliente. Su «cliente» es otra área, y el objetivo es que adopte una herramienta o un agente.
 
-- **Dónde aparece:** empresas grandes (bancos, retail, industria) que arman un equipo interno de IA aplicada.
-- **Señales en el aviso:** «internal teams», «business units», «adoption», «enable».
-- **Rondas que más pesan:** [case study](../practica/case-study/README.md), [decomposition interview](../practica/decomposition-interview/README.md), [behavioral](../practica/behavioral-star/README.md).
+- **Qué muestra el material:** nada directo. Ninguno de los loops relevados es de un FDE interno: todas son empresas que venden un producto. El perfil sale de la pregunta *Deployed to whom?* de Allardice, que dice que no todas las organizaciones llaman FDE a lo mismo.
+- **Lectura nuestra:** si un aviso describe esto, es probable que se parezca más a un equipo de transformación o de IA aplicada interna. Las rondas no las podemos afirmar. Lo más parecido para practicar es el [case study](../practica/case-study/README.md), porque igual vas a tener que descubrir qué necesita un área que no es técnica.
 
 ### 4. Producto externo (clientes de un proveedor)
 
-Es el perfil más conocido: trabajás en la empresa que vende la plataforma (un modelo, un agente, un software de datos) y la desplegás en los clientes que la compran. Viajás o te conectás con varias empresas distintas, y lo que aprendés en una vuelve al producto.
+Es el perfil más conocido y el que más aparece en el material: trabajás en la empresa que vende la plataforma (un modelo, un agente, un software de datos) y la desplegás en los clientes que la compran. Lo que aprendés en un cliente vuelve al producto.
 
-- **Dónde aparece:** Palantir, OpenAI, Anthropic, ElevenLabs, DevRev, HappyRobot.
-- **Señales en el aviso:** «customers», «deploy our platform», «travel», «feedback to product».
-- **Rondas que más pesan:** todas. Estos procesos suelen ser los más largos y mezclan código, diseño y caso de cliente.
+- **Qué muestra el material:** todos los loops relevados son de este tipo, de Palantir y OpenAI a [DevRev y HappyRobot](../entrevistas/loops-por-empresa.md#devrev-y-happyrobot-relatos-de-latam). Kevin Bai lo explica desde el lado del que vende: hace falta FDE cuando vendés algo muy técnico a un comprador que no lo es, y lo que se generaliza vuelve a la plataforma.
+- **Rondas que más pesan:** depende de si el puesto se inclina al perfil 1 o al 2. Estos procesos suelen ser los más largos y mezclan código, diseño y caso de cliente.
 
 > [!WARNING]
 > **Ojo con el FDE que no es FDE.** The Pragmatic Engineer (27/03/2026) cuenta el caso de un FDE que renunció a las 4 semanas porque el rol era de «IT services», sin desarrollo. En Argentina, un FDE contó en r/devsarg (08/2026) que su trabajo era de post-venta. Antes de aceptar, usá las preguntas de abajo.
@@ -64,7 +66,7 @@ Es el perfil más conocido: trabajás en la empresa que vende la plataforma (un 
 
 Tres preguntas para cualquier oferta (Simon Allardice, Accenture):
 
-1. **¿Deployed to whom?** ¿A qué cliente, interno o externo?
+1. **¿Deployed to whom?** ¿A quién atendés?
 2. **¿Forward of what?** ¿Qué producto llevás al cliente?
 3. **¿Accountable de qué?** ¿Qué resultado es tuyo?
 
@@ -87,7 +89,7 @@ Y cuatro para hacerle al entrevistador (guía de FDE Club, 11/2026):
 ## Para seguir
 
 - [Cómo son las entrevistas](../entrevistas/README.md): qué preguntan las empresas y por qué rechazan.
-- [Videos sobre el rol](../material/README.md#videos-sobre-fde): cinco charlas resumidas, de Anthropic a Google.
+- [Videos sobre el rol](../material/README.md#videos-sobre-el-rol): cinco charlas resumidas, de Anthropic a Google.
 - [Libro de O'Reilly](../material/libro-fde-oreilly/README.md): notas de los tres capítulos publicados.
 
 ---

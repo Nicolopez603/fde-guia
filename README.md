@@ -19,11 +19,11 @@ Este sitio explica **qué es el rol, cómo son sus entrevistas y cómo practicar
 ## Los cuatro perfiles de FDE, en una línea
 
 - **Más cerca del código:** construye integraciones y agentes en producción.
-- **Más cerca de ventas:** demos, pilotos y descubrir casos de uso con la dirección del cliente.
+- **Más cerca de ventas:** conversaciones con la dirección del cliente, casos de uso y pilotos.
 - **Producto interno:** despliega herramientas para otras áreas de su propia empresa.
 - **Producto externo:** despliega la plataforma de su empresa en los clientes que la compran.
 
-Cada uno, con ejemplos y qué rondas pesan más, en [Qué es un FDE](rol/README.md#las-distintas-formas-de-ser-fde).
+No es una clasificación oficial. Cada uno, con lo que muestran los relatos de entrevistas y qué es lectura nuestra, en [Qué es un FDE](rol/README.md#las-distintas-formas-de-ser-fde).
 
 ## Cómo se practica
 
