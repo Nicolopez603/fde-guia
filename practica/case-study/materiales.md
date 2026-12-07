@@ -14,7 +14,7 @@ Recursos para la ronda en la que te plantean el problema de un cliente, con poco
 ## Dentro de este sitio
 
 - **Videos sobre el rol:** el de [Tech With Tim](../../material/README.md#tech-with-tim) describe un caso ambiguo de 45 minutos, y el de [Accenture](../../material/README.md#accenture) da tres preguntas para no venderle al cliente una demo que después no funciona.
-- **Notas del libro de FDE de O'Reilly, capítulo 3:** explica cómo usar el documento de alcance del proyecto (el SOW, *statement of work*) como si fuera la especificación. Está en [discovery y scoping](../../material/libro-fde-oreilly/03-discovery-y-scoping.md).
+- **Notas del libro de FDE de O'Reilly, capítulo 3:** explica cómo usar el documento de alcance del proyecto (el SOW, *statement of work*) como si fuera la especificación. Está en [averiguar y recortar el alcance](../../material/libro-fde-oreilly/03-discovery-y-scoping.md).
 - **Ejercicio para practicarlo:** [un SOW de una página](ejercicios/nivel-3/11-sow-una-pagina.md). El caso es inventado.
 - **Preguntas que contaron los candidatos:** [banco de preguntas reales](../../entrevistas/preguntas-reales.md).
 - **Más repositorios externos, con cuándo conviene usar cada uno:** [recursos externos](../../material/recursos-externos.md).

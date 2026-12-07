@@ -27,7 +27,7 @@ Recursos para la ronda de diseño de sistemas. En FDE suele mezclar lo clásico 
 
 ## Dentro de este sitio
 
-- **Notas del libro de FDE de O'Reilly, capítulo 2:** las cuatro piezas de cualquier sistema con un modelo (el modelo, las acciones que puede hacer, el conocimiento que consulta y dónde corre) y cómo pensar el costo cuando la factura está a nombre del cliente. Está en [el deployment stack](../../material/libro-fde-oreilly/02-el-deployment-stack.md).
+- **Notas del libro de FDE de O'Reilly, capítulo 2:** las cuatro piezas de cualquier sistema con un modelo (el modelo, las acciones que puede hacer, el conocimiento que consulta y dónde corre) y cómo pensar el costo cuando la factura está a nombre del cliente. Está en [lo que corrés en el cliente](../../material/libro-fde-oreilly/02-el-deployment-stack.md).
 - **Ejercicio para practicarlo:** [calcular el costo de un uso de un modelo de lenguaje](ejercicios/nivel-3/13-costo-workload-llm.md). El caso es inventado.
 
 ## Para practicar en vivo
