@@ -2,49 +2,13 @@
 
 # Arreglar código existente usando IA y explicar la causa
 
-Práctica de debugging con herramientas de IA, a partir del relato de Eric Tech sobre una ronda de Google FDE.
+Práctica de encontrar y arreglar errores con ayuda de herramientas de IA, basada en el relato de Eric Tech (un creador de contenido) sobre una ronda de FDE en Google.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado.* Elegí un programa o un servicio chico (por ejemplo, uno que lee un formato de texto, o un agente que llama a una herramienta en un ciclo) y metele vos un error real. En el simulacro podés usar un asistente de IA. Lo que marca el relato es que la IA está permitida; aun así, tenés que entender el arreglo.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Google, video, relato propio, 08/10/2026. Eric Tech: [youtube.com/watch?v=D0eHUcbOpUk](https://www.youtube.com/watch?v=D0eHUcbOpUk). El loop de este repo: «Debugging con herramientas de IA. Según Eric Tech: te dan código existente y lo arreglás usando IA.» [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
-
-**Lo que reporta la fuente:** Te dan código existente y lo arreglás usando IA. No está el bug ni el lenguaje.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado.* Elegí un script o un servicio chico (por ejemplo un parser, o un agent loop que llama una tool) con un bug real que vos hayas introducido. En el simulacro podés usar un asistente de IA. El punto de la fuente es que la IA está permitida; igual tenés que entender el arreglo.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -54,58 +18,72 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds», verificado en los capítulos del video el 27/11/2026. Relato de las rondas de Google FDE. Este repo lo cita para el debugging con IA; el capítulo 08:49 cubre las rondas, no el minuto exacto del debug.
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow», verificado en los capítulos del video el 27/11/2026. Mock de coding con un ingeniero: igual tenés que entender el arreglo.
+Reproducí el error, usá IA si querés, llegá a un arreglo y explicá la causa de fondo como si después el entrevistador te sacara el asistente y te pidiera explicarlo solo.
 
-## 3. El pedido
+**Tiempo:** 30 a 45 minutos.
 
-Reproducí el fallo, usá IA si querés, llegá a un fix, y explicá la causa raíz como si el entrevistador te apagara el asistente después.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Un error que se pueda reproducir.
+- El arreglo más chico posible.
+- Una explicación en una frase.
+- Una prueba, o una forma de reproducirlo, que ahora pase.
 
-Un fallo reproducible; un fix mínimo; una explicación en una frase; un test o un repro que quede verde.
+**Límites:** 30 a 45 minutos con reloj. No pegues código secreto en el asistente. Si la IA inventa un arreglo que no funciona, la responsabilidad de lo que entregás es tuya.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-Timer 30–45 min. No pegues código secreto. Si la IA alucina un fix, vos sos dueño de lo que entregás.
+El relato es breve: código de otra persona e IA permitida. En FDE (y en este sitio) pesa que expliques la causa, no solo que pegues el arreglo. Mirá la [plantilla](../../README.md).
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿Puedo usar cualquier modelo?
-- ¿Hay tests?
-- ¿El criterio es el fix, la explicación, o ambos?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿Puedo usar cualquier modelo de IA?** Algunas empresas solo permiten el propio, y conviene saberlo antes de empezar.
+- **¿Hay pruebas automáticas?** Son tu forma de comprobar que el arreglo funciona, con o sin IA.
+- **¿Me evalúan por el arreglo, por la explicación o por las dos cosas?** Te dice dónde poner el tiempo si no llegás a todo.
 
-El relato es breve: código ajeno + IA. En FDE (y en este repo) pesa explicar la causa, no solo pegar el parche. Ver [plantilla](../../README.md).
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- *Inventado:* el entrevistador pregunta «¿qué hubiera pasado en producción?» y «¿cómo lo vigilarías para enterarte si vuelve a pasar?».
+- La IA te sugiere reorganizar mucho código. ¿Aceptás?
 
-- *Inventado:* el entrevistador pregunta «¿qué hubiera pasado en producción?» y «¿cómo lo vigilarías?».
-- La IA sugiere un refactor grande. ¿Lo aceptás?
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-30–45 min.
+1. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Relato de las rondas de Google FDE. Este repo lo cita para el debugging con IA; el capítulo 08:49 cubre las rondas, no el minuto exacto del debug.
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Mock de coding con un ingeniero: igual tenés que entender el arreglo.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Pedile a la IA que proponga hipótesis, no el parche a ciegas.
-- Un test que falle antes y pase después te salva la explicación.
-- Si no entendés el fix, no lo entregues.
+- Pedile a la IA que te proponga posibles causas, no que te dé el arreglo a ciegas.
+- Una prueba que falle antes del arreglo y pase después te deja la explicación servida.
+- Si no entendés el arreglo, no lo entregues.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Repro.
-2. Hipótesis (con o sin IA).
-3. Fix mínimo + test.
-4. Causa raíz y un monitor.
+1. Reproducir el error.
+2. Posibles causas (con o sin IA).
+3. El arreglo mínimo y una prueba.
+4. La causa de fondo y cómo lo vigilarías.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Google, video, relato propio, 08/10/2026. Eric Tech: [youtube.com/watch?v=D0eHUcbOpUk](https://www.youtube.com/watch?v=D0eHUcbOpUk). El loop de este repo: «Debugging con herramientas de IA. Según Eric Tech: te dan código existente y lo arreglás usando IA.» [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** Te dan código existente y lo arreglás usando IA. No está el bug ni el lenguaje.
 
 </details>
 

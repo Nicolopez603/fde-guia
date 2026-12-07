@@ -2,52 +2,13 @@
 
 # Calentamiento: un CLI de 60–90 min con README y un test
 
-Mini take-home inventado para practicar el criterio de entrega: que corra, README, un test, sin secretos, no enviar algo que no compile. No es un take-home FDE.
+Un trabajo para hacer en casa (*take-home*) chico e inventado, para practicar lo que se espera de cualquier entrega: que funcione, que tenga un README (el archivo que explica cómo usarlo), al menos una prueba, nada de claves ni contraseñas, y nunca mandar algo que no arranca. No es un take-home real de FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Te ponés vos mismo una consigna chica, como si tuvieras que entregarla mañana.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
-
-**Fuente:** Calentamiento inventado. Criterios de [esta ronda](../../README.md) (calidad, README, que se pueda correr). El plazo de 4–16 h que algunas guías atribuyen a los take-homes no aplica acá: es un calentamiento de 60–90 min.
-
-**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-Te pedís a vos mismo un entregable chico, como si lo fueras a mandar mañana.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -58,64 +19,85 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment», verificado en los capítulos del video el 27/11/2026. Cómo leer un take-home y no sub-entregar el README. El video es de producto/técnico en general, no de este CLI.
-2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions», verificado en los capítulos del video el 27/11/2026. Vas a tener que defender lo que mandaste.
-
-## 3. El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
-Escribí un CLI (Python o TypeScript) `validate-config` que lea un JSON de configuración con `name` (str no vacío) y `retries` (int ≥ 0) y salga 0 si es válido, 1 si no, con un mensaje claro en stderr. Entregá:
+Escribí un programa de línea de comandos (un *CLI*, que se usa desde la terminal), en Python o TypeScript, llamado `validate-config`. Tiene que leer un archivo JSON de configuración con dos campos, `name` (un texto no vacío) y `retries` (un entero mayor o igual a 0). Si el archivo es válido, el programa termina con código 0; si no, termina con código 1 y muestra un mensaje claro en la salida de errores (*stderr*). Entregá:
 
-- README con cómo correrlo en una máquina limpia
-- un `.env.example` si hiciera falta (no hace falta una API key)
-- al menos dos tests (válido e inválido)
+- un README que explique cómo correrlo en una computadora recién instalada;
+- un archivo `.env.example` con las variables de configuración, si hicieran falta (para este ejercicio no hace falta ninguna clave de API);
+- al menos dos pruebas: una con un archivo válido y otra con uno inválido.
 
-## 4. Requisitos
+**Tiempo:** 60 a 90 minutos, más 10 minutos para revisar tu propia entrega preguntándote: «¿esto lo mandaría así?».
 
-Corre siguiendo el README; tests verdes; ningún secreto; manejo de archivo inexistente y JSON roto.
+## Qué tiene que incluir
 
-## 5. Restricciones
+- Que funcione siguiendo los pasos del README.
+- Que las pruebas pasen.
+- Ninguna clave ni contraseña en el código.
+- Que maneje bien un archivo que no existe y un JSON mal escrito.
 
-60–90 min. Stdlib o lo mínimo. Si no llega a «lindo», que corra.
+**Límites:** 60 a 90 minutos. Usá la biblioteca estándar o lo mínimo indispensable. Si no llega a quedar prolijo, que por lo menos funcione.
 
-## 6. Preguntas que deberías hacer
+> [!WARNING]
+> **Spoiler.** Si ya intentaste esta consigna, hay una [estructura de entrega modelo](../../ejemplos/01-estructura-entrega-mini-cli.md). Armá la tuya antes si vas a cronometrar las 60–90 min.
 
-- ¿El criterio es el CLI, o el empaquetado?
-- ¿Puedo usar pytest / un test runner que ya tenga?
+## Qué suelen evaluar
 
-## 7. Qué suele evaluar el entrevistador
+Los criterios de esta ronda: que funcione, que se entienda y que no esté roto. No es una rúbrica de ninguna empresa.
 
-Los criterios de la ronda: corre, se entiende, no está roto. No una rúbrica de empresa.
+## Para practicar más
 
-## 8. Giros y repreguntas
+### Preguntas que conviene hacer
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+- **¿Lo que importa es el programa, o también cómo se instala y se distribuye?** Si importa la instalación, tenés que dedicarle tiempo a que arranque en cualquier computadora, no solo en la tuya.
+- **¿Puedo usar pytest u otra herramienta de pruebas que ya conozca?** Usar una herramienta conocida te ahorra tiempo; conviene saber si está permitido.
 
-## 9. Tiempo
+### Qué te pueden cambiar o repreguntar
 
-60–90 min + 10 min de self-review (¿lo mandaría?).
+Si terminás antes, agregá un caso límite o una variante chica (por ejemplo, un campo opcional nuevo). No hace falta que sea un giro de una entrevista real.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Cómo leer un take-home y no sub-entregar el README. El video es de producto/técnico en general, no de este CLI.
+2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Vas a tener que defender lo que mandaste.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El README es el producto: un bloque de copy-paste que funciona.
-- Un test de JSON roto vale más que un flag decorativo.
-- Si el tiempo se acaba, recortá features, no los tests.
+- El README es el producto: tiene que tener un bloque de comandos que se pueda copiar, pegar y que funcione.
+- Una prueba con un JSON mal escrito vale más que una opción extra que nadie pidió.
+- Si se te acaba el tiempo, sacá funciones, no pruebas.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Firma del CLI. 2. Validación. 3. Tests. 4. README. 5. Self-review.
+1. Cómo se llama el programa y qué recibe.
+2. La validación.
+3. Las pruebas.
+4. El README.
+5. Tu propia revisión.
 
 </details>
 
-> [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay una [estructura de entrega modelo](../../ejemplos/01-estructura-entrega-mini-cli.md). Armá la tuya antes si vas a cronometrar las 60–90 min.
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
+
+**Fuente:** Calentamiento inventado. Criterios de [esta ronda](../../README.md) (calidad, README, que se pueda correr). El plazo de 4–16 h que algunas guías atribuyen a los take-homes no aplica acá: es un calentamiento de 60–90 min.
+
+**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+
+</details>
 
 ---
 

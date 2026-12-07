@@ -2,15 +2,14 @@
 
 # Práctica de entrevistas FDE
 
-Acá se **practica** cada tipo de ronda, no solo se lee. Cada carpeta tiene consignas (de básico a nivel entrevista), una plantilla, materiales, un log en `intentos/` y un ejemplo resuelto.
+Acá se **practica** cada tipo de ronda, no solo se lee. Cada ronda tiene:
 
-Los ejercicios con fuente de empresa son **resúmenes de relatos**, no el enunciado oficial. Los de LeetCode o NeetCode, y los calentamientos, están etiquetados como práctica general o inventados.
+- **Una guía**: qué evalúa, una plantilla para responder y el criterio para pasar de nivel.
+- **Ejercicios en cuatro niveles**, de básico a entrevista real (la escala es de este sitio, no de ninguna empresa).
+- **Un ejemplo resuelto** en la mayoría, marcado como spoiler: hacé el ejercicio antes de abrirlo.
+- **Materiales** para estudiar esa ronda.
 
-## Empezá acá
-
-1. **Pitch y un STAR.** [Tell me about yourself](recruiter-screening/ejercicios/nivel-1/02-tell-me-about-yourself.md) y [un STAR escrito, sin timer](behavioral-star/ejercicios/nivel-1/10-un-star-sin-timer.md).
-2. **Un case de 45 min.** Los primeros 10 minutos, solo preguntas. Empezá por [asignar mesas](case-study/ejercicios/nivel-1/09-asignar-mesas.md).
-3. **Seguí una ronda**, de nivel 1 a 4. El criterio «pasá al siguiente cuando…» está en cada carpeta.
+Si aparece una palabra en inglés que no conocés (screen, discovery, rollout…), está en el [glosario](../rol/glosario.md).
 
 ## Las 9 rondas
 
@@ -26,25 +25,30 @@ Los ejercicios con fuente de empresa son **resúmenes de relatos**, no el enunci
 | [Cliente en inglés](cliente-en-ingles/README.md) | Escuchar, reformular y dejar un próximo paso, en inglés | [«The app is slow»](cliente-en-ingles/ejercicios/nivel-1/07-restate-app-lenta.md) | [Diálogo modelo](cliente-en-ingles/ejemplos/) |
 | [Take-home](take-home/README.md) | Entregar un repo que se pueda correr, con README y tests | [Mini CLI](take-home/ejercicios/nivel-1/06-mini-cli.md) | [Estructura de entrega](take-home/ejemplos/) |
 
-Cada ronda tiene cuatro niveles (ruta de este repo, no una rúbrica de empresa). Los ejercicios viven en `ejercicios/nivel-N/`. Los ejemplos de **solución** (por ejemplo un diagrama de diseño) están solo en `ejemplos/`, con aviso de spoiler en la consigna.
-
 ## Orden sugerido
 
 No hace falta hacer las nueve rondas en paralelo. Un orden posible:
 
-1. Recruiter y behavioral (en español y después en inglés).
-2. Case study, dos por semana, con timer, grabados. Cuando ya tengas un par, sumá una [decomposition interview](decomposition-interview/README.md) (role-play compañero → cliente).
-3. Live coding en Python (formato + las 20 easy del curso, práctica general).
-4. System design de apps con LLM o agentes, debugging de código ajeno, y take-home corto si aparece. En paralelo, el [proyecto de evals](../portfolio/evals-atencion-al-cliente.md) (un benchmark público, medir, iterar).
+1. Recruiter y behavioral, en español y después en inglés.
+2. Case study, dos por semana, con timer y grabados. Cuando tengas un par, sumá una [decomposition interview](decomposition-interview/README.md).
+3. Live coding en Python, empezando por los problemas *easy* del [roadmap de NeetCode](https://neetcode.io/roadmap).
+4. System design de apps con LLM o agentes, debugging de código ajeno y un take-home corto. En paralelo, el [proyecto de evals](../portfolio/evals-atencion-al-cliente.md).
 5. Cliente en inglés, varias veces por semana, junto con las historias.
 
-Al final, el foco pasa a procesos completos (caso, coding, diseño, comportamiento y un cierre en inglés).
+Al final, practicá procesos completos (caso, código, diseño, comportamiento y un cierre en inglés). Si ya sabés a qué [perfil de FDE](../rol/README.md#las-distintas-formas-de-ser-fde) apuntás, priorizá las rondas que más pesan en ese perfil.
 
-## Fuentes de los niveles
+## Cómo leer las etiquetas
 
-La progresión se apoya en un recorrido de práctica de entrevistas (recruiter y behavioral primero; live coding easy; system design más adelante; challenges de 15 vs. 45 min), el [roadmap de NeetCode](https://neetcode.io/roadmap), el [System Design Primer](https://github.com/donnemartin/system-design-primer) y [Hello Interview](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction). 
-Registrá cada sesión en `intentos/` de la ronda. Si te vas a la solución sin preguntar, o te trabás en silencio, anotalo: es lo que las fuentes marcan como motivo de rechazo. Ver [`../entrevistas/por-que-rechazan.md`](../entrevistas/por-que-rechazan.md).
+- **Relato:** la consigna resume lo que contó un candidato. No es el enunciado oficial.
+- **Inventado:** armado para practicar, con empresas y números ficticios.
+- **Inspirado en…:** la idea sale de una entrevista pública, un artículo o un libro, pero el enunciado es propio.
+
+El detalle de dónde sale cada consigna está plegado al final de cada ejercicio, en «De dónde sale esta consigna».
+
+## Registrá tus intentos
+
+Usá la [plantilla de log](log-de-intentos.md) después de cada práctica. Si te vas a la solución sin preguntar o te trabás en silencio, anotalo: es lo que más se repite como [motivo de rechazo](../entrevistas/por-que-rechazan.md).
 
 ---
 
-[← Entrevistas](../entrevistas/README.md) · [Recruiter screening →](recruiter-screening/README.md)
+[← Cómo son las entrevistas](../entrevistas/README.md) · [Recruiter screening →](recruiter-screening/README.md)

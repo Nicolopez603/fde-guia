@@ -2,102 +2,80 @@
 
 # Un momento en que estuviste equivocado o tuviste que ser humilde
 
-Práctica STAR de una pregunta que esta ronda atribuye a Palantir (02/2026). El banco no transcribe un texto oficial; las frases entre comillas salen del README de esta ronda.
+«Contame una vez que te equivocaste o tuviste que ser humilde.» Es un tema que aparece en relatos de Palantir (02/2026). No hay un texto oficial de la pregunta; esta es una forma de practicarla.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+En Palantir, cada ronda técnica dedica 10 a 15 minutos a preguntas de comportamiento. En una de esas te preguntan por una vez que te equivocaste o tuviste que reconocer que el otro tenía razón.
 
-## En esta página
+## Qué tenés que hacer
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
+Contá una historia con el formato STAR en 2 o 3 minutos, primero en español y después en inglés. El Resultado no puede ser «y desde entonces nunca me equivoco». No uses números que no puedas respaldar.
 
-## 1. Fuente y etiqueta
+**Tiempo:** 10 minutos para escribir la historia y 2 a 3 minutos para contarla.
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+## Qué tiene que incluir
 
-**Fuente:** Palantir, 02/2026, según [`../README.md`](../../README.md): «a time you were wrong, humble, disagreed». El loop de Palantir: behavioral metido en cada ronda técnica (~15–20 min). Fuentes del loop: relatos 12/02/2026 y 15/03/2026 en r/InterviewCoderHQ, entre otros, en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+- Un error real, o una vez que alguien te corrigió.
+- Qué hiciste vos (no «el equipo» en general).
+- Qué cambió después.
+- Si querés, qué harías distinto hoy.
 
-**Lo que reporta la fuente:** El tema (equivocado / humilde / disagreed) como está resumido en esta ronda. No hay un enunciado oficial de Palantir en el banco.
+**Límites:** 2 a 3 minutos. Si no tenés un número firme, contá el resultado con palabras. No inventes una historia con datos internos de un cliente.
 
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
+## Qué suelen evaluar
 
-> [!WARNING]
-> Usá una situación real tuya (un proyecto, un incidente, un equipo), **sin datos de terceros** y sin cifras que no puedas respaldar. Si no tenés un número firme, contá el resultado sin cifra.
+En Palantir las preguntas de comportamiento aparecen en todas las rondas técnicas (ver [cómo entrevista Palantir](../../../../entrevistas/por-empresa.md#palantir-fdse)). Buscan historias concretas, en primera persona. Palantir no publica una rúbrica.
 
-## 2. Contexto del cliente
+## Para practicar más
 
-Una ronda técnica de Palantir (o un simulacro) se corta 10–15 min para behavioral. Te preguntan por una vez que te equivocaste o tuviste que ser humilde.
+### Preguntas que conviene hacer
 
-## Para entender la consigna
+- **¿Sirve un error técnico o tiene que ser con un cliente?** Si te dejan elegir, un error con un cliente muestra más del trabajo de FDE; si no tenés uno, un error técnico bien contado también funciona.
+- **¿Puede ser con un equipo de tu propia empresa?** Sí: lo importante es que se vea qué aprendiste.
 
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
+### Qué te pueden cambiar o repreguntar
 
-### Videos
+- «What would you do differently now?» (¿qué harías distinto hoy?).
+- «How did the other person take it?» (¿cómo lo tomó la otra persona?).
 
-1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice», verificado en los capítulos del video el 27/11/2026. Qué se evalúa en un behavioral FDE, útil para una historia de error / humildad.
-2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación», verificado en los capítulos del video el 27/11/2026. Estructura STAR en español, para no perder el Resultado.
+## Para profundizar
 
-## 3. El pedido
+Videos que ayudan con esta consigna:
 
-Contá una historia en STAR, 2–3 min, en español y después en inglés. El Resultado no puede ser «y por eso nunca me equivoco». Sin métricas en disputa.
-
-## 4. Requisitos
-
-Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); qué cambió; opcional, qué harías distinto. Nada de PII.
-
-## 5. Restricciones
-
-2–3 min. Si la métrica no es firme, usá el resultado cualitativo. No inventes una historia de un cliente con datos internos.
-
-## 6. Preguntas que deberías hacer
-
-- ¿Buscan un error técnico, uno con un cliente, o da igual?
-- ¿Puedo usar un ejemplo de un equipo interno?
-
-## 7. Qué suele evaluar el entrevistador
-
-En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Historias concretas, en primera persona. No invento rúbrica de Palantir.
-
-## 8. Giros y repreguntas
-
-- «What would you do differently now?»
-- «How did the other person take it?»
-
-## 9. Tiempo
-
-2–3 min hablados + 10 min para escribir el STAR antes.
+1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en un behavioral FDE, útil para una historia de error / humildad.
+2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Estructura STAR en español, para no perder el Resultado.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Elegí un caso donde *vos* estabas equivocado, no «el cliente no entendía».
-- A: qué te hizo cambiar de opinión, no solo el final feliz.
+- Elegí un caso donde *vos* estabas equivocado, no uno donde «el cliente no entendía».
+- En la Acción, contá qué te hizo cambiar de opinión, no solo el final feliz.
 - No uses números que no puedas respaldar.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-S: contexto en una frase.
-T: qué te pedían.
-A: el error, cómo te lo señalaron, qué hiciste.
-R: qué cambió, y una línea de aprendizaje.
+- Situación: el contexto en una frase.
+- Tarea: qué te pedían.
+- Acción: el error, cómo te lo hicieron notar y qué hiciste.
+- Resultado: qué cambió y qué aprendiste, en una línea.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Palantir, 02/2026, según [`../README.md`](../../README.md): «a time you were wrong, humble, disagreed». El loop de Palantir: behavioral metido en cada ronda técnica (~15–20 min). Fuentes del loop: relatos 12/02/2026 y 15/03/2026 en r/InterviewCoderHQ, entre otros, en [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** El tema (equivocado / humilde / disagreed) como está resumido en esta ronda. No hay un enunciado oficial de Palantir en el banco.
+
+> [!WARNING]
+> Usá una situación real tuya (un proyecto, un incidente, un equipo), **sin datos de terceros** y sin cifras que no puedas respaldar. Si no tenés un número firme, contá el resultado sin cifra.
 
 </details>
 

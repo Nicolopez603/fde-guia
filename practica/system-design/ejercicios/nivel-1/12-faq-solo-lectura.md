@@ -2,52 +2,13 @@
 
 # Calentamiento: un FAQ con RAG de solo lectura (20–25 min)
 
-Puente inventado entre un diseño clásico y el mundo FDE: un bot que **solo lee** un corpus y cita la fuente. Sin tools de escritura. No es un relato de una empresa.
+Un ejercicio inventado que sirve de puente entre un diseño clásico y el mundo FDE: un bot que **solo lee** un conjunto de documentos y siempre dice de dónde sacó la respuesta. No puede escribir ni modificar nada en otros sistemas. No es el relato de ninguna empresa.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Tenés entre 20 y 25 minutos. Un área de la misma empresa (un «cliente» interno, inventado) quiere un bot que responda preguntas frecuentes sobre un manual de 200 páginas.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
-
-**Fuente:** Calentamiento inventado de esta ronda. La idea de «no escribir en el core el día uno» aparece en la [plantilla](../../README.md) y en los casos de fraude/conciliación; acá se practica en chiquito. Intro a system design de apps con LLM, que suele aparecer más adelante en un recorrido de system design.
-
-**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-20–25 min. Un «cliente» interno quiere un bot de FAQ para un manual de 200 páginas. No es un cliente real.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -58,55 +19,77 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=47s)** (EN, ~11 min). DataInterview. Empieza en 00:47 (`t=47s`), capítulo «What RAG is», verificado en los capítulos del video el 27/11/2026. Qué es un RAG y un caso de asistente sobre documentación, cercano a un FAQ de solo lectura.
-2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation», verificado en los capítulos del video el 27/11/2026. Follow-up de evaluación, útil para el eval informal de esta consigna.
+Diseñá un sistema que responda preguntas sobre un conjunto de documentos que no cambia, que muestre el pasaje del manual de donde sacó la respuesta y que diga «no sé» cuando la respuesta no está en el manual. Solo lee: no toca ningún otro sistema. Definí también una forma simple de medir si funciona (por ejemplo, 10 preguntas con su respuesta correcta) y qué pasa cuando el bot no puede responder (derivar a una persona).
+
+**Tiempo:** 20 a 25 minutos.
+
+## Qué tiene que incluir
+
+- Cómo se carga el manual al sistema.
+- Cómo se buscan los pasajes que sirven para cada pregunta (*retrieval*).
+- Cómo se genera la respuesta y cómo se cita el pasaje.
+- Cuándo el bot prefiere no responder.
+- Una evaluación chica.
+- La garantía de que el bot no escribe en ningún sistema.
+
+**Límites:** 20 a 25 minutos, con un manual que no cambia. No inventes números como «95% de precisión».
+
+## Qué suelen evaluar
+
+Si te animás a recortar el alcance a un bot que solo lee, y si mencionás cómo lo vas a evaluar y cuándo debe abstenerse. No buscan un sistema con ocho agentes coordinados.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **¿Quién mantiene el manual y cada cuánto cambia?** Si cambia seguido, tenés que pensar cómo se actualiza lo que el bot sabe.
+- **¿Qué es peor para ustedes: que el bot diga «no sé» o que invente una respuesta?** Casi siempre es peor inventar, y eso justifica que el bot se abstenga cuando duda.
+- **¿El manual tiene datos sensibles?** Si los tiene, hay que pensar quién puede hacerle preguntas al bot y qué puede ver cada uno.
+
+### Qué te pueden cambiar o repreguntar
+
+Si terminás antes, agregá un caso difícil o una pregunta de seguimiento chica (por ejemplo, dos partes del manual que se contradicen). No hace falta que sea un giro de una entrevista real.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=47s)** (EN, ~11 min). DataInterview. Empieza en 00:47 (`t=47s`), capítulo «What RAG is». Qué es un RAG y un caso de asistente sobre documentación, cercano a un FAQ de solo lectura.
+2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation». Follow-up de evaluación, útil para el eval informal de esta consigna.
 3. **[System design meta - Preview de system design](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Preview en español de cómo se evalúa una ronda de system design (~3 min, sin capítulos).
-
-## 3. El pedido
-
-Diseñá un sistema que responda preguntas sobre un corpus estático, cite el pasaje, y diga «no sé» si no está en el manual. Solo lectura. Definí un eval informal (10 preguntas) y un fallback humano.
-
-## 4. Requisitos
-
-Ingesta, retrieval, generación, citas, abstenerse, un eval chico, sin escritura en ningún sistema de atrás.
-
-## 5. Restricciones
-
-20–25 min. Corpus estático. Sin números inventados de «95% de precisión».
-
-## 6. Preguntas que deberías hacer
-
-- ¿Quién mantiene el manual?
-- ¿Qué es peor, un no-sé o una invención?
-- ¿Hay datos sensibles en el corpus?
-
-## 7. Qué suele evaluar el entrevistador
-
-Si recortás a read-only y nombrás eval + abstención. No un orquestador de 8 agentes.
-
-## 8. Giros y repreguntas
-
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
-
-## 9. Tiempo
-
-20–25 min.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Chunks + embeddings + top-k + un prompt que obliga a citar.
-- Un «no encounter» cuando el score es bajo.
-- Un canal de escalamiento a un humano.
+- Partir el manual en fragmentos (*chunks*), convertir cada uno en un vector que representa su significado (*embedding*), buscar los fragmentos más parecidos a la pregunta (*top-k*) y usar una instrucción que obligue al modelo a citar.
+- Si los fragmentos encontrados se parecen poco a la pregunta, responder «no sé».
+- Un canal para derivar la pregunta a una persona.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Job-to-be-done. 2. Flujo read-only. 3. Eval de 10 preguntas. 4. Fallback.
+1. Para qué lo quieren usar de verdad (qué problema le resuelve al empleado).
+2. El recorrido de una pregunta, solo con lectura.
+3. La evaluación con 10 preguntas.
+4. Qué pasa cuando el bot no sabe.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
+
+**Fuente:** Calentamiento inventado de esta ronda. La idea de «no escribir en el core el día uno» aparece en la [plantilla](../../README.md) y en los casos de fraude/conciliación; acá se practica en chiquito. Intro a system design de apps con LLM, que suele aparecer más adelante en un recorrido de system design.
+
+**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

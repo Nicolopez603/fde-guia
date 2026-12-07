@@ -2,71 +2,19 @@
 
 # Asignar canchas de tenis a reservas superpuestas, mínima cantidad de canchas
 
-Práctica de scheduling de intervalos reportado en Atlassian FDE (18/11/2026). El enunciado de abajo es reconstruido; no es el texto de LeetCode ni el oficial de Atlassian.
+Práctica de un problema de reservas con horarios superpuestos (*scheduling de intervalos*), reportado en una entrevista de FDE en Atlassian el 18 de noviembre de 2026. El enunciado de abajo es una reconstrucción: no es el texto de LeetCode ni el oficial de Atlassian.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Es una entrevista de programación en vivo sobre intervalos de tiempo, de unos 30 a 40 minutos. Te pueden pedir solo la cantidad mínima de canchas, o también a qué cancha va cada reserva.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). Banco: «Asignar canchas de tenis a reservas superpuestas usando la menor cantidad de canchas.» El loop: DSA, scheduling de intervalos. Se *parece* a «Minimum Number of Meeting Rooms»; **no uses el enunciado de LeetCode como si fuera el de Atlassian**.
-
-**Lo que reporta la fuente:** Asignar canchas a reservas superpuestas, mínima cantidad de canchas. No hay la firma ni los ejemplos oficiales.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
-
-## 2. Contexto del cliente
-
-Live coding de intervalos, ~30–40 min. Puede ser solo el número mínimo, o también la asignación de cada reserva a una cancha.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  B["Reservas: 0-60, 30-90, 60-120"] --> N["La del medio se solapa con ambas"]
-  N --> O["Mínimo 2 canchas\n(0-60 y 60-120 pueden compartir)"]
-
-```
-
-### Videos
-
-1. **[Meeting Rooms II - Leetcode 253 - Python](https://www.youtube.com/watch?v=FdzJmTCVyJU&t=125s)** (EN, ~12 min). NeetCode. Empieza en 02:05 (`t=125s`), capítulo «Drawing Explanation», verificado en los capítulos del video el 27/11/2026. Meeting Rooms II: mínima cantidad de salas para intervalos que se solapan. Es el mismo tipo; el enunciado de LeetCode no es el de Atlassian.
-
-## 3. El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Dada una lista de reservas `bookings`, cada una `[start, end)` en minutos desde las 00:00 (enteros, `start < end`), devolvé el mínimo número de canchas para que ninguna cancha tenga dos reservas que se solapen. Dos reservas se solapan si se intersectan en un intervalo de tiempo positivo; si una termina exactamente cuando empieza la otra, **no** se solapan (se puede reusar la cancha).
+Recibís una lista de reservas `bookings`. Cada reserva es un par `[start, end)`: el minuto en que empieza y el minuto en que termina, contados desde las 00:00 (números enteros, con `start < end`). Devolvé la cantidad mínima de canchas necesarias para que ninguna cancha tenga dos reservas al mismo tiempo. Dos reservas se superponen si comparten algún rato; si una termina justo cuando empieza la otra, **no** se superponen y pueden usar la misma cancha.
 
-Variante (preguntá si la quieren): además, devolvé una asignación `court_id` por reserva.
+Variante (preguntá si la quieren): además, devolvé a qué cancha (`court_id`) va cada reserva.
 
 **Ejemplos (inventados):**
 
@@ -82,55 +30,85 @@ bookings = []
 Output: 0
 ```
 
-## 4. Requisitos
+### Un ejemplo (no es la solución)
 
-El número mínimo correcto en los ejemplos y en un caso de total overlap. Si pedís asignación, que sea consistente con ese número.
+```mermaid
+flowchart TB
+  B["Reservas: 0-60, 30-90, 60-120"] --> N["La del medio se solapa con ambas"]
+  N --> O["Mínimo 2 canchas\n(0-60 y 60-120 pueden compartir)"]
 
-## 5. Restricciones
+```
 
-**Constraints inventados:**
+**Tiempo:** 30 a 40 minutos.
 
-- `0 <= n <= 10^5` reservas
-- `0 <= start < end <= 24*60` (o un rango mayor, preguntá)
-- Timer: 30–40 min.
+## Qué tiene que incluir
 
-O(n log n) es el objetivo si n es grande.
+- La cantidad mínima correcta en los ejemplos y en un caso donde todas las reservas se superponen.
+- Si te piden la variante, que la asignación de canchas sea coherente con esa cantidad.
 
-## 6. Preguntas que deberías hacer
+**Límites:**
 
-- ¿El extremo es inclusivo?
-- ¿Solo el número, o también qué reserva va a qué cancha?
-- ¿Las reservas ya vienen ordenadas?
+**Restricciones inventadas:**
 
-## 7. Qué suele evaluar el entrevistador
+- Entre 0 y 100.000 reservas.
+- Los horarios van de 0 a 1.440 minutos (un día), o un rango mayor: preguntalo.
+- Tomate 30 a 40 minutos con reloj.
 
-Tema de intervalos, según el relato. Pesan el modelo (sweep line o sort + min-heap) y el caso «termina cuando empieza la otra». [Plantilla](../../README.md).
+Si hay muchas reservas, el objetivo es O(n log n): ordenar y recorrer una vez.
 
-## 8. Giros y repreguntas
+## Qué suelen evaluar
 
-- Asignar también el id de cancha.
+Según el relato, el tema son los intervalos. Pesan cómo lo modelás (recorrer la línea de tiempo marcando inicios y finales, o ordenar y usar una cola de prioridad) y que resuelvas bien el caso «una termina justo cuando empieza la otra». Mirá la [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **Si una reserva termina a las 10:00 y otra empieza a las 10:00, ¿se superponen?** Es el caso límite que más errores produce, y la respuesta cambia el resultado.
+- **¿Querés solo la cantidad de canchas, o también qué reserva va a qué cancha?** La segunda pide guardar más información mientras recorrés.
+- **¿Las reservas vienen ordenadas por horario?** Si ya vienen ordenadas, te ahorrás ordenar y la solución es más rápida.
+
+### Qué te pueden cambiar o repreguntar
+
+- Asignar también el número de cancha a cada reserva.
 - «¿Y si algunas canchas solo están disponibles a la mañana?»
 
-## 9. Tiempo
+## Para profundizar
 
-30–40 min.
+Videos que ayudan con esta consigna:
+
+1. **[Meeting Rooms II - Leetcode 253 - Python](https://www.youtube.com/watch?v=FdzJmTCVyJU&t=125s)** (EN, ~12 min). NeetCode. Empieza en 02:05 (`t=125s`), capítulo «Drawing Explanation». Meeting Rooms II: mínima cantidad de salas para intervalos que se solapan. Es el mismo tipo; el enunciado de LeetCode no es el de Atlassian.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- El mínimo es el máximo de overlaps concurrentes (sweep line).
-- Para asignar: un heap de «cancha libre a partir de end».
-- Sort por start; no reutilices si end > start de la nueva.
+- La cantidad mínima de canchas es la mayor cantidad de reservas que coinciden en un mismo momento. Se calcula recorriendo la línea de tiempo y sumando uno en cada inicio y restando uno en cada final.
+- Para asignar canchas: una cola de prioridad (*heap*) con las canchas ordenadas por el horario en que se liberan.
+- Ordená por horario de inicio, y reusá una cancha solo si se liberó antes o justo cuando empieza la reserva nueva.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Ejemplo a mano (timeline).
-2. Barrido o heap.
-3. Complejidad O(n log n).
-4. Variante de asignación.
+1. Un ejemplo a mano, dibujando la línea de tiempo.
+2. Recorrido de la línea de tiempo o cola de prioridad.
+3. Complejidad: O(n log n).
+4. La variante con asignación de canchas.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Atlassian, relato propio, 18/11/2026, LeetCode Discuss: [leetcode.com/discuss/post/8617166/…](https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6/). Banco: «Asignar canchas de tenis a reservas superpuestas usando la menor cantidad de canchas.» El loop: DSA, scheduling de intervalos. Se *parece* a «Minimum Number of Meeting Rooms»; **no uses el enunciado de LeetCode como si fuera el de Atlassian**.
+
+**Lo que reporta la fuente:** Asignar canchas a reservas superpuestas, mínima cantidad de canchas. No hay la firma ni los ejemplos oficiales.
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

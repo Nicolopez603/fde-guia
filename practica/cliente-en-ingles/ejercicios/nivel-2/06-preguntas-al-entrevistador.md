@@ -2,49 +2,13 @@
 
 # Tres preguntas tuyas al cliente o al entrevistador, en inglés
 
-Práctica de cerrar una ronda con preguntas que no se responden con una búsqueda. La lista sale del FDE Club (11/2026), ya citada en este repo, no de un enunciado de una empresa.
+Práctica para cerrar una ronda con preguntas que no se responden buscando en internet. La lista sale del FDE Club (noviembre de 2026), que ya se cita en este sitio, no de una consigna de una empresa.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Estás terminando una ronda con un FDE, con quien sería tu jefe (el *hiring manager*) o con un «cliente» simulado. Te dicen: «Do you have any questions for me?» (¿tenés alguna pregunta para mí?). Tenés de 5 a 8 minutos, en inglés.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** FDE Club, 11/2026, según [preguntas para el entrevistador](../../../../entrevistas/README.md#preguntas-para-hacerle-vos-al-entrevistador). Esta ronda: qué se espera a 30/60/90 días; ratio código vs. cliente; cómo se mide el éxito del deploy.
-
-**Lo que reporta la fuente:** Preguntas recomendadas por el FDE Club, registradas en este repo. No son un examen de una empresa.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-Cierre de una ronda con un FDE, un hiring manager o un «cliente» simulado. Te dicen: «Do you have any questions for me?» Tenés 5–8 min en inglés.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 sequenceDiagram
@@ -57,58 +21,75 @@ sequenceDiagram
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation», verificado en los capítulos del video el 27/11/2026. Qué preguntar y cómo se prepara un loop FDE.
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=1280s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 21:20 (`t=1280s`), capítulo «Interviewing and preparation», verificado en los capítulos del video el 27/11/2026. Interviewing and preparation, incluyendo cómo se ve el proceso.
+Prepará **tres** preguntas en inglés y hacelas: qué se espera de vos a los 30, 60 y 90 días; cuánto tiempo del puesto es programar y cuánto es estar con el cliente; y cómo miden que una implementación en un cliente salió bien. Escuchá cada respuesta y hacé una repregunta sobre lo que te dijeron, en vez de leer una lista.
 
-## 3. El pedido
+**Tiempo:** 5 a 8 minutos. Grabate.
 
-Prepará y decí **tres** preguntas, en inglés, sobre 30/60/90, ratio código vs. cliente, y cómo se mide el éxito del deploy. Escuchá la respuesta y hacé una follow-up, no leas una lista.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Preguntas cuya respuesta no esté en la página web de la empresa.
+- Una repregunta por cada pregunta.
+- Un cierre agradeciendo y, si corresponde, preguntando cuál es el siguiente paso del proceso.
 
-Preguntas que no estén en la home de la empresa; una follow-up por pregunta; un cierre de agradecimiento y próximo paso si aplica.
+**Límites:** 5 a 8 minutos, en inglés. En una ronda con un «cliente» no preguntes por sueldo: eso se habla con quien recluta, y con cuidado. Tampoco preguntes algo que acabás de leer en su web.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-5–8 min. Inglés. Nada de compensación en una ronda de cliente (eso es con recruiter, y con cuidado). No preguntes lo que acabás de ver en la web.
+Si tus preguntas muestran que entendés el puesto. Una pregunta que se responde con Google no suma. Mirá la [guía de entrevistas](../../../../entrevistas/README.md).
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-(Estas *son* tus preguntas.) Variantes: What does success look like at 30/60/90 days? How is your week split between writing code and being with the customer? How do you measure that a deploy actually landed?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+En este ejercicio, estas *son* las preguntas que hacés. Algunas formas de decirlas:
 
-Si las preguntas muestran que entendés el rol. No preguntes lo que se busca en Google. Ver [entrevistas/README](../../../../entrevistas/README.md).
+- **«What does success look like at 30, 60 and 90 days?»** (¿Cómo se ve que me va bien a los 30, 60 y 90 días?) Te dice qué esperan de vos en concreto y si lo tienen pensado.
+- **«How is your week split between writing code and being with the customer?»** (¿Cómo se reparte tu semana entre programar y estar con el cliente?) El puesto de FDE varía mucho según la empresa, y esta respuesta te dice cuál de los perfiles es en realidad.
+- **«How do you measure that a deploy actually landed?»** (¿Cómo miden que una implementación realmente prendió en el cliente?) Muestra que te importa que el cliente use lo que se construye, no solo entregarlo.
 
-## 8. Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
-- La respuesta es vaga: «it depends». Pedí un ejemplo de un deploy reciente.
-- Te devuelven la pregunta: «What would *you* measure?»
+- La respuesta es vaga: «it depends» (depende). Pedí un ejemplo de una implementación reciente.
+- Te devuelven la pregunta: «What would *you* measure?» (¿y vos qué medirías?).
 
-## 9. Tiempo
+## Para profundizar
 
-5–8 min. Grabate.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué preguntar y cómo se prepara una entrevista real de FDE.
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=1280s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 21:20 (`t=1280s`), capítulo «Interviewing and preparation». Interviewing and preparation, incluyendo cómo se ve el proceso.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Una pregunta, escuchá, follow-up, después la otra.
-- Si ya contestaron una en la ronda, no la repitas: tené una reserva.
-- Evitá «so, what's the culture like?» como única carta.
+- Hacé una pregunta, escuchá, repreguntá, y recién después pasá a la siguiente.
+- Si una ya te la contestaron durante la ronda, no la repitas: tené una de reserva.
+- No uses «so, what's the culture like?» (¿cómo es la cultura?) como única pregunta: es demasiado general.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. 30/60/90 + follow-up.
-2. Ratio código/cliente + un ejemplo.
-3. Éxito del deploy + cómo se ve un mal landing.
+1. Los 30, 60 y 90 días, con una repregunta.
+2. El reparto entre código y cliente, con un ejemplo.
+3. Cómo miden que una implementación salió bien, y cómo se ve una que salió mal.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** FDE Club, 11/2026, según [preguntas para el entrevistador](../../../../entrevistas/README.md#preguntas-para-hacerle-vos-al-entrevistador). Esta ronda: qué se espera a 30/60/90 días; ratio código vs. cliente; cómo se mide el éxito del deploy.
+
+**Lo que reporta la fuente:** Preguntas recomendadas por el FDE Club, registradas en este repo. No son un examen de una empresa.
 
 </details>
 
 ---
 
-[← Anterior: Pitch Why FDE](03-pitch-why-fde.md) · [Siguiente → Typical day](05-typical-day-salesforce.md)
+[← Anterior: Presentación corta: por qué FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md) · [Siguiente → Typical day](../../../behavioral-star/ejercicios/nivel-2/08-typical-day-salesforce.md)

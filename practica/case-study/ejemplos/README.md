@@ -2,13 +2,9 @@
 
 # Ejemplos: case study
 
-Walkthrough resuelto, paso a paso, del **caso inventado de conciliación financiera** que está en [`entrevistas/casos-de-practica.md`](../../../entrevistas/casos-de-practica.md). Es un escenario genérico: nunca datos de un empleador.
+Walkthrough resuelto, paso a paso, del **caso inventado de conciliación financiera** cuyo enunciado está en [System design, nivel 4](../../system-design/ejercicios/nivel-4/10-conciliacion-finanzas.md). Es un escenario genérico: nunca datos de un empleador.
 
-## En esta página
-
-- [1. En esta carpeta](#1-en-esta-carpeta)
-
-## 1. En esta carpeta
+## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |

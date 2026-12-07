@@ -1,4 +1,4 @@
-[Material](../README.md) › [Libro FDE](README.md) › **Capítulo 3**
+[Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 3**
 
 # Capítulo 3 — Discovery y scoping
 

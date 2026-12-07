@@ -2,52 +2,31 @@
 
 # Cliente de una API con paginación y reintentos, y después extenderlo
 
-El mismo tema que el take-home, acá en live coding. Fuente: Anthropic, AgenticPrep, s/f. El enunciado de abajo es reconstruido.
+El mismo tema que el ejercicio para hacer en casa, pero acá en programación en vivo. Fuente: Anthropic, según AgenticPrep (una guía de preparación), sin fecha. El enunciado de abajo es una reconstrucción.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Es una entrevista de programación en vivo de 30 a 45 minutos, a veces con permiso para consultar documentación. Te dan una API que devuelve los resultados por páginas, o la simulás vos.
 
-## En esta página
+## Qué tenés que hacer
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
+**Enunciado reconstruido (inventado).**
 
-## 1. Fuente y etiqueta
+Una API `GET /items?cursor=...` devuelve un JSON así:
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+```
+{ "items": [ {"id": "a"}, {"id": "b"} ], "next_cursor": "abc" | null }
+```
 
-**Fuente:** Anthropic, AgenticPrep, sin fecha, banco: «Cliente de una API con paginación y reintentos que después extendés.» Take-home hermano: [`../../take-home/ejercicios/04-api-client-anthropic.md`](../../../take-home/ejercicios/nivel-2/04-api-client-anthropic.md). AgenticPrep no es un comunicado de Anthropic. Loop: [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
+El `next_cursor` es una marca que indica dónde empieza la página siguiente; cuando vale `null`, no hay más páginas. Programá una función `fetch_all()` que recorra todas las páginas y devuelva la lista completa de items.
 
-**Lo que reporta la fuente:** Armar el cliente de una API con paginación y reintentos, y después extenderlo. No está la API oficial.
+Si la API responde con un error pasajero, reintentá esperando cada vez un poco más (*backoff*), con un máximo de 3 reintentos. Los errores pasajeros son el `429` (demasiados pedidos) y los `5xx` (errores del servidor). Cualquier otro error `4xx` no se reintenta: lo devolvés hacia arriba.
 
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
+**Después (la parte de «extenderlo» que menciona la fuente; el detalle es inventado):** agregá un `limit` opcional, un filtro por algún campo o un tiempo máximo de espera por pedido, según lo que te pida el entrevistador.
 
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
+**Ejemplo (inventado):** la página 1 trae los items `[A,B]` y `next_cursor="x"`; la página 2 trae `[C]` y `next_cursor=null` → el resultado es `[A,B,C]`.
 
-## 2. Contexto del cliente
-
-Live coding 30–45 min, a veces a libro abierto. Te dan (o mockeás) una API paginada.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Ejemplo de entrada y salida (no es la solución)
+### Un ejemplo (no es la solución)
 
 ```mermaid
 flowchart LR
@@ -56,75 +35,78 @@ flowchart LR
 
 ```
 
-### Videos
+**Tiempo:** 30 a 45 minutos.
 
-1. **[API Design in System Design Interviews w/ Meta Staff Engineer](https://www.youtube.com/watch?v=DQ57zYedMdQ&t=1307s)** (EN, ~29 min). Hello Interview. Empieza en 21:47 (`t=1307s`), capítulo «Pagination & Security», verificado en los capítulos del video el 27/11/2026. Capítulo de paginación en el contexto de una entrevista de diseño de APIs.
-2. **[API Pagination - Offset and Cursor Pagination Explained - Backend Engineering](https://www.youtube.com/watch?v=mvlzhBgGS4s&t=836s)** (EN, ~26 min). Caleb Curry. Empieza en 13:56 (`t=836s`), capítulo «Cursor Based Pagination», verificado en los capítulos del video el 27/11/2026. Explica paginación por cursor frente a offset, que es el corazón de esta consigna.
+## Qué tiene que incluir
 
-## 3. El pedido
+- Recorrer páginas hasta que el cursor sea `null`.
+- No quedarse en un ciclo infinito si la API devuelve siempre el mismo cursor.
+- Reintentar solo los errores pasajeros.
+- Una extensión chica al final.
 
-**Enunciado reconstruido (inventado).**
+**Límites:**
 
-Una API `GET /items?cursor=...` devuelve JSON:
+**Restricciones inventadas:**
 
-```
-{ "items": [ {"id": "a"}, {"id": "b"} ], "next_cursor": "abc" | null }
-```
+- Hasta 10.000 items, en páginas de 100 como máximo.
+- Tomate 30 a 40 minutos con reloj, más 10 minutos para la extensión.
+- Podés simular las respuestas de la API; no hace falta conectarse a internet.
 
-Implementá `fetch_all()` que recorre todas las páginas y devuelve la lista de items. Reintentá con backoff un `429` o un `5xx` transitorio (máximo 3 reintentos). Un `4xx` distinto de `429` no se retría: propagá el error.
+## Qué suelen evaluar
 
-**Después (el «extenderlo» de la fuente, inventado en el detalle):** agregá un `limit` opcional, o un filtro por campo, o un timeout por request, según lo que pida el entrevistador.
+Lo que se busca es un cliente que se pueda usar de verdad, no una solución en una línea. Pesan cómo manejás los errores y que puedas agregar la extensión sin reescribir todo. Mirá la [plantilla](../../README.md).
 
-**Ejemplo (inventado):** página 1 con `next_cursor="x"` e items `[A,B]`; página 2 con `next_cursor=null` e items `[C]` → `[A,B,C]`.
+## Para practicar más
 
-## 4. Requisitos
+### Preguntas que conviene hacer
 
-Recorrer hasta cursor null; no loop infinito si el cursor no cambia; retries solo en transitorios; una extensión chica al final.
+- **¿La API pagina con un cursor o con un número de posición (*offset*)?** Cambia cómo pedís la página siguiente y qué pasa si los datos cambian mientras recorrés.
+- **Cuando la API responde 429, ¿manda un encabezado `Retry-After` que diga cuánto esperar?** Si lo manda, tenés que respetarlo en vez de usar tu propia espera.
+- **¿Puede repetirse un item entre una página y otra?** Si puede, vas a necesitar descartar duplicados por id.
 
-## 5. Restricciones
+### Qué te pueden cambiar o repreguntar
 
-**Constraints inventados:**
+- El cursor deja de avanzar: la API devuelve siempre el mismo.
+- La API responde con un error 503 (servicio no disponible) de vez en cuando.
+- Extensión: pedir varias páginas en paralelo. ¿Se puede hacer cuando cada página depende del cursor de la anterior?
 
-- Hasta 10^4 items, páginas de como máximo 100.
-- Timer: 30–40 min + 10 min de extensión.
-- Podés mockear el HTTP; no hace falta red.
+## Para profundizar
 
-## 6. Preguntas que deberías hacer
+Videos que ayudan con esta consigna:
 
-- ¿Cursor o offset?
-- ¿Retry-After?
-- ¿Items duplicados entre páginas?
-
-## 7. Qué suele evaluar el entrevistador
-
-El tema es un cliente usable, no un one-liner. Pesan errores y la extensión sin reescribir todo. [Plantilla](../../README.md).
-
-## 8. Giros y repreguntas
-
-- El cursor no avanza.
-- Un 503 intermitente.
-- Extensión: paginar en paralelo (¿se puede con cursor?).
-
-## 9. Tiempo
-
-30–45 min.
+1. **[API Design in System Design Interviews w/ Meta Staff Engineer](https://www.youtube.com/watch?v=DQ57zYedMdQ&t=1307s)** (EN, ~29 min). Hello Interview. Empieza en 21:47 (`t=1307s`), capítulo «Pagination & Security». Capítulo de paginación en el contexto de una entrevista de diseño de APIs.
+2. **[API Pagination - Offset and Cursor Pagination Explained - Backend Engineering](https://www.youtube.com/watch?v=mvlzhBgGS4s&t=836s)** (EN, ~26 min). Caleb Curry. Empieza en 13:56 (`t=836s`), capítulo «Cursor Based Pagination». Explica paginación por cursor frente a offset, que es el corazón de esta consigna.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Separá «una página» de «recorrer todo».
-- Guardá el cursor visto para cortar un loop.
-- 429 ≠ 400.
+- Separá «pedir una página» de «recorrer todas».
+- Guardá los cursores que ya viste para cortar si se repiten.
+- Un 429 no es lo mismo que un 400: el primero se reintenta, el segundo no.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Contrato de la API.
-2. fetch_all + retries.
-3. Bordes.
-4. Extensión mínima.
+1. Qué devuelve la API y cómo se pide cada página.
+2. `fetch_all` con los reintentos.
+3. Casos límite.
+4. Una extensión mínima.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Anthropic, AgenticPrep, sin fecha, banco: «Cliente de una API con paginación y reintentos que después extendés.» Take-home hermano: [`../../take-home/ejercicios/04-api-client-anthropic.md`](../../../take-home/ejercicios/nivel-2/04-api-client-anthropic.md). AgenticPrep no es un comunicado de Anthropic. Loop: [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** Armar el cliente de una API con paginación y reintentos, y después extenderlo. No está la API oficial.
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

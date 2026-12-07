@@ -2,54 +2,15 @@
 
 # «How would you ship x with our models»
 
-Práctica de product system design (45–60 min) a partir de un comentario anónimo y **sin verificar** que dice ser de un ex SA de OpenAI. Tratá el enunciado con esa reserva.
+Práctica de diseño de sistemas pensado como producto (45 a 60 minutos), basada en un comentario anónimo y **sin verificar** de alguien que dice haber trabajado como arquitecto de soluciones en OpenAI. Tomá la consigna con esa reserva.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado. El comentario no dice qué es X.*
 
-## En esta página
+Una aseguradora mediana (genérica) quiere un asistente para las personas que evalúan siniestros (los *ajustadores*): que, usando los modelos de la empresa que te entrevista (el comentario sugiere una empresa que hace modelos de IA), lea un reclamo, busque la póliza y proponga un borrador del siguiente paso. No es un aviso real ni un caso que se pueda atribuir a OpenAI.
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La frase entre comillas es lo que reporta la fuente; **X no está especificado** y la fuente misma está sin verificar.
-
-**Fuente:** comentario anónimo, supuesto ex SA de OpenAI, Reddit, 05/2026, **sin verificar**. [r/cscareerquestionsuk](https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/). Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
-
-**Lo que reporta la fuente:** product system design: «how would you ship x with our models». El mismo comentario habla de coding práctico (conectar APIs, tareas chicas de infra) y take-homes de 4 a 8 horas, nivel prototipo y con README claro. Eso no forma parte de esta consigna, solo da contexto del comentario.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista. Abajo se cita exactamente lo que sí está en la fuente. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para que puedas practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!WARNING]
-> Esta fuente es un comentario anónimo **sin verificar**. No la uses como prueba de que OpenAI pregunta exactamente esto. El «X» de abajo es un ejemplo inventado para que tengas algo concreto que diseñar.
-
-## 2. Contexto del cliente
-
-*Inventado. La fuente no da un X.*
-
-Una aseguradora mediana (genérica) quiere un copiloto para sus claims adjusters: que, con los modelos de «la empresa que te entrevista» (en el comentario, se sugiere un lab de modelos), lea un reclamo, recupere la póliza y proponga un borrador de siguiente paso. No es un aviso real ni un caso atribuible a OpenAI.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -60,77 +21,93 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent», verificado en los capítulos del video el 27/11/2026. Cuándo shipear un agente o un workflow, y con qué nivel de autonomía.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. Cómo estructurar un «how would you ship X» en 45 min.
-3. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation», verificado en los capítulos del video el 27/11/2026. Qué esperan de un FDE en la entrevista, más allá del diagrama.
+Respondé la pregunta del comentario: **cómo lanzarías X con «nuestros» modelos**. En este ejemplo, X es el asistente para siniestros. Si querés practicar con otra X (soporte, un extractor de datos de contratos, un agente que da turnos), cambiá el tema y anotalo en tu registro de práctica; no hagas de cuenta que esa X salió del comentario.
 
-## 3. El pedido
+Es una pregunta de diseño pensado como producto: no alcanza con un diagrama de cajas. Hablá de quién lo usa, de qué entra en la primera versión, de los riesgos, de cómo lo evaluás y de cómo llega a una prueba piloto.
 
-Respondé la pregunta de la fuente: **cómo shippearías X con «nuestros» modelos**. En este ejemplo, X = el copiloto de claims. Si querés practicar otra X (soporte, un extractor de contratos, un agente de turnos), cambiá el dominio y anotalo en el log; no finjas que esa X salió de la fuente.
+**Tiempo:** 45 a 60 minutos. Usá los primeros 8 a 10 minutos para definir X y qué entra en la primera versión.
 
-La pregunta es de *product* system design: no alcanza un diagrama de boxes. Hablá de usuario, recorte del MVP, riesgos, evals y cómo sale a un piloto.
+## Qué tiene que incluir
 
-## 4. Requisitos
+*Inventado para esta X.*
 
-*Inventados para este X.*
+**Lo que el sistema hace (requisitos funcionales):** cargar o conectar un reclamo y la póliza; proponer un resumen y el siguiente paso como borrador; citar el documento de donde sale cada dato; que el ajustador edite y envíe; y que el modelo nunca pague ni rechace un reclamo por su cuenta.
 
-Funcionales: subir o conectar un reclamo y la póliza; un borrador de resumen y de próximo paso; citas al documento; el adjuster edita y envía; el modelo no paga ni rechaza un reclamo solo.
+**Cómo se tiene que comportar (requisitos no funcionales):** no inventar una cláusula de la póliza; guardar registros y tener evaluaciones; arrancar con una prueba piloto sobre un solo tipo de reclamo; poder cambiar de modelo sin rediseñar todo.
 
-No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de reclamo; poder cambiar de modelo sin rediseñar todo.
-
-## 5. Restricciones
-
-*Inventadas.*
-
-- Datos: un set chico de reclamos de práctica, sin PII real.
-- Latencia: un borrador en menos de 30 s.
-- Compliance: datos de salud o financieros solo a alto nivel; residencia de datos si el entrevistador la pone sobre la mesa.
-- Presupuesto: un equipo de adjusters, no toda la compañía.
-
-## 6. Preguntas que deberías hacer
-
-- ¿Qué es X para ellos, si no te la dan? (en esta práctica ya está fijada; en una entrevista real, preguntá)
-- ¿Qué modelos «nuestros» podés usar y con qué límites (contexto, tools, fine-tune sí o no)?
-- ¿Cuál es el job-to-be-done y la métrica del piloto?
-- ¿Dónde está el dato hoy y quién declara que un borrador es aceptable?
-- ¿Qué no puede hacer el sistema el día uno?
-
-## 7. Qué suele evaluar el entrevistador
-
-Si la pregunta existiera en un loop, el comentario la encuadra como *product* system design: shippear, no solo «armar un agente». En este repo, eso se parece a last-mile + evals + un piloto. No hay rúbrica, y la fuente no está verificada.
-
-## 8. Giros y repreguntas
+**Límites:**
 
 *Inventados.*
 
-- El modelo de la empresa cambia de versión a mitad del piloto y empeora un tipo de reclamo. ¿Cómo lo ves y cómo frenás el rollout?
-- Legal no quiere que el documento salga a un provider externo. ¿Qué pedís (VPC, on-prem, un modelo más chico)?
-- El adjuster no usa la herramienta. ¿Cómo medís adopción, no solo accuracy?
+- Datos: un conjunto chico de reclamos de práctica, sin datos personales reales.
+- Tiempo de respuesta: un borrador en menos de 30 segundos.
+- Reglas: los datos de salud o financieros se tratan solo a grandes rasgos; si el entrevistador lo plantea, también en qué país tienen que quedar guardados los datos.
+- Alcance: un equipo de ajustadores, no toda la compañía.
 
-## 9. Tiempo
+## Qué suelen evaluar
 
-45–60 min. Los primeros 8–10 min, para fijar X y el recorte.
+Si esta pregunta existe en algún proceso, el comentario la presenta como diseño pensado como producto: lanzar algo que se use, no solo «armar un agente». En este sitio eso se parece a resolver los últimos detalles para que funcione en el cliente, evaluar y hacer una prueba piloto. No hay rúbrica, y la fuente no está verificada.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **¿Qué es X para ustedes?** En esta práctica ya está definida, pero en una entrevista real, si no te la dan, preguntala: diseñar sin saber qué se lanza es el error más común.
+- **¿Qué modelos «nuestros» puedo usar, y con qué límites?** Por ejemplo, cuánto texto entra en cada pedido, si pueden usar herramientas y si se pueden reentrenar con datos propios. Eso define qué es posible.
+- **¿Qué problema concreto le resuelve al ajustador, y cómo vamos a medir la prueba piloto?** Sin una métrica acordada, no hay forma de decir si salió bien.
+- **¿Dónde están hoy los datos, y quién decide que un borrador es aceptable?** Te dice con qué sistemas te tenés que conectar y quién aprueba la calidad.
+- **¿Qué no puede hacer el sistema el primer día?** Acordar los límites temprano evita sorpresas con el área legal o con los usuarios.
+
+### Qué te pueden cambiar o repreguntar
+
+*Inventados.*
+
+- La empresa saca una versión nueva del modelo en medio de la prueba piloto y funciona peor con un tipo de reclamo. ¿Cómo te das cuenta y cómo frenás el lanzamiento?
+- El área legal no quiere que los documentos salgan hacia un proveedor externo. ¿Qué pedís: una red privada en la nube, servidores propios o un modelo más chico que corra adentro?
+- Los ajustadores no usan la herramienta. ¿Cómo medís si la adoptan, no solo si acierta?
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo shipear un agente o un workflow, y con qué nivel de autonomía.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo estructurar un «how would you ship X» en 45 min.
+3. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué esperan de un FDE en la entrevista, más allá del diagrama.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Estructura: usuario → job → MVP → flujo → modelos y tools → evals → riesgos → piloto.
-- «With our models» es una constraint: mostrá que sabés usar un modelo dado (límites de contexto, tool use, dónde no alcanza) en vez de inventar uno mágico.
-- Evals antes de un write path. El primer ship es un borrador con cita, no la decisión final.
-- Un README mental: supuestos, lo que no entra, cómo lo revertís.
+- Un orden que funciona: usuario → problema que le resolvés → versión mínima → recorrido → modelos y herramientas → evaluación → riesgos → prueba piloto.
+- «Con nuestros modelos» es una restricción: mostrá que sabés trabajar con un modelo dado (cuánto texto acepta, cómo usa herramientas, dónde no alcanza) en vez de imaginar uno mágico.
+- Evaluá antes de dejar que el sistema modifique datos. Lo primero que se lanza es un borrador con citas, no la decisión final.
+- Tené en la cabeza un resumen del proyecto: qué supusiste, qué queda afuera y cómo volvés atrás si sale mal.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Fijar X, usuario y métrica del piloto.
-2. Flujo de lectura + borrador + humano; sin pago automático.
-3. Cómo entra «nuestro» modelo (RAG sobre póliza, tool de búsqueda, límites).
-4. Evals, monitoreo de una nueva versión, rollback.
-5. Plan de ship: 5 adjusters, un tipo de reclamo, una fecha de revisión.
+1. Definir X, el usuario y la métrica de la prueba piloto.
+2. Recorrido de lectura, borrador y revisión humana; sin pagos automáticos.
+3. Cómo se usa «nuestro» modelo: buscar en la póliza antes de responder, una herramienta de búsqueda y sus límites.
+4. Evaluación, cómo vigilás una versión nueva del modelo y cómo volvés a la anterior.
+5. Plan de lanzamiento: 5 ajustadores, un tipo de reclamo y una fecha para revisar los resultados.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La frase entre comillas es lo que reporta la fuente; **X no está especificado** y la fuente misma está sin verificar.
+
+**Fuente:** comentario anónimo, supuesto ex SA de OpenAI, Reddit, 05/2026, **sin verificar**. [r/cscareerquestionsuk](https://www.reddit.com/r/cscareerquestionsuk/comments/1tb3g2d/anyone_been_through_interviews_for_ai_fde/). Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+
+**Lo que reporta la fuente:** product system design: «how would you ship x with our models». El mismo comentario habla de coding práctico (conectar APIs, tareas chicas de infra) y take-homes de 4 a 8 horas, nivel prototipo y con README claro. Eso no forma parte de esta consigna, solo da contexto del comentario.
+
+> [!WARNING]
+> Esta fuente es un comentario anónimo **sin verificar**. No la uses como prueba de que OpenAI pregunta exactamente esto. El «X» de abajo es un ejemplo inventado para que tengas algo concreto que diseñar.
 
 </details>
 

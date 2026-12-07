@@ -2,49 +2,13 @@
 
 # Hospital: asignación de habitaciones
 
-Case / decomposition de 45 min a partir de un relato de Palantir: un hospital quiere optimizar la asignación de habitaciones; te cambian los requisitos en el medio.
+Un caso de 45 minutos a partir de un relato de Palantir: un hospital quiere organizar mejor qué paciente va a qué habitación, y en medio de la entrevista te cambian los requisitos.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado para practicar.* Un hospital general (genérico, no un cliente de Palantir) asigna las camas a mano. Hay distintos servicios (clínica, cirugía, terapia intensiva), pacientes con distinta urgencia (operaciones programadas y guardia) y médicos que solo atienden en ciertos pisos o turnos. La dirección quiere que la gente espere menos en la guardia y que haya menos camas reservadas que nadie usa.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Palantir, relato propio, 12/02/2026. Reddit r/InterviewCoderHQ (new grad): [reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/…](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/). El banco data el prompt en 02/2026. El loop de este repo: decomposition 45–60 min, problema vago (habitaciones de hospital o cadena de suministro), te cambian los requisitos a mitad de camino. Ver [banco](../../../../entrevistas/preguntas-reales.md) y [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
-
-**Lo que reporta la fuente:** Un hospital quiere optimizar la asignación de habitaciones según departamento, urgencia y disponibilidad de médicos. Te cambian los requisitos en el medio. No está el enunciado oficial ni los números del hospital.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado para practicar.* Un hospital general (genérico, no un cliente de Palantir) asigna camas a mano. Hay departamentos (clínica, cirugía, UTI), urgencia (electivo vs. guardia) y médicos que solo atienden en ciertos pisos o turnos. La dirección quiere menos espera en guardia y menos «camas bloqueadas» que no se usan.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -56,68 +20,89 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges», verificado en los capítulos del video el 27/11/2026. Cómo ajustar la propuesta cuando aparece un giro o un pushback.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard», verificado en los capítulos del video el 27/11/2026. FAQ de Hello Interview sobre interrupciones en una ronda de diseño.
-3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. Estructura para no tirar el modelo cuando cambia un requisito.
+Partí el problema en piezas (la *decomposition*): aclará cuál es el problema, qué datos hay, qué operaciones o pasos necesita el sistema, qué reglas no se pueden romper y cuál sería una primera versión. Casi sin escribir código.
 
-## 3. El pedido
+Guardá tiempo para el momento en que te cambien un requisito: eso sí aparece en el relato.
 
-Hacé la decomposition: aclará el problema, entidades, APIs o flujos, restricciones y un MVP. Casi sin código. Dejá tiempo para cuando te cambien un requisito (eso sí está en la fuente).
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar. Si podés, grabate.
 
-## 4. Requisitos
+## Qué tiene que incluir
 
-*Los ejes departamento / urgencia / médicos sí están en la fuente; el detalle es inventado.*
+*Que influyan el servicio, la urgencia y los médicos sí sale del relato; el resto del detalle es inventado.*
 
-Funcionales: asignar una habitación o cama a un paciente entrante; respetar departamento y, si aplica, el médico tratante; ver ocupación.
+**Lo que el sistema tiene que hacer:**
 
-No funcionales: no dejar a un paciente de UTI en una cama inadecuada; poder reasignar si cambia la urgencia; un humano de admisión confirma en el piloto (el hospital viejo no da escritura automática).
+- Asignar una cama a cada paciente que entra.
+- Respetar el servicio y, si corresponde, al médico que lo atiende.
+- Mostrar qué camas están ocupadas.
 
-## 5. Restricciones
+**Condiciones que tiene que cumplir:**
 
-*Inventadas.* Datos: un export o un sistema de camas con lag; no hay API de escritura al inicio. Latencia: una sugerencia en el momento de la admisión (segundos, no un batch de la noche). Compliance: datos de salud, solo a alto nivel, sin historiales reales. Presupuesto: un servicio o un piso en el piloto.
+- Un paciente de terapia intensiva nunca puede quedar en una cama que no corresponde.
+- Si cambia la urgencia, se tiene que poder reasignar.
+- En la prueba, una persona de admisión confirma cada asignación, porque el sistema viejo del hospital no permite que otro programa escriba en él.
 
-## 6. Preguntas que deberías hacer
+**Límites** (*inventados*): los datos salen de un archivo exportado o de un sistema de camas que se actualiza con retraso, y al principio no se puede escribir en él. La sugerencia tiene que aparecer en el momento de la admisión (en segundos, no en un proceso de la noche). Son datos de salud: trabajá solo a alto nivel, sin historias clínicas reales. Para la prueba, un servicio o un piso.
 
-- ¿Qué es una «asignación óptima» para ellos (espera, ocupación, no mover a alguien dos veces)?
-- ¿Quién asigna hoy y qué no se puede violar (aislamiento, sexo, UTI)?
-- ¿El sistema sugiere o escribe en el HIS?
-- ¿Qué pasa con las altas del mismo día y con las camas «sucias»?
-- ¿Hay traslados entre pisos?
+## Qué suelen evaluar
 
-## 7. Qué suele evaluar el entrevistador
+En los relatos de Palantir, esta ronda (45 a 60 minutos) pide modelar datos, operaciones, reglas y decisiones con sus costos y beneficios, casi sin código, y adaptarse cuando cambian los requisitos. Un candidato de Londres cree que lo rechazaron, entre otras cosas, por aclarar poco el problema. Ver la [guía de la ronda](../../README.md): los primeros 10 minutos, solo preguntas.
 
-En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, restricciones y trade-offs, casi sin código, y adaptarse cuando cambian requisitos. Un candidato de Londres atribuye un rechazo, entre otras cosas, a aclarar poco. Ver [plantilla de case study](../../README.md): 10 min solo para preguntar.
+## Para practicar más
 
-## 8. Giros y repreguntas
+### Preguntas que conviene hacer
 
-- **Giro que sí está en la fuente:** te cambian los requisitos a mitad de camino. Ejemplo de práctica (*el cambio concreto no está en la fuente*): ahora también hay que respetar aislamiento por infección, o IT no da escritura.
-- ¿Qué pasa si se llena la UTI?
+- **¿Qué es una «buena asignación» para ellos?** Puede ser menos espera, más camas usadas o no mover a un paciente dos veces. Sin saber esto no podés decidir nada.
+- **¿Quién asigna hoy y qué reglas no se pueden romper?** Por ejemplo, aislamiento por infecciones, separar por sexo o reservar camas de terapia intensiva.
+- **¿El sistema solo sugiere o también escribe en el sistema del hospital?** Escribir directo es mucho más riesgoso y suele requerir permisos que al principio no hay.
+- **¿Qué pasa con los pacientes que se van ese mismo día y con las camas que todavía no se limpiaron?** Son camas que parecen libres y no lo están.
+- **¿Hay traslados entre pisos?** Cambian cuántas camas tenés disponibles en cada momento.
+
+### Qué te pueden cambiar o repreguntar
+
+- **El cambio que sí aparece en el relato:** te cambian los requisitos a mitad de camino. Un ejemplo para practicar (*el cambio concreto no está en el relato*): ahora también hay que respetar el aislamiento por infección, o sistemas dice que no te va a dejar escribir en su sistema.
+- ¿Qué pasa si se llena terapia intensiva?
 - Un médico cambia de piso a mitad del día.
 
-## 9. Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.** Grabate si podés.
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Cómo ajustar la propuesta cuando aparece un giro o un pushback.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». FAQ de Hello Interview sobre interrupciones en una ronda de diseño.
+3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Estructura para no tirar el modelo cuando cambia un requisito.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Entidades: paciente, cama/habitación, departamento, médico, turno, estado de la cama.
-- El MVP puede ser una sugerencia de 2–3 camas con razones, no un asignador automático.
-- Cuando cambie el requisito, repetí el alcance en voz alta y qué se cae del MVP.
-- No saltes a una arquitectura de microservicios en el minuto 5.
+- Piezas del modelo: paciente, cama o habitación, servicio, médico, turno, estado de la cama.
+- La primera versión puede sugerir 2 o 3 camas con el motivo de cada una, sin asignar sola.
+- Cuando te cambien el requisito, repetí en voz alta qué vas a resolver y qué deja de entrar en la primera versión.
+- No te pongas a dibujar una arquitectura compleja en el minuto 5.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas y métrica.
-2. Entidades y qué no se toca.
-3. Flujo de admisión y casos borde (UTI, aislamiento, alta).
-4. MVP sin escritura en el HIS.
-5. Adaptar al giro; next step.
+1. Preguntas y cómo se va a medir el éxito.
+2. Piezas del modelo y qué no se puede tocar.
+3. El paso a paso de una admisión y los casos difíciles (terapia intensiva, aislamiento, altas).
+4. Primera versión, sin escribir en el sistema del hospital.
+5. Cómo adaptás todo al cambio de requisito, y el próximo paso.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Palantir, relato propio, 12/02/2026. Reddit r/InterviewCoderHQ (new grad): [reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/…](https://www.reddit.com/r/InterviewCoderHQ/comments/1r2iu0o/palantir_new_grad_software_engineer_interview/). El banco data el prompt en 02/2026. El loop de este repo: decomposition 45–60 min, problema vago (habitaciones de hospital o cadena de suministro), te cambian los requisitos a mitad de camino. Ver [banco](../../../../entrevistas/preguntas-reales.md) y [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** Un hospital quiere optimizar la asignación de habitaciones según departamento, urgencia y disponibilidad de médicos. Te cambian los requisitos en el medio. No está el enunciado oficial ni los números del hospital.
 
 </details>
 

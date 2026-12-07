@@ -1,53 +1,14 @@
 [fde](../../../../README.md) › [Práctica](../../../README.md) › [Cliente en inglés](../../README.md) › [Nivel 1 — Básico](../../README.md#nivel-1) › **07. Restate: la app está lenta**
 
-# Calentamiento: «the app is slow» — listen, restate, next step (5–8 min)
+# Calentamiento: «the app is slow» — listen, restate, próximo paso (5–8 min)
 
-Role-play inventado y corto para entrenar la plantilla en inglés, con un dolor vago de una frase. No es un loop FDE.
+Una práctica corta e inventada de actuar una conversación con un cliente (*role-play*) para entrenar la plantilla en inglés, a partir de una queja vaga de una sola frase. No sale de una entrevista real de FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado.* Una persona del lado del cliente con peso en el proyecto (un *stakeholder*) te dice, en inglés: «The app is slow, can you fix it?» (la aplicación anda lenta, ¿la podés arreglar?). Está un poco impaciente. Tenés de 5 a 8 minutos. Grabate.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
-
-**Fuente:** Calentamiento inventado. La [plantilla](../../README.md): listen → restate → options → next step. Primero en español si te trabás, después solo en inglés.
-
-**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-*Inventado.* Un stakeholder te dice, en inglés: «The app is slow, can you fix it?» Está un poco impaciente. 5–8 min. Grabate.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 sequenceDiagram
@@ -56,64 +17,86 @@ sequenceDiagram
   C->>V: The app is slow, can you fix it?
   V->>C: Preguntas (qué, para quién, desde cuándo, métrica)
   C->>V: Más contexto
-  V->>C: Restate + next step fechado
+  V->>C: Restate + próximo paso fechado
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How to Explain Technical Concepts to Non-Technical Stakeholders](https://www.youtube.com/watch?v=6Fx2dDs4qdU&t=21s)** (EN, ~5 min). Clear English Communication. Empieza en 00:21 (`t=21s`), capítulo «The 3-Step Method Explained», verificado en los capítulos del video el 27/11/2026. Cómo traducir un dolor técnico a un stakeholder, en inglés, con un método de 3 pasos. El oEmbed de YouTube no devolvió 200; confirmé título, canal, duración y capítulos con los metadatos públicos del video el 27/11/2026.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Preguntar antes de «arreglar» un problema vago.
+No ofrezcas una solución en el primer minuto. Preguntá qué quiere decir «lenta», para quién, desde cuándo y cómo lo miden. Después repetí con tus palabras lo que entendiste (en inglés, *restate*) y proponé un siguiente paso concreto, por ejemplo: «el viernes te traigo un análisis de las 3 pantallas más lentas». Todo en inglés.
 
-## 3. El pedido
+**Tiempo:** 5 a 8 minutos. Después, hacé una segunda toma solo en inglés.
 
-No ofrezcas una solución en el minuto uno. Preguntá qué es «slow», para quién, desde cuándo, cómo lo miden. Restate. Un next step (por ejemplo, un perfil de las 3 pantallas peores, el viernes). En inglés.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Un resumen de lo que entendiste, de 2 a 4 frases.
+- Un número que le pediste al cliente: por ejemplo, cuánto tarda la pantalla en el peor 5% de los casos (el *p95*), en qué pantalla o para qué usuario.
+- Un siguiente paso con responsable y fecha.
+- Nada de proponer rehacer toda la infraestructura.
 
-Un restate de 2–4 frases; una métrica pedida (p95, una pantalla, un usuario); un next step con dueño y fecha. Sin un rediseño de infra.
-
-## 5. Restricciones
-
-5–8 min. Inglés. Sin métricas inventadas de un cliente real.
-
-## 6. Preguntas que deberías hacer
-
-- What does slow mean, and on which screen?
-- When did it start?
-- How are you measuring it today?
-- Who is affected?
-
-## 7. Qué suele evaluar el entrevistador
-
-Si reformulás y cerrás, no si adivinás un índice de base de datos.
-
-## 8. Giros y repreguntas
-
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
-
-## 9. Tiempo
-
-5–8 min. Después, una segunda toma solo en inglés.
-
-<details>
-<summary>Pistas (no es la solución)</summary>
-
-- «If I understand correctly, checkout takes about 8 seconds for some users, and you noticed it last week. I’ll come back on Friday with a one-page profile of the three slowest screens.»
-- Si te falta una palabra, reformulá.
-
-</details>
-
-<details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
-
-1. Permiso para preguntar. 2. 4 preguntas. 3. Restate. 4. Next step.
-
-</details>
+**Límites:** 5 a 8 minutos, en inglés. No inventes números de un cliente real.
 
 > [!WARNING]
 > **Spoiler.** Si ya intentaste esta consigna, hay un [diálogo modelo](../../ejemplos/01-dialogo-app-lenta.md). Grabá una toma tuya antes.
 
+## Qué suelen evaluar
+
+Si reformulás lo que te dijeron y cerrás con un siguiente paso, no si adivinás qué índice de la base de datos falta.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+Las preguntas van en inglés, porque la conversación es en inglés.
+
+- **«What does slow mean, and on which screen?»** (¿Qué significa «lenta», y en qué pantalla?) «Lenta» puede ser una pantalla que tarda 3 segundos o una que no carga nunca; sin precisarlo, no sabés qué arreglar.
+- **«When did it start?»** (¿Desde cuándo pasa?) Si empezó hace poco, probablemente lo causó un cambio reciente, y eso acota muchísimo la búsqueda.
+- **«How are you measuring it today?»** (¿Cómo lo están midiendo hoy?) Te da un número para comparar y saber después si mejoró.
+- **«Who is affected?»** (¿A quién le pasa?) Si les pasa a todos es un problema del sistema; si les pasa a unos pocos, puede ser su red, su equipo o sus datos.
+
+### Qué te pueden cambiar o repreguntar
+
+Si terminás antes, agregá un caso difícil o una pregunta de seguimiento chica (por ejemplo, que el cliente no tenga ningún número). No hace falta que sea un giro de una entrevista real.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[How to Explain Technical Concepts to Non-Technical Stakeholders](https://www.youtube.com/watch?v=6Fx2dDs4qdU&t=21s)** (EN, ~5 min). Clear English Communication. Empieza en 00:21 (`t=21s`), capítulo «The 3-Step Method Explained». Cómo traducir un dolor técnico a un stakeholder, en inglés, con un método de 3 pasos. El oEmbed de YouTube no devolvió 200; confirmé título, canal, duración y capítulos con los metadatos públicos del video el 27/11/2026.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Preguntar antes de «arreglar» un problema vago.
+
+<details>
+<summary>Pistas (no es la solución)</summary>
+
+- Un ejemplo de cierre: «If I understand correctly, checkout takes about 8 seconds for some users, and you noticed it last week. I’ll come back on Friday with a one-page profile of the three slowest screens.» (Si entiendo bien, el pago tarda unos 8 segundos para algunos usuarios y lo notaron la semana pasada. El viernes vuelvo con una página que analiza las tres pantallas más lentas.)
+- Si te falta una palabra, decilo de otra manera en vez de quedarte callado.
+
+</details>
+
+<details>
+<summary>Un esquema posible (solo la estructura)</summary>
+
+1. Pedir permiso para hacer unas preguntas.
+2. Las 4 preguntas.
+3. Repetir con tus palabras lo que entendiste.
+4. El siguiente paso.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
+
+**Fuente:** Calentamiento inventado. La [plantilla](../../README.md): listen → restate → options → próximo paso. Primero en español si te trabás, después solo en inglés.
+
+**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
+
+</details>
+
 ---
 
-[← Anterior: Cliente en inglés](../../README.md) · [Siguiente → Pitch Why FDE](../nivel-2/03-pitch-why-fde.md)
+[← Anterior: Cliente en inglés](../../README.md) · [Siguiente → Presentación corta: por qué FDE](../../../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md)

@@ -4,11 +4,7 @@
 
 Una **estructura de entrega** modelo para el calentamiento de nivel 1 (el mini CLI `validate-config` de 60–90 min). No es un repo completo: es cómo se ve un entregable que se puede correr en una máquina limpia.
 
-## En esta página
-
-- [1. En esta carpeta](#1-en-esta-carpeta)
-
-## 1. En esta carpeta
+## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |

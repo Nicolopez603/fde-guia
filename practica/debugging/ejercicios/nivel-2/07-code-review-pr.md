@@ -2,49 +2,13 @@
 
 # Code review de un PR con un bug sutil
 
-Práctica de review, en el formato que un comentario asocia a OpenAI (code review) y que Se suelen describir en su guía de take-homes. No hay un PR oficial.
+Práctica de revisión de código (*code review*), en el formato que un comentario de Reddit asocia a OpenAI. Para cómo se evalúa una revisión, hay una guía pública citada abajo. No existe un pedido de cambios (*PR*) oficial de OpenAI.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado.* Te pasan un pedido de cambios corto (un *pull request*, o *PR*): por ejemplo, una herramienta de un agente que no revisa los datos que recibe, un error de «me pasé por uno», o dos procesos que se pisan al usar el mismo dato al mismo tiempo (una *condición de carrera*). Tenés que comentar como en una revisión real, no reescribirlo.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** OpenAI: comentario en Reddit, 12/04/2026, r/csMajors, code review y dos heaps: [reddit.com/r/csMajors/comments/1sjubsj/…](https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/). Code reviewing. El README de esta ronda mezcla ambos formatos.
-
-**Lo que reporta la fuente:** Problemas estilo code review (comentario de OpenAI, 04/2026). Hay una guía pública de cómo se evalúa un review. No hay un enunciado de un PR de OpenAI.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado.* Te pasan un PR corto (un tool de un agente que no valida el input, un off-by-one, o una race). Tenés que comentar como en un review, no reescribir todo.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -55,57 +19,71 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief», verificado en los capítulos del video el 27/11/2026. Cómo se comenta un enfoque y qué se pide mejorar, cercano a un review (no es un PR formal).
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling», verificado en los capítulos del video el 27/11/2026. Hallazgos de error handling, un tipo de comentario de alto impacto en un review.
+Hacé la revisión: qué está mal, qué riesgo trae, qué prueba falta y qué cambiarías. Empezá por lo más grave. No es pasarte 20 minutos marcando detalles de estilo.
 
-## 3. El pedido
+**Tiempo:** 20 a 40 minutos.
 
-Hacé el review: qué está mal, qué riesgo hay, qué test falta, y qué cambiarías. Priorizá hallazgos. No es un nitpick de estilo por 20 minutos.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Al menos un error real o un riesgo.
+- Un comentario que el autor pueda resolver con una acción concreta.
+- Una prueba que propondrías.
+- Si algo te parece bien, decilo también.
 
-Al menos un bug real o un riesgo; un comentario accionable; un test que propondrías. Sé explícito si algo te parece bien.
+**Límites:** 20 a 40 minutos, un pedido de cambios de unas pocas decenas de líneas y nada de contraseñas o claves.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-20–40 min. Un PR de pocas decenas de líneas. Sin secretos.
+En FDE, una revisión sirve para ver si detectás el error que llegaría a producción: datos sin validar, casos límite, una herramienta de un agente sin controles. Mirá la [plantilla](../../README.md) y la guía.
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿El criterio es encontrar el bug, o también el diseño?
-- ¿Puedo correr los tests?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿Me piden encontrar el error, o también opinar sobre el diseño?** Cambia en qué ponés el tiempo y qué tan profundo comentás.
+- **¿Puedo correr las pruebas?** Si podés, confirmás tus sospechas en vez de suponerlas.
 
-Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía.
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- El autor dice que «el modelo ya valida los datos». ¿Qué le respondés?
+- Además del «me pasé por uno», hay un problema de procesos que se pisan.
 
-- El autor dice que «el modelo ya valida». ¿Qué respondés?
-- Hay un problema de concurrencia además del off-by-one.
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-20–40 min.
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Cómo se comenta un enfoque y qué se pide mejorar, cercano a un review (no es un PR formal).
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Hallazgos de error handling, un tipo de comentario de alto impacto en un review.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Leé primero el test (o su ausencia) y la firma pública.
-- Un tool de agente que no valida input es un hallazgo de alto impacto.
-- Ordená los comentarios por severidad.
+- Leé primero la prueba (o fijate si no hay) y la definición de la función que usan otros.
+- Una herramienta de un agente que no valida lo que recibe es un hallazgo grave.
+- Ordená los comentarios de más grave a menos grave.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Qué hace el PR en una frase.
-2. Hallazgos por severidad.
-3. Test que falta.
-4. Qué aprobarías con cambios.
+1. Qué hace el pedido de cambios, en una frase.
+2. Los hallazgos, de más grave a menos grave.
+3. La prueba que falta.
+4. Qué cambios pedirías para aprobarlo.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** OpenAI: comentario en Reddit, 12/04/2026, r/csMajors, code review y dos heaps: [reddit.com/r/csMajors/comments/1sjubsj/…](https://www.reddit.com/r/csMajors/comments/1sjubsj/openai_forward_deployed_engineer/). Code reviewing. El README de esta ronda mezcla ambos formatos.
+
+**Lo que reporta la fuente:** Problemas estilo code review (comentario de OpenAI, 04/2026). Hay una guía pública de cómo se evalúa un review. No hay un enunciado de un PR de OpenAI.
 
 </details>
 

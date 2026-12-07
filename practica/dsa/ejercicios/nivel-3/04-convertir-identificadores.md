@@ -2,71 +2,17 @@
 
 # Convertir identificadores y usarlo para migrar un repo sin romper APIs ni tests
 
-Práctica a partir de un relato de Google FDE (Blind, 07/2026): convertir identificadores y después pensar la migración. El enunciado de abajo es reconstruido.
+Práctica basada en un relato de una entrevista de FDE en Google (publicado en Blind, julio de 2026): convertir nombres de variables entre estilos de escritura y después pensar cómo migrar un proyecto entero. El enunciado de abajo es una reconstrucción.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Es una entrevista de programación en vivo: primero programás la función, y después hay una conversación de diseño sobre cómo la usarías en un caso real.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Google, Blind, 07/2026, banco: «Convertir identificadores y después usarlo para migrar todo un repo sin romper APIs externas ni tests.» Loop: coding DSA, hasta 3 preguntas, después cómo aplicarlo. Relato de segunda mano (Chill Interview), 07/2026, [Blind](https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4), en [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
-
-**Lo que reporta la fuente:** Convertir identificadores y usarlo para migrar un repo sin romper APIs externas ni tests. No hay la firma de la conversión ni el estilo (snake/camel).
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
-
-## 2. Contexto del cliente
-
-Live coding: primero la función, después una conversación de diseño («cómo lo aplicarías»).
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart LR
-  A["hello_world"] -->|"camel"| B["helloWorld"]
-  B -->|"snake"| A
-  A -->|"pascal"| C["HelloWorld"]
-
-```
-
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow», verificado en los capítulos del video el 27/11/2026. Mock de coding donde primero se entiende el flujo y después se extiende, parecido al follow-up de migración.
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem», verificado en los capítulos del video el 27/11/2026. Cómo separar el problema chico (la función) de las implicancias de diseño.
-
-## 3. El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Implementá `convert(identifier: str, target: str) -> str` que convierte un identificador entre `snake` (`hello_world`), `camel` (`helloWorld`) y `pascal` (`HelloWorld`). El input puede venir en cualquiera de los tres. Si el string no es un identificador válido (`[A-Za-z_][A-Za-z0-9_]*` ya en uno de esos estilos), lanzá un error claro.
+Programá `convert(identifier: str, target: str) -> str`, una función que convierte un nombre de variable (un *identificador*) entre tres estilos de escritura: `snake` (`hello_world`, palabras separadas por guion bajo), `camel` (`helloWorld`, cada palabra nueva con mayúscula salvo la primera) y `pascal` (`HelloWorld`, todas las palabras con mayúscula). El nombre de entrada puede venir en cualquiera de los tres estilos. Si no es un identificador válido en alguno de esos estilos (`[A-Za-z_][A-Za-z0-9_]*`), la función tiene que dar un error claro.
 
 **Ejemplos (inventados):**
 
@@ -78,55 +24,88 @@ convert("hello_world", "pascal") → "HelloWorld"
 convert("a", "camel")            → "a"
 ```
 
-**Seguimiento (el que reporta la fuente):** ¿cómo usarías esto para migrar un repo entero sin romper APIs externas ni tests?
+**La pregunta de seguimiento (esta sí la reporta el relato):** ¿cómo usarías esta función para cambiar los nombres en todo un repositorio sin romper a quienes usan tu API desde afuera ni las pruebas?
 
-## 4. Requisitos
+### Un ejemplo (no es la solución)
 
-La función correcta en los ejemplos; un error explícito en input inválido. En el seguimiento: un plan (no hace falta codear el migrador).
+```mermaid
+flowchart LR
+  A["hello_world"] -->|"camel"| B["helloWorld"]
+  B -->|"snake"| A
+  A -->|"pascal"| C["HelloWorld"]
 
-## 5. Restricciones
+```
 
-**Constraints inventados:**
+**Tiempo:** 35 a 45 minutos entre la función y el seguimiento.
 
-- `1 <= len(identifier) <= 10^3`
-- Sin Unicode; solo ASCII.
-- Timer: 20–25 min la función, 10–15 min el seguimiento de migración.
+## Qué tiene que incluir
 
-## 6. Preguntas que deberías hacer
+- La función, que funcione con todos los ejemplos.
+- Un error explícito cuando la entrada no es válida.
+- En el seguimiento, un plan de migración; no hace falta programar la herramienta que migra.
 
-- ¿Cuáles estilos hay que soportar?
-- ¿Acrónimos (`HTTPServer`)?
-- ¿Las APIs públicas se renombran o se deja un alias?
+**Límites:**
 
-## 7. Qué suele evaluar el entrevistador
+**Restricciones inventadas:**
 
-El relato destaca el *después*: aplicar la función a una migración real. Pesan bordes de parsing y un plan que no rompa tests ni contratos públicos. [Plantilla](../../README.md).
+- El identificador tiene entre 1 y 1.000 caracteres.
+- Solo caracteres ASCII (sin acentos ni otros alfabetos).
+- Tomate 20 a 25 minutos para la función y 10 a 15 para el seguimiento.
 
-## 8. Giros y repreguntas
+## Qué suelen evaluar
 
-- Un identificador con dígitos (`http2Client`).
-- «Hay un SDK público que todavía usa snake. ¿Qué hacés?»
+El relato destaca la segunda parte: llevar la función a una migración real. Pesan los casos límite al separar las palabras y un plan que no rompa las pruebas ni lo que otros usan desde afuera. Mirá la [plantilla](../../README.md).
 
-## 9. Tiempo
+## Para practicar más
 
-35–45 min (función + seguimiento).
+### Preguntas que conviene hacer
+
+- **¿Qué estilos hay que soportar?** Si aparecen otros (por ejemplo, `kebab-case` con guiones), cambia cómo separás las palabras.
+- **¿Qué hago con las siglas, como en `HTTPServer`?** Es el caso límite más difícil: no es obvio si son cuatro palabras o una.
+- **En la migración, ¿los nombres que usan otros equipos o clientes se cambian, o dejamos el nombre viejo funcionando como alias?** Cambiar un nombre público sin aviso rompe a quien lo usa; un alias da tiempo para adaptarse.
+
+### Qué te pueden cambiar o repreguntar
+
+- Un identificador con números, como `http2Client`.
+- «Hay una biblioteca pública (*SDK*) que todavía usa `snake`. ¿Qué hacés?»
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Mock de coding donde primero se entiende el flujo y después se extiende, parecido al follow-up de migración.
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Cómo separar el problema chico (la función) de las implicancias de diseño.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Separá «parsear a tokens» de «renderizar el estilo».
-- Migración: el convertidor es el núcleo; alrededor, un codemod, un inventario de símbolos públicos, aliases de compatibilidad, y correr tests en cada paquete.
-- No renombres un endpoint público el día uno sin deprecation.
+- Separá dos pasos: partir el nombre en palabras y escribir esas palabras en el estilo pedido.
+- Migración: la función es el centro; alrededor necesitás una herramienta que cambie el código de forma automática (un *codemod*), una lista de los nombres que usan otros desde afuera, alias para que lo viejo siga funcionando, y correr las pruebas de cada paquete.
+- No cambies el nombre de algo público el primer día sin antes avisar que el nombre viejo va a dejar de funcionar.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Tokens + ejemplos.
-2. Implementar convert.
-3. Plan de migración: inventario, aliases, tests, PR chicos.
+1. Partir en palabras, con ejemplos.
+2. Programar `convert`.
+3. Plan de migración: lista de nombres públicos, alias, pruebas y cambios chicos de a uno.
 4. Qué no tocarías.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Google, Blind, 07/2026, banco: «Convertir identificadores y después usarlo para migrar todo un repo sin romper APIs externas ni tests.» Loop: coding DSA, hasta 3 preguntas, después cómo aplicarlo. Relato de segunda mano (Chill Interview), 07/2026, [Blind](https://www.teamblind.com/post/google-forward-deployed-engineer-interview-experience-tvnq1sl4), en [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** Convertir identificadores y usarlo para migrar un repo sin romper APIs externas ni tests. No hay la firma de la conversión ni el estilo (snake/camel).
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

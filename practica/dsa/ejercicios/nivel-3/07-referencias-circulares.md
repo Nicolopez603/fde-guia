@@ -2,70 +2,17 @@
 
 # Detectar referencias circulares entre celdas de una planilla
 
-Práctica a partir de un screen técnico de Sierra (Aced, 2026): un grafo con ciclos. El enunciado de abajo es reconstruido.
+Práctica basada en una entrevista técnica inicial de Sierra (según la guía de Aced, 2026): un grafo con ciclos. El enunciado de abajo es una reconstrucción.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Es una entrevista técnica inicial de 60 minutos, que puede ser este problema u otro. Se trata de un grafo donde cada flecha significa «esta celda depende de esta otra», como en una planilla de cálculo.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Sierra, compilado Aced, 2026, banco: «Detectar referencias circulares entre celdas de una planilla.» Loop: screen técnico 60 min, «detectar referencias circulares en una planilla, es decir, un grafo con ciclos.» [Aced](https://www.aced.io/guides/sierra-agent-engineer-interview). Aced no es un comunicado de Sierra.
-
-**Lo que reporta la fuente:** Detectar referencias circulares entre celdas de una planilla (un grafo con ciclos). No hay el formato de las fórmulas.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!NOTE]
-> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
-
-## 2. Contexto del cliente
-
-Screen de 60 min (puede ser este problema u otro). Grafos: aristas = «esta celda depende de esta otra».
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart LR
-  A1["A1 depende de B1"] --> B1["B1 depende de A1"]
-  B1 --> A1
-  Out["Hay ciclo: True"]
-
-```
-
-### Videos
-
-1. **[Course Schedule - Graph Adjacency List - Leetcode 207](https://www.youtube.com/watch?v=EgI5nU9etnU&t=100s)** (EN, ~16 min). NeetCode. Empieza en 01:40 (`t=100s`), capítulo «Drawing Solution», verificado en los capítulos del video el 27/11/2026. Detección de ciclos en un grafo dirigido (Course Schedule), el mismo problema de fondo que las celdas de una planilla.
-
-## 3. El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
-Te dan un mapa `formulas: dict[str, list[str]]` donde la clave es una celda (`"A1"`) y el valor es la lista de celdas de las que depende. Las celdas que son un valor literal no aparecen, o aparecen con lista vacía. Devolvé `True` si existe al menos un ciclo, si no `False`. Opcional (si hay tiempo): devolvé un ciclo de ejemplo.
+Recibís un diccionario `formulas: dict[str, list[str]]`: cada clave es una celda (por ejemplo, `"A1"`) y su valor es la lista de celdas de las que depende su fórmula. Las celdas que tienen un valor fijo no aparecen, o aparecen con una lista vacía. Devolvé `True` si hay al menos una referencia circular (un *ciclo*: una celda que, siguiendo las dependencias, termina dependiendo de sí misma) y `False` si no. Opcional, si te sobra tiempo: devolvé un ciclo de ejemplo.
 
 **Ejemplos (inventados):**
 
@@ -80,52 +27,84 @@ formulas = {"A1": ["B1", "C1"], "B1": ["C1"], "C1": ["A1"]}
 Output: True
 ```
 
-## 4. Requisitos
+### Un ejemplo (no es la solución)
 
-Detectar ciclo (incluido un self-loop `A1 → A1`). Celdas mencionadas solo como dependencia también son nodos. Opcional: un ciclo.
+```mermaid
+flowchart LR
+  A1["A1 depende de B1"] --> B1["B1 depende de A1"]
+  B1 --> A1
+  Out["Hay ciclo: True"]
 
-## 5. Restricciones
+```
 
-**Constraints inventados:**
+**Tiempo:** 30 a 40 minutos.
 
-- Hasta `10^4` celdas, grado de salida acotado (por ejemplo 20).
-- Timer: 30–40 min (queda margen en un screen de 60).
+## Qué tiene que incluir
 
-## 6. Preguntas que deberías hacer
+- Detectar ciclos, incluido el de una celda que depende de sí misma (`A1 → A1`).
+- Tratar también como nodos a las celdas que solo aparecen como dependencia de otra.
+- Opcional: devolver un ciclo.
 
-- ¿Self-loop es ciclo? (sí, en esta versión.)
-- ¿Hay que devolver el ciclo o solo un booleano?
-- ¿Las referencias pueden ser a otra hoja?
+**Límites:**
 
-## 7. Qué suele evaluar el entrevistador
+**Restricciones inventadas:**
 
-El loop lo describe como un grafo con ciclos. Pesan modelar bien y un DFS/Kahn correcto, no un ensayo sobre Excel. [Plantilla](../../README.md).
+- Hasta 10.000 celdas, y cada una depende de pocas otras (por ejemplo, 20 como máximo).
+- Tomate 30 a 40 minutos con reloj; en una entrevista de 60 te queda margen.
 
-## 8. Giros y repreguntas
+## Qué suelen evaluar
 
-- Devolver *todas* las celdas que participan de un ciclo.
-- «¿Cómo lo harías incremental cuando el usuario edita una fórmula?»
+El proceso lo describe como un problema de grafos con ciclos. Pesan que lo modeles bien y que uses un recorrido en profundidad (*DFS*) o el algoritmo de Kahn de forma correcta, no que des una charla sobre Excel. Mirá la [plantilla](../../README.md).
 
-## 9. Tiempo
+## Para practicar más
 
-30–40 min.
+### Preguntas que conviene hacer
+
+- **¿Una celda que depende de sí misma cuenta como ciclo?** En esta versión sí; confirmarlo evita olvidarte de ese caso.
+- **¿Tengo que devolver el ciclo o alcanza con decir si hay uno?** Devolver el ciclo pide guardar el camino recorrido, que es más trabajo.
+- **¿Una celda puede depender de una celda de otra hoja?** Si puede, el nombre de la celda tiene que incluir la hoja para no confundir nodos.
+
+### Qué te pueden cambiar o repreguntar
+
+- Devolver *todas* las celdas que forman parte de algún ciclo.
+- «¿Cómo lo harías para no recalcular todo cada vez que el usuario edita una fórmula?»
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[Course Schedule - Graph Adjacency List - Leetcode 207](https://www.youtube.com/watch?v=EgI5nU9etnU&t=100s)** (EN, ~16 min). NeetCode. Empieza en 01:40 (`t=100s`), capítulo «Drawing Solution». Detección de ciclos en un grafo dirigido (Course Schedule), el mismo problema de fondo que las celdas de una planilla.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Grafo dirigido: arista A→B si A depende de B (o al revés, pero sé consistente).
-- DFS con colores (blanco/gris/negro) o topological sort de Kahn.
-- Self-loop: `A1` en su propia lista.
+- Un grafo con dirección: una flecha de A a B si A depende de B (o al revés, pero siempre igual).
+- Un recorrido en profundidad que marca cada celda con tres estados (sin visitar, en el camino actual, terminada), o el algoritmo de Kahn, que va sacando las celdas que no dependen de nadie.
+- Ciclo de una sola celda: `A1` aparece en su propia lista.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Modelo del grafo.
-2. Ejemplo a mano.
-3. DFS o Kahn.
+1. El modelo del grafo.
+2. Un ejemplo a mano.
+3. Recorrido en profundidad o Kahn.
 4. Opcional: reconstruir un ciclo.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Sierra, compilado Aced, 2026, banco: «Detectar referencias circulares entre celdas de una planilla.» Loop: screen técnico 60 min, «detectar referencias circulares en una planilla, es decir, un grafo con ciclos.» [Aced](https://www.aced.io/guides/sierra-agent-engineer-interview). Aced no es un comunicado de Sierra.
+
+**Lo que reporta la fuente:** Detectar referencias circulares entre celdas de una planilla (un grafo con ciclos). No hay el formato de las fórmulas.
+
+> [!NOTE]
+> El enunciado, los ejemplos y los constraints de esta página son **inventados para practicar**. No son el texto de Palantir, Karat, Google ni de ninguna plataforma oficial.
 
 </details>
 

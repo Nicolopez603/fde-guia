@@ -4,11 +4,7 @@
 
 Una solución explicada, con complejidad, del calentamiento de nivel 1 (¿hay elementos duplicados?). El enunciado es inventado, al estilo de un easy de hashing.
 
-## En esta página
-
-- [1. En esta carpeta](#1-en-esta-carpeta)
-
-## 1. En esta carpeta
+## En esta carpeta
 
 | Ejemplo | Etiqueta | Archivo |
 | --- | --- | --- |

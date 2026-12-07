@@ -2,49 +2,26 @@
 
 # Escribir un SOW de una página para un cliente ambiguo
 
-Case / scoping de 45 min. El cliente llega con un pedido vago después de un demo. Tu entrega no es un diseño de sistema: es un statement of work que se pueda firmar.
-
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Un caso de 45 minutos para acotar un pedido. El cliente llega con un pedido vago después de ver una demo. Lo que tenés que entregar no es un diseño técnico: es un acuerdo de trabajo de una página (un SOW, *statement of work*) que el cliente pueda firmar.
 
 > [!IMPORTANT]
-> **Inspirado en el libro, consigna inventada.** Sale de ideas de Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, early release, cap. 3: el SOW como spec). Puerto Norte Distribución, el demo, los números de práctica y el pedido no son un caso de O'Reilly ni de un loop de empresa. No afirmamos que te lo hayan preguntado así en una entrevista.
+> **Consigna inventada, inspirada en el libro** de Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, versión preliminar, cap. 3: el SOW como especificación). La empresa Puerto Norte Distribución, la demo, los números y el pedido son inventados: no salen del libro ni de una entrevista real.
 
-## En esta página
+## La situación
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
+*Inventado para practicar.* Puerto Norte Distribución es un mayorista regional de alimentos secos, con unas 80 personas. La gerenta de operaciones es quien impulsa el proyecto: vio una demo de «un agente que maneja la operación» y consiguió presupuesto para una prueba antes del cierre del trimestre, en seis semanas.
 
-## 1. Fuente y etiqueta
+En la reunión también están:
 
-**Etiqueta:** Inspirado en el libro, consigna inventada.
+- El jefe de depósitos, que teme que le cambien cómo se arman los pedidos.
+- Sistemas, que tiene un sistema de gestión (ERP) de 2014 y no acepta proveedores nuevos sin revisarlos.
+- La persona de cuentas corrientes, que quiere «que el agente le hable al cliente».
 
-**Fuente de la idea:** Paden Gayle, *The Forward Deployed Engineer*, O'Reilly, early release, capítulo 3. Notas de estudio: [`../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md`](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md). El escenario de abajo es de práctica, no un extracto del libro.
+Nadie trajo una especificación. La demo mostraba un chat que respondía el stock y el estado de un pedido. Hoy el estado de un pedido se arma a mano, con la planilla de un supervisor, un archivo que se exporta los viernes y tres grupos de WhatsApp.
 
-## 2. Contexto del cliente
+No uses un cliente ni un empleador real. Los números de esta página son de práctica.
 
-*Inventado para practicar.* Puerto Norte Distribución es un mayorista regional (alimentos secos, unas 80 personas). El champion es la gerenta de operaciones: vio un demo de «un agente que corre la operación» y consiguió presupuesto para un piloto antes del cierre del trimestre, en seis semanas. En la sala también están el lead de depósitos (teme que le cambien el flujo de picking), IT (el ERP es de 2014 y no hay vendor nuevo sin review) y quien lleva las cuentas corrientes (quiere «que el agente le hable al cliente»). Nadie trajo una spec. El demo mostraba un chat que contestaba stock y estado de pedido. Hoy el estado de un pedido se arma a mano: una planilla de un supervisor, un export del viernes y tres chats de WhatsApp.
-
-No uses un cliente real ni un empleador. Las métricas de esta página son de práctica, no de un caso real.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente, **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -56,71 +33,88 @@ flowchart LR
   FDE --> SOW["SOW de una página\n(done, exclusiones, dependencias)"]
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Cómo no irse a la solución en el minuto uno cuando el pedido es una visión.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. De un pedido de una frase a un alcance que se puede discutir.
+El pedido es: «Queremos ese agente, para toda la operación, listo para el cierre del trimestre».
 
-## 3. El pedido
+En 45 minutos, hacé las preguntas necesarias y dejá un **acuerdo de una página** que alguien que no es ingeniero pueda firmar. Tiene que decir:
 
-«Queremos ese agente, para toda la operación, listo para el cierre del trimestre.» En 45 minutos, hacé discovery y dejá un **SOW de una página** que un no ingeniero podría firmar: destino, definición de *done* verificable, exclusiones, dependencias del cliente con fechas, y qué pasa si una hipótesis (por ejemplo, el estado de los datos) no se cumple.
+- Qué objetivo se busca.
+- Cómo se va a comprobar que está terminado.
+- Qué queda afuera.
+- Qué tiene que hacer el cliente y para cuándo.
+- Qué pasa si algo que suponemos (por ejemplo, que los datos están en buen estado) resulta no ser cierto.
 
-## 4. Requisitos
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar. Al final, la página (la podés escribir o dictar).
+
+## Qué tiene que incluir
 
 - Los primeros 10 minutos, solo preguntas.
-- El *done* lo puede chequear el cliente sin vos en la sala (un rol, una acción, un resultado observable, y qué hace el sistema cuando no sabe).
-- Hay exclusiones explícitas y al menos una obligación del cliente con fecha.
-- Dejás por escrito si el piloto es un worker, un agente, automatización sin modelo, o un recorte que todavía no es software. No hace falta el diagrama interno de módulos.
+- Una definición de «terminado» que el cliente pueda comprobar sin vos: quién lo usa, qué hace, qué resultado ve, y qué hace el sistema cuando no sabe la respuesta.
+- Lo que queda afuera, escrito, y al menos una tarea del cliente con fecha.
+- Qué tipo de solución es la prueba: un proceso automático simple, un agente de IA, una automatización sin IA, o un primer paso que todavía no es software. No hace falta el diseño interno.
 
-## 5. Restricciones
+**Límites:** 45 minutos. El presupuesto y la fecha no se pueden mover en esta reunión; lo que entra en el alcance, sí. No prometas «toda la operación». No inventes proveedores ni costos con números que no te dieron.
 
-45 min. El presupuesto y la fecha del trimestre no los podés mover en esta sala; el alcance, sí. No prometas «la operación entera». No inventes un vendor ni un modelo de costo con cifras que no te dieron.
+> [!WARNING]
+> **Spoiler.** Si ya hiciste el ejercicio con reloj, las notas del [capítulo 3 del libro](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md) tienen la lista de lo que debe tener un SOW y ejemplos de «terminado» bien definidos. No las uses como consigna oficial ni copies sus números.
 
-## 6. Preguntas que deberías hacer
+## Qué suelen evaluar
 
-- Cuando esto esté listo, ¿qué tiene que ser verdad, y para quién? ¿Dónde aterriza el valor?
-- ¿Quién arma hoy el estado de un pedido, con qué planilla o export, y qué pasa cuando está mal?
-- ¿El ERP se puede leer? ¿Se puede escribir? ¿Hay lista de vendors aprobados?
-- ¿Qué queda fuera sí o sí (otros depósitos, facturación, el WhatsApp con el cliente final)?
-- Si los datos del ERP no están en la condición que asumimos, ¿renegociamos o lo absorbemos?
+En un caso de FDE, si aclarás un pedido vago antes de diseñar: el objetivo, qué parte vas a resolver, qué queda afuera y el próximo paso. Acá se suma si tu definición de «terminado» se puede comprobar, y si no te dejás arrastrar al agente de la demo cuando algo más chico llega al mismo objetivo. No hay una rúbrica pública.
 
-## 7. Qué suele evaluar el entrevistador
+## Para practicar más
 
-En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, exclusiones y un next step. Acá se suma si el *done* es verificable y si no te dejás empujar al agente del demo cuando un recorte más chico llega al mismo destino. No invento una rúbrica de empresa.
+### Preguntas que conviene hacer
 
-## 8. Giros y repreguntas
+- **Cuando esto esté listo, ¿qué tiene que pasar y para quién?** Te dice dónde está el valor real.
+- **¿Quién arma hoy el estado de un pedido, con qué planilla o archivo, y qué pasa cuando está mal?** Ahí está el problema concreto.
+- **¿Se puede leer el sistema de gestión? ¿Se puede escribir en él? ¿Hay una lista de proveedores aprobados?** Define qué podés construir en seis semanas.
+- **¿Qué queda afuera sí o sí?** Por ejemplo, otros depósitos, la facturación o el WhatsApp con los clientes.
+- **Si los datos no están como suponemos, ¿se renegocia el alcance o lo absorbemos?** Conviene dejarlo acordado antes de empezar.
 
-- A los 20 min: cuentas corrientes insiste en que el agente «le hable al cliente final por WhatsApp» en este piloto.
-- IT dice que un datastore nuevo no pasa en seis semanas; el ERP de lectura, sí, si el alcance queda por escrito.
-- «So you'll have the agent running the warehouse by the deadline, right?»
+### Qué te pueden cambiar o repreguntar
 
-## 9. Tiempo
+- A los 20 minutos, cuentas corrientes insiste en que el agente «le hable al cliente por WhatsApp» en esta prueba.
+- Sistemas dice que no puede agregar una base de datos nueva en seis semanas, pero sí dar acceso de solo lectura al sistema de gestión, si el alcance queda por escrito.
+- «So you'll have the agent running the warehouse by the deadline, right?» (entonces vas a tener el agente manejando el depósito para la fecha, ¿no?).
 
-**45 min.** Los primeros **10 solo para preguntar.** El artefacto de cierre es la página (podés dictarla o escribirla).
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo no irse a la solución en el minuto uno cuando el pedido es una visión.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido de una frase a un alcance que se puede discutir.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Desarmá «un agente que corre la operación»: ¿quién lo usaría, para qué pregunta, en vez de hacer qué hoy?
-- Un *done* del tipo «mejora la operación» no se puede firmar. Nombrá un rol y un chequeo.
-- Las exclusiones sostienen más que las inclusiones. El WhatsApp al cliente final es un candidato típico a dejar afuera del piloto.
-- Si podés dibujar el flowchart (pedido → consultar estado → devolverlo al supervisor), no precisás un agente en el SOW.
+- Desarmá «un agente que maneja la operación»: ¿quién lo usaría, para responder qué pregunta, en lugar de hacer qué cosa hoy?
+- «Mejora la operación» no se puede firmar como definición de terminado. Nombrá quién lo usa y cómo se comprueba.
+- Lo que queda afuera protege más que lo que entra. El WhatsApp con los clientes es un buen candidato a quedar afuera de la prueba.
+- Si podés dibujar el proceso (pedido, consultar el estado, devolvérselo al supervisor), probablemente no necesitás un agente de IA en el acuerdo.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas de destino, flujo actual (planilla, export, chats) y frontera de IT.
-2. Reformular el destino en una frase del cliente.
-3. *Done* verificable + comportamiento cuando no hay fuente.
-4. Exclusiones y dependencias con fechas (acceso al ERP, horas del supervisor, condición de los datos).
-5. Forma del piloto (la menos autónoma que llegue) y cómo se maneja un pedido fuera de alcance (change order).
+1. Preguntas sobre el objetivo, cómo se trabaja hoy (planilla, archivo, grupos de WhatsApp) y qué permite sistemas.
+2. El objetivo, dicho con palabras del cliente.
+3. Definición de terminado que se pueda comprobar, y qué hace el sistema cuando no tiene datos.
+4. Lo que queda afuera y lo que tiene que hacer el cliente, con fechas (acceso al sistema, horas del supervisor, estado de los datos).
+5. El tipo de prueba (la más simple que llegue al objetivo) y qué pasa con un pedido fuera del alcance (un cambio de contrato).
 
 </details>
 
-> [!WARNING]
-> **Spoiler.** Si ya cronometraste esta consigna, las notas del [capítulo 3 del libro](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md) tienen el checklist del SOW y ejemplos de *done* que aguantan. No las uses como enunciado oficial ni como plantilla para copiar cifras.
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Inspirado en el libro, consigna inventada.
+
+**Fuente de la idea:** Paden Gayle, *The Forward Deployed Engineer*, O'Reilly, early release, capítulo 3. Notas de estudio: [`../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md`](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md). El escenario de abajo es de práctica, no un extracto del libro.
+
+</details>
 
 ---
 

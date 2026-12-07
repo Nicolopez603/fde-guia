@@ -2,53 +2,69 @@
 
 # Cliente en inglés
 
-Si podés sostener una conversación con un stakeholder en inglés: escuchar, reformular el problema, ofrecer opciones con trade-offs y cerrar un next step. No es un examen de IELTS; es el tramo donde se ve si podés estar delante del cliente. Nivel declarado: **B2** (professional working proficiency, perfil al 26/11/2026). El módulo 4 de un curso (client-facing) es el 6–23/4/2027; no esperes a abril para practicar.
+En esta ronda se evalúa si podés sostener una conversación en inglés con alguien del cliente: escuchar, repetir el problema con tus palabras, ofrecer opciones explicando qué gana y qué pierde cada una, y cerrar con un siguiente paso concreto. No es un examen de idioma como el IELTS: es el momento en que se ve si te pueden poner delante de un cliente. Un nivel intermedio alto (B2) alcanza, siempre que sepas decir las cosas de otra manera cuando te falta una palabra.
 
 ## Empezá acá
 
-1. [«The app is slow» — listen, restate, next step (5–8 min)](ejercicios/nivel-1/07-restate-app-lenta.md)
+1. [«The app is slow» (la aplicación anda lenta): escuchar, reformular y proponer un siguiente paso, en 5 a 8 minutos](ejercicios/nivel-1/07-restate-app-lenta.md)
 
-Hay un [diálogo modelo](ejemplos/01-dialogo-app-lenta.md) (spoiler; grabá una toma tuya antes). Grabate. Primero en español si te trabás, después **solo en inglés**. Si te falta una palabra, reformulá; no te quedes en silencio. Métricas no confirmadas: no las inventes en inglés tampoco.
+Hay un [diálogo modelo](ejemplos/01-dialogo-app-lenta.md). Es spoiler: grabá una toma tuya antes. Grabate siempre. Si te trabás, hacelo primero en castellano y después **solo en inglés**. Si te falta una palabra, decilo de otra manera; no te quedes callado. Y si un número no está confirmado, tampoco lo inventes en inglés.
 
-## Ruta (nivel 1 → 4)
+## Ruta (del nivel 1 al 4)
 
-Los niveles son una ruta de este repo, no una rúbrica de empresa.
+Los niveles son una ruta que armamos para este sitio, no una rúbrica de ninguna empresa.
 
-**Nivel 1 — Básico.** La plantilla en 5–8 min, con un dolor simple. Inventado.
+<a id="nivel-1"></a>
 
-1. [Restate: the app is slow](ejercicios/nivel-1/07-restate-app-lenta.md)
+### Nivel 1. Básico
 
-Pasá al 2 cuando: grabás un restate de 4 frases en inglés, sin silencio largo, y un next step fechado.
+La plantilla en 5 a 8 minutos, con un problema simple. Es inventado.
 
-**Nivel 2 — Intermedio.** Piezas cortas del screen o de la ronda de cliente.
+1. [Reformular: «the app is slow»](ejercicios/nivel-1/07-restate-app-lenta.md)
 
-1. [Pitch Why FDE, en inglés](ejercicios/nivel-2/03-pitch-why-fde.md)
-2. [Tres preguntas tuyas, en inglés](ejercicios/nivel-2/06-preguntas-al-entrevistador.md)
-3. [«What would a typical day look like?»](ejercicios/nivel-2/05-typical-day-salesforce.md)
+**Pasá al nivel 2 cuando** te grabes repitiendo el problema en 4 frases en inglés, sin silencios largos, y cerrando con un siguiente paso con fecha.
 
-Pasá al 3 cuando: tres tomas seguidas del pitch o de las preguntas, solo en inglés, que se entienden a la primera (B2 alcanza si reformulás).
+<a id="nivel-2"></a>
 
-**Nivel 3 — Avanzado.** Una explicación difícil, o un role-play de 15 min (10 de preguntas) sobre un caso vago.
+### Nivel 2. Intermedio
 
-1. [Qué es un eval, a un stakeholder no técnico](ejercicios/nivel-3/04-evals-no-tecnico.md)
-2. [Líneas VIP de un banco](ejercicios/nivel-3/01-banco-vip.md)
+Partes cortas de la primera llamada o de la ronda con un cliente.
 
-Pasá al 4 cuando: en 15 min, en inglés, los primeros 10 son preguntas de verdad, y cerrás con dos opciones y un next step.
+1. [Presentación corta: por qué FDE](../recruiter-screening/ejercicios/nivel-1/01-pitch-why-fde.md): la consigna está en Recruiter screening; acá hacela en inglés
+2. [Tres preguntas tuyas para el entrevistador, en inglés](ejercicios/nivel-2/06-preguntas-al-entrevistador.md)
+3. [«What would a typical day look like?» (¿cómo sería un día típico?)](../behavioral-star/ejercicios/nivel-2/08-typical-day-salesforce.md): la consigna está en Behavioral; acá hacela en inglés
 
-**Nivel 4 — Entrevista FDE.** Interrupción a mitad de caso, en inglés (el cambio de requisitos está en la fuente de Palantir; el giro de la página es inventado).
+**Pasá al nivel 3 cuando** grabes tres tomas seguidas de la presentación o de las preguntas, solo en inglés, que se entiendan a la primera.
 
-1. [Hospital, y te interrumpen](ejercicios/nivel-4/02-hospital-interrupcion.md)
+<a id="nivel-3"></a>
 
-Pasá cuando: al interrumpirte, reformulás el nuevo constraint y seguís, sin ponerte a la defensiva, en una grabación de 20–25 min.
+### Nivel 3. Avanzado
 
-## Plantilla (escuchar → reformular → opciones → next step)
+Una explicación difícil, o una conversación actuada de 15 minutos (10 de preguntas) sobre un caso vago.
 
-1. **Escuchar** y tomar notas; no interrumpas para mostrar que sabés.
-2. **Reformular:** «If I understand correctly, the pain is X, measured by Y, and today you do Z.» Pedí confirmación.
-3. **Opciones:** dos caminos, con un trade-off cada uno (tiempo, riesgo, permisos).
-4. **Next step:** un entregable, un dueño, una fecha. «I'll come back on Friday with a one-page scope.»
+1. [Explicar qué es una evaluación a alguien no técnico](ejercicios/nivel-3/04-evals-no-tecnico.md)
+2. [Atención telefónica VIP de un banco](ejercicios/nivel-3/01-banco-vip.md)
 
-Relatos: [preguntas reales](../../entrevistas/preguntas-reales.md) (Cliente / comunicación). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+**Pasá al nivel 4 cuando**, en 15 minutos y en inglés, los primeros 10 sean preguntas de verdad y cierres con dos opciones y un siguiente paso.
+
+<a id="nivel-4"></a>
+
+### Nivel 4. Como en una entrevista de FDE
+
+Te interrumpen a mitad del caso, en inglés. Que cambien los requisitos está en la fuente de Palantir; el cambio concreto de la consigna es inventado.
+
+1. [El hospital, y te interrumpen](ejercicios/nivel-4/02-hospital-interrupcion.md)
+
+**Ya estás listo cuando**, en una grabación de 20 a 25 minutos, al interrumpirte repitas la nueva restricción con tus palabras y sigas adelante sin ponerte a la defensiva.
+
+## Plantilla (escuchar → reformular → opciones → siguiente paso)
+
+1. **Escuchar** y tomar notas. No interrumpas para mostrar lo que sabés.
+2. **Reformular:** «If I understand correctly, the pain is X, measured by Y, and today you do Z» (si entiendo bien, el problema es X, se mide con Y, y hoy lo resuelven con Z). Después pedí que te lo confirmen.
+3. **Opciones:** dos caminos, cada uno con lo que se gana y lo que se pierde (tiempo, riesgo, permisos).
+4. **Siguiente paso:** algo concreto para entregar, quién lo hace y para cuándo. Por ejemplo: «I'll come back on Friday with a one-page scope» (el viernes vuelvo con una página que define el alcance).
+
+Preguntas que reportaron los candidatos: [banco de preguntas](../../entrevistas/preguntas-reales.md) (sección de cliente y comunicación). Materiales: [`materiales.md`](materiales.md). Para anotar cada práctica: [plantilla de registro](../log-de-intentos.md).
 
 ---
 

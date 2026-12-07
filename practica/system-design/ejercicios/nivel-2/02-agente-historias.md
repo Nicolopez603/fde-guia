@@ -2,51 +2,15 @@
 
 # Agente de escritura creativa de historias
 
-Práctica de system design (45–60 min) a partir de un relato de Google FDE: «¿Cómo diseñarías un agente de escritura creativa de historias?»
+Práctica de diseño de sistemas (45 a 60 minutos) basada en un relato de una entrevista de FDE en Google, donde la pregunta fue: «¿Cómo diseñarías un agente de escritura creativa de historias?»
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
-
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La pregunta en forma de pregunta es la que reporta el banco; no es un enunciado oficial.
-
-**Fuente:** Google, Reddit, relato propio, 17/04/2026. [r/interviews](https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/). El banco lo resume en 04/2026. Ver también [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
-
-**Lo que reporta la fuente:** «¿Cómo diseñarías un agente de escritura creativa de historias?»
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista. Abajo se cita exactamente lo que sí está en la fuente. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para que puedas practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
+## La situación
 
 *Inventado para practicar.*
 
-Un estudio chico de contenido (no es un producto de Google) quiere un agente que, a partir de un brief de un editor, arme un borrador de historia corta (personajes, arco, escenas) y lo itere con comentarios. El editor no es ingeniero. Les importa no plagiar, no alucinar hechos si la historia es «sobre un hecho real» y poder volver a una versión anterior.
+Un estudio chico de contenido (no es un producto de Google) quiere un agente que, a partir de un pedido de un editor (el *brief*), arme el borrador de una historia corta, con personajes, recorrido de la trama y escenas, y que lo vaya corrigiendo con los comentarios del editor. El editor no es ingeniero. Al estudio le importa no plagiar, no inventar hechos cuando la historia está basada en algo real y poder volver a una versión anterior del texto.
 
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -57,76 +21,100 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent», verificado en los capítulos del video el 27/11/2026. Cuándo tiene sentido un agente frente a un workflow más simple. El caso del video no es un escritor de historias.
-2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures», verificado en los capítulos del video el 27/11/2026. Por qué Anthropic recomienda arrancar con arquitecturas simples.
-3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements», verificado en los capítulos del video el 27/11/2026. Cómo bajar un pedido vago a requisitos funcionales, útil en un agente creativo.
+Diseñá el agente y el sistema que lo rodea. Arrancá por la pregunta original y aclará el alcance: ¿alcanza con que escriba un cuento de una sola vez, o hace falta un flujo con herramientas (buscar información, recordar los datos fijos del mundo de la historia, revisar que todo sea coherente) y una persona que apruebe cada paso?
 
-## 3. El pedido
+**Tiempo:** 45 a 60 minutos. Usá los primeros 8 a 10 minutos solo para preguntar.
 
-Diseñá el agente y el sistema alrededor. Partí de la pregunta de la fuente y aclará alcance: ¿un one-shot que escribe un cuento, o un flujo con tools (búsqueda, memoria del canon, control de consistencia) y un humano que aprueba?
+## Qué tiene que incluir
 
-## 4. Requisitos
+*Todo esto es inventado para el ejercicio, salvo el pedido original de «diseñar un agente de escritura creativa de historias».*
 
-*Inventados para el ejercicio, salvo el pedido de «diseñar un agente de escritura creativa de historias».*
+**Lo que el sistema hace (requisitos funcionales):**
 
-Funcionales: tomar un brief (género, tono, largo, restricciones); proponer un outline y después un borrador; aceptar comentarios del editor y reescribir sin perder el canon; opcionalmente consultar una base de «biblia» del mundo (nombres, reglas).
+- Recibir el pedido del editor: género, tono, largo y restricciones.
+- Proponer primero un esquema de la historia y después el borrador.
+- Aceptar comentarios del editor y reescribir sin contradecir los datos fijos de la historia (el *canon*).
+- Opcionalmente, consultar una «biblia» del mundo: un documento con los nombres, lugares y reglas que no pueden cambiar.
 
-No funcionales: consistencia entre escenas; poder explicar por qué un personaje hizo X (citar el brief o la biblia); latencia aceptable para un borrador de ~1.500 palabras; costo acotado por historia; no entrenar sobre textos que el cliente no puede usar.
+**Cómo se tiene que comportar (requisitos no funcionales):**
 
-## 5. Restricciones
+- Que las escenas sean coherentes entre sí.
+- Que pueda explicar por qué un personaje hizo algo, citando el pedido o la biblia.
+- Que un borrador de unas 1.500 palabras salga en un tiempo razonable.
+- Que el costo por historia esté acotado.
+- Que no se entrene con textos que el cliente no tiene permiso de usar.
 
-*Inventadas.*
+**Límites:**
 
-- Datos: la biblia del mundo es un conjunto de docs; no hay un knowledge graph listo.
-- Latencia: un outline en menos de 20 s; el borrador puede ir en streaming.
-- Compliance: si el brief pide «basado en una persona real», no inventar datos biográficos; filtro de contenido.
-- Presupuesto: un editor, no 10.000 usuarios concurrentes el día uno. El diseño a escala se puede discutir después, si preguntan.
+*Inventados.*
 
-## 6. Preguntas que deberías hacer
+- Datos: la biblia del mundo es un conjunto de documentos sueltos; no hay una base de datos de relaciones armada.
+- Tiempo de respuesta: el esquema en menos de 20 segundos; el borrador puede ir apareciendo de a poco mientras se escribe.
+- Reglas: si el pedido dice «basado en una persona real», no se pueden inventar datos de su vida, y hay que filtrar contenido no permitido.
+- Escala: es para un editor, no para 10.000 usuarios a la vez desde el primer día. Si te preguntan cómo escalarlo, lo discutís después.
 
-- ¿Es un copiloto del editor o un generador que publica solo?
-- ¿Hay canon previo (saga, personajes fijos) o cada historia arranca de cero?
-- ¿Cómo miden «buena»? (el editor acepta el outline; lectura de prueba; no hay métrica todavía)
-- ¿Hay tools (búsqueda, imágenes, TTS) o solo texto?
-- ¿Qué está prohibido (plagio, temas, datos de personas reales)?
+## Qué suelen evaluar
 
-## 7. Qué suele evaluar el entrevistador
+En el proceso de Google para FDE que recopila este sitio, esta ronda es de sistemas con agentes y dura alrededor de una hora. No miran solo la instrucción que le das al modelo: también cómo coordinás los pasos, dónde guardás el estado, qué pasa cuando algo falla y qué papel cumple la persona. El material no incluye una rúbrica oficial. Te sirve la [plantilla de la ronda](../../README.md): aclarar, definir la versión mínima, nombrar las piezas, los riesgos, cómo lo evaluás y cómo lo lanzás.
 
-En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h): no solo el prompt, también orquestación, estado, fallas y el rol del humano. No hay rúbrica oficial en el repo. Sirve la [plantilla de la ronda](../../README.md): aclarar, MVP, componentes, riesgos, evals, rollout.
+## Para practicar más
 
-## 8. Giros y repreguntas
+### Preguntas que conviene hacer
 
-*Inventados para practicar, no reportados en esa fuente.*
+- **¿El agente ayuda al editor o publica solo?** Si ayuda, el editor aprueba cada paso y el riesgo baja mucho; si publica solo, necesitás muchos más controles.
+- **¿Hay personajes o un mundo que ya existe, o cada historia arranca de cero?** Si hay una saga previa, tenés que guardar esos datos fijos y consultarlos en cada escena.
+- **¿Cómo van a decidir si una historia es buena?** Puede ser que el editor acepte el esquema o que alguien lea una prueba. Si todavía no tienen una forma de medirlo, proponé una.
+- **¿El agente solo escribe texto o también usa otras herramientas, como buscar en internet, generar imágenes o leer en voz alta?** Cada herramienta suma piezas y riesgos al diseño.
+- **¿Qué está prohibido?** Por ejemplo, plagiar, ciertos temas o datos de personas reales. Eso define los filtros que tenés que poner.
 
-- El agente contradice un hecho de la biblia en el capítulo 3. ¿Cómo lo detectás y cómo lo corregís sin reescribir todo?
-- El editor quiere «que sea tan bueno como un autor humano, 100%». ¿Qué le decís y qué métrica ofrecés?
-- Hay que escalar a 50 editores y a historias de novela. ¿Qué se rompe (contexto, costo, consistencia)?
+### Qué te pueden cambiar o repreguntar
 
-## 9. Tiempo
+*Inventados para practicar; no aparecen en el relato original.*
 
-45–60 min. Los primeros 8–10 min, solo para preguntar.
+- En el capítulo 3, el agente contradice un dato de la biblia del mundo. ¿Cómo lo detectás y cómo lo corregís sin reescribir toda la historia?
+- El editor quiere que «escriba tan bien como un autor humano, al 100%». ¿Qué le respondés y qué forma de medir le proponés?
+- Ahora hay que darle servicio a 50 editores y escribir novelas enteras. ¿Qué se rompe primero: cuánto texto entra en la memoria del modelo, el costo o la coherencia?
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo tiene sentido un agente frente a un workflow más simple. El caso del video no es un escritor de historias.
+2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Por qué Anthropic recomienda arrancar con arquitecturas simples.
+3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements». Cómo bajar un pedido vago a requisitos funcionales, útil en un agente creativo.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Un pipeline (brief → outline → escenas → borrador → revisión) suele ser más fácil de evalar que un solo megaprompt.
-- Guardá el canon en un store consultable (retrieval), no solo en el contexto.
-- Evals: consistencia de nombres, respeto del brief, «no inventó un hecho», preferencia del editor en un set chico.
-- El humano aprueba el outline antes de gastar el borrador largo.
+- Una cadena de pasos (pedido → esquema → escenas → borrador → revisión) suele ser más fácil de evaluar que una sola instrucción gigante.
+- Guardá los datos fijos del mundo en un lugar donde se puedan buscar (*retrieval*), en vez de meterlos todos en el texto que recibe el modelo.
+- Para evaluar: que los nombres sean coherentes, que respete el pedido, que no invente hechos y que el editor prefiera el resultado en un grupo chico de pruebas.
+- Que el editor apruebe el esquema antes de gastar en escribir el borrador largo.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Aclarar: copiloto, no publicación automática; métrica = outline aceptado + menos idas y vueltas.
-2. MVP: brief + outline + un capítulo, con comentarios.
-3. Componentes: orquestador, tool de biblia (retrieval), memoria de la sesión, versionado de borradores, UI mínima del editor.
-4. Calidad: checklist de consistencia, cita de pasajes de la biblia, evals de regresión.
-5. Riesgos: alucinación, costo, sesgo, plagio.
-6. Rollout: un editor, un género, después más largo y más usuarios.
+1. Aclarar: el agente ayuda, no publica solo. Se mide por esquemas aceptados y por menos idas y vueltas con el editor.
+2. Versión mínima: pedido, esquema y un capítulo, con comentarios.
+3. Piezas: el coordinador de pasos (*orquestador*), una herramienta para consultar la biblia, la memoria de la sesión, el historial de versiones del borrador y una pantalla simple para el editor.
+4. Calidad: lista de control de coherencia, citas de la biblia y pruebas que se repiten en cada cambio para detectar retrocesos.
+5. Riesgos: que invente hechos, el costo, los sesgos y el plagio.
+6. Lanzamiento: un editor y un género primero; después textos más largos y más usuarios.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado. La pregunta en forma de pregunta es la que reporta el banco; no es un enunciado oficial.
+
+**Fuente:** Google, Reddit, relato propio, 17/04/2026. [r/interviews](https://www.reddit.com/r/interviews/comments/1snwhi7/just_intervieweed_for_the_forward_deployed/). El banco lo resume en 04/2026. Ver también [`por-empresa.md`](../../../../entrevistas/por-empresa.md) y el [banco](../../../../entrevistas/preguntas-reales.md).
+
+**Lo que reporta la fuente:** «¿Cómo diseñarías un agente de escritura creativa de historias?»
 
 </details>
 

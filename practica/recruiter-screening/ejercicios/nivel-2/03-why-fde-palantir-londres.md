@@ -2,100 +2,74 @@
 
 # «Why you wanted to be FDE?» — Palantir Londres
 
-Pregunta citada en el banco para Palantir FDE Londres, Glassdoor, 08/2026. Acá es la versión corta de un screen, no el deep-dive de hiring.
+«Why you wanted to be FDE?» (¿por qué querés ser FDE?) es una pregunta que reportó un candidato de Palantir en Londres (Glassdoor, 08/2026). Acá se practica la versión corta, para la primera llamada.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+En el relato de Londres, la primera llamada la hizo un ingeniero o un recruiter y duró unos 15 minutos. Le preguntaron por su experiencia, los pros y contras de sus trabajos anteriores, y algunas preguntas que lo agarraron desprevenido.
 
-## En esta página
+## Qué tenés que hacer
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
+Respondé en 60 a 90 segundos, en inglés y en español, por qué querés ser FDE (en Palantir el puesto se llama FDSE). Usá un ejemplo de tu trabajo que mezcle trato con clientes y parte técnica. Si el proceso es con Palantir, sumá una razón concreta para esa empresa.
 
-## 1. Fuente y etiqueta
+**Tiempo:** 60 a 90 segundos para la respuesta, más 2 minutos para las repreguntas.
+
+## Qué tiene que incluir
+
+- Si te sirve, una comparación con el puesto de ingeniero de software de producto: qué tiene el FDE que no tiene ese puesto.
+- Un ejemplo real tuyo.
+- Nada de frases vacías como «me gustan los problemas difíciles», si no van con un ejemplo.
+
+**Límites:** de 60 a 90 segundos en la primera llamada; hasta 2 minutos si te dejan extenderte. No uses números que no puedas respaldar.
+
+## Qué suelen evaluar
+
+Si de verdad entendés el puesto y te interesa. En Palantir hay relatos de candidatos rechazados porque no compartían la misión de la empresa. No hay una rúbrica pública, así que no la inventamos.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **Prepará también «why Palantir?» (¿por qué Palantir?).** En varios relatos las dos preguntas salen juntas en la misma llamada, así que conviene tener las dos respuestas listas.
+
+### Qué te pueden cambiar o repreguntar
+
+- «Why not a solutions engineer or a consultant?» (¿por qué no un puesto de ingeniero de soluciones o de consultor?). Explicá que el FDE no solo diseña o aconseja: construye y se hace cargo del resultado.
+- En la misma llamada te pueden pedir los pros y contras de un trabajo anterior.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». Why FDE y no otro rol de cliente/producto.
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Definición del rol para anclar la respuesta.
+
+<details>
+<summary>Pistas (no es la solución)</summary>
+
+- Un FDE entrega una solución funcionando dentro del cliente: no solo vende y no solo programa.
+- Una anécdota corta convence más que una definición de manual.
+- Si es Palantir, una razón concreta y pública (un proyecto, un producto, algo que dijeron).
+
+</details>
+
+<details>
+<summary>Un esquema posible (solo la estructura)</summary>
+
+1. Qué entendés por FDE, en una frase.
+2. Un ejemplo tuyo.
+3. Por qué ahora, y por qué esta empresa si ya la sabés.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
 
 **Etiqueta:** Consigna original (según fuente).
 
 **Fuente:** Banco, [Behavioral](../../../../entrevistas/preguntas-reales.md): «Why you wanted to be FDE?» — Palantir FDE Londres, Glassdoor, 08/2026. Loop: relatos 23/08, 30/10 y 19/11/2026, [Glassdoor Londres](https://www.glassdoor.es/Entrevista/Palantir-Technologies-Forward-Deployed-Engineer-Preguntas-de-entrevista-EI_IE236375.0,21_KO22,47.htm). La versión agrupada (Why Palantir / FDSE / pros y contras) está en [behavioral #4](../../../behavioral-star/ejercicios/nivel-3/04-why-palantir-fdse.md).
 
 **Lo que reporta la fuente:** El texto citado: «Why you wanted to be FDE?». El resto es cómo ensayarlo en un screen.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-> [!IMPORTANT]
-> Sin cifras que no puedas respaldar: si no tenés un número firme, usá un resultado cualitativo. Sin datos de terceros.
-
-## 2. Contexto del cliente
-
-Un ingeniero o un recruiter, a veces 15 min, en un relato de Londres: experiencia, pros y contras, y preguntas que te pueden agarrar desprevenido.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect», verificado en los capítulos del video el 27/11/2026. Why FDE y no otro rol de cliente/producto.
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role», verificado en los capítulos del video el 27/11/2026. Definición del rol para anclar la respuesta.
-
-## 3. El pedido
-
-Respondé en 60–90 s, en inglés y en español: por qué FDE (o FDSE), con un ejemplo de tu trabajo cara al cliente + técnico. Una razón específica si el proceso es Palantir.
-
-## 4. Requisitos
-
-Contraste con un SWE de producto, si aplica; un ejemplo real; nada de eslóganes vacíos («me gustan los problemas difíciles» solo).
-
-## 5. Restricciones
-
-60–90 s en el screen corto; hasta 2 min si te dejan. Sin métricas en disputa.
-
-## 6. Preguntas que deberías hacer
-
-- ¿También va a salir «why Palantir» en el mismo bloque? (sí, en varios relatos; tené los dos.)
-
-## 7. Qué suele evaluar el entrevistador
-
-Alineación con el rol. En Palantir hay relatos de rechazo por misión. No invento rúbrica.
-
-## 8. Giros y repreguntas
-
-- «Why not a solutions engineer or a consultant?»
-- Pros y contras de un trabajo anterior, en la misma llamada.
-
-## 9. Tiempo
-
-60–90 s, más 2 min de follow-up.
-
-<details>
-<summary>Pistas (no es la solución)</summary>
-
-- FDE = delivery en el contexto del cliente, no solo vender ni solo codear.
-- Una anécdota corta gana a una definición de Wikipedia.
-- Si es Palantir, una razón específica y pública.
-
-</details>
-
-<details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
-
-1. Qué entendés por FDE, en una frase.
-2. Un ejemplo tuyo.
-3. Por qué ahora, y por qué esta empresa si aplica.
 
 </details>
 

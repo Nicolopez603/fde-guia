@@ -2,49 +2,13 @@
 
 # «A bank wants to improve its VIP contact service lines. What would you do?»
 
-Case / decomposition de 45 min (también hay una versión de role-play en inglés). La pregunta entre comillas es la que reporta Glassdoor.
+Un caso de 45 minutos a partir de un relato de Wonderful en Estambul (Glassdoor). La pregunta entre comillas es la que reportó el candidato. También hay una [versión para practicar en inglés, como conversación con el cliente](../../../cliente-en-ingles/ejercicios/nivel-3/01-banco-vip.md).
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado a partir de la pregunta del relato.* Un banco (genérico) quiere «mejorar» las líneas de atención para sus clientes VIP: el teléfono, y quizás el chat o el gerente de cuenta. Nadie dice qué está mal: puede ser la espera, la calidad de la atención, los horarios o un sistema automático que no deriva bien. Por eso hay que preguntar.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna original (según fuente) en la pregunta citada; el resto, reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Wonderful (Estambul), FDE, Glassdoor, relato propio (original leído), 18/08/2026 (el banco lo data en 08/2026). [glassdoor.com.ar/Entrevista/Wonderful-…](https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm). El loop: 30 min con hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso. Lo rechazaron 3 días después sin explicación. Ver [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
-
-**Lo que reporta la fuente:** «A bank wants to improve its VIP contact service lines. What would you do?» Se espera que lo aclares con preguntas, paso a paso.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado a partir de esa frase.* Un banco (genérico, no un cliente publicado) quiere «mejorar» las líneas de contacto de clientes VIP: teléfono, y tal vez chat o un gerente de cuenta. No está dicho qué está roto (espera, calidad, horarios, un bot que no escala). Por eso hay que preguntar. Versión en inglés: [`../../cliente-en-ingles/ejercicios/01-banco-vip.md`](../../../cliente-en-ingles/ejercicios/nivel-3/01-banco-vip.md).
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -55,61 +19,74 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Caso vago, 10 min de preguntas: este mock es el más cercano en formato (el tema no es un banco).
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy», verificado en los capítulos del video el 27/11/2026. Cómo se ve el discovery en un FDE.
+Respondé la pregunta del relato: «A bank wants to improve its VIP contact service lines. What would you do?» (un banco quiere mejorar sus líneas de atención VIP; ¿qué harías?).
 
-## 3. El pedido
+No propongas un centro de atención nuevo en el primer minuto. Primero aclará qué línea, qué clientes cuentan como VIP, cómo se mide la mejora y cuál sería el primer paso.
 
-Respondé la pregunta citada. No propongas un call center nuevo en el minuto uno. Aclará qué línea, qué VIP, qué métrica y un primer paso.
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar. (En el relato, esta parte venía después de un par de llamadas más cortas.)
 
-## 4. Requisitos
+## Qué tiene que incluir
 
-*Inventados después de tu discovery.* Un recorte posible: bajar espera en el teléfono VIP en un horario, o sacar de la línea general a un segmento, con un humano que sigue siendo dueño del caso. Nada de eso está en la fuente; es un ejemplo de alcance.
+Una propuesta acotada que salga de tus preguntas. Un ejemplo (*inventado*, no está en el relato): bajar la espera del teléfono VIP en cierto horario, o separar a un grupo de clientes de la línea general, siempre con una persona que sigue siendo responsable del caso.
 
-## 5. Restricciones
+**Límites** (*inventados*): el banco casi nunca te da acceso a sus sistemas centrales el primer día; puede haber un sistema de clientes y grabaciones de llamadas. Son datos financieros y de identidad, con controles estrictos. Empezá por una línea o un grupo de clientes, no por todo el banco.
 
-*Inventadas.* Datos: el banco rara vez te da el core el día uno; puede haber un CRM y grabaciones. Compliance: datos financieros y de identidad, fuerte. Presupuesto: una línea o un segmento, no todo el banco.
+## Qué suelen evaluar
 
-## 6. Preguntas que deberías hacer
+El propio relato dice que se espera que aclares el problema con preguntas, paso a paso. Es un caso para entender el problema, no para dibujar una arquitectura. Usá los primeros 10 minutos para preguntar.
 
-- ¿Qué es VIP para ustedes y cuántos son?
-- ¿Qué significa «improve» (espera, NPS, resolución al primer llamado, costo)?
-- ¿Cómo lo miden hoy y cuál es el número?
-- ¿Qué canales hay y cuál duele?
-- ¿Qué está prohibido (un bot que dé saldos, por ejemplo)?
+## Para practicar más
 
-## 7. Qué suele evaluar el entrevistador
+### Preguntas que conviene hacer
 
-La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. Es un caso de discovery, no de arquitectura. 10 min para preguntar.
+- **¿Qué es un cliente VIP para ustedes y cuántos hay?** Diez mil clientes no se atienden igual que cien.
+- **¿Qué significa «mejorar»?** Puede ser menos espera, más clientes satisfechos, resolver todo en la primera llamada o gastar menos. Cada objetivo lleva a una solución distinta.
+- **¿Cómo lo miden hoy y cuánto da?** Sin un número de partida no vas a poder mostrar que mejoró.
+- **¿Qué canales hay y cuál es el que más falla?** Así sabés por dónde empezar.
+- **¿Qué está prohibido?** Por ejemplo, que un sistema automático informe saldos. Eso limita lo que podés proponer.
 
-## 8. Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
-- *Inventado:* «queremos un agente de voz que resuelva el 80%». ¿Cómo bajás la expectativa y proponés un piloto?
-- *Inventado:* el horario VIP se cae los viernes. ¿Cambia el recorte?
+- Un cambio (*inventado*): «queremos un agente de voz que resuelva el 80% de las llamadas». ¿Cómo bajás esa expectativa y proponés una prueba más chica?
+- Un cambio (*inventado*): la línea VIP se cae los viernes. ¿Cambia lo que elegiste resolver primero?
 
-## 9. Tiempo
+## Para profundizar
 
-**45 min** (en el relato de Estambul el bloque técnico iba después de screens más cortos; acá usá el timebox de esta ronda). Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Caso vago, 10 min de preguntas: este mock es el más cercano en formato (el tema no es un banco).
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Cómo se ve el discovery en un FDE.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- «Improve» no es un requisito. Hacelo medible.
-- Un VIP line suele fracasar por identidad, por espera, o porque el bot no escala al gerente. Preguntá cuál es.
-- Cerrá con un piloto (un segmento, un canal) y un next step con fecha.
+- «Mejorar» no es un requisito: convertilo en algo que se pueda medir.
+- Una línea VIP suele fallar por la verificación de identidad, por la espera o porque el sistema automático no pasa la llamada al gerente. Preguntá cuál es el caso.
+- Cerrá con una prueba acotada (un grupo de clientes, un canal) y un próximo paso con fecha.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas (VIP, métrica, canal, prohibiciones).
-2. Cómo lo hacen hoy.
-3. Un recorte y un MVP.
-4. Riesgos (compliance, identidad).
-5. Next step.
+1. Preguntas: quién es VIP, cómo se mide, qué canal, qué está prohibido.
+2. Cómo funciona hoy.
+3. Qué parte resolvés primero y una primera versión.
+4. Riesgos: controles del banco, verificación de identidad.
+5. Próximo paso.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna original (según fuente) en la pregunta citada; el resto, reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Wonderful (Estambul), FDE, Glassdoor, relato propio (original leído), 18/08/2026 (el banco lo data en 08/2026). [glassdoor.com.ar/Entrevista/Wonderful-…](https://www.glassdoor.com.ar/Entrevista/Wonderful-Preguntas-entrevistas-E10999007.htm). El loop: 30 min con hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso. Lo rechazaron 3 días después sin explicación. Ver [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** «A bank wants to improve its VIP contact service lines. What would you do?» Se espera que lo aclares con preguntas, paso a paso.
 
 </details>
 

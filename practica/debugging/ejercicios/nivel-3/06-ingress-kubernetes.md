@@ -2,49 +2,13 @@
 
 # Un ingress que no rutea (mismo relato DevOps)
 
-Práctica inspirada en la segunda parte del mismo loop DevOps: deploy de un ingress en Kubernetes. El manifiesto oficial no está.
+Práctica basada en la segunda parte del mismo proceso DevOps del [ejercicio de leer JSON](../../../dsa/ejercicios/nivel-2/09-parsear-json.md): poner en marcha un *ingress* en Kubernetes, que es la pieza que recibe el tráfico web de afuera y lo dirige al servicio que corresponde dentro del clúster. El archivo de configuración original no está disponible.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
+## La situación
 
-> [!NOTE]
-> **Nivel 3 — Avanzado.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado.* En el clúster existe un *Service* (el punto de acceso interno a la aplicación), pero el *Ingress* no le hace llegar el tráfico: devuelve 404 (no encontrado), 502 (error de la puerta de entrada) o directamente no entra nada. Si no tenés un clúster, hacelo en papel o con un archivo YAML de ejemplo y una lista de pasos de diagnóstico.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Mismo relato que el [ejercicio 5](../nivel-2/05-parsear-json-devops.md): r/cscareerquestionsEU, 09/10/2026, [hilo](https://www.reddit.com/r/cscareerquestionsEU/comments/1x1nuyb/forward_deployed_engineer_interviews/). «hacer el deploy de un ingress en Kubernetes».
-
-**Lo que reporta la fuente:** Deploy de un ingress en Kubernetes. No hay YAML ni el síntoma exacto.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado.* Un Service existe, pero el Ingress no rutea (404, 502, o no entra tráfico). Si no tenés cluster, hacelo en papel o con un YAML de ejemplo y una checklist de diagnóstico.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -55,57 +19,70 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[Kubernetes Ingress in 5 mins](https://www.youtube.com/watch?v=NPFbYpb0I7w&t=223s)** (EN, ~6 min). IBM Technology. Empieza en 03:43 (`t=223s`), capítulo «Ingress», verificado en los capítulos del video el 27/11/2026. Qué es un Ingress y cómo se relaciona con Service / LoadBalancer, en 5 min. No es el YAML de la consigna.
+Averiguá por qué el tráfico no llega y proponé el cambio mínimo: puede ser una anotación, la ruta, el nombre del servicio, el certificado (*TLS*) o la clase de *ingress*. Explicá cómo comprobarías que quedó funcionando.
 
-## 3. El pedido
+**Tiempo:** 30 a 45 minutos.
 
-Diagnosticá por qué no rutea y proponé el cambio mínimo (anotación, path, service name, TLS, clase de ingress). Explicá cómo lo verificarías.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Un diagnóstico en orden, siguiendo el recorrido del tráfico: el dominio y el *host*, la clase de *ingress*, el servicio, los *endpoints* (las direcciones de los contenedores que reciben el tráfico) y los chequeos de salud (*probes*).
+- Un arreglo mínimo.
+- Si lo hacés en papel, el YAML antes y después.
 
-Un diagnóstico ordenado (DNS/host, class, service, endpoints, probes) y un fix mínimo. Si es en papel, el YAML antes/después.
+**Límites:** 30 a 45 minutos. Si no tenés clúster, no hagas de cuenta que lo probaste. No subas al repositorio claves de un clúster real.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-30–45 min. Si no hay cluster, no finjas que lo corriste. Sin secrets de un cluster real en el repo.
+El relato solo dice «hacer el deploy de un ingress». En un puesto de FDE con perfil DevOps pesa diagnosticar con método, paso por paso. Mirá la [plantilla](../../README.md).
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿Hay un Ingress Controller?
-- ¿Cuál es el síntoma (404, 502, timeout)?
-- ¿Puedo mirar logs y endpoints?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿Hay un *Ingress Controller* instalado?** Es el programa que hace funcionar los *ingress*; sin él, la configuración existe pero nadie la aplica.
+- **¿Cuál es el síntoma exacto: 404, 502 o que la conexión no responde?** Cada uno apunta a un tramo distinto del recorrido.
+- **¿Puedo ver los registros (*logs*) y los *endpoints*?** Sin eso, el diagnóstico es a ciegas.
 
-El relato solo nombra el deploy de un ingress. En un FDE DevOps pesa el diagnóstico sistemático. Ver [plantilla](../../README.md).
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- El *Service* apunta a un puerto equivocado.
+- Hay dos clases de *ingress* y la tuya no tiene un *controller* que la atienda.
 
-- El Service apunta al port equivocado.
-- Hay dos ingress class y el tuyo no tiene controller.
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-30–45 min.
+1. **[Kubernetes Ingress in 5 mins](https://www.youtube.com/watch?v=NPFbYpb0I7w&t=223s)** (EN, ~6 min). IBM Technology. Empieza en 03:43 (`t=223s`), capítulo «Ingress». Qué es un Ingress y cómo se relaciona con Service / LoadBalancer, en 5 min. No es el YAML de la consigna.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Orden: Ingress object → class/controller → rules/host/path → Service → Endpoints → app.
-- kubectl describe y logs del controller suelen alcanzar.
-- No reescribas todo el manifiesto.
+- Un orden que funciona: el objeto *Ingress* → su clase y su *controller* → las reglas de dominio y ruta → el *Service* → los *endpoints* → la aplicación.
+- Con `kubectl describe` y los registros del *controller* suele alcanzar.
+- No reescribas toda la configuración.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Sintoma.
-2. Recorrer la cadena.
-3. Fix mínimo.
-4. Cómo lo verificarías (curl, describe).
+1. El síntoma.
+2. Recorrer la cadena paso por paso.
+3. El arreglo mínimo.
+4. Cómo lo comprobarías (con `curl` y `kubectl describe`).
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Mismo relato que el [ejercicio 5](../../../dsa/ejercicios/nivel-2/09-parsear-json.md): r/cscareerquestionsEU, 09/10/2026, [hilo](https://www.reddit.com/r/cscareerquestionsEU/comments/1x1nuyb/forward_deployed_engineer_interviews/). «hacer el deploy de un ingress en Kubernetes».
+
+**Lo que reporta la fuente:** Deploy de un ingress en Kubernetes. No hay YAML ni el síntoma exacto.
 
 </details>
 

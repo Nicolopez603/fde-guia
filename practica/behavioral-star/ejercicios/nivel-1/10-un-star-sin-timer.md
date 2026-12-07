@@ -2,31 +2,75 @@
 
 # Calentamiento: un único STAR, por escrito, sin timer
 
-El primer ladrillo de un recorrido de práctica de entrevistas (Behavioral I–III). Inventado como ejercicio de formato, no como pregunta de una empresa. Sin métricas en disputa.
+El primer paso para armar tus historias de comportamiento: escribir una sola, sin apuro. Es un ejercicio inventado para aprender el formato, no una pregunta de una empresa.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Tenés 30 a 40 minutos, un documento en blanco y nadie que te apure. Escribís en español, después lo leés en voz alta (3 minutos) y recién ahí lo pasás al inglés.
 
-## En esta página
+## Qué tenés que hacer
 
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
+Elegí algo real que te haya pasado (en un proyecto, en operaciones, en tu equipo) y escribilo en una página con el formato STAR:
 
-## 1. Fuente y etiqueta
+- **Situación:** el contexto.
+- **Tarea:** qué te tocaba hacer a vos.
+- **Acción:** qué hiciste, paso a paso.
+- **Resultado:** qué cambió.
 
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
+No incluyas datos de otras personas ni números que no puedas respaldar. Si no tenés un número firme, contá el resultado con palabras.
+
+**Tiempo:** 30 a 40 minutos para escribir y 3 minutos para leerlo en voz alta.
+
+## Qué tiene que incluir
+
+- Todo en primera persona.
+- Una Tarea que sea tuya, no «del equipo».
+- Las Acciones en orden.
+- Un Resultado, aunque sea sin números.
+- Si querés, qué harías distinto hoy.
+
+**Límites:** una sola historia. No menciones datos personales de otros. No inventes un final heroico.
+
+## Qué suelen evaluar
+
+Que la historia se entienda de principio a fin y que el Resultado quede claro. Lo habitual es que valoren historias concretas, contadas con «yo».
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **¿Esta historia te sirve para otras preguntas?** Fijate si la podrías usar también para una pregunta de conflicto, de fracaso o de liderazgo. Así armás de a poco tu banco de historias.
+
+### Qué te pueden cambiar o repreguntar
+
+Si terminás antes, pensá qué te repreguntaría un entrevistador (por ejemplo, «¿y si hubiera salido mal?») y respondelo en una línea.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Explicación del método STAR en español, arrancando por Situación.
+2. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Cómo se oyen historias en un mock FDE (después de haber escrito la tuya).
+
+<details>
+<summary>Pistas (no es la solución)</summary>
+
+- Situación en una frase. Tarea: qué te pedían a vos. Acción: de 3 a 5 pasos. Resultado: qué cambió.
+- Si no hay número, alcanza con algo como «el cliente pudo hacer X», aclarando que no es una cifra.
+
+</details>
+
+<details>
+<summary>Un esquema posible (solo la estructura)</summary>
+
+Situación, Tarea, Acción, Resultado y, si querés, qué harías distinto.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
 
 **Fuente:** Calentamiento inventado. Behavioral I y Storytelling. El set completo es el [ejercicio de clásicas](../nivel-1/09-preguntas-clasicas.md).
 
@@ -36,65 +80,7 @@ El primer ladrillo de un recorrido de práctica de entrevistas (Behavioral I–I
 > Sin métricas no confirmadas. Sin datos de terceros.
 
 > [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-30–40 min en un doc, en español, sin reloj agresivo. Después lo leés en voz alta (3 min) y recién ahí lo pasás a inglés.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Videos
-
-1. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación», verificado en los capítulos del video el 27/11/2026. Explicación del método STAR en español, arrancando por Situación.
-2. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice», verificado en los capítulos del video el 27/11/2026. Cómo se oyen historias en un mock FDE (después de haber escrito la tuya).
-
-## 3. El pedido
-
-Elegí un incidente real (de un proyecto, de operaciones, de tu equipo) y escribí un STAR de una página: Situation, Task, Action, Result. **Sin datos de terceros ni cifras que no puedas respaldar.** Si no tenés un número firme, usá un resultado cualitativo.
-
-## 4. Requisitos
-
-Primera persona; el Task es tuyo, no del grupo; las Actions en orden; un Resultado (aunque sea cualitativo); opcional, qué harías distinto.
-
-## 5. Restricciones
-
-Una historia, no cinco. Sin PII. No inventes un final épico.
-
-## 6. Preguntas que deberías hacer
-
-- ¿Esta historia podría servir después para conflicto, fracaso o liderazgo?
-
-## 7. Qué suele evaluar el entrevistador
-
-Si se entiende el arco y el Resultado. Un criterio habitual: concreto, en «yo».
-
-## 8. Giros y repreguntas
-
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
-
-## 9. Tiempo
-
-30–40 min de escritura + 3 min en voz alta.
-
-<details>
-<summary>Pistas (no es la solución)</summary>
-
-- S en una frase. T: qué te pedían a vos. A: 3–5 acciones. R: qué cambió.
-- Si no hay métrica, «el cliente pudo X» alcanza, marcado como cualitativo.
-
-</details>
-
-<details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
-
-S / T / A / R / (qué haría distinto).
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

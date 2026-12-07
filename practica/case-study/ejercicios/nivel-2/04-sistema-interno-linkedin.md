@@ -2,49 +2,13 @@
 
 # Decomposition de un sistema interno tipo LinkedIn
 
-Case / decomposition de 45 min. La fuente (Taro) reporta «decompose an internal LinkedIn-like system».
+Un caso de 45 minutos a partir de un relato de Palantir en Taro. El candidato reportó: «decompose an internal LinkedIn-like system» (partí en piezas un sistema interno parecido a LinkedIn).
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado para practicar.* Una empresa grande quiere un directorio interno parecido a LinkedIn: perfiles de empleados, quién trabajó con quién, y una forma de encontrar a alguien por lo que sabe hacer o por el proyecto en el que está. No es la red pública. El relato no dice qué parte le pidieron diseñar, así que vos tenés que proponer qué parte vas a resolver y decirlo en voz alta.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna original (según fuente) en la frase citada; el resto, reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Palantir, Taro, relato propio, 23/06/2025, sin oferta: [jointaro.com/interviews/companies/palantir/experiences/…](https://www.jointaro.com/interviews/companies/palantir/experiences/forward-deployed-software-engineer-united-states-june-23-2025-no-offer-neutral-781aeeb7/). El banco lo data en 06/2025. [banco](../../../../entrevistas/preguntas-reales.md).
-
-**Lo que reporta la fuente:** «decompose an internal LinkedIn-like system» / hacer decomposition de un sistema interno tipo LinkedIn. No detalla qué features (feed, jobs, graph, mensajería) pedían.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado para practicar.* Una empresa grande quiere un directorio interno «tipo LinkedIn»: perfiles, quién conoce a quién, y poder encontrar a alguien por skill o por proyecto. No es la red pública. El relato no dice qué recorte le dieron; vos tenés que proponer uno y aclararlo.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -55,65 +19,76 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework», verificado en los capítulos del video el 27/11/2026. Decomposition de un producto con varias entidades (el ejemplo del video no es un LinkedIn interno).
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem», verificado en los capítulos del video el 27/11/2026. Guía corta para no perder el problema de vista.
+Partí el sistema en piezas. Elegí una parte acotada (por ejemplo: perfiles, búsqueda y «quién trabajó con quién») y bajala a datos, flujos y una primera versión. No intentes copiar LinkedIn entero en 45 minutos.
+
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
+
+## Qué tiene que incluir
+
+**Lo que tiene que hacer la parte que elijas** (*ejemplo inventado*): crear un perfil, registrar quién trabajó en el mismo proyecto que quién, y buscar gente por nombre y por habilidad.
+
+**Condiciones:** controlar quién puede ver a quién, si el cliente lo pide, y que la búsqueda funcione bien en una empresa de miles de personas (no de cientos de millones, como LinkedIn).
+
+**Límites** (*inventados*): los datos iniciales salen del sistema de recursos humanos o de un archivo exportado, y cada uno completa su perfil a mano. La búsqueda tiene que responder en un par de segundos. Son datos de empleados: no se copia nada del LinkedIn real. Es un directorio interno, no una red con publicidad.
+
+## Qué suelen evaluar
+
+En la *decomposition* de Palantir se evalúa si podés recortar un sistema enorme a algo manejable, modelarlo y no perderte en funciones de más. La frase del relato es la consigna; el recorte lo elegís vos y lo explicás.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- **¿Para qué lo quieren?** No es lo mismo encontrar expertos, ayudar a los que recién entran o armar equipos para proyectos. El objetivo define qué parte diseñar primero.
+- **¿Cuáles son las 3 funciones que necesitan desde el primer día?** Así acotás el problema.
+- **¿Hace falta registrar quién trabajó con quién o alcanza con el organigrama?** El organigrama ya existe; lo otro hay que construirlo.
+- **¿Quién puede ver qué?** Puede haber áreas que no deben verse entre sí.
+- **¿De dónde salen los datos al principio?** Si no hay datos, nadie va a usar el directorio.
+
+### Qué te pueden cambiar o repreguntar
+
+- Un cambio (*inventado*): ahora también quieren un muro de novedades. ¿Qué incluís y qué dejás afuera?
+- Un cambio (*inventado*): el directorio no puede mostrar a gente de otra unidad de negocio.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Decomposition de un producto con varias entidades (el ejemplo del video no es un LinkedIn interno).
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Guía corta para no perder el problema de vista.
 3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español de system design / case.
-
-## 3. El pedido
-
-Hacé la decomposition de ese sistema interno. Elegí un recorte (por ejemplo perfiles + búsqueda + grafo de «trabajó con») y bajalo a entidades, flujos y un MVP. No intentes clonar todo LinkedIn en 45 min.
-
-## 4. Requisitos
-
-*Inventados.* Funcionales del recorte sugerido: alta de perfil, conexiones o «trabajó en el mismo proyecto», búsqueda por nombre y skill.
-
-No funcionales: permisos (no todos ven a todos, si el cliente lo pide); una búsqueda útil en una org de miles, no de cientos de millones.
-
-## 5. Restricciones
-
-*Inventadas.* Datos: un HRIS o un export como semilla; los perfiles se completan a mano. Latencia: búsqueda en un par de segundos. Compliance: datos de empleados, sin scrapear LinkedIn de verdad. Presupuesto: un directorio interno, no un feed de ads.
-
-## 6. Preguntas que deberías hacer
-
-- ¿Para qué lo quieren (encontrar expertos, onboarding, staffing)?
-- ¿Cuáles son las 3 features del día uno?
-- ¿Hay un grafo explícito o basta el organigrama?
-- ¿Quién ve qué?
-- ¿De dónde sale el dato inicial?
-
-## 7. Qué suele evaluar el entrevistador
-
-Decomp Palantir: acotar un sistema enorme, modelar, no perderse en features. La frase de Taro es el prompt; el recorte lo ponés vos, en voz alta.
-
-## 8. Giros y repreguntas
-
-- *Inventado:* ahora también quieren un feed. ¿Qué entra y qué dejás afuera?
-- *Inventado:* el directorio no puede mostrar a gente de otra unidad de negocio.
-
-## 9. Tiempo
-
-**45 min.** Los primeros **10 solo para preguntar.**
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Decí explícitamente: «no es el LinkedIn público; el MVP es X y no es Y».
-- Entidades: Person, Profile, Skill, Project/Team, Connection o Membership.
-- Búsqueda: al principio, un índice; el grafo puede ser una segunda fase.
-- No diseñes el news feed salvo que te lo pidan.
+- Decilo explícitamente: «no es el LinkedIn público; la primera versión incluye esto y no incluye aquello».
+- Piezas del modelo: persona, perfil, habilidad, proyecto o equipo, y la relación «trabajó con».
+- Para la búsqueda alcanza al principio con un índice; registrar quién conoce a quién puede ser una segunda etapa.
+- No diseñes el muro de novedades salvo que te lo pidan.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Job-to-be-done y recorte.
-2. Entidades y permisos.
-3. Flujos: alta, búsqueda, «quién conoce a».
+1. Para qué lo quieren y qué parte vas a resolver.
+2. Piezas del modelo y quién ve qué.
+3. Flujos: crear perfil, buscar, ver quién conoce a quién.
 4. Qué queda afuera.
-5. MVP y un giro de permisos.
+5. Primera versión y qué cambia si te restringen los permisos.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna original (según fuente) en la frase citada; el resto, reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Palantir, Taro, relato propio, 23/06/2025, sin oferta: [jointaro.com/interviews/companies/palantir/experiences/…](https://www.jointaro.com/interviews/companies/palantir/experiences/forward-deployed-software-engineer-united-states-june-23-2025-no-offer-neutral-781aeeb7/). El banco lo data en 06/2025. [banco](../../../../entrevistas/preguntas-reales.md).
+
+**Lo que reporta la fuente:** «decompose an internal LinkedIn-like system» / hacer decomposition de un sistema interno tipo LinkedIn. No detalla qué features (feed, jobs, graph, mensajería) pedían.
 
 </details>
 

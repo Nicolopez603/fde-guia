@@ -2,52 +2,13 @@
 
 # Calentamiento: priorizar tickets de un soporte L1 (20–25 min)
 
-Segundo caso chico e inventado: un queue de soporte, para practicar restricciones y un criterio explícito, todavía sin giro a mitad de caso.
+Segundo caso chico e inventado: una cola de pedidos de soporte. Sirve para practicar cómo trabajar con restricciones y proponer un criterio claro, todavía sin cambios de pedido en el medio.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+El jefe de un equipo de soporte (inventado) recibe unos 200 pedidos de ayuda (*tickets*) por día, y su equipo «no sabe cuál agarrar primero».
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
-
-**Fuente:** Calentamiento inventado de esta ronda. No está en el banco FDE.
-
-**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-Un jefe de soporte (ficticio) tiene 200 tickets/día y «no saben cuál agarrar». 20–25 min, 10 de preguntas.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -58,55 +19,79 @@ flowchart LR
 
 ```
 
-### Videos
+(L1 es el primer nivel de soporte, el que recibe todo. El SLA es el tiempo máximo de respuesta que prometieron.)
 
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Misma idea: un dolor operativo vago que hay que acotar con preguntas.
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=166s)** (EN, ~10 min). ByteByteGo. Empieza en 02:46 (`t=166s`), capítulo «Step 2 Clarify», verificado en los capítulos del video el 27/11/2026. Paso de aclarar constraints, en una guía corta.
+## Qué tenés que hacer
 
-## 3. El pedido
+1. Averiguá cuánto tiempo prometieron para responder (el SLA), cómo se mide la gravedad de un pedido, por qué canales llegan y qué pasa cuando todo parece urgente.
+2. Proponé un criterio para decidir qué pedido se atiende primero.
+3. Proponé una prueba con un solo equipo durante una semana.
+4. Cerrá con el próximo paso.
 
-Aclará SLA, severidad, canales y qué pasa cuando todo es «urgente». Proponé un criterio de priorización y un piloto (un equipo, una semana). Next step.
+**Tiempo:** 20 a 25 minutos, de los cuales los primeros 10 son solo para preguntar.
 
-## 4. Requisitos
+## Qué tiene que incluir
 
-Un modelo (ticket, severidad, SLA, dueño) y una regla que se pueda explicar en una frase. Qué queda afuera del piloto.
+- Un modelo con las piezas principales: pedido, gravedad, tiempo prometido y responsable.
+- Una regla de prioridad que se pueda explicar en una frase.
+- Qué queda afuera de la prueba.
 
-## 5. Restricciones
+**Límites:** 20 a 25 minutos. No uses datos de un servicio de soporte real.
 
-20–25 min. Sin datos de un servicio de soporte real.
+## Qué suelen evaluar
 
-## 6. Preguntas que deberías hacer
+Un criterio claro y una prueba acotada, en lugar de un «vamos a poner IA» sin ninguna regla.
 
-- ¿Qué es un ticket «crítico» hoy?
-- ¿Hay un SLA escrito?
-- ¿Quién puede recategorizar?
-- ¿Qué pasa con los que envejecen?
+## Para practicar más
 
-## 7. Qué suele evaluar el entrevistador
+### Preguntas que conviene hacer
 
-Criterio explícito + piloto, no un «vamos a poner IA» sin regla.
+- **¿Qué hace que hoy un pedido sea «crítico»?** Si no hay una definición, la regla de prioridad no tiene sobre qué apoyarse.
+- **¿El tiempo de respuesta prometido está escrito en algún lado?** Si está escrito, es una restricción dura; si no, es algo que conviene acordar.
+- **¿Quién puede cambiar la gravedad de un pedido?** Si cualquiera puede marcar todo como urgente, la regla se rompe.
+- **¿Qué pasa con los pedidos que quedan viejos sin atender?** Una buena regla evita que queden olvidados para siempre.
 
-## 8. Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+Si terminás antes, pensá un caso difícil (por ejemplo, 50 pedidos urgentes que llegan juntos por una caída del sistema) y cómo lo maneja tu regla.
 
-## 9. Tiempo
+## Para profundizar
 
-20–25 min.
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Misma idea: un dolor operativo vago que hay que acotar con preguntas.
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=166s)** (EN, ~10 min). ByteByteGo. Empieza en 02:46 (`t=166s`), capítulo «Step 2 Clarify». Paso de aclarar constraints, en una guía corta.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Severidad × vencimiento del SLA es un buen piso.
-- El piloto no automatiza respuestas el día uno: solo ordena la cola.
-- Una excepción humana documentada.
+- Combinar la gravedad con cuánto falta para que venza el tiempo prometido es un buen punto de partida.
+- La prueba no tiene que responder pedidos automáticamente desde el primer día: alcanza con ordenar la cola.
+- Dejá por escrito cuándo una persona puede saltearse la regla.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Discovery. 2. Regla. 3. Piloto. 4. Next step.
+1. Preguntas para entender el problema.
+2. La regla de prioridad.
+3. La prueba acotada.
+4. El próximo paso.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
+
+**Fuente:** Calentamiento inventado de esta ronda. No está en el banco FDE.
+
+**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

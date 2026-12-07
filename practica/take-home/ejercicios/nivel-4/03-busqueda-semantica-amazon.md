@@ -2,49 +2,13 @@
 
 # Take-home: búsqueda semántica sobre productos de Amazon
 
-El mismo tema que el ejercicio de system design, pero acá el entregable es un repo que corre, no un diseño en pizarra. Fuente: OpenAI, 05/2026.
+El mismo tema que el ejercicio de diseño de sistemas, pero acá lo que entregás es un repositorio que funciona, no un diseño en la pizarra. Fuente: OpenAI, mayo de 2026.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
+## La situación
 
-> [!NOTE]
-> **Nivel 4 — Nivel entrevista FDE real.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado para practicar.* Tenés un conjunto chico de productos (título, categoría, características y descripción). Llegan búsquedas con distinto nivel de precisión: vagas («algo para correr») y precisas (marca, talle y uso). El usuario llega desde un chat como ChatGPT.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** OpenAI, 05/2026: take-home de búsqueda semántica sobre productos de Amazon, y defensa de qué tan específica es según la intención, según [`../README.md`](../../README.md) y el [banco](../../../../entrevistas/preguntas-reales.md). El system design hermano es [`../../system-design/ejercicios/06-busqueda-semantica-amazon.md`](../../../system-design/ejercicios/nivel-3/06-busqueda-semantica-amazon.md). El loop de OpenAI en este repo cita Glassdoor (12/05/2026 y otros) y un take-home de un mes; no transcribe acá el texto oficial del enunciado de Amazon.
-
-**Lo que reporta la fuente:** Take-home de búsqueda semántica sobre productos de Amazon y, en la defensa, qué tan específica es la búsqueda según la intención del usuario. No está el dataset oficial ni la rúbrica.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado para práctica.* Un corpus chico de productos (título, categoría, atributos, texto). Queries de distinto nivel de intención: vagas («algo para correr») y específicas (marca + talle + uso). El usuario llega desde un chat tipo ChatGPT.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -56,62 +20,73 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions», verificado en los capítulos del video el 27/11/2026. Defensa del take-home (especificidad vs. recall).
-2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval», verificado en los capítulos del video el 27/11/2026. Retrieval y ranking, el tipo de pipeline a implementar.
-3. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation», verificado en los capítulos del video el 27/11/2026. Cómo hablar de un eval set cuando no hay labels perfectos.
+Programá un prototipo que, a partir de una búsqueda, devuelva productos ordenados y una indicación de qué tan precisa era la intención del usuario. Entregá un README que explique cómo correrlo, y pruebas o un conjunto chico de búsquedas de evaluación. Preparate para defender la decisión de fondo: traer muchas opciones para no perderte ninguna buena (*recall*) o traer pocas pero muy acertadas (*precisión*). Si no funciona, no lo entregues.
 
-## 3. El pedido
+**Tiempo:** 8 a 15 horas de práctica, más una defensa simulada de 30 a 45 minutos.
 
-Implementá un prototipo que, dada una query, devuelva productos ranqueados y un criterio de cuán específica fue la intención. Entregá README, cómo correrlo, tests o un eval set chico. Defendé el trade-off de recall vs. precisión. Si no corre, no lo envíes.
+## Qué tiene que incluir
 
-## 4. Requisitos
+**Lo que tiene que hacer:** una forma de buscar (un servicio web o un programa de terminal); un puntaje o una etiqueta que diga qué tan precisa fue la búsqueda; y al menos un caso vago y uno preciso documentados.
 
-Funcionales: endpoint o CLI de búsqueda; un score o una etiqueta de especificidad; al menos un caso vago y uno específico documentados.
+**Además:** un README, que cualquiera pueda repetir tus resultados, y una evaluación simple con 10 a 20 búsquedas. No hace falta copiar datos de Amazon en vivo: alcanza con un conjunto de datos fijo.
 
-No funcionales: README, reproducibilidad, un eval informal (10–20 queries). Sin scrapear Amazon en vivo si no hace falta: un dataset estático alcanza.
+**Límites:** ponete un tope de 8 a 15 horas. En FDE se reportan trabajos para casa de 4 a 15 horas, y un relato de OpenAI habla de uno de un mes: no los mezcles como si fueran el mismo plazo. Ninguna clave en el repositorio, y no uses una copia masiva del catálogo de Amazon.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-Timebox de práctica: 8–15 h (en FDE se reportan 4–15 h; un relato de OpenAI habla de un take-home de un mes: no unifiques esos plazos como si fueran el mismo). Sin keys en git. No uses un dump masivo de Amazon.
+Los criterios de [esta ronda](../../README.md): que funcione, que tenga README y pruebas. La fuente suma la defensa de cómo ajustás la precisión según la intención. No hay una rúbrica de OpenAI.
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿Hay un dataset provisto?
-- ¿Hay que hospedarlo?
-- ¿La defensa es una call o un escrito?
-- ¿Qué métrica les importa?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿Me dan un conjunto de datos, o lo armo yo?** Si lo armás vos, tenés que explicar cómo y por qué lo elegiste.
+- **¿Tiene que estar publicado en internet?** Cambia cuánto tiempo le dedicás a la instalación.
+- **¿La defensa es una llamada o un documento escrito?** Te dice si preparar una demostración en vivo o un texto.
+- **¿Qué número les importa más: que aparezca el producto correcto, que no aparezca nada irrelevante, o la velocidad?** Esa respuesta define cómo ajustás el sistema.
 
-Criterios de [esta ronda](../../README.md): que corra, README, tests. La fuente suma la defensa de especificidad según intención. No invento la rúbrica de OpenAI.
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- En la defensa: una búsqueda ambigua, y otra que parece precisa pero no tiene ningún producto que coincida en el catálogo.
+- «¿Cómo lo evaluás si no tenés búsquedas con la respuesta correcta ya marcada?»
 
-- En la defensa: una query ambigua y otra que parece específica pero el catálogo no tiene match.
-- «¿Cómo lo evalúas cuando no hay labels?»
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-8–15 h de práctica + una defensa de 30–45 min (simulacro).
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Defensa del take-home (especificidad vs. recall).
+2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval». Retrieval y ranking, el tipo de pipeline a implementar.
+3. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation». Cómo hablar de un eval set cuando no hay labels perfectos.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Un eval set de 20 queries bien elegidas vale más que un modelo grande mal medido.
-- Separá retrieval, ranking y la etiqueta de intención.
-- Documentá fallos, no solo el happy path.
+- Un conjunto de 20 búsquedas bien elegidas vale más que un modelo grande mal medido.
+- Separá tres partes: encontrar candidatos, ordenarlos y etiquetar la intención.
+- Documentá los casos en que falla, no solo los que salen bien.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Dataset estático + 20 queries etiquetadas a mano.
-2. Pipeline (embed + rank + specificity).
+1. Un conjunto de datos fijo y 20 búsquedas marcadas a mano.
+2. El recorrido: convertir a vectores, ordenar y medir la precisión.
 3. README y cómo correrlo.
 4. Notas para la defensa.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** OpenAI, 05/2026: take-home de búsqueda semántica sobre productos de Amazon, y defensa de qué tan específica es según la intención, según [`../README.md`](../../README.md) y el [banco](../../../../entrevistas/preguntas-reales.md). El system design hermano es [`../../system-design/ejercicios/06-busqueda-semantica-amazon.md`](../../../system-design/ejercicios/nivel-3/06-busqueda-semantica-amazon.md). El loop de OpenAI en este repo cita Glassdoor (12/05/2026 y otros) y un take-home de un mes; no transcribe acá el texto oficial del enunciado de Amazon.
+
+**Lo que reporta la fuente:** Take-home de búsqueda semántica sobre productos de Amazon y, en la defensa, qué tan específica es la búsqueda según la intención del usuario. No está el dataset oficial ni la rúbrica.
 
 </details>
 

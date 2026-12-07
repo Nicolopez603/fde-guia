@@ -2,21 +2,13 @@
 
 # Ejemplo resuelto: avisos de demora (FaroLogística)
 
-Cómo podría verse una respuesta **fuerte** al [ejercicio de nivel 3](../ejercicios/nivel-3/02-farologistica-demoras.md), en 45 min. Es un walkthrough de práctica, no el enunciado oficial de una empresa.
+Cómo podría verse una respuesta **fuerte** al [ejercicio de nivel 3](../ejercicios/nivel-3/02-farologistica-demoras.md), en 45 min. Es un ejemplo resuelto de práctica, no el enunciado oficial de una empresa.
 
 > [!WARNING]
 > **Spoiler.** Cronometrá la consigna antes de leer esto.
 
 > [!NOTE]
 > **Consigna inventada.** FaroLogística no es un cliente real. Este ejemplo tampoco usa datos de un sistema propio.
-
-## En esta página
-
-- [Minutos 0–15: compañero de equipo](#minutos-015-compañero-de-equipo)
-- [El recorte](#el-recorte)
-- [Minutos 18–45: cliente y giros](#minutos-1845-cliente-y-giros)
-- [Por qué cierra](#por-qué-cierra)
-- [Qué se vería flojo](#qué-se-vería-flojo)
 
 ## Minutos 0–15: compañero de equipo
 
@@ -73,7 +65,7 @@ Cambio de registro. A la gerenta no le expliques el export ni el modelo. Le dec�
 - El mismo recorte se cuenta dos veces: con detalle técnico al compañero, en idioma de operaciones a la gerenta.
 - El no de IT no rompe el plan: el plan ya no dependía de esa escritura.
 - El «mandale a todos» se rechaza con el riesgo que a *ella* le importa.
-- Hay un next step con fecha y un chequeo que ella puede ver.
+- Hay un próximo paso con fecha y un chequeo que ella puede ver.
 
 ## Qué se vería flojo
 

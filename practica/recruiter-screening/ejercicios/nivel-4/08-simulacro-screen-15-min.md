@@ -2,52 +2,13 @@
 
 # Nivel 4: simulacro de un screen completo de 15–20 min
 
-Simulacro inventado que une las piezas de esta ronda (pitch, tell me, Why FDE, banda si sale, preguntas tuyas). No es el script de una empresa.
+Un simulacro completo de la primera llamada, que junta todo lo de esta ronda: presentarte, contar tu recorrido, explicar por qué FDE, hablar de sueldo si sale y hacer tus preguntas. Es inventado; no es el guion de ninguna empresa.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
+## La situación
 
-> [!NOTE]
-> **Nivel 4 — Nivel entrevista FDE real.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Alguien te hace de recruiter: un amigo, una grabación con pausas, o vos mismo con una lista de preguntas. Dura de 15 a 20 minutos. Hacelo en inglés si podés; si no, una vez en español y otra en inglés.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (simulacro, no es un loop FDE).
-
-**Fuente:** Simulacro inventado de esta ronda, usando la [plantilla de un screen](../../README.md). Un criterio habitual: que quieran conocerte más (Guía de screening). Piezas con fuente propia: [Tell me](../nivel-1/02-tell-me-about-yourself.md), [Pitch](../nivel-1/01-pitch-why-fde.md), [Why FDE](../nivel-2/03-why-fde-palantir-londres.md), [banda](../nivel-2/06-expectativa-salarial.md), [preguntas](../nivel-1/07-preguntas-al-recruiter.md).
-
-**Lo que reporta la fuente:** No es un relato de un screen puntual: es un simulacro armado con piezas de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-Te hace el screen un amigo, una grabación con pausas, o vos mismo con una lista de preguntas. 15–20 min, en inglés si podés (si no, una toma en español y otra en inglés).
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el recruiter
+### Cómo lo ve el recruiter
 
 ```mermaid
 sequenceDiagram
@@ -64,65 +25,86 @@ sequenceDiagram
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story», verificado en los capítulos del video el 27/11/2026. El arranque típico del screen.
-2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability», verificado en los capítulos del video el 27/11/2026. Why this role, en el mismo bloque.
-3. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=27s)** (EN, ~11 min). Farah Sharghi. Empieza en 00:27 (`t=27s`), capítulo «Why Recruiters Ask About Salary Expectations», verificado en los capítulos del video el 27/11/2026. Si sale plata: por qué lo preguntan (después ensayá pedir la banda, como en el ejercicio 6).
+**Guion del simulacro** (inventado; quien hace de recruiter puede saltear o acortar partes):
 
-## 3. El pedido
+1. «Tell me about yourself» (contame sobre vos).
+2. «Why this kind of role?» (¿por qué este tipo de puesto?).
+3. Opcional: «What are your salary expectations?» (¿cuánto esperás ganar?).
+4. «Do you have any questions for me?» (¿tenés preguntas para mí?).
 
-**Guion del simulacro (inventado; el «recruiter» puede saltar o recortar):**
+Vos saludás, dejás que el recruiter proponga el orden, respondés, pedís la banda salarial si sale el tema (sin atarte a un número), hacés tus tres preguntas y cerrás preguntando por el próximo paso.
 
-1. «Tell me about yourself.»
-2. «Why this kind of role?» / Why FDE.
-3. Opcional: «What are your salary expectations?»
-4. «Do you have any questions for me?»
+**Tiempo:** 15 a 20 minutos. Si la primera vez te pasás de tiempo, hacé una segunda toma.
 
-Vos: saludás, dejás la agenda, contestás, pedís la banda si sale (sin cerrar un número), hacés tres preguntas, cerrás con el próximo paso.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- Que todo entre en 15 a 20 minutos, sin que la presentación se coma la llamada.
+- Si sale el sueldo, que pidas la banda.
+- Tres preguntas cuya respuesta no esté en la web.
+- Un cierre claro.
 
-Entra en 15–20 min; el pitch no se come todo; si sale plata, pedís la banda; tres preguntas que no están en la web; un cierre.
+**Límites:** 15 a 20 minutos cronometrados. No menciones datos personales de otros. Si decís un número de sueldo, que sea uno que pensaste de verdad; si no, ensayá solo la forma de la respuesta.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-15–20 min cronometrados. Sin PII. El número salarial, si lo das, que sea uno de verdad pensado — o ensayá solo la forma.
+Lo mismo que en el resto de la ronda: claridad, si entendés el puesto y si el proceso puede seguir. En un relato de OpenAI la llamada se cortó antes y el rechazo dijo «lacked signals» (no mostró señales suficientes): llevá tus historias listas.
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-(Las hace el recruiter, arriba.) Las tuyas: fases, qué evalúa cada una, código vs. cliente, próximo paso.
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+Las tuyas al final de la llamada: cuáles son las etapas del proceso, qué evalúa cada una, cuánto tiempo es código y cuánto es cliente, y cuál es el próximo paso.
 
-criterio habitual de esta ronda + plantilla de la ronda. Un relato de OpenAI: un screen se cortó por «lacked signals» — llevá las historias listas.
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- Te interrumpen la presentación a los 45 segundos.
+- «I need a number to continue» (necesito un número para seguir).
+- Una pregunta que no ensayaste, como «What would you do in the first 30 days?» (¿qué harías en tus primeros 30 días?).
 
-- Te cortan el pitch a los 45 s.
-- «I need a number to continue.»
-- Una pregunta que no ensayaste: «What would you do in the first 30 days?»
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-15–20 min. Dos tomas si la primera se va de tiempo.
+1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». El arranque típico del screen.
+2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Why this role, en el mismo bloque.
+3. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=27s)** (EN, ~11 min). Farah Sharghi. Empieza en 00:27 (`t=27s`), capítulo «Why Recruiters Ask About Salary Expectations». Si sale plata: por qué lo preguntan (después ensayá pedir la banda, como en el ejercicio 6).
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Timer visible.
-- Si te trabás en inglés, reformulá; no arranques el CV de cero.
-- El cierre: «What is the next step, and who should I expect to hear from?»
+- Tené un cronómetro a la vista.
+- Si te trabás en inglés, decilo de otra forma; no vuelvas a empezar desde el principio.
+- Para cerrar: «What is the next step, and who should I expect to hear from?» (¿cuál es el próximo paso y quién me va a contactar?).
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Agenda. 2. Tell me + Why FDE. 3. Banda si sale. 4. Tres preguntas. 5. Next step.
+1. Saludo y orden de la llamada.
+2. Contame sobre vos y por qué FDE.
+3. Sueldo, si sale.
+4. Tus tres preguntas.
+5. Próximo paso.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (simulacro, no sale de una entrevista real de FDE).
+
+**Fuente:** Simulacro inventado de esta ronda, usando la [plantilla de un screen](../../README.md). Un criterio habitual: que quieran conocerte más (Guía de screening). Piezas con fuente propia: [Tell me](../nivel-1/02-tell-me-about-yourself.md), [Pitch](../nivel-1/01-pitch-why-fde.md), [Why FDE](../nivel-2/03-why-fde-palantir-londres.md), [banda](../nivel-2/06-expectativa-salarial.md), [preguntas](../nivel-1/07-preguntas-al-recruiter.md).
+
+**Lo que reporta la fuente:** No es un relato de un screen puntual: es un simulacro armado con piezas de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 
 ---
 
-[← Anterior: Why Anthropic](../nivel-3/05-why-anthropic.md) · [Siguiente → Recruiter screening](../../README.md)
+[← Anterior: Why Anthropic](../../../behavioral-star/ejercicios/nivel-4/05-why-anthropic-ia.md) · [Siguiente → Recruiter screening](../../README.md)

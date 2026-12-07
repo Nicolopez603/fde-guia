@@ -2,49 +2,13 @@
 
 # Take-home corto: calidad de código + demo (formato Cognition)
 
-Práctica a partir de un relato de Cognition (09/2026): take-home con la API de Devin y un video demo de 5 minutos, con muy poco plazo. El enunciado de las tareas no está.
+Práctica basada en un relato de Cognition (septiembre de 2026): un trabajo para hacer en casa con la API de Devin (su agente que programa) y un video de demostración de 5 minutos, con muy poco tiempo para entregarlo. Las tareas exactas no están disponibles.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
+## La situación
 
-> [!NOTE]
-> **Nivel 2 — Intermedio.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado para practicar, sin exigir la API de Devin* (puede que no la tengas disponible o que no quieras usarla). Es una entrega corta en la que importa la calidad: una función chica, pruebas, un README y un video o un ejemplo resuelto de 5 minutos. Si practicás con la API de otro agente que programa, dejalo escrito: no es «lo que pidió Cognition».
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Cognition, relato propio, 09/2026, toptechtransition: [experiences.toptechtransition.com/e/cognition-ai-…](https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b). El loop: «un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.» [`loops-por-empresa.md`](../../../../entrevistas/loops-por-empresa.md).
-
-**Lo que reporta la fuente:** Take-home con la API de Devin y un video demo de 5 minutos, con muy poco plazo. No están las consignas de las tareas ni el plazo exacto en horas.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado para práctica, sin exigir la API de Devin* (puede no estar disponible o no querer usarla). Un entregable corto de calidad: una feature pequeña, tests, README, y un video o un walkthrough de 5 min. Si practicás con otra API de un agente de código, documentalo: no es «lo que Cognition pidió».
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -56,58 +20,73 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions», verificado en los capítulos del video el 27/11/2026. Take-home corto + defensa / demo: este capítulo insiste en las preguntas de follow-up.
-2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment», verificado en los capítulos del video el 27/11/2026. Recortar alcance y entregar algo que se pueda explicar.
+Con poco tiempo, entregá algo que funcione, que se vea prolijo y que puedas explicar en 5 minutos. Priorizá la calidad (claridad, pruebas, casos límite) por encima de la cantidad de cosas que hace. Grabá o ensayá la demostración.
 
-## 3. El pedido
+**Tiempo:** unas 4 horas, más una demostración de 5 minutos.
 
-En un plazo corto, entregá algo que corra, se vea pulido, y se pueda explicar en 5 minutos. Privilegiá calidad (claridad, tests, bordes) sobre alcance. Grabá o ensayá el demo.
+## Qué tiene que incluir
 
-## 4. Requisitos
+- El caso normal funcionando.
+- Al menos un caso límite con su prueba.
+- Un README de una página.
+- Un guion para la demostración de 5 minutos.
+- Ninguna clave en el repositorio.
 
-Un happy path que corre; al menos un borde testeado; README de 1 página; un guion de demo de 5 min. Sin keys en el repo.
+**Límites:** ponete un tope de 4 horas. El README de la ronda dice «unas 4 horas, con foco en la calidad del código»; el relato habla de «muy poco plazo» sin decir cuántas horas. Para este simulacro no necesitás la API de Devin.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-Timebox de práctica: 4 h (el README de la ronda dice «~4 h, calidad de código»; el relato habla de «muy poco plazo» sin fijar 4 h). No hace falta la API de Devin para este simulacro.
+El relato destaca la demostración corta y el poco tiempo. Siguen valiendo los criterios de [esta ronda](../../README.md): que funcione, que se entienda y que no se entregue roto. No hay una rúbrica de Cognition.
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿El video es obligatorio en tu simulacro?
-- ¿Hay una rúbrica de calidad?
-- ¿Puedo recortar features?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿El video es obligatorio?** Si lo es, reservá tiempo para grabarlo; un buen trabajo con un video apurado deja una mala impresión.
+- **¿Hay criterios de calidad escritos?** Si los hay, son tu lista de control antes de entregar.
+- **¿Puedo hacer menos cosas de las que pide la consigna?** Casi siempre conviene entregar menos funciones bien hechas, pero es mejor confirmarlo.
 
-El relato destaca el demo corto y el poco plazo. Los criterios de [esta ronda](../../README.md) siguen: que corra, que se lea, que no se envíe roto. No invento rúbrica de Cognition.
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- Te queda una hora: ¿qué entregás?
+- En la demostración te preguntan por un error que no mostraste.
 
-- El plazo se acaba en 1 h: ¿qué entregás?
-- En el demo te preguntan un fallo que no mostraste.
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-~4 h + un demo de 5 min.
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Take-home corto + defensa / demo: este capítulo insiste en las preguntas de follow-up.
+2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Recortar alcance y entregar algo que se pueda explicar.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Recortá alcance el día uno.
-- El demo: problema, lo que corre, un borde, qué falta.
-- Un test que falle a propósito y después pase queda bien en el video.
+- Recortá el alcance desde el primer día.
+- La demostración: el problema, lo que funciona, un caso límite y lo que falta.
+- Mostrar en el video una prueba que falla y después pasa queda muy bien.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Alcance mínimo.
-2. Implementar + tests.
-3. Guion de 5 min.
-4. Self-review: qué no llegó.
+1. El alcance mínimo.
+2. Programar y probar.
+3. El guion de 5 minutos.
+4. Tu propia revisión: qué no llegaste a hacer.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Cognition, relato propio, 09/2026, toptechtransition: [experiences.toptechtransition.com/e/cognition-ai-…](https://experiences.toptechtransition.com/e/cognition-ai-forward-deployed-engineer-interview-cece5b). El loop: «un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.» [`por-empresa.md`](../../../../entrevistas/por-empresa.md).
+
+**Lo que reporta la fuente:** Take-home con la API de Devin y un video demo de 5 minutos, con muy poco plazo. No están las consignas de las tareas ni el plazo exacto en horas.
 
 </details>
 

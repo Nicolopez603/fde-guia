@@ -1,4 +1,4 @@
-[Material](../README.md) › [Libro FDE](README.md) › **Capítulo 1**
+[Recursos](../README.md) › [Libro FDE](README.md) › **Capítulo 1**
 
 # Capítulo 1 — El founder en una empresa ajena
 
@@ -119,7 +119,7 @@ Frases (ensayalas con un caso tuyo, no como recitado):
 - «The customer bought a demo, not a spec. My job starts by extracting what they actually need.»
 - «I'm not here to reproduce the ask one-to-one. The literal ask is always the fastest path; it isn't always the right one.»
 - «There's no handoff. If something is blocking the outcome, I stay on it until it closes.»
-- «An agent decides its next step at runtime; a worker runs a route I fixed at design time.»
+- «An agent decides its próximo paso at runtime; a worker runs a route I fixed at design time.»
 
 ## Cómo llevarlo a tu experiencia
 

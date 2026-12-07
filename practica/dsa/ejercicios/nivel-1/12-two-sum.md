@@ -2,69 +2,17 @@
 
 # Calentamiento: Two Sum
 
-El easy clásico de un mapa de complementos. Sigue Arrays & Hashing de NeetCode. Inventado acá como práctica; el enunciado de LeetCode no es de un loop FDE.
+El problema fácil clásico que se resuelve guardando, para cada número, el que le falta para llegar a la suma (el *complemento*). Es el siguiente del bloque de arreglos y tablas hash de NeetCode. Lo usamos para practicar; el enunciado de LeetCode no sale de una entrevista real de FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
+## La situación
 
-> [!NOTE]
-> **Nivel 1 — Básico.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+Tenés entre 15 y 25 minutos, en Python y en un editor simple. Es el segundo problema fácil del recorrido.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no es un loop FDE).
-
-**Fuente:** Práctica general. [NeetCode Roadmap](https://neetcode.io/roadmap), Arrays & Hashing. Se parece a «Two Sum»; no es una pregunta reportada en un loop FDE de este repo.
-
-**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
-
-> [!NOTE]
-> **Calentamiento inventado.** No es un enunciado reportado en un loop FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial, salvo citas. **Esta página es un calentamiento inventado** para practicar.
-
-## 2. Contexto del cliente
-
-15–25 min, Python, editor simple. Es el segundo easy de la ruta.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  I["nums = [2, 7, 11, 15], target = 9"] --> Q["¿Qué dos índices suman 9?"]
-  Q --> O["Output: [0, 1] porque 2 + 7 = 9"]
-
-```
-
-### Videos
-
-1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)», verificado en los capítulos del video el 27/11/2026. Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de un loop FDE, pero el tipo coincide.
-
-## 3. El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
-Dado `nums` y un `target`, devolvé los **índices** de dos números distintos que sumen `target`. Hay exactamente una solución. No uses el mismo elemento dos veces. El orden de los dos índices no importa.
+Recibís una lista `nums` y un número `target`. Devolvé las **posiciones** (índices) de dos números distintos de la lista que sumen `target`. Siempre hay exactamente una solución. No podés usar el mismo elemento dos veces, y no importa en qué orden devuelvas los dos índices.
 
 **Ejemplos (inventados):**
 
@@ -74,43 +22,74 @@ nums = [3, 2, 4], target = 6 → [1, 2]
 nums = [3, 3], target = 6 → [0, 1]
 ```
 
-## 4. Requisitos
+### Un ejemplo (no es la solución)
 
-Los ejemplos; O(n) con un mapa valor→índice (no la fuerza bruta O(n²) como solución final).
+```mermaid
+flowchart TB
+  I["nums = [2, 7, 11, 15], target = 9"] --> Q["¿Qué dos índices suman 9?"]
+  Q --> O["Output: [0, 1] porque 2 + 7 = 9"]
 
-## 5. Restricciones
+```
 
-**Constraints inventados:** `2 <= len(nums) <= 10^5`. Timer: 15–25 min.
+**Tiempo:** 15 a 25 minutos.
 
-## 6. Preguntas que deberías hacer
+## Qué tiene que incluir
 
-- ¿Hay siempre una solución? (sí, en esta versión.)
-- ¿Puedo devolver cualquier par si hubiera más de uno? (acá hay uno solo.)
+- Que funcione con los ejemplos.
+- Una solución que recorra la lista una sola vez (O(n)) usando un diccionario que guarde cada valor con su posición. La fuerza bruta, que prueba todos los pares (O(n²)), la podés mencionar, pero no como solución final.
 
-## 7. Qué suele evaluar el entrevistador
+**Límites:** Restricciones inventadas: la lista tiene entre 2 y 100.000 elementos (`2 <= len(nums) <= 10^5`). Tomate 15 a 25 minutos con reloj.
 
-Plantilla de la ronda: mapa de complementos y bordes (dos iguales).
+## Qué suelen evaluar
 
-## 8. Giros y repreguntas
+Según la plantilla de la ronda: que se te ocurra guardar los complementos en un diccionario y que cubras los casos límite, como dos números iguales.
 
-Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
+## Para practicar más
 
-## 9. Tiempo
+### Preguntas que conviene hacer
 
-15–25 min.
+- **¿Siempre hay una solución?** En esta versión sí. Si no la hubiera, tendrías que decidir qué devolver.
+- **Si hubiera más de un par posible, ¿puedo devolver cualquiera?** Acá hay uno solo, pero preguntarlo muestra que pensás en los casos que el enunciado no cubre.
+
+### Qué te pueden cambiar o repreguntar
+
+Si terminás antes, agregá un caso límite o una variante chica (por ejemplo, qué pasa si la lista ya viene ordenada). No hace falta que sea un giro de una entrevista real.
+
+## Para profundizar
+
+Videos que ayudan con esta consigna:
+
+1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de una entrevista real de FDE, pero el tipo coincide.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Mientras recorres, buscá `target - nums[i]` en el mapa de ya vistos.
-- No pises el índice actual.
+- Mientras recorrés la lista, buscá `target - nums[i]` en el diccionario de números que ya viste.
+- Fijate que no termines usando el mismo índice dos veces.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Ejemplo a mano. 2. Fuerza bruta. 3. Hash map. 4. Complejidad.
+1. Un ejemplo a mano.
+2. La fuerza bruta.
+3. La solución con diccionario.
+4. La complejidad.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado (calentamiento, no sale de una entrevista real de FDE).
+
+**Fuente:** Práctica general. [NeetCode Roadmap](https://neetcode.io/roadmap), Arrays & Hashing. Se parece a «Two Sum»; no es una pregunta reportada en una entrevista de FDE de este repo.
+
+**Lo que reporta la fuente:** No aplica: no es un relato de entrevista. Es un calentamiento de esta ronda.
+
+> [!NOTE]
+> **Calentamiento inventado.** No es una consigna que alguien haya reportado en una entrevista real de FDE. Sirve para subir de a poco, no para afirmar que una empresa lo pregunta así.
 
 </details>
 

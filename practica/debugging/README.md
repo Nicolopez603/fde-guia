@@ -1,59 +1,75 @@
 [Práctica](../README.md) › **Debugging**
 
-# Debugging
+# Debugging (encontrar y arreglar errores)
 
-Si podés reproducir un problema, aislarlo, arreglarlo sin romper el resto, y explicar la causa. En FDE es el trabajo del día a día (integración con sistemas del cliente, operación después del go-live). En entrevistas aparece como ronda propia o mezclada con live coding / take-home.
+En esta ronda se evalúa si podés reproducir un problema, aislarlo, arreglarlo sin romper otra cosa y explicar por qué pasaba. Para un FDE es trabajo de todos los días: conectar con los sistemas del cliente y mantener todo funcionando después de que el sistema sale a producción. En las entrevistas aparece como una ronda propia o mezclada con la programación en vivo o con el trabajo para hacer en casa.
 
 ## Empezá acá
 
-1. [Un test unitario rojo (off-by-one)](ejercicios/nivel-1/09-test-rojo-minimo.md)
-2. [Leer un stack trace y señalar la línea](ejercicios/nivel-1/10-leer-un-stack-trace.md)
+1. [Una prueba que falla por «me pasé por uno»](ejercicios/nivel-1/09-test-rojo-minimo.md)
+2. [Leer el detalle de un error y señalar la línea que importa](ejercicios/nivel-1/10-leer-un-stack-trace.md)
 
-Hay una [narración en voz alta y el fix](ejemplos/01-test-rojo-pensamiento-en-voz-alta.md) del primero (spoiler; reproducí el rojo antes).
+Hay una [narración en voz alta con el arreglo](ejemplos/01-test-rojo-pensamiento-en-voz-alta.md) del primero. Es spoiler: reproducí el error antes de leerla.
 
-## Ruta (nivel 1 → 4)
+## Ruta (del nivel 1 al 4)
 
-Los niveles son una ruta de este repo, no una rúbrica de empresa.
+Los niveles son una ruta que armamos para este sitio, no una rúbrica de ninguna empresa.
 
-**Nivel 1 — Básico.** La plantilla en chiquito: reproducir, aislar, un fix mínimo, un test. 15–20 min. Calentamiento, no un loop FDE.
+<a id="nivel-1"></a>
 
-1. [Test rojo mínimo](ejercicios/nivel-1/09-test-rojo-minimo.md)
-2. [Leer un stack trace](ejercicios/nivel-1/10-leer-un-stack-trace.md)
+### Nivel 1. Básico
 
-Pasá al 2 cuando: en 20 min dejás un test que fallaba y ahora pasa, y explicás la causa raíz en una frase.
+La plantilla en chiquito: reproducir, aislar, hacer el arreglo mínimo y dejar una prueba, en 15 a 20 minutos. Es un calentamiento; no sale de una entrevista real de FDE.
 
-**Nivel 2 — Intermedio.** Un bug o un review en un artefacto realista (notebook, JSON, un PR, un issue tuyo), 30–45 min.
+1. [Una prueba que falla](ejercicios/nivel-1/09-test-rojo-minimo.md)
+2. [Leer el detalle de un error](ejercicios/nivel-1/10-leer-un-stack-trace.md)
 
-1. [Parsear JSON](ejercicios/nivel-2/05-parsear-json-devops.md)
-2. [Bug en un notebook, a libro abierto](ejercicios/nivel-2/03-notebook-anthropic.md)
-3. [Code review de un PR](ejercicios/nivel-2/07-code-review-pr.md)
-4. [Un issue tuyo, como si fuera una ronda](ejercicios/nivel-2/08-issue-propio.md)
+**Pasá al nivel 2 cuando** en 20 minutos dejes pasando una prueba que fallaba y puedas explicar la causa de fondo en una frase.
 
-Pasá al 3 cuando: llegás a un fix o a un review accionable, con un test o un repro, y lo logueás, dos veces.
+<a id="nivel-2"></a>
 
-**Nivel 3 — Avanzado.** Código ajeno, a veces con IA: extender un repo, un ingress, explicar la causa aunque hayas usado un asistente.
+### Nivel 2. Intermedio
 
-1. [Debug con IA y explicar la causa](ejercicios/nivel-3/02-debug-con-ia-google.md)
-2. [Un ingress que no rutea](ejercicios/nivel-3/06-ingress-kubernetes.md)
-3. [Repo existente: cambio de PIN y tests](ejercicios/nivel-3/01-pin-repo-atlassian.md)
+Un error o una revisión sobre algo parecido a lo real (un *notebook*, un JSON, un pedido de cambios, un problema de un proyecto tuyo), en 30 a 45 minutos.
 
-Pasá al 4 cuando: en 45–60 min entregás el cambio mínimo + tests o un diagnóstico, y podés explicar el arreglo si te «apagan» la IA.
+1. [Leer y validar un JSON](../dsa/ejercicios/nivel-2/09-parsear-json.md): la consigna está en la ronda de algoritmos; acá concentrate en los errores y en el JSON mal escrito
+2. [Un error en un *notebook*, con documentación a mano](ejercicios/nivel-2/03-notebook-anthropic.md)
+3. [Revisar un pedido de cambios](ejercicios/nivel-2/07-code-review-pr.md)
+4. [Un problema de un proyecto tuyo, como si fuera una ronda](ejercicios/nivel-2/08-issue-propio.md)
 
-**Nivel 4 — Entrevista FDE.** Entrar en frío a un repo que no podés leer entero (formato Scale).
+**Pasá al nivel 3 cuando**, dos veces, llegues a un arreglo o a una revisión con comentarios accionables, con una prueba o una forma de reproducir el error, y lo anotes en tu registro.
 
-1. [Debuggear un repo gigante](ejercicios/nivel-4/04-repo-gigante-scale.md)
+<a id="nivel-3"></a>
 
-Pasá cuando: en 45 min tenés un mapa de 5 líneas, un repro y un cambio chico o un plan defendible, sin proponer un rewrite.
+### Nivel 3. Avanzado
+
+Código de otra persona, a veces con IA permitida: ampliar un repositorio, arreglar la entrada de tráfico de un clúster, y explicar la causa aunque te haya ayudado un asistente.
+
+1. [Arreglar con IA y explicar la causa](ejercicios/nivel-3/02-debug-con-ia-google.md)
+2. [Un *ingress* que no deja pasar el tráfico](ejercicios/nivel-3/06-ingress-kubernetes.md)
+3. [Repositorio existente: cambio de PIN y pruebas](ejercicios/nivel-3/01-pin-repo-atlassian.md)
+
+**Pasá al nivel 4 cuando** en 45 a 60 minutos entregues el cambio mínimo con sus pruebas, o un diagnóstico, y puedas explicar el arreglo aunque te saquen la IA.
+
+<a id="nivel-4"></a>
+
+### Nivel 4. Como en una entrevista de FDE
+
+Entrar sin conocerlo a un repositorio demasiado grande para leerlo entero, con el formato que se reportó en Scale AI.
+
+1. [Encontrar un error en un repositorio gigante](ejercicios/nivel-4/04-repo-gigante-scale.md)
+
+**Ya estás listo cuando** en 45 minutos tengas un mapa de cinco líneas de dónde está cada cosa, una forma de reproducir el error y un cambio chico o un plan que puedas defender, sin proponer reescribirlo todo.
 
 ## Plantilla
 
-1. **Reproducir:** qué esperabas, qué viste, cómo lo disparás de forma estable.
-2. **Aislar:** reducir inputs, leer logs/traces, formar una hipótesis.
-3. **Arreglar:** el cambio mínimo; no refactors de más si el timer corre.
-4. **Testear:** un test que falle sin el fix y pase con él; regresiones.
-5. **Explicar:** causa raíz en una frase, y cómo lo vigilarías en producción (log, alerta, eval).
+1. **Reproducir:** qué esperabas, qué pasó, y cómo hacer que pase siempre.
+2. **Aislar:** achicar los datos de entrada, leer los registros, y armar una hipótesis.
+3. **Arreglar:** el cambio mínimo; si el reloj corre, nada de reorganizar código de más.
+4. **Probar:** una prueba que falle sin el arreglo y pase con él, y comprobar que no se rompió otra cosa.
+5. **Explicar:** la causa de fondo en una frase, y cómo lo vigilarías en producción (un registro, una alerta o una evaluación).
 
-Relatos (Palantir, Google, Anthropic, Scale, etc.): [preguntas reales](../../entrevistas/preguntas-reales.md) y [loops](../../entrevistas/loops-por-empresa.md). Materiales: [`materiales.md`](materiales.md). Log: [`intentos/LOG.template.md`](intentos/LOG.template.md).
+Relatos de esta ronda (Palantir, Google, Anthropic, Scale y otras): [preguntas reales](../../entrevistas/preguntas-reales.md) y [entrevistas por empresa](../../entrevistas/por-empresa.md). Materiales: [`materiales.md`](materiales.md). Para anotar cada práctica: [plantilla de registro](../log-de-intentos.md).
 
 ---
 

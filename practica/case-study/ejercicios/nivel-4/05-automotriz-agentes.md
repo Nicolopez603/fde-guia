@@ -2,49 +2,13 @@
 
 # Automotriz: agentes de IA en varias áreas, requisitos indefinidos
 
-Case / decomposition de 45 min a partir de un relato de segunda mano sobre Google FDE: una automotriz quiere desplegar agentes de IA en varias áreas, con requisitos sin definir a propósito.
+Un caso de 45 minutos a partir de un relato de segunda mano sobre Google: una automotriz quiere usar agentes de IA en varias áreas, y los requisitos están sin definir a propósito.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
+## La situación
 
-> [!NOTE]
-> **Nivel 4 — Nivel entrevista FDE real.** Lo que entrena este nivel y el criterio para subir están en el [README de la ronda](../../README.md#niveles).
+*Inventado para practicar.* Una automotriz (genérica) dice «queremos agentes de IA en toda la compañía»: postventa, fábrica, ventas y finanzas. No hay una sola persona a cargo ni una forma de medir el éxito. El ejercicio consiste justamente en no aceptar el «toda la compañía» y en averiguar, preguntando, por dónde conviene empezar.
 
-## En esta página
-
-- [1. Fuente y etiqueta](#1-fuente-y-etiqueta)
-- [2. Contexto del cliente](#2-contexto-del-cliente)
-- [Para entender la consigna](#para-entender-la-consigna)
-- [3. El pedido](#3-el-pedido)
-- [4. Requisitos](#4-requisitos)
-- [5. Restricciones](#5-restricciones)
-- [6. Preguntas que deberías hacer](#6-preguntas-que-deberías-hacer)
-- [7. Qué suele evaluar el entrevistador](#7-qué-suele-evaluar-el-entrevistador)
-- [8. Giros y repreguntas](#8-giros-y-repreguntas)
-- [9. Tiempo](#9-tiempo)
-- [Pistas](#pistas-no-es-la-solución)
-- [Esquema de respuesta posible](#esquema-de-respuesta-posible-solo-outline)
-
-## 1. Fuente y etiqueta
-
-**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
-
-**Fuente:** Google, segunda mano, 07/2026. Reddit r/Karavine (automotriz y Trie): [reddit.com/r/Karavine/comments/1vznnrr/…](https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/). [banco](../../../../entrevistas/preguntas-reales.md).
-
-**Lo que reporta la fuente:** Una automotriz quiere desplegar agentes de IA en varias áreas del negocio, con requisitos sin definir a propósito. No lista las áreas ni el enunciado oficial. Es relato de segunda mano.
-
-> [!IMPORTANT]
-> El [banco de preguntas](../../../../entrevistas/preguntas-reales.md) aclara que las fuentes reportan **el tema o un resumen**, no el texto oficial de la entrevista, salvo cuando abajo se cita entre comillas lo que sí aparece. **El resto de esta página es una consigna reconstruida / un ejemplo parecido inventado** para practicar. No afirmamos que la empresa haya pedido estos detalles.
-
-## 2. Contexto del cliente
-
-*Inventado para practicar.* Una automotriz (genérica) dice «queremos agentes en toda la compañía»: postventa, fábrica, comercial, finanzas. No hay un sponsor único ni una métrica. El ejercicio es precisamente no comprar el «toda la compañía» y hacer discovery.
-
-## Para entender la consigna
-
-> [!NOTE]
-> Los videos son de un **problema parecido**, no el enunciado oficial de una empresa ni de este loop. Si hay diagrama, muestra el escenario como lo ve el cliente (o un ejemplo de entrada/salida), **no la solución**.
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -55,62 +19,73 @@ flowchart LR
 
 ```
 
-### Videos
+## Qué tenés que hacer
 
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent», verificado en los capítulos del video el 27/11/2026. Requisitos indefinidos: cuándo un agente tiene sentido en un área del negocio y cuándo no.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope», verificado en los capítulos del video el 27/11/2026. Cómo explorar un caso amplio sin diseñarlo todo el día uno.
-3. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds», verificado en los capítulos del video el 27/11/2026. Contexto de una ronda FDE en Google (el capítulo es general; no confirmé el minuto de la automotriz).
+Tratá el caso como una tarea de entender el problema y partirlo en piezas, no como el diseño de diez agentes. Aclará qué áreas hay, dónde está el valor, cuál sería una prueba acotada y qué queda afuera. Que los requisitos estén indefinidos es parte de lo que cuenta el relato: tenés que preguntar.
 
-## 3. El pedido
+**Tiempo:** 45 minutos. Los primeros 10, solo para preguntar.
 
-Tratá el caso como un discovery / decomposition, no como un diseño de diez agentes. Aclará áreas, valor, un piloto y qué queda afuera. Los requisitos indefinidos son parte de lo que la fuente reporta: tenés que preguntar.
+## Qué tiene que incluir
 
-## 4. Requisitos
+Una prueba concreta, una vez que acotaste el problema. Un ejemplo (*inventado*), si el entrevistador no te lleva para otro lado: una sola área, como postventa (pedir un turno en el taller o consultar cómo va un reclamo), con una persona que revisa lo que hace el agente y sin escribir en los sistemas centrales el primer día.
 
-*Inventados una vez que vos acotás.* Un piloto típico (si el entrevistador no te lleva a otro lado): un solo dominio, por ejemplo postventa (turno de taller o status de un reclamo), con un humano en el circuito y sin escritura en el sistema core el día uno.
+**Límites** (*inventados*): cada área tiene sus propios sistemas viejos y no hay un lugar central con todos los datos. La velocidad de respuesta no es lo importante al principio. Hay datos de clientes y de la fábrica que no se deben mezclar. La prueba dura unas semanas; no es un lanzamiento en todo el país.
 
-## 5. Restricciones
+## Qué suelen evaluar
 
-*Inventadas.* Datos: sistemas viejos por área, sin un data lake. Latencia: no es el tema el día uno. Compliance: datos de clientes y de planta; no mezclarlos. Presupuesto: un piloto de unas semanas, no un roll-out nacional.
+El relato dice que los requisitos vienen indefinidos a propósito: lo que se evalúa es cómo averiguás el problema, no cuántos agentes se te ocurren. En otra empresa (Anthropic), un candidato recibió como devolución «wanted more discovery depth» (querían que indagara más) en un caso parecido. Ver la [guía de la ronda](../../README.md).
 
-## 6. Preguntas que deberías hacer
+## Para practicar más
 
-- ¿Quién paga esto y qué le duele esta semana?
-- ¿Hay un área con más datos y un dueño claro?
-- ¿Qué está prohibido (chasis, precios, datos de empleados)?
-- ¿Cómo sabrían que el piloto funcionó?
-- ¿Ya intentaron un bot y qué pasó?
+### Preguntas que conviene hacer
 
-## 7. Qué suele evaluar el entrevistador
+- **¿Quién paga esto y qué problema le duele esta semana?** Esa persona es la que va a decidir si la prueba funcionó.
+- **¿Hay un área con más datos y un responsable claro?** Es el mejor lugar para empezar.
+- **¿Qué está prohibido?** Por ejemplo, datos de los autos, precios o datos de empleados. Define qué no podés tocar.
+- **¿Cómo sabrían que la prueba funcionó?** Sin esto, cualquier resultado se puede discutir.
+- **¿Ya probaron algún chatbot y qué pasó?** Si falló antes, conviene saber por qué.
 
-La fuente dice que los requisitos vienen indefinidos a propósito: evalúa discovery, no un catálogo de agentes. Un candidato de Anthropic recibió «wanted more discovery depth» en un caso parecido (otra empresa). Ver [plantilla](../../README.md).
+### Qué te pueden cambiar o repreguntar
 
-## 8. Giros y repreguntas
+- El director quiere «las cuatro áreas a la vez». ¿Cómo le decís que no, con un plan concreto?
+- Un cambio (*inventado*): sistemas no da acceso a los datos de la fábrica. ¿Qué prueba sigue siendo posible?
 
-- El director quiere «los cuatro pilares a la vez». ¿Cómo decís que no, con un plan?
-- *Inventado:* IT no da acceso a la planta. ¿Qué piloto sobrevive?
+## Para profundizar
 
-## 9. Tiempo
+Videos que ayudan con esta consigna:
 
-**45 min.** Los primeros **10 solo para preguntar.**
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Requisitos indefinidos: cuándo un agente tiene sentido en un área del negocio y cuándo no.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo explorar un caso amplio sin diseñarlo todo el día uno.
+3. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Contexto de una ronda FDE en Google (el capítulo es general; no confirmé el minuto de la automotriz).
 
 <details>
 <summary>Pistas (no es la solución)</summary>
 
-- Elegí un área con un job medible y dejá el resto en un backlog visible.
-- Un mapa de «read / draft / write» por sistema te salva de prometer de más.
-- Cerrá con un piloto, una métrica y una fecha.
+- Elegí un área con una tarea que se pueda medir y dejá las demás en una lista de pendientes a la vista.
+- Para cada sistema, anotá si el agente solo puede leer, si puede proponer borradores o si puede escribir. Así no prometés de más.
+- Cerrá con una prueba, una forma de medirla y una fecha.
 
 </details>
 
 <details>
-<summary>Esquema de respuesta posible (solo outline)</summary>
+<summary>Un esquema posible (solo la estructura)</summary>
 
-1. Preguntas de dolor, dueño y prohibiciones.
-2. Elegir un dominio y una métrica.
-3. MVP de 1–2 semanas (solo lectura).
-4. Riesgos y evals.
+1. Preguntas: qué duele, quién es el responsable, qué está prohibido.
+2. Elegir un área y cómo medir el éxito.
+3. Una primera versión de 1 o 2 semanas, que solo lee.
+4. Riesgos y cómo comprobar que responde bien.
 5. Qué no se hace ahora.
+
+</details>
+
+<details>
+<summary>De dónde sale esta consigna</summary>
+
+**Etiqueta:** Consigna reconstruida / ejemplo parecido inventado.
+
+**Fuente:** Google, segunda mano, 07/2026. Reddit r/Karavine (automotriz y Trie): [reddit.com/r/Karavine/comments/1vznnrr/…](https://www.reddit.com/r/Karavine/comments/1vznnrr/google_forward_deployed_engineer_fde_interview/). [banco](../../../../entrevistas/preguntas-reales.md).
+
+**Lo que reporta la fuente:** Una automotriz quiere desplegar agentes de IA en varias áreas del negocio, con requisitos sin definir a propósito. No lista las áreas ni el enunciado oficial. Es relato de segunda mano.
 
 </details>
 
