@@ -4,15 +4,11 @@
 
 Práctica de 30–45 min a partir de un relato de Anthropic FDE en Glassdoor (18/03/2026): bug fixing en Python en un notebook, a libro abierto.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Armá o pedí un notebook con un pipeline simple (lectura de un CSV, una transformación, un plot o un score) y un bug sutil (un filtro mal puesto, un setting with copy, un off-by-one, un dtype). A libro abierto: podés buscar docs.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,41 +19,41 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Analizar un flujo existente, útil en un notebook que ya «casi» corre.
-2. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Relato de las rondas de Google FDE (incluye, según este repo, debugging; el capítulo 08:49 es de las rondas en general, no pude confirmar el minuto exacto del debug).
-
-## El pedido
+## Qué tenés que hacer
 
 Encontrá el bug, arreglalo en el notebook y dejá constancia de qué lo causaba. No reescribas el análisis de cero si no hace falta.
 
-## Requisitos
+**Tiempo:** 30–45 min.
+
+## Qué tiene que incluir
 
 Repro en el notebook; fix; una celda o un markdown que explique la causa. Si hay un assert o un resultado esperado, que quede bien.
 
-## Restricciones
+**Límites:** 30–45 min, a libro abierto. Sin datos reales de clientes. Python.
 
-30–45 min, a libro abierto. Sin datos reales de clientes. Python.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+El relato solo marca el formato (notebook, Python, open book). Pesan el diagnóstico y la claridad, no un leetcode. Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay un resultado esperado o un test?
 - ¿Puedo instalar paquetes?
 - ¿El notebook es el entregable?
 
-## Qué suele evaluar el entrevistador
-
-El relato solo marca el formato (notebook, Python, open book). Pesan el diagnóstico y la claridad, no un leetcode. Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* el bug solo aparece con un NaN o con una fila vacía.
 - Te piden que dejes un test fuera del notebook.
 
-## Tiempo
+## Para profundizar
 
-30–45 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Analizar un flujo existente, útil en un notebook que ya «casi» corre.
+2. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Relato de las rondas de Google FDE (incluye, según este repo, debugging; el capítulo 08:49 es de las rondas en general, no pude confirmar el minuto exacto del debug).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

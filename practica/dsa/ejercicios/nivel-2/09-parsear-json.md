@@ -4,30 +4,11 @@
 
 Práctica del coding challenge de un loop DevOps anónimo (r/cscareerquestionsEU, 09/10/2026). El enunciado de abajo es reconstruido. El ingress está en debugging; acá el núcleo es el parser.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Coding challenge de un loop con perfil DevOps. 30–45 min para el parser. Si te queda tiempo o es un simulacro largo, sumá el ingress en papel.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  OK["events: id e1, type deploy"] --> Out["id, type, ok=false, retries=0"]
-  Bad["JSON roto: {"] --> Err["error que dice qué falló"]
-  Empty["id vacío"] --> Err2["error de validación"]
-
-```
-
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Mock de coding con manejo de errores (no es un parser de JSON, pero calza el criterio de no explotar con input malo).
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Cómo frenar a leer el contrato antes de implementar, útil en un parser con schema.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -49,11 +30,23 @@ parse_events("{") → error
 parse_events('{"events": [{"id": "", "type": "x"}]}') → error (id vacío)
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  OK["events: id e1, type deploy"] --> Out["id, type, ok=false, retries=0"]
+  Bad["JSON roto: {"] --> Err["error que dice qué falló"]
+  Empty["id vacío"] --> Err2["error de validación"]
+
+```
+
+**Tiempo:** 30–45 min.
+
+## Qué tiene que incluir
 
 Caso feliz, lista vacía, defaults, JSON roto, id vacío, tipo inesperado (`retries` como string). Mensajes de error útiles.
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
@@ -61,24 +54,29 @@ Caso feliz, lista vacía, defaults, JSON roto, id vacío, tipo inesperado (`retr
 - Solo stdlib.
 - Timer: 30–45 min. Ingress: aparte, si podés, con el ejercicio de debugging.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El relato solo nombra «parsear JSON en Python». Pesan validación y bordes, no un parser a mano. [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El schema es fijo?
 - ¿Campos de más: error o se ignoran?
 - ¿Un evento inválido tumba todo o se salta?
 
-## Qué suele evaluar el entrevistador
-
-El relato solo nombra «parsear JSON en Python». Pesan validación y bordes, no un parser a mano. [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Un campo a veces string y a veces lista.
 - «¿Y un archivo de 200 MB?» (estrategia, no el archivo).
 
-## Tiempo
+## Para profundizar
 
-30–45 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Mock de coding con manejo de errores (no es un parser de JSON, pero calza el criterio de no explotar con input malo).
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Cómo frenar a leer el contrato antes de implementar, útil en un parser con schema.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

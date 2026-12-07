@@ -4,47 +4,43 @@
 
 Práctica STAR de un tema que esta ronda atribuye a Palantir (11/2025 y 02/2026). No hay un enunciado oficial en el banco.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 Te preguntan si alguna vez fuiste contra management, te salteaste un proceso o «rompiste una regla». No es una invitación a alardear de caos: quieren criterio y consecuencias.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=45s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 00:45 (`t=45s`), capítulo «Pushing back on clients». «Tell me about a time you had to push back on a client request»: el capítulo abre un desacuerdo real.
-2. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en ese tipo de historia.
-
-## El pedido
+## Qué tenés que hacer
 
 STAR de 2–3 min, español e inglés. Dejá claro la regla, por qué la cuestionaste, qué hiciste, y el resultado (incluido si te equivocaste).
 
-## Requisitos
+**Tiempo:** 2–3 min.
+
+## Qué tiene que incluir
 
 Una regla o un proceso real; tu razonamiento; a quién involucraste; el resultado. Sin datos internos de un cliente.
 
-## Restricciones
+**Límites:** 2–3 min. No inventes una insubordinación épica. Si el caso es sensible, anonimizá.
 
-2–3 min. No inventes una insubordinación épica. Si el caso es sensible, anonimizá.
-
-## Preguntas que deberías hacer
-
-- ¿Buscan un sí con criterio, o también aceptan un «evalué romperla y no lo hice»?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Criterio bajo presión y si podés discrepar sin ser un riesgo. Ver [plantilla STAR](../../README.md).
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Buscan un sí con criterio, o también aceptan un «evalué romperla y no lo hice»?
+
+### Qué te pueden cambiar o repreguntar
 
 - «Would you do it again?»
 - «How did you tell your manager?»
 
-## Tiempo
+## Para profundizar
 
-2–3 min.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=45s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 00:45 (`t=45s`), capítulo «Pushing back on clients». «Tell me about a time you had to push back on a client request»: el capítulo abre un desacuerdo real.
+2. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en ese tipo de historia.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min a partir de un relato de Palantir: un hospital quiere optimizar la asignación de habitaciones; te cambian los requisitos en el medio.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* Un hospital general (genérico, no un cliente de Palantir) asigna camas a mano. Hay departamentos (clínica, cirugía, UTI), urgencia (electivo vs. guardia) y médicos que solo atienden en ciertos pisos o turnos. La dirección quiere menos espera en guardia y menos «camas bloqueadas» que no se usan.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,17 +20,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Cómo ajustar la propuesta cuando aparece un giro o un pushback.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». FAQ de Hello Interview sobre interrupciones en una ronda de diseño.
-3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Estructura para no tirar el modelo cuando cambia un requisito.
-
-## El pedido
+## Qué tenés que hacer
 
 Hacé la decomposition: aclará el problema, entidades, APIs o flujos, restricciones y un MVP. Casi sin código. Dejá tiempo para cuando te cambien un requisito (eso sí está en la fuente).
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.** Grabate si podés.
+
+## Qué tiene que incluir
 
 *Los ejes departamento / urgencia / médicos sí están en la fuente; el detalle es inventado.*
 
@@ -42,11 +34,15 @@ Funcionales: asignar una habitación o cama a un paciente entrante; respetar dep
 
 No funcionales: no dejar a un paciente de UTI en una cama inadecuada; poder reasignar si cambia la urgencia; un humano de admisión confirma en el piloto (el hospital viejo no da escritura automática).
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: un export o un sistema de camas con lag; no hay API de escritura al inicio. Latencia: una sugerencia en el momento de la admisión (segundos, no un batch de la noche). Compliance: datos de salud, solo a alto nivel, sin historiales reales. Presupuesto: un servicio o un piso en el piloto.
 
-*Inventadas.* Datos: un export o un sistema de camas con lag; no hay API de escritura al inicio. Latencia: una sugerencia en el momento de la admisión (segundos, no un batch de la noche). Compliance: datos de salud, solo a alto nivel, sin historiales reales. Presupuesto: un servicio o un piso en el piloto.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, restricciones y trade-offs, casi sin código, y adaptarse cuando cambian requisitos. Un candidato de Londres atribuye un rechazo, entre otras cosas, a aclarar poco. Ver [plantilla de case study](../../README.md): 10 min solo para preguntar.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Qué es una «asignación óptima» para ellos (espera, ocupación, no mover a alguien dos veces)?
 - ¿Quién asigna hoy y qué no se puede violar (aislamiento, sexo, UTI)?
@@ -54,19 +50,19 @@ No funcionales: no dejar a un paciente de UTI en una cama inadecuada; poder reas
 - ¿Qué pasa con las altas del mismo día y con las camas «sucias»?
 - ¿Hay traslados entre pisos?
 
-## Qué suele evaluar el entrevistador
-
-En Palantir, los relatos de decomp (45–60 min) piden modelar datos, APIs, restricciones y trade-offs, casi sin código, y adaptarse cuando cambian requisitos. Un candidato de Londres atribuye un rechazo, entre otras cosas, a aclarar poco. Ver [plantilla de case study](../../README.md): 10 min solo para preguntar.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - **Giro que sí está en la fuente:** te cambian los requisitos a mitad de camino. Ejemplo de práctica (*el cambio concreto no está en la fuente*): ahora también hay que respetar aislamiento por infección, o IT no da escritura.
 - ¿Qué pasa si se llena la UTI?
 - Un médico cambia de piso a mitad del día.
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.** Grabate si podés.
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Cómo ajustar la propuesta cuando aparece un giro o un pushback.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». FAQ de Hello Interview sobre interrupciones en una ronda de diseño.
+3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Estructura para no tirar el modelo cuando cambia un requisito.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

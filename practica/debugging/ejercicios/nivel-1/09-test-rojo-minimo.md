@@ -4,15 +4,11 @@
 
 15–20 min para aplicar la plantilla en un fallo obvio: reproducir, fix mínimo, el test pasa, causa raíz en una frase. Inventado.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Te pasan (o armás) una función `slice_first(n, items)` que debería devolver los primeros `n` elementos, y un test que falla por un off-by-one. Sin IA primero, si podés.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -22,39 +18,42 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Mock de coding con manejo de errores y un debrief; no es un off-by-one, pero muestra cómo aislar un fallo.
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Qué se evalúa después del arreglo.
-
-## El pedido
+## Qué tenés que hacer
 
 Reproducí el rojo, arreglá el mínimo, dejá el test verde y escribí la causa raíz en una frase. No refactors de más.
 
-## Requisitos
+**Tiempo:** 15–20 min.
+
+## Qué tiene que incluir
 
 Un test que fallaba y ahora pasa; el fix en el código, no en el test (salvo que el test esté mal, y entonces lo decís).
 
-## Restricciones
+**Límites:** 15–20 min. Un archivo o dos. Sin secretos.
 
-15–20 min. Un archivo o dos. Sin secretos.
+> [!WARNING]
+> **Spoiler.** Si ya intentaste esta consigna, hay una [narración en voz alta y el fix](../../ejemplos/01-test-rojo-pensamiento-en-voz-alta.md). Reproducí el rojo antes.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Si seguís la plantilla y no reescribís todo.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El test expresa la regla correcta?
 - ¿Hay otros callers?
 
-## Qué suele evaluar el entrevistador
-
-Si seguís la plantilla y no reescribís todo.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-15–20 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Mock de coding con manejo de errores y un debrief; no es un off-by-one, pero muestra cómo aislar un fallo.
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Qué se evalúa después del arreglo.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -71,9 +70,6 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 1. Repro. 2. Hipótesis. 3. Fix mínimo. 4. Causa raíz.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay una [narración en voz alta y el fix](../../ejemplos/01-test-rojo-pensamiento-en-voz-alta.md). Reproducí el rojo antes.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

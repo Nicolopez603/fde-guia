@@ -4,17 +4,13 @@
 
 Práctica de system design (45–60 min) a partir de un relato de Atlassian FDE: un asistente que responde sobre avances, riesgos y bloqueos con datos de varias herramientas.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.*
 
 Una empresa de producto (genérica, no un cliente publicado en el relato) quiere que un manager de programa pueda preguntar en lenguaje natural: «¿qué está bloqueado esta semana y por qué?», y obtener una respuesta basada en tickets, docs y chat, no en una opinión del modelo. Hoy esa persona entra a tres o cuatro herramientas y arma un status a mano.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -26,17 +22,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=13s)** (EN, ~11 min). DataInterview. Empieza en 00:13 (`t=13s`), capítulo «The problem: a Google Cloud docs assistant». Asistente sobre documentación interna: un primo de un bot que junta avances y riesgos de varias tools.
-2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Arquitecturas simples con tools, antes de un orquestador de muchos agentes.
-3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Cómo se ve el discovery en un rol FDE, útil cuando los datos viven en varias herramientas.
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá el asistente y cómo se conecta a varias fuentes. Aclará qué significa «avance», «riesgo» y «bloqueo», qué tools entran en el piloto y qué hace el sistema cuando las fuentes no coinciden.
 
-## Requisitos
+**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar.
+
+## Qué tiene que incluir
 
 *Inventados, sobre el tema que sí reporta la fuente.*
 
@@ -44,7 +36,7 @@ Funcionales: preguntar por un proyecto o un equipo; armar un resumen de avances,
 
 No funcionales: no inventar un bloqueo que no está en los datos; permisos (si no podés ver el proyecto, el asistente tampoco); frescura de datos; latencia útil en una reunión de 30 min.
 
-## Restricciones
+**Límites:**
 
 *Inventadas.*
 
@@ -53,7 +45,13 @@ No funcionales: no inventar un bloqueo que no está en los datos; permisos (si n
 - Compliance: respetar ACL de cada tool; no filtrar un doc confidencial a quien no tiene acceso.
 - Presupuesto: dos o tres integraciones en el piloto, no «todas las tools de la empresa».
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, respetar permisos y no alucinar un status. La [plantilla](../../README.md) aplica: aclarar, MVP, retrieval + agente, ACL, evals, rollout. No hay rúbrica oficial de Atlassian en este repo.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Cuáles son las tools de verdad en el piloto y cuál es la fuente de verdad si Jira y el doc no coinciden?
 - ¿Quién usa el asistente (un PM, un director, todo el equipo)?
@@ -61,11 +59,7 @@ No funcionales: no inventar un bloqueo que no está en los datos; permisos (si n
 - ¿El asistente solo lee, o también escribe?
 - ¿Qué pasa con proyectos secretos o con clientes nombrados en los tickets?
 
-## Qué suele evaluar el entrevistador
-
-En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, respetar permisos y no alucinar un status. La [plantilla](../../README.md) aplica: aclarar, MVP, retrieval + agente, ACL, evals, rollout. No hay rúbrica oficial de Atlassian en este repo.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 *Inventados, salvo el tema de «varias herramientas» que sí está en la fuente.*
 
@@ -73,9 +67,13 @@ En FDE, este tipo de diseño mira si podés integrar sistemas heterogéneos, res
 - Una tool se cae en medio de la demo. ¿Qué hace el asistente?
 - Legal pide que nada de un proyecto con un cliente nombrado salga en un resumen para otro equipo.
 
-## Tiempo
+## Para profundizar
 
-45–60 min. Los primeros 8–10 min, solo para preguntar.
+Videos que ayudan con esta consigna:
+
+1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=13s)** (EN, ~11 min). DataInterview. Empieza en 00:13 (`t=13s`), capítulo «The problem: a Google Cloud docs assistant». Asistente sobre documentación interna: un primo de un bot que junta avances y riesgos de varias tools.
+2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Arquitecturas simples con tools, antes de un orquestador de muchos agentes.
+3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Cómo se ve el discovery en un rol FDE, útil cuando los datos viven en varias herramientas.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min. La frase entre comillas es la que reporta la fuente; el resto es un ejemplo reconstruido para practicar.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar, alrededor de esa frase.* Un equipo de investigaciones (genérico) recibe casos y tiene analistas con especialidades (por ejemplo fraude, OSINT, finanzas) y calendarios distintos. Hoy un lead asigna a mano por chat. No uses un caso real de un empleador.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,26 +19,27 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido de una frase a entidades, API y un diseño que se puede discutir.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo no irse a la solución en el minuto uno.
-
-## El pedido
+## Qué tenés que hacer
 
 Partí de la consigna citada. Pasala a una spec: modelos de datos, contratos de API y casos borde, como dice el banco. Aclará qué significa «expertise» y «availability» antes de diseñar.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 Funcionales: ingresar una investigación (tema, urgencia, skills pedidos); ver analistas libres y su expertise; proponer o asignar; reasignar si alguien se enferma.
 
 No funcionales: no dejar un caso sin dueño; no asignar a alguien que no está; un lead puede override.
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: un directorio de analistas y un tablero de casos, no necesariamente un HRIS perfecto. Latencia: asignar en el momento (segundos). Compliance: el contenido de la investigación puede ser sensible; ACL. Presupuesto: un equipo, no toda la org.
 
-*Inventadas.* Datos: un directorio de analistas y un tablero de casos, no necesariamente un HRIS perfecto. Latencia: asignar en el momento (segundos). Compliance: el contenido de la investigación puede ser sensible; ACL. Presupuesto: un equipo, no toda la org.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+La fuente pide bajar un prompt vago a spec (datos, API, bordes). Es el oficio de la decomp de Palantir. 10 min para preguntar.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Un caso puede tener varios analistas? ¿Hay un «owner»?
 - ¿Expertise es una lista fija o se infiere de casos previos?
@@ -50,19 +47,18 @@ No funcionales: no dejar un caso sin dueño; no asignar a alguien que no está; 
 - ¿La asignación es automática o una sugerencia?
 - ¿Qué pasa con un caso que no matchea a nadie?
 
-## Qué suele evaluar el entrevistador
-
-La fuente pide bajar un prompt vago a spec (datos, API, bordes). Es el oficio de la decomp de Palantir. 10 min para preguntar.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Un analista clave se va al medio de un caso.
 - Llegan 20 casos a la vez (un incidente).
 - Giro (*inventado*): el lead quiere que el sistema no asigne solo, solo sugiera.
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido de una frase a entidades, API y un diseño que se puede discutir.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo no irse a la solución en el minuto uno.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

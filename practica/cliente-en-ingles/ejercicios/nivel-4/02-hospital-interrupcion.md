@@ -4,15 +4,11 @@
 
 El caso de habitaciones de Palantir, en formato cliente en inglés. El cambio de requisitos a mitad de caso **sí está en la fuente**; el giro concreto de esta página es inventado y está marcado.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Llamada de 20–25 min en inglés con un «operations lead» de un hospital (ficticio). Quiere asignar habitaciones mejor. A los ~20 min te interrumpe con un requisito nuevo. Grabate.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 sequenceDiagram
@@ -26,41 +22,41 @@ sequenceDiagram
 
 ```
 
-### Videos
-
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». FAQ explícito sobre interrupciones en una ronda de diseño.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Cómo ajustar la propuesta cuando hay pushback o un giro.
-
-## El pedido
+## Qué tenés que hacer
 
 En inglés: discovery, un modelo simple (entidades, restricciones), y cuando llegue el giro, incorporarlo sin empezar de cero. Plantilla: listen → restate → options → próximo paso.
 
-## Requisitos
+**Tiempo:** 20–25 min. El giro, alrededor del minuto 20.
+
+## Qué tiene que incluir
 
 Antes del giro: aclarar objetivo, urgencia vs. departamento, qué datos hay. Después del giro: reformular el cambio, decir qué se mantiene y qué no, proponer un ajuste y un próximo paso. Sin inventar un HIS real.
 
-## Restricciones
+**Límites:** 20–25 min. Inglés. Sin datos de un hospital o clínica real. Sin métricas inventadas.
 
-20–25 min. Inglés. Sin datos de un hospital o clínica real. Sin métricas inventadas.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+La fuente: decomposición + cambio de requisitos. En esta ronda, además, si te recuperás de la interrupción en inglés sin ponerte a la defensiva.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - What does a good assignment mean (empty beds, wait, clinical fit)?
 - Who can override the system?
 - What data do you already have, and who owns it?
 - After the change: what is now non-negotiable?
 
-## Qué suele evaluar el entrevistador
-
-La fuente: decomposición + cambio de requisitos. En esta ronda, además, si te recuperás de la interrupción en inglés sin ponerte a la defensiva.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *De la fuente:* te cambian un requisito en el medio. *Inventado para el role-play:* «IT will not let a new system write to the bed board; you can only recommend.» o un piso de cobertura por especialidad. No lo presentes como el giro oficial de Palantir.
 
-## Tiempo
+## Para profundizar
 
-20–25 min. El giro, alrededor del minuto 20.
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». FAQ explícito sobre interrupciones en una ronda de diseño.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Cómo ajustar la propuesta cuando hay pushback o un giro.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

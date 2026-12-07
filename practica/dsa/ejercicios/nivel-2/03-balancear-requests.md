@@ -4,29 +4,11 @@
 
 Práctica a partir de un relato de Palantir FDE Londres, Glassdoor, 08/2026. El enunciado de abajo es reconstruido.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Live coding o HackerRank, ~25–30 min. Aclará con preguntas si el ID se pega a un servidor.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  I["ids = [10, 20, 10, 30, 40], k = 2"] --> R["El 10 aparece dos veces:\nsi es sticky, va al mismo servidor"]
-  R --> O["Un assign válido: [0, 1, 0, 0, 1]\ncargas 3 y 2"]
-
-```
-
-### Videos
-
-1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Hashing y conteos, un ingrediente típico de un balanceo por IDs. No es este enunciado.
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=166s)** (EN, ~10 min). ByteByteGo. Empieza en 02:46 (`t=166s`), capítulo «Step 2 Clarify». Cómo aclarar constraints antes de codear, útil cuando el «sticky» no está definido.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -48,11 +30,22 @@ Una asignación válida (sticky para 10):
   cargas: servidor 0 tiene 3, servidor 1 tiene 2 (difieren en 1).
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  I["ids = [10, 20, 10, 30, 40], k = 2"] --> R["El 10 aparece dos veces:\nsi es sticky, va al mismo servidor"]
+  R --> O["Un assign válido: [0, 1, 0, 0, 1]\ncargas 3 y 2"]
+
+```
+
+**Tiempo:** 25–35 min.
+
+## Qué tiene que incluir
 
 Cumplir el balance; definir sticky; tests mentales de k=1, k > n, todos los ids iguales.
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
@@ -62,24 +55,29 @@ Cumplir el balance; definir sticky; tests mentales de k=1, k > n, todos los ids 
 
 Timer: 25–35 min.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El relato solo nombra el tema. Pesan aclarar el sticky, un criterio correcto y los bordes. [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El mismo ID tiene que ir siempre al mismo servidor?
 - ¿El orden de `assign` tiene que seguir el de `ids`?
 - ¿Hay capacidad máxima por servidor?
 
-## Qué suele evaluar el entrevistador
-
-El relato solo nombra el tema. Pesan aclarar el sticky, un criterio correcto y los bordes. [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* llega un stream (no una lista) y tenés que ir asignando online.
 - «¿Cómo lo harías con consistent hashing?» (solo diseño, si hay tiempo).
 
-## Tiempo
+## Para profundizar
 
-25–35 min.
+Videos que ayudan con esta consigna:
+
+1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Hashing y conteos, un ingrediente típico de un balanceo por IDs. No es este enunciado.
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=166s)** (EN, ~10 min). ByteByteGo. Empieza en 02:46 (`t=166s`), capítulo «Step 2 Clarify». Cómo aclarar constraints antes de codear, útil cuando el «sticky» no está definido.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

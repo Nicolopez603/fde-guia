@@ -4,15 +4,11 @@
 
 Práctica a partir de un relato de Cognition (09/2026): take-home con la API de Devin y un video demo de 5 minutos, con muy poco plazo. El enunciado de las tareas no está.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para práctica, sin exigir la API de Devin* (puede no estar disponible o no querer usarla). Un entregable corto de calidad: una feature pequeña, tests, README, y un video o un ejemplo resuelto de 5 min. Si practicás con otra API de un agente de código, documentalo: no es «lo que Cognition pidió».
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,41 +20,41 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Take-home corto + defensa / demo: este capítulo insiste en las preguntas de follow-up.
-2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Recortar alcance y entregar algo que se pueda explicar.
-
-## El pedido
+## Qué tenés que hacer
 
 En un plazo corto, entregá algo que corra, se vea pulido, y se pueda explicar en 5 minutos. Privilegiá calidad (claridad, tests, bordes) sobre alcance. Grabá o ensayá el demo.
 
-## Requisitos
+**Tiempo:** ~4 h + un demo de 5 min.
+
+## Qué tiene que incluir
 
 Un happy path que corre; al menos un borde testeado; README de 1 página; un guion de demo de 5 min. Sin keys en el repo.
 
-## Restricciones
+**Límites:** Timebox de práctica: 4 h (el README de la ronda dice «~4 h, calidad de código»; el relato habla de «muy poco plazo» sin fijar 4 h). No hace falta la API de Devin para este simulacro.
 
-Timebox de práctica: 4 h (el README de la ronda dice «~4 h, calidad de código»; el relato habla de «muy poco plazo» sin fijar 4 h). No hace falta la API de Devin para este simulacro.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+El relato destaca el demo corto y el poco plazo. Los criterios de [esta ronda](../../README.md) siguen: que corra, que se lea, que no se envíe roto. No invento rúbrica de Cognition.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El video es obligatorio en tu simulacro?
 - ¿Hay una rúbrica de calidad?
 - ¿Puedo recortar features?
 
-## Qué suele evaluar el entrevistador
-
-El relato destaca el demo corto y el poco plazo. Los criterios de [esta ronda](../../README.md) siguen: que corra, que se lea, que no se envíe roto. No invento rúbrica de Cognition.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - El plazo se acaba en 1 h: ¿qué entregás?
 - En el demo te preguntan un fallo que no mostraste.
 
-## Tiempo
+## Para profundizar
 
-~4 h + un demo de 5 min.
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Take-home corto + defensa / demo: este capítulo insiste en las preguntas de follow-up.
+2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Recortar alcance y entregar algo que se pueda explicar.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

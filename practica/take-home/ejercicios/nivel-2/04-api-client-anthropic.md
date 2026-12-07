@@ -4,15 +4,11 @@
 
 Práctica a partir de relatos de Anthropic: armar el cliente de una API (a veces aparece como ejercicio live o como parte de un take-home / work sample). El enunciado oficial no está.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Una API paginada de «items» (cursor o page), con 429, 5xx y un payload a veces incompleto. Autenticación por header. No uses una API de un cliente real.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,44 +19,44 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Criterio de un entregable que se entiende y se puede extender.
-2. **[API Design in System Design Interviews w/ Meta Staff Engineer](https://www.youtube.com/watch?v=DQ57zYedMdQ&t=1307s)** (EN, ~29 min). Hello Interview. Empieza en 21:47 (`t=1307s`), capítulo «Pagination & Security». Paginación en APIs, el núcleo de este cliente.
-3. **[API Pagination - Offset and Cursor Pagination Explained - Backend Engineering](https://www.youtube.com/watch?v=mvlzhBgGS4s&t=836s)** (EN, ~26 min). Caleb Curry. Empieza en 13:56 (`t=836s`), capítulo «Cursor Based Pagination». Offset vs. cursor, con limitaciones.
-
-## El pedido
+## Qué tenés que hacer
 
 Implementá un cliente (Python o TypeScript) con paginación automática o explícita, reintentos con backoff para errores transitorios, y errores claros para los 4xx. README + tests (incluyendo un server mock). Si no corre, no lo envíes.
 
-## Requisitos
+**Tiempo:** 2–6 h + 20 min de self-review.
+
+## Qué tiene que incluir
 
 Funcionales: listar todos los items; parar en un 4xx no retrieable; respetar Retry-After si existe.
 
 No funcionales: tests, timeout, no loguear secrets, una interfaz chica y estable.
 
-## Restricciones
+**Límites:** 2–6 h de práctica. Stdlib o un HTTP client común. Sin keys reales en el repo.
 
-2–6 h de práctica. Stdlib o un HTTP client común. Sin keys reales en el repo.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Criterios de [esta ronda](../../README.md). En un FDE, un cliente que explota en un 429 es un mal entregable. No invento rúbrica de Anthropic.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Cursor o offset?
 - ¿Tengo que respetar rate limits?
 - ¿El cliente es sync o async?
 
-## Qué suele evaluar el entrevistador
-
-Criterios de [esta ronda](../../README.md). En un FDE, un cliente que explota en un 429 es un mal entregable. No invento rúbrica de Anthropic.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - La página vuelve el mismo cursor.
 - Un 503 intermitente. ¿Cuántos reintentos?
 
-## Tiempo
+## Para profundizar
 
-2–6 h + 20 min de self-review.
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Criterio de un entregable que se entiende y se puede extender.
+2. **[API Design in System Design Interviews w/ Meta Staff Engineer](https://www.youtube.com/watch?v=DQ57zYedMdQ&t=1307s)** (EN, ~29 min). Hello Interview. Empieza en 21:47 (`t=1307s`), capítulo «Pagination & Security». Paginación en APIs, el núcleo de este cliente.
+3. **[API Pagination - Offset and Cursor Pagination Explained - Backend Engineering](https://www.youtube.com/watch?v=mvlzhBgGS4s&t=836s)** (EN, ~26 min). Caleb Curry. Empieza en 13:56 (`t=836s`), capítulo «Cursor Based Pagination». Offset vs. cursor, con limitaciones.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

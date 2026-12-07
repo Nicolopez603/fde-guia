@@ -4,29 +4,11 @@
 
 Problema easy de Arrays & Hashing, el primer bloque del [roadmap de NeetCode](https://neetcode.io/roadmap) y del arranque de Strings & Arrays en un recorrido de práctica de entrevistas. Inventado para este repo; no es una pregunta FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 10–20 min, Python, en un editor simple o un Google Doc, como en un OA fácil. Comunicá complejidad.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  I1["nums = [1, 2, 3, 1]"] --> O1["True, porque 1 aparece dos veces"]
-  I2["nums = [1, 2, 3, 4]"] --> O2["False, todos distintos"]
-
-```
-
-### Videos
-
-1. **[Contains Duplicate - Leetcode 217 - Python](https://www.youtube.com/watch?v=3OamzN90kPg&t=75s)** (EN, ~7 min). NeetCode. Empieza en 01:15 (`t=75s`), capítulo «Drawing Explanation». Mismo tipo de problema (¿hay un valor repetido?). No es el enunciado de una entrevista real de FDE.
-2. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». El mapa de valores también aparece en otros easy de hashing. No es esta consigna.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
@@ -41,30 +23,47 @@ nums = [] → False
 nums = [7] → False
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  I1["nums = [1, 2, 3, 1]"] --> O1["True, porque 1 aparece dos veces"]
+  I2["nums = [1, 2, 3, 4]"] --> O2["False, todos distintos"]
+
+```
+
+**Tiempo:** 15–20 min.
+
+## Qué tiene que incluir
 
 Correcto en los ejemplos; un enfoque O(n) tiempo (un set). Explicá también la fuerza bruta O(n²).
 
-## Restricciones
+**Límites:** **Constraints inventados:** `0 <= len(nums) <= 10^5`, enteros de 32-bit. Timer: 15–20 min.
 
-**Constraints inventados:** `0 <= len(nums) <= 10^5`, enteros de 32-bit. Timer: 15–20 min.
+> [!WARNING]
+> **Spoiler.** Si ya intentaste esta consigna, hay una [solución explicada, con complejidad](../../ejemplos/01-elementos-duplicados.md). Intentá el problema antes.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Si usás la plantilla de [esta ronda](../../README.md): ejemplo, fuerza bruta, enfoque, bordes, complejidad. No es una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El arreglo puede estar vacío?
 - ¿Hay límite de memoria para un set?
 
-## Qué suele evaluar el entrevistador
-
-Si usás la plantilla de [esta ronda](../../README.md): ejemplo, fuerza bruta, enfoque, bordes, complejidad. No es una rúbrica de empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-15–20 min.
+Videos que ayudan con esta consigna:
+
+1. **[Contains Duplicate - Leetcode 217 - Python](https://www.youtube.com/watch?v=3OamzN90kPg&t=75s)** (EN, ~7 min). NeetCode. Empieza en 01:15 (`t=75s`), capítulo «Drawing Explanation». Mismo tipo de problema (¿hay un valor repetido?). No es el enunciado de una entrevista real de FDE.
+2. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». El mapa de valores también aparece en otros easy de hashing. No es esta consigna.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -80,9 +79,6 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 1. Ejemplo. 2. Fuerza bruta. 3. Set. 4. Complejidad.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay una [solución explicada, con complejidad](../../ejemplos/01-elementos-duplicados.md). Intentá el problema antes.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

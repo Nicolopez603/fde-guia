@@ -4,30 +4,11 @@
 
 Práctica a partir de un relato de Google FDE (Blind, 07/2026): convertir identificadores y después pensar la migración. El enunciado de abajo es reconstruido.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Live coding: primero la función, después una conversación de diseño («cómo lo aplicarías»).
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart LR
-  A["hello_world"] -->|"camel"| B["helloWorld"]
-  B -->|"snake"| A
-  A -->|"pascal"| C["HelloWorld"]
-
-```
-
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Mock de coding donde primero se entiende el flujo y después se extiende, parecido al follow-up de migración.
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Cómo separar el problema chico (la función) de las implicancias de diseño.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -45,11 +26,23 @@ convert("a", "camel")            → "a"
 
 **Seguimiento (el que reporta la fuente):** ¿cómo usarías esto para migrar un repo entero sin romper APIs externas ni tests?
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart LR
+  A["hello_world"] -->|"camel"| B["helloWorld"]
+  B -->|"snake"| A
+  A -->|"pascal"| C["HelloWorld"]
+
+```
+
+**Tiempo:** 35–45 min (función + seguimiento).
+
+## Qué tiene que incluir
 
 La función correcta en los ejemplos; un error explícito en input inválido. En el seguimiento: un plan (no hace falta codear el migrador).
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
@@ -57,24 +50,29 @@ La función correcta en los ejemplos; un error explícito en input inválido. En
 - Sin Unicode; solo ASCII.
 - Timer: 20–25 min la función, 10–15 min el seguimiento de migración.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El relato destaca el *después*: aplicar la función a una migración real. Pesan bordes de parsing y un plan que no rompa tests ni contratos públicos. [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Cuáles estilos hay que soportar?
 - ¿Acrónimos (`HTTPServer`)?
 - ¿Las APIs públicas se renombran o se deja un alias?
 
-## Qué suele evaluar el entrevistador
-
-El relato destaca el *después*: aplicar la función a una migración real. Pesan bordes de parsing y un plan que no rompa tests ni contratos públicos. [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Un identificador con dígitos (`http2Client`).
 - «Hay un SDK público que todavía usa snake. ¿Qué hacés?»
 
-## Tiempo
+## Para profundizar
 
-35–45 min (función + seguimiento).
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Mock de coding donde primero se entiende el flujo y después se extiende, parecido al follow-up de migración.
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Cómo separar el problema chico (la función) de las implicancias de diseño.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Práctica general, **no reportada como pregunta FDE**: tomá un issue de un repo tuyo y loguealo como una ronda de 30–45 min.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Un issue abierto (o uno que recuerdes) de un repo tuyo. **Sin commitear secretos, datos de pacientes ni credenciales.** Si el issue tiene datos de un cliente, anonimizá o no lo subas al log.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -22,39 +18,39 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Plantilla de entrar a código que ya existe (aunque el issue sea tuyo, tratalo como ajeno).
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Cómo contar la causa raíz después del fix.
-
-## El pedido
+## Qué tenés que hacer
 
 En 30–45 min, reproducí, aislá, arreglá o proponé un plan, y llená el [log de intentos](../../../log-de-intentos.md) como si hubiera un entrevistador.
 
-## Requisitos
+**Tiempo:** 30–45 min.
+
+## Qué tiene que incluir
 
 Un repro; una causa raíz en una frase; un fix o un plan; nada de datos personales en el log.
 
-## Restricciones
+**Límites:** 30–45 min. Este repo no es el lugar para código sensible. Si aparecen métricas, que sean reales: no las inventes.
 
-30–45 min. Este repo no es el lugar para código sensible. Si aparecen métricas, que sean reales: no las inventes.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Es un simulacro: aplicá la [plantilla](../../README.md). No es una ronda de una empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Puedo reproducirlo en local sin datos reales?
 - ¿Cuál es el síntoma vs. la causa?
 
-## Qué suele evaluar el entrevistador
-
-Es un simulacro: aplicá la [plantilla](../../README.md). No es una ronda de una empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si no llega el fix, el entregable es el diagnóstico y el próximo paso, no un rewrite.
 
-## Tiempo
+## Para profundizar
 
-30–45 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Plantilla de entrar a código que ya existe (aunque el issue sea tuyo, tratalo como ajeno).
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Cómo contar la causa raíz después del fix.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

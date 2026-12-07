@@ -4,29 +4,11 @@
 
 Problema easy del bloque Stack del [roadmap de NeetCode](https://neetcode.io/roadmap). Inventado; se parece a «Valid Parentheses».
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 15–20 min, Python.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  A["s = ()[]{}"] --> A1["True"]
-  B["s = (]"] --> B1["False"]
-  C["s = ([)]"] --> C1["False: el cierre no matchea el último abierto"]
-
-```
-
-### Videos
-
-1. **[Valid Parentheses - Stack - Leetcode 20 - Python](https://www.youtube.com/watch?v=WTzjTskDFMg&t=85s)** (EN, ~11 min). NeetCode. Empieza en 01:25 (`t=85s`), capítulo «Drawing Explanation». Explicación del mismo problema clásico (Valid Parentheses), con un dibujo del stack.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
@@ -42,30 +24,44 @@ s = "([)]" → False
 s = "" → True
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  A["s = ()[]{}"] --> A1["True"]
+  B["s = (]"] --> B1["False"]
+  C["s = ([)]"] --> C1["False: el cierre no matchea el último abierto"]
+
+```
+
+**Tiempo:** 15–20 min.
+
+## Qué tiene que incluir
 
 Los ejemplos; un stack. Complejidad O(n).
 
-## Restricciones
+**Límites:** **Constraints inventados:** `0 <= len(s) <= 10^4`, solo esos seis caracteres. Timer: 15–20 min.
 
-**Constraints inventados:** `0 <= len(s) <= 10^4`, solo esos seis caracteres. Timer: 15–20 min.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Si el stack te sale natural y cubrís el cierre de más y la apertura de más.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El vacío es válido? (sí, acá.)
 - ¿Hay otros caracteres?
 
-## Qué suele evaluar el entrevistador
-
-Si el stack te sale natural y cubrís el cierre de más y la apertura de más.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-15–20 min.
+Videos que ayudan con esta consigna:
+
+1. **[Valid Parentheses - Stack - Leetcode 20 - Python](https://www.youtube.com/watch?v=WTzjTskDFMg&t=85s)** (EN, ~11 min). NeetCode. Empieza en 01:25 (`t=85s`), capítulo «Drawing Explanation». Explicación del mismo problema clásico (Valid Parentheses), con un dibujo del stack.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

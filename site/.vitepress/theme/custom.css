@@ -21,3 +21,25 @@
   display: block;
   overflow-x: auto;
 }
+
+/* Cada página ya trae su propio «Anterior / Siguiente» al pie (también se ve en GitHub):
+   ocultamos el de VitePress para no tener dos navegaciones distintas. */
+.VPDocFooter .prev-next {
+  display: none;
+}
+
+/* Bloques plegables (<details>): que se note que se pueden abrir. */
+.vp-doc details {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  padding: 8px 16px;
+  margin: 12px 0;
+  background: var(--vp-c-bg-soft);
+}
+.vp-doc details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.vp-doc details[open] > summary {
+  margin-bottom: 8px;
+}

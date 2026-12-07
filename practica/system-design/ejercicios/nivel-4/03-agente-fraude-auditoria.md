@@ -4,17 +4,13 @@
 
 Práctica de system design (45–60 min) a partir de lo que AgenticPrep describe para un diseño enterprise de Anthropic: un agente de revisión de fraude con requisitos de auditoría.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.*
 
 Una empresa grande de pagos (genérica) quiere un agente que revise alertas de fraude en transferencias: mira la transacción, el historial corto de la cuenta y reglas ya existentes, y propone una decisión (dejar pasar, pedir más datos, bloquear). Auditoría exige saber, después, qué vio el agente y por qué. El equipo de riesgo no quiere que el agente bloquee solo, al menos al principio.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -27,17 +23,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=855s)** (EN, ~19 min). Anthropic. Empieza en 14:15 (`t=855s`), capítulo «Common agent failure modes». Fallos y controles de un agente, útiles para hablar de auditoría y aprobación humana.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo no saltar al diagrama sin requisitos (ACL, audit trail, quién aprueba).
-3. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Mock FDE de un caso ambiguo: primero preguntas, después la propuesta.
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá el agente y el control de acceso alrededor, con trazabilidad. Cubrá lo que la fuente de prep ya nombra: **read-only / draft / write**, **aprobación humana**, **ACL** y **audit trail**.
 
-## Requisitos
+**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar.
+
+## Qué tiene que incluir
 
 Funcionales (el recorte de permisos y el audit trail están inspirados en AgenticPrep, no en un texto oficial; el resto del flujo es inventado):
 
@@ -49,7 +41,7 @@ Funcionales (el recorte de permisos y el audit trail están inspirados en Agenti
 
 No funcionales: no perder una alerta; poder reconstruir un caso meses después; no filtrar datos personales en logs de más; tiempo de respuesta útil para un analista que tiene la alerta abierta.
 
-## Restricciones
+**Límites:**
 
 *Inventadas, salvo el énfasis de auditoría que sí está en la fuente.*
 
@@ -58,7 +50,13 @@ No funcionales: no perder una alerta; poder reconstruir un caso meses después; 
 - Compliance: retención del audit trail; acceso por rol; no entrenar modelos con esos datos sin acuerdo.
 - Presupuesto: piloto en un tipo de alerta y una geografía, no todas las reglas de fraude el mes uno.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo para ver permisos, humano en el circuito y trazabilidad, no solo «un agente que clasifica». La [plantilla de la ronda](../../README.md) pide aclarar, MVP, read / draft / write, evals y un rollout sin escritura en el core el día uno.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Cuál es el costo de un falso positivo (bloquear a un cliente bueno) vs. un falso negativo?
 - ¿El agente puede bloquear, o solo recomendar, en el piloto?
@@ -66,19 +64,19 @@ No funcionales: no perder una alerta; poder reconstruir un caso meses después; 
 - ¿Quién es el dueño de la decisión ante auditoría?
 - ¿Qué datos no se pueden mandar a un modelo externo?
 
-## Qué suele evaluar el entrevistador
-
-En este repo, el diseño enterprise de Anthropic (vía AgenticPrep) se usa justo para ver permisos, humano en el circuito y trazabilidad, no solo «un agente que clasifica». La [plantilla de la ronda](../../README.md) pide aclarar, MVP, read / draft / write, evals y un rollout sin escritura en el core el día uno.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Auditoría pide el rastro de una decisión de hace 90 días: ¿qué les mostrás?
 - Giro de práctica (*inventado*): legal no deja enviar datos personales a un LLM de un proveedor externo. ¿Cómo cambia el diseño?
 - Giro (*inventado*): el modelo se pone más agresivo y suben los bloqueos. ¿Cómo lo detectás y cómo volvés atrás?
 
-## Tiempo
+## Para profundizar
 
-45–60 min. Los primeros 8–10 min, solo para preguntar.
+Videos que ayudan con esta consigna:
+
+1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=855s)** (EN, ~19 min). Anthropic. Empieza en 14:15 (`t=855s`), capítulo «Common agent failure modes». Fallos y controles de un agente, útiles para hablar de auditoría y aprobación humana.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo no saltar al diagrama sin requisitos (ACL, audit trail, quién aprueba).
+3. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Mock FDE de un caso ambiguo: primero preguntas, después la propuesta.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

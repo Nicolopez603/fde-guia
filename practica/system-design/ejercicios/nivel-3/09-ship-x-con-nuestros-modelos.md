@@ -4,17 +4,13 @@
 
 Práctica de product system design (45–60 min) a partir de un comentario anónimo y **sin verificar** que dice ser de un ex SA de OpenAI. Tratá el enunciado con esa reserva.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado. La fuente no da un X.*
 
 Una aseguradora mediana (genérica) quiere un copiloto para sus claims adjusters: que, con los modelos de «la empresa que te entrevista» (en el comentario, se sugiere un lab de modelos), lea un reclamo, recupere la póliza y proponga un borrador de siguiente paso. No es un aviso real ni un caso atribuible a OpenAI.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -25,19 +21,15 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo shipear un agente o un workflow, y con qué nivel de autonomía.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo estructurar un «how would you ship X» en 45 min.
-3. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué esperan de un FDE en la entrevista, más allá del diagrama.
-
-## El pedido
+## Qué tenés que hacer
 
 Respondé la pregunta de la fuente: **cómo shippearías X con «nuestros» modelos**. En este ejemplo, X = el copiloto de claims. Si querés practicar otra X (soporte, un extractor de contratos, un agente de turnos), cambiá el dominio y anotalo en el log; no finjas que esa X salió de la fuente.
 
 La pregunta es de *product* system design: no alcanza un diagrama de boxes. Hablá de usuario, recorte del MVP, riesgos, evals y cómo sale a un piloto.
 
-## Requisitos
+**Tiempo:** 45–60 min. Los primeros 8–10 min, para fijar X y el recorte.
+
+## Qué tiene que incluir
 
 *Inventados para este X.*
 
@@ -45,7 +37,7 @@ Funcionales: subir o conectar un reclamo y la póliza; un borrador de resumen y 
 
 No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de reclamo; poder cambiar de modelo sin rediseñar todo.
 
-## Restricciones
+**Límites:**
 
 *Inventadas.*
 
@@ -54,7 +46,13 @@ No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de
 - Compliance: datos de salud o financieros solo a alto nivel; residencia de datos si el entrevistador la pone sobre la mesa.
 - Presupuesto: un equipo de adjusters, no toda la compañía.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Si la pregunta existiera en un loop, el comentario la encuadra como *product* system design: shippear, no solo «armar un agente». En este repo, eso se parece a last-mile + evals + un piloto. No hay rúbrica, y la fuente no está verificada.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Qué es X para ellos, si no te la dan? (en esta práctica ya está fijada; en una entrevista real, preguntá)
 - ¿Qué modelos «nuestros» podés usar y con qué límites (contexto, tools, fine-tune sí o no)?
@@ -62,11 +60,7 @@ No funcionales: no inventar una cláusula; logs y evals; un piloto en un tipo de
 - ¿Dónde está el dato hoy y quién declara que un borrador es aceptable?
 - ¿Qué no puede hacer el sistema el día uno?
 
-## Qué suele evaluar el entrevistador
-
-Si la pregunta existiera en un loop, el comentario la encuadra como *product* system design: shippear, no solo «armar un agente». En este repo, eso se parece a last-mile + evals + un piloto. No hay rúbrica, y la fuente no está verificada.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 *Inventados.*
 
@@ -74,9 +68,13 @@ Si la pregunta existiera en un loop, el comentario la encuadra como *product* sy
 - Legal no quiere que el documento salga a un provider externo. ¿Qué pedís (VPC, on-prem, un modelo más chico)?
 - El adjuster no usa la herramienta. ¿Cómo medís adopción, no solo accuracy?
 
-## Tiempo
+## Para profundizar
 
-45–60 min. Los primeros 8–10 min, para fijar X y el recorte.
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo shipear un agente o un workflow, y con qué nivel de autonomía.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo estructurar un «how would you ship X» en 45 min.
+3. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Qué esperan de un FDE en la entrevista, más allá del diagrama.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

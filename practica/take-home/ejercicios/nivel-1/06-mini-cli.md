@@ -4,15 +4,11 @@
 
 Mini take-home inventado para practicar el criterio de entrega: que corra, README, un test, sin secretos, no enviar algo que no compile. No es un take-home FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Te pedís a vos mismo un entregable chico, como si lo fueras a mandar mañana.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,12 +19,7 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Cómo leer un take-home y no sub-entregar el README. El video es de producto/técnico en general, no de este CLI.
-2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Vas a tener que defender lo que mandaste.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
@@ -38,30 +29,38 @@ Escribí un CLI (Python o TypeScript) `validate-config` que lea un JSON de confi
 - un `.env.example` si hiciera falta (no hace falta una API key)
 - al menos dos tests (válido e inválido)
 
-## Requisitos
+**Tiempo:** 60–90 min + 10 min de self-review (¿lo mandaría?).
+
+## Qué tiene que incluir
 
 Corre siguiendo el README; tests verdes; ningún secreto; manejo de archivo inexistente y JSON roto.
 
-## Restricciones
+**Límites:** 60–90 min. Stdlib o lo mínimo. Si no llega a «lindo», que corra.
 
-60–90 min. Stdlib o lo mínimo. Si no llega a «lindo», que corra.
+> [!WARNING]
+> **Spoiler.** Si ya intentaste esta consigna, hay una [estructura de entrega modelo](../../ejemplos/01-estructura-entrega-mini-cli.md). Armá la tuya antes si vas a cronometrar las 60–90 min.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Los criterios de la ronda: corre, se entiende, no está roto. No una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El criterio es el CLI, o el empaquetado?
 - ¿Puedo usar pytest / un test runner que ya tenga?
 
-## Qué suele evaluar el entrevistador
-
-Los criterios de la ronda: corre, se entiende, no está roto. No una rúbrica de empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-60–90 min + 10 min de self-review (¿lo mandaría?).
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Cómo leer un take-home y no sub-entregar el README. El video es de producto/técnico en general, no de este CLI.
+2. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Vas a tener que defender lo que mandaste.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -78,9 +77,6 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 1. Firma del CLI. 2. Validación. 3. Tests. 4. README. 5. Self-review.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay una [estructura de entrega modelo](../../ejemplos/01-estructura-entrega-mini-cli.md). Armá la tuya antes si vas a cronometrar las 60–90 min.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

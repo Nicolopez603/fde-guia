@@ -4,17 +4,13 @@
 
 Práctica de system design (45–60 min) a partir de un relato de DevRev (rol Applied AI): diseñar un deduplication store, con foco en IA.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar. La fuente no fija el dominio.*
 
 Un equipo de soporte (empresa genérica) tiene tickets e hilos que a menudo hablan del mismo incidente: el cliente escribe dos veces, un bot abre un ticket y un humano otro, o dos personas reportan el mismo outage. Quieren un store que, dado un ítem nuevo, diga si ya existe uno «igual o casi igual» y lo agrupe, con un humano cuando no está claro.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -25,17 +21,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo plantear un store con requisitos y un diseño inicial, sin irte a un paper.
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Guía corta de ByteByteGo para entender el problema antes de dibujar.
-3. **[System design meta - Preview de system design](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Cómo se evalúa la ronda, en español (preview).
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá el store y la parte de IA. Aclará qué es un duplicado, cómo lo detectás (reglas, embeddings, un modelo, o un híbrido), cómo lo servís en tiempo de escritura y de lectura, y qué pasa cuando te equivocás.
 
-## Requisitos
+**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar (definición de duplicado).
+
+## Qué tiene que incluir
 
 *Inventados, sobre el tema «deduplication store, foco en IA».*
 
@@ -43,7 +35,7 @@ Funcionales: insertar un ítem y obtener un match o un «posible match»; fusion
 
 No funcionales: no perder un incidente real agrupándolo mal; latencia baja al crear un ticket; poder rehacer una fusión (undo); auditoría de fusiones.
 
-## Restricciones
+**Límites:**
 
 *Inventadas.*
 
@@ -52,7 +44,13 @@ No funcionales: no perder un incidente real agrupándolo mal; latencia baja al c
 - Compliance: el texto puede tener datos personales; el índice no se va a un repo público.
 - Presupuesto: un tipo de ítem (tickets) en el MVP.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El relato solo dice «deduplication store, foco en IA». En una ronda FDE de IA suele pesar: definición del problema, un híbrido defendible (no solo «meto embeddings»), evals, y el costo de errar. No hay rúbrica oficial de DevRev en este repo.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Qué es un duplicado para ellos (mismo incidente, mismo cliente, mismo texto)?
 - ¿Cuál duele más: un falso positivo (fusionar dos cosas distintas) o un falso negativo?
@@ -60,11 +58,7 @@ No funcionales: no perder un incidente real agrupándolo mal; latencia baja al c
 - ¿Hay un id de negocio (cuenta, número de pedido) además del texto?
 - ¿Hay que deshacer fusiones de hace un mes?
 
-## Qué suele evaluar el entrevistador
-
-El relato solo dice «deduplication store, foco en IA». En una ronda FDE de IA suele pesar: definición del problema, un híbrido defendible (no solo «meto embeddings»), evals, y el costo de errar. No hay rúbrica oficial de DevRev en este repo.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 *Inventados.*
 
@@ -72,9 +66,13 @@ El relato solo dice «deduplication store, foco en IA». En una ronda FDE de IA 
 - El modelo empezó a fusionar tickets de dos clientes distintos. ¿Cómo lo frenás y cómo lo evaluás?
 - El volumen se multiplica por 100. ¿Qué índice y qué estrategia de candidatos usás?
 
-## Tiempo
+## Para profundizar
 
-45–60 min. Los primeros 8–10 min, solo para preguntar (definición de duplicado).
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo plantear un store con requisitos y un diseño inicial, sin irte a un paper.
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Guía corta de ByteByteGo para entender el problema antes de dibujar.
+3. **[System design meta - Preview de system design](https://www.youtube.com/watch?v=MHyvYBaSTPQ)** (ES, ~3 min). Cómo se evalúa la ronda, en español (preview).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

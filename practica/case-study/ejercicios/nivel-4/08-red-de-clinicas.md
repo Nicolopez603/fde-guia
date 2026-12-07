@@ -4,15 +4,11 @@
 
 Case de práctica **inventado**, copiando la forma del hospital de Palantir.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 Una red de 4 clínicas de una ciudad mediana (escenario de práctica; no uses datos reales de ningún cliente). Tiene un sistema de turnos viejo sin API que solo exporta un CSV a la noche, un número de WhatsApp Business y 60 médicos con agendas distintas.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,25 +20,25 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Caso con giro: cómo reformular y seguir. El hospital/clínica de esta página es inventado.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». Qué hacer cuando te interrumpen o te cambian el alcance.
-3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Discovery con un stakeholder no técnico.
-
-## El pedido
+## Qué tenés que hacer
 
 ¿Qué construirías? Hacé la decomposition en 45 min. El giro a mitad del caso (ya escrito en el caso inventado): IT no da acceso de escritura y la dirección quiere que también se validen las coberturas de obra social.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 Como en el caso original del repo: preguntá qué significa «ausentismo», cuánto es hoy y quién lo mide. Entidades: paciente, turno, médico, sede y cobertura. Datos con lag de 1 día. Primera versión: recordatorios y confirmaciones leyendo el CSV, sin escribir en el sistema. Fallas posibles: turnos duplicados, cambios del mismo día y un paciente que responde otra cosa.
 
-## Restricciones
+**Límites:** Datos: CSV nocturno (lag de 1 día); WhatsApp como canal. Latencia: los recordatorios salen en un batch, no hace falta tiempo real. Compliance: salud, sin historiales clínicos en el bot; sin datos reales. Presupuesto: la red de 4 sedes, un canal.
 
-Datos: CSV nocturno (lag de 1 día); WhatsApp como canal. Latencia: los recordatorios salen en un batch, no hace falta tiempo real. Compliance: salud, sin historiales clínicos en el bot; sin datos reales. Presupuesto: la red de 4 sedes, un canal.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Es práctica de decomp, no una ronda real. Sirve para ensayar el giro (sin escritura + un alcance extra) y no saltar a la arquitectura. Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Qué es ausentismo y quién lo mide?
 - ¿Cuánta espera telefónica hay hoy?
@@ -50,18 +46,18 @@ Datos: CSV nocturno (lag de 1 día); WhatsApp como canal. Latencia: los recordat
 - ¿IT va a dar escritura en algún momento?
 - ¿Qué pasa si el paciente responde algo que no es sí/no?
 
-## Qué suele evaluar el entrevistador
-
-Es práctica de decomp, no una ronda real. Sirve para ensayar el giro (sin escritura + un alcance extra) y no saltar a la arquitectura. Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - **Ya está en el caso:** IT no da escritura, y piden validar coberturas de obra social. Adaptá el MVP (quizá la cobertura queda para una fase 2, o se valida a mano con una lista).
 - Un médico cambia la agenda después del CSV.
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Caso con giro: cómo reformular y seguir. El hospital/clínica de esta página es inventado.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=706s)** (EN, ~14 min). Hello Interview. Empieza en 11:46 (`t=706s`), capítulo «FAQ: interruptions, staff level, the whiteboard». Qué hacer cuando te interrumpen o te cambian el alcance.
+3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Discovery con un stakeholder no técnico.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

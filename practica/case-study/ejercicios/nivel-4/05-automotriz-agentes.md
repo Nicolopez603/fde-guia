@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min a partir de un relato de segunda mano sobre Google FDE: una automotriz quiere desplegar agentes de IA en varias áreas, con requisitos sin definir a propósito.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* Una automotriz (genérica) dice «queremos agentes en toda la compañía»: postventa, fábrica, comercial, finanzas. No hay un sponsor único ni una métrica. El ejercicio es precisamente no comprar el «toda la compañía» y hacer discovery.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,25 +19,25 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Requisitos indefinidos: cuándo un agente tiene sentido en un área del negocio y cuándo no.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo explorar un caso amplio sin diseñarlo todo el día uno.
-3. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Contexto de una ronda FDE en Google (el capítulo es general; no confirmé el minuto de la automotriz).
-
-## El pedido
+## Qué tenés que hacer
 
 Tratá el caso como un discovery / decomposition, no como un diseño de diez agentes. Aclará áreas, valor, un piloto y qué queda afuera. Los requisitos indefinidos son parte de lo que la fuente reporta: tenés que preguntar.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 *Inventados una vez que vos acotás.* Un piloto típico (si el entrevistador no te lleva a otro lado): un solo dominio, por ejemplo postventa (turno de taller o status de un reclamo), con un humano en el circuito y sin escritura en el sistema core el día uno.
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: sistemas viejos por área, sin un data lake. Latencia: no es el tema el día uno. Compliance: datos de clientes y de planta; no mezclarlos. Presupuesto: un piloto de unas semanas, no un roll-out nacional.
 
-*Inventadas.* Datos: sistemas viejos por área, sin un data lake. Latencia: no es el tema el día uno. Compliance: datos de clientes y de planta; no mezclarlos. Presupuesto: un piloto de unas semanas, no un roll-out nacional.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+La fuente dice que los requisitos vienen indefinidos a propósito: evalúa discovery, no un catálogo de agentes. Un candidato de Anthropic recibió «wanted more discovery depth» en un caso parecido (otra empresa). Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Quién paga esto y qué le duele esta semana?
 - ¿Hay un área con más datos y un dueño claro?
@@ -49,18 +45,18 @@ Tratá el caso como un discovery / decomposition, no como un diseño de diez age
 - ¿Cómo sabrían que el piloto funcionó?
 - ¿Ya intentaron un bot y qué pasó?
 
-## Qué suele evaluar el entrevistador
-
-La fuente dice que los requisitos vienen indefinidos a propósito: evalúa discovery, no un catálogo de agentes. Un candidato de Anthropic recibió «wanted more discovery depth» en un caso parecido (otra empresa). Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - El director quiere «los cuatro pilares a la vez». ¿Cómo decís que no, con un plan?
 - *Inventado:* IT no da acceso a la planta. ¿Qué piloto sobrevive?
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Requisitos indefinidos: cuándo un agente tiene sentido en un área del negocio y cuándo no.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo explorar un caso amplio sin diseñarlo todo el día uno.
+3. **[I Landed a $530K Forward Deployed Engineer Job Offer at Google](https://www.youtube.com/watch?v=D0eHUcbOpUk&t=529s)** (EN, ~13 min). Eric Tech. Empieza en 08:49 (`t=529s`), capítulo «Google's FDE Interview Rounds». Contexto de una ronda FDE en Google (el capítulo es general; no confirmé el minuto de la automotriz).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

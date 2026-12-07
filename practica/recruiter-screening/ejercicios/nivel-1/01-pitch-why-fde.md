@@ -4,25 +4,17 @@
 
 Un *pitch* es una presentación corta y ensayada de vos mismo. Esta es la que vas a usar al principio de la primera llamada con un recruiter. La consigna es inventada para practicar; las preguntas parecidas que sí hicieron las empresas están en el [banco de preguntas](../../../../entrevistas/preguntas-reales.md).
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Son los primeros minutos de la llamada inicial con la empresa (el *screening*). Suele hacerla un recruiter, aunque en un relato de Palantir en Londres la hizo un ingeniero y duró 15 minutos. Te piden que te presentes o te preguntan «why this role?» (¿por qué este puesto?).
 
-## Para entender la consigna
-
-### Videos
-
-1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». Pitch corto: una historia, no el CV.
-2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Por qué FDE, con definición del rol.
-3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Material para una razón específica.
-
-## El pedido
+## Qué tenés que hacer
 
 Grabate presentándote en 60 a 90 segundos, en español y en inglés. Grabá también una versión de 45 segundos, por si te cortan antes. No uses números que no puedas respaldar.
 
-## Requisitos
+**Tiempo:** 60 a 90 segundos por toma. Hacé 3 tomas.
+
+## Qué tiene que incluir
 
 - **Quién sos**, en una frase.
 - **Una historia breve de tu carrera** que muestre experiencias parecidas a las de un FDE: trabajar con clientes o usuarios, y escribir código que llegó a producción.
@@ -31,26 +23,30 @@ Grabate presentándote en 60 a 90 segundos, en español y en inglés. Grabá tam
 
 La prueba final: que el recruiter pueda repetir tu presentación con sus palabras cuando le hable de vos al equipo.
 
-## Restricciones
+**Límites:** Entre 60 y 90 segundos. Sin datos privados de clientes o empleadores. No leas tu CV en voz alta.
 
-Entre 60 y 90 segundos. Sin datos privados de clientes o empleadores. No leas tu CV en voz alta.
-
-## Preguntas que deberías hacer
-
-- ¿Ya sé para qué empresa es, o me llama una agencia que todavía no la nombró?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Que quieran conocerte más y el proceso siga. En FDE también miran si entendés el puesto y te calza. En un relato de OpenAI (02/2025), la llamada se cortó antes de tiempo y el rechazo dijo «lacked signals» (no mostró señales suficientes). Por eso conviene llevar la presentación lista aunque no te la pidan.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Ya sé para qué empresa es, o me llama una agencia que todavía no la nombró?
+
+### Qué te pueden cambiar o repreguntar
 
 - Te interrumpen a los 45 segundos.
 - «Why not stay where you are?» (¿por qué no te quedás donde estás?)
 
-## Tiempo
+## Para profundizar
 
-60 a 90 segundos por toma. Hacé 3 tomas.
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». Pitch corto: una historia, no el CV.
+2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Por qué FDE, con definición del rol.
+3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Material para una razón específica.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

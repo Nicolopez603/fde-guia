@@ -4,15 +4,11 @@
 
 El mismo tema que el ejercicio de system design, pero acá el entregable es un repo que corre, no un diseño en pizarra. Fuente: OpenAI, 05/2026.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para práctica.* Un corpus chico de productos (título, categoría, atributos, texto). Queries de distinto nivel de intención: vagas («algo para correr») y específicas (marca + talle + uso). El usuario llega desde un chat tipo ChatGPT.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,45 +20,45 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Defensa del take-home (especificidad vs. recall).
-2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval». Retrieval y ranking, el tipo de pipeline a implementar.
-3. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation». Cómo hablar de un eval set cuando no hay labels perfectos.
-
-## El pedido
+## Qué tenés que hacer
 
 Implementá un prototipo que, dada una query, devuelva productos ranqueados y un criterio de cuán específica fue la intención. Entregá README, cómo correrlo, tests o un eval set chico. Defendé el trade-off de recall vs. precisión. Si no corre, no lo envíes.
 
-## Requisitos
+**Tiempo:** 8–15 h de práctica + una defensa de 30–45 min (simulacro).
+
+## Qué tiene que incluir
 
 Funcionales: endpoint o CLI de búsqueda; un score o una etiqueta de especificidad; al menos un caso vago y uno específico documentados.
 
 No funcionales: README, reproducibilidad, un eval informal (10–20 queries). Sin scrapear Amazon en vivo si no hace falta: un dataset estático alcanza.
 
-## Restricciones
+**Límites:** Timebox de práctica: 8–15 h (en FDE se reportan 4–15 h; un relato de OpenAI habla de un take-home de un mes: no unifiques esos plazos como si fueran el mismo). Sin keys en git. No uses un dump masivo de Amazon.
 
-Timebox de práctica: 8–15 h (en FDE se reportan 4–15 h; un relato de OpenAI habla de un take-home de un mes: no unifiques esos plazos como si fueran el mismo). Sin keys en git. No uses un dump masivo de Amazon.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Criterios de [esta ronda](../../README.md): que corra, README, tests. La fuente suma la defensa de especificidad según intención. No invento la rúbrica de OpenAI.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay un dataset provisto?
 - ¿Hay que hospedarlo?
 - ¿La defensa es una call o un escrito?
 - ¿Qué métrica les importa?
 
-## Qué suele evaluar el entrevistador
-
-Criterios de [esta ronda](../../README.md): que corra, README, tests. La fuente suma la defensa de especificidad según intención. No invento la rúbrica de OpenAI.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - En la defensa: una query ambigua y otra que parece específica pero el catálogo no tiene match.
 - «¿Cómo lo evalúas cuando no hay labels?»
 
-## Tiempo
+## Para profundizar
 
-8–15 h de práctica + una defensa de 30–45 min (simulacro).
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». Defensa del take-home (especificidad vs. recall).
+2. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval». Retrieval y ranking, el tipo de pipeline a implementar.
+3. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=588s)** (EN, ~11 min). DataInterview. Empieza en 09:48 (`t=588s`), capítulo «Follow-up 2: Evaluation». Cómo hablar de un eval set cuando no hay labels perfectos.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

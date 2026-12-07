@@ -4,15 +4,11 @@
 
 Práctica inspirada en la segunda parte del mismo loop DevOps: deploy de un ingress en Kubernetes. El manifiesto oficial no está.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Un Service existe, pero el Ingress no rutea (404, 502, o no entra tráfico). Si no tenés cluster, hacelo en papel o con un YAML de ejemplo y una checklist de diagnóstico.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,40 +19,40 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[Kubernetes Ingress in 5 mins](https://www.youtube.com/watch?v=NPFbYpb0I7w&t=223s)** (EN, ~6 min). IBM Technology. Empieza en 03:43 (`t=223s`), capítulo «Ingress». Qué es un Ingress y cómo se relaciona con Service / LoadBalancer, en 5 min. No es el YAML de la consigna.
-
-## El pedido
+## Qué tenés que hacer
 
 Diagnosticá por qué no rutea y proponé el cambio mínimo (anotación, path, service name, TLS, clase de ingress). Explicá cómo lo verificarías.
 
-## Requisitos
+**Tiempo:** 30–45 min.
+
+## Qué tiene que incluir
 
 Un diagnóstico ordenado (DNS/host, class, service, endpoints, probes) y un fix mínimo. Si es en papel, el YAML antes/después.
 
-## Restricciones
+**Límites:** 30–45 min. Si no hay cluster, no finjas que lo corriste. Sin secrets de un cluster real en el repo.
 
-30–45 min. Si no hay cluster, no finjas que lo corriste. Sin secrets de un cluster real en el repo.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+El relato solo nombra el deploy de un ingress. En un FDE DevOps pesa el diagnóstico sistemático. Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay un Ingress Controller?
 - ¿Cuál es el síntoma (404, 502, timeout)?
 - ¿Puedo mirar logs y endpoints?
 
-## Qué suele evaluar el entrevistador
-
-El relato solo nombra el deploy de un ingress. En un FDE DevOps pesa el diagnóstico sistemático. Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - El Service apunta al port equivocado.
 - Hay dos ingress class y el tuyo no tiene controller.
 
-## Tiempo
+## Para profundizar
 
-30–45 min.
+Videos que ayudan con esta consigna:
+
+1. **[Kubernetes Ingress in 5 mins](https://www.youtube.com/watch?v=NPFbYpb0I7w&t=223s)** (EN, ~6 min). IBM Technology. Empieza en 03:43 (`t=223s`), capítulo «Ingress». Qué es un Ingress y cómo se relaciona con Service / LoadBalancer, en 5 min. No es el YAML de la consigna.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

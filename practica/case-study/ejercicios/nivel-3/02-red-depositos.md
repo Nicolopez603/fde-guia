@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min a partir de un relato de Palantir: una red de depósitos y rutas, minimizar el costo cubriendo la demanda, y qué pasa si se cae un depósito o se dispara la demanda.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* Una red de 6 depósitos y varias rutas de camión abastece tiendas de una región. Cada depósito tiene capacidad y un costo de salida distinto. Hoy el plan se arma a mano una vez por semana. No es un cliente real de Palantir.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,26 +20,27 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Encajar un shock (se cae un depósito, sube la demanda) sin rehacer todo.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Requisitos y un diseño que después podés estresar.
-
-## El pedido
+## Qué tenés que hacer
 
 Hacé la decomposition: cómo modelás depósitos, rutas, capacidad y demanda; cómo proponés un plan de menor costo que cubra la demanda; y, porque la fuente lo pide, qué hacés si se cae un depósito o se dispara la demanda. Casi sin código.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 Funcionales: representar la red; proponer un plan (qué va de dónde a dónde); marcar lo que no se puede cubrir.
 
 No funcionales: poder recalcular si se cae un nodo; explicar el trade-off costo vs. cobertura; un humano confirma el plan en el piloto.
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: demanda de la semana anterior más un pronóstico tosco; no es tiempo real. Latencia: un plan semanal puede tardar minutos; un recálculo por una caída, mejor en menos de unos minutos. Compliance: nada especial más que no usar datos reales de un cliente. Presupuesto: una región, no el país.
 
-*Inventadas.* Datos: demanda de la semana anterior más un pronóstico tosco; no es tiempo real. Latencia: un plan semanal puede tardar minutos; un recálculo por una caída, mejor en menos de unos minutos. Compliance: nada especial más que no usar datos reales de un cliente. Presupuesto: una región, no el país.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Misma ronda de decomp de Palantir: aclarar, modelar, restricciones, trade-offs, y el contrafactual (cae un depósito / sube la demanda) que sí está en la fuente. 10 min para preguntar.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿La demanda es diaria o semanal? ¿Se puede partir un pedido?
 - ¿Hay slas de entrega o solo costo?
@@ -51,18 +48,17 @@ No funcionales: poder recalcular si se cae un nodo; explicar el trade-off costo 
 - ¿«Cubrír la demanda» es duro (hard constraint) o se puede dejar un faltante?
 - ¿Quién ejecuta el plan hoy?
 
-## Qué suele evaluar el entrevistador
-
-Misma ronda de decomp de Palantir: aclarar, modelar, restricciones, trade-offs, y el contrafactual (cae un depósito / sube la demanda) que sí está en la fuente. 10 min para preguntar.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - **Sí está en la fuente:** se cae un depósito, o se dispara la demanda. Hablá qué se reencamina, qué se recorta y cómo lo ves.
 - Giro extra (*inventado*): un depósito no puede servir a ciertas tiendas por un contrato.
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=815s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 13:35 (`t=815s`), capítulo «Refining strategy and challenges». Encajar un shock (se cae un depósito, sube la demanda) sin rehacer todo.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Requisitos y un diseño que después podés estresar.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

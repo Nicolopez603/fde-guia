@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min (también hay una versión de role-play en inglés). La pregunta entre comillas es la que reporta Glassdoor.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado a partir de esa frase.* Un banco (genérico, no un cliente publicado) quiere «mejorar» las líneas de contacto de clientes VIP: teléfono, y tal vez chat o un gerente de cuenta. No está dicho qué está roto (espera, calidad, horarios, un bot que no escala). Por eso hay que preguntar. Versión en inglés: [`../../cliente-en-ingles/ejercicios/01-banco-vip.md`](../../../cliente-en-ingles/ejercicios/nivel-3/01-banco-vip.md).
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,24 +19,25 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Caso vago, 10 min de preguntas: este mock es el más cercano en formato (el tema no es un banco).
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Cómo se ve el discovery en un FDE.
-
-## El pedido
+## Qué tenés que hacer
 
 Respondé la pregunta citada. No propongas un call center nuevo en el minuto uno. Aclará qué línea, qué VIP, qué métrica y un primer paso.
 
-## Requisitos
+**Tiempo:** **45 min** (en el relato de Estambul el bloque técnico iba después de screens más cortos; acá usá el timebox de esta ronda). Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 *Inventados después de tu discovery.* Un recorte posible: bajar espera en el teléfono VIP en un horario, o sacar de la línea general a un segmento, con un humano que sigue siendo dueño del caso. Nada de eso está en la fuente; es un ejemplo de alcance.
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: el banco rara vez te da el core el día uno; puede haber un CRM y grabaciones. Compliance: datos financieros y de identidad, fuerte. Presupuesto: una línea o un segmento, no todo el banco.
 
-*Inventadas.* Datos: el banco rara vez te da el core el día uno; puede haber un CRM y grabaciones. Compliance: datos financieros y de identidad, fuerte. Presupuesto: una línea o un segmento, no todo el banco.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. Es un caso de discovery, no de arquitectura. 10 min para preguntar.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Qué es VIP para ustedes y cuántos son?
 - ¿Qué significa «improve» (espera, NPS, resolución al primer llamado, costo)?
@@ -48,18 +45,17 @@ Respondé la pregunta citada. No propongas un call center nuevo en el minuto uno
 - ¿Qué canales hay y cuál duele?
 - ¿Qué está prohibido (un bot que dé saldos, por ejemplo)?
 
-## Qué suele evaluar el entrevistador
-
-La propia fuente dice que se espera que lo aclares con preguntas, paso a paso. Es un caso de discovery, no de arquitectura. 10 min para preguntar.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* «queremos un agente de voz que resuelva el 80%». ¿Cómo bajás la expectativa y proponés un piloto?
 - *Inventado:* el horario VIP se cae los viernes. ¿Cambia el recorte?
 
-## Tiempo
+## Para profundizar
 
-**45 min** (en el relato de Estambul el bloque técnico iba después de screens más cortos; acá usá el timebox de esta ronda). Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Caso vago, 10 min de preguntas: este mock es el más cercano en formato (el tema no es un banco).
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=549s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 09:09 (`t=549s`), capítulo «Discovery and strategy». Cómo se ve el discovery en un FDE.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

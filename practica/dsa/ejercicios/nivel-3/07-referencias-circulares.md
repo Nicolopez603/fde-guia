@@ -4,29 +4,11 @@
 
 Práctica a partir de un screen técnico de Sierra (Aced, 2026): un grafo con ciclos. El enunciado de abajo es reconstruido.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Screen de 60 min (puede ser este problema u otro). Grafos: aristas = «esta celda depende de esta otra».
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart LR
-  A1["A1 depende de B1"] --> B1["B1 depende de A1"]
-  B1 --> A1
-  Out["Hay ciclo: True"]
-
-```
-
-### Videos
-
-1. **[Course Schedule - Graph Adjacency List - Leetcode 207](https://www.youtube.com/watch?v=EgI5nU9etnU&t=100s)** (EN, ~16 min). NeetCode. Empieza en 01:40 (`t=100s`), capítulo «Drawing Solution». Detección de ciclos en un grafo dirigido (Course Schedule), el mismo problema de fondo que las celdas de una planilla.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -45,35 +27,51 @@ formulas = {"A1": ["B1", "C1"], "B1": ["C1"], "C1": ["A1"]}
 Output: True
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart LR
+  A1["A1 depende de B1"] --> B1["B1 depende de A1"]
+  B1 --> A1
+  Out["Hay ciclo: True"]
+
+```
+
+**Tiempo:** 30–40 min.
+
+## Qué tiene que incluir
 
 Detectar ciclo (incluido un self-loop `A1 → A1`). Celdas mencionadas solo como dependencia también son nodos. Opcional: un ciclo.
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
 - Hasta `10^4` celdas, grado de salida acotado (por ejemplo 20).
 - Timer: 30–40 min (queda margen en un screen de 60).
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El loop lo describe como un grafo con ciclos. Pesan modelar bien y un DFS/Kahn correcto, no un ensayo sobre Excel. [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Self-loop es ciclo? (sí, en esta versión.)
 - ¿Hay que devolver el ciclo o solo un booleano?
 - ¿Las referencias pueden ser a otra hoja?
 
-## Qué suele evaluar el entrevistador
-
-El loop lo describe como un grafo con ciclos. Pesan modelar bien y un DFS/Kahn correcto, no un ensayo sobre Excel. [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Devolver *todas* las celdas que participan de un ciclo.
 - «¿Cómo lo harías incremental cuando el usuario edita una fórmula?»
 
-## Tiempo
+## Para profundizar
 
-30–40 min.
+Videos que ayudan con esta consigna:
+
+1. **[Course Schedule - Graph Adjacency List - Leetcode 207](https://www.youtube.com/watch?v=EgI5nU9etnU&t=100s)** (EN, ~16 min). NeetCode. Empieza en 01:40 (`t=100s`), capítulo «Drawing Solution». Detección de ciclos en un grafo dirigido (Course Schedule), el mismo problema de fondo que las celdas de una planilla.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

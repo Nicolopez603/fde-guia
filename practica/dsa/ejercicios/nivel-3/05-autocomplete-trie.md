@@ -4,29 +4,11 @@
 
 Práctica a partir de un relato de segunda mano de Google FDE (07/2026). El enunciado de abajo es reconstruido.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Live coding + follow-up de escala. El relato es de segunda mano: no lo trates como un enunciado oficial de Google.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  W["insert app, apple, apply, apt, bat"] --> Q["complete ap, limit 3"]
-  Q --> O["app, apple, apply\nen orden lexicográfico"]
-
-```
-
-### Videos
-
-1. **[Implement Trie (Prefix Tree) - Leetcode 208](https://www.youtube.com/watch?v=oobqoCJlHA0&t=113s)** (EN, ~19 min). NeetCode. Empieza en 01:53 (`t=113s`), capítulo «Drawing Explanation». Implementar un Trie, base de un autocomplete. El follow-up de escala no está en este video.
-2. **[Design Add and Search Words Data Structure - Leetcode 211 - Python](https://www.youtube.com/watch?v=BTf05gs_8iU&t=193s)** (EN, ~20 min). NeetCode. Empieza en 03:13 (`t=193s`), capítulo «Drawing Explanation». Otra estructura de Trie (agregar y buscar palabras), útil para ver variantes.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -47,11 +29,22 @@ complete("", 2)    → ["app", "apple"]
 
 **Seguimiento (de la fuente, a nivel tema):** ¿cómo escala esto a millones de palabras y a muchas queries por segundo?
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  W["insert app, apple, apply, apt, bat"] --> Q["complete ap, limit 3"]
+  Q --> O["app, apple, apply\nen orden lexicográfico"]
+
+```
+
+**Tiempo:** 40–45 min.
+
+## Qué tiene que incluir
 
 Trie (o una estructura que justifiques) + complete correcto. Follow-up de escala en voz alta: memoria, prefix comunes, shard, cache, un índice invertido, trade-offs.
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
@@ -61,24 +54,29 @@ Trie (o una estructura que justifiques) + complete correcto. Follow-up de escala
 
 Timer: 30 min de código + 10–15 min de escala.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el follow-up no se queda en «le pongo un cache». [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay que devolver la palabra exacta si el prefix es una palabra?
 - ¿Case-sensitive?
 - ¿Hay pesos / popularidad, o solo lex?
 
-## Qué suele evaluar el entrevistador
-
-El relato: Trie + lex + escalabilidad. Pesan la estructura, el orden, y si el follow-up no se queda en «le pongo un cache». [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* devolver por popularidad y, a empate, lex.
 - «¿Qué pasa con un typo?» (solo diseño).
 
-## Tiempo
+## Para profundizar
 
-40–45 min.
+Videos que ayudan con esta consigna:
+
+1. **[Implement Trie (Prefix Tree) - Leetcode 208](https://www.youtube.com/watch?v=oobqoCJlHA0&t=113s)** (EN, ~19 min). NeetCode. Empieza en 01:53 (`t=113s`), capítulo «Drawing Explanation». Implementar un Trie, base de un autocomplete. El follow-up de escala no está en este video.
+2. **[Design Add and Search Words Data Structure - Leetcode 211 - Python](https://www.youtube.com/watch?v=BTf05gs_8iU&t=193s)** (EN, ~20 min). NeetCode. Empieza en 03:13 (`t=193s`), capítulo «Drawing Explanation». Otra estructura de Trie (agregar y buscar palabras), útil para ver variantes.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Práctica de take-home a partir de relatos de Sierra. Hay más de un formato reportado; esta consigna reconstruye un entregable de práctica sin unificarlos como si fueran el mismo examen oficial.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Un cliente ficticio (una fintech chica) quiere un agente de soporte que pueda consultar el estado de una suscripción y tomar un pedido de cancelación (sin ejecutarla solo). Te dan (o armás) un repo base con un esqueleto y una API key de un modelo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,44 +20,44 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Elegir features y comunicar el recorte, el corazón del relato de Sierra/Aced.
-2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Un agente de soporte no hace falta que sea un orquestador enorme.
-3. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». La review de 1 h: esperá preguntas de observabilidad y de lo que no hiciste.
-
-## El pedido
+## Qué tenés que hacer
 
 Elegí un conjunto chico de features, implementalas, documentá cómo correrlo, y dejá notas de observabilidad y métricas (qué loguearías, qué alertarías). Después hacé un self-review de 1 h como si te lo preguntaran en una call.
 
-## Requisitos
+**Tiempo:** 4 h + 1 h de self-review, como práctica.
+
+## Qué tiene que incluir
 
 Funcionales: al menos dos features de punta a punta; el agente no ejecuta un side effect irreversible sin confirmación.
 
 No funcionales: README, tests, nada de keys en git, una página o un doc de métricas.
 
-## Restricciones
+**Límites:** Timebox de práctica: 4 h de implementación + 1 h de review (el plazo de 4 h está en el README de la ronda, no en el párrafo de Aced transcrito en el loop). Sin datos de un cliente real.
 
-Timebox de práctica: 4 h de implementación + 1 h de review (el plazo de 4 h está en el README de la ronda, no en el párrafo de Aced transcrito en el loop). Sin datos de un cliente real.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Criterios de [esta ronda](../../README.md) + lo que Aced atribuye: elección de features y observabilidad. No es rúbrica oficial de Sierra.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Cuántas features son «suficientes»?
 - ¿Hay que hospedarlo?
 - ¿La review es del código, del diseño, o de las métricas?
 
-## Qué suele evaluar el entrevistador
-
-Criterios de [esta ronda](../../README.md) + lo que Aced atribuye: elección de features y observabilidad. No es rúbrica oficial de Sierra.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - En la review te preguntan: «¿cómo sabés que el agente no canceló de más?».
 - El plazo se acaba: ¿qué recortás?
 
-## Tiempo
+## Para profundizar
 
-4 h + 1 h de self-review, como práctica.
+Videos que ayudan con esta consigna:
+
+1. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=60s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 01:00 (`t=60s`), capítulo «Understand your assignment». Elegir features y comunicar el recorte, el corazón del relato de Sierra/Aced.
+2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Un agente de soporte no hace falta que sea un orquestador enorme.
+3. **[How to Prepare for a Product/Technical Take Home Interview](https://www.youtube.com/watch?v=YrrW-pVMDEU&t=185s)** (EN, ~4 min). Aced (formerly Exponent). Empieza en 03:05 (`t=185s`), capítulo «Expect to answer follow-up questions». La review de 1 h: esperá preguntas de observabilidad y de lo que no hiciste.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

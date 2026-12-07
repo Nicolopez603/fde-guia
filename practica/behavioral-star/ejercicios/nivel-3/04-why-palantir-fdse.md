@@ -4,48 +4,44 @@
 
 Práctica de las preguntas de motivación de Palantir. Varias están citadas en el banco; esta página las agrupa como en el ejercicio de esta ronda (Londres, 08/2026).
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Screen o hiring manager, a veces 15 min en Londres, y también metido en rondas técnicas («what's Palantir? what's FDE?»).
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». FDE vs. otro rol de cliente, útil para Why FDSE y no SWE.
-2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Career fit, para una razón específica y no un eslogan.
-3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Definición del rol, en boca de un FDE de Rippling.
-
-## El pedido
+## Qué tenés que hacer
 
 Prepará tres bloques, 4–6 min en total, en inglés y en español: por qué Palantir (razón específica, no «resolvés problemas difíciles»), por qué FDSE y no SWE de producto, y un pro y un contra honestos de un trabajo anterior. Sin hablar mal de un empleador con datos internos.
 
-## Requisitos
+**Tiempo:** 4–6 min (o 15 min si es el screen completo).
+
+## Qué tiene que incluir
 
 Una razón específica y verdadera; un contraste FDSE vs. SWE; un contra que no te deje como un riesgo (por ejemplo, menos cara al cliente de lo que querés, no «mi jefe era horrible»).
 
-## Restricciones
+**Límites:** 4–6 min. No inventes una pasión por un producto de Palantir que no miraste. Sin cifras que no puedas respaldar.
 
-4–6 min. No inventes una pasión por un producto de Palantir que no miraste. Sin cifras que no puedas respaldar.
-
-## Preguntas que deberías hacer
-
-- ¿Es el track Gov? (si sí, también «por qué gobierno», citado en el banco para Palantir Gov, ~2025.)
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Alineación con la misión y con el rol. En el loop, un candidato quedó afuera por alineación. No invento la rúbrica.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Es el track Gov? (si sí, también «por qué gobierno», citado en el banco para Palantir Gov, ~2025.)
+
+### Qué te pueden cambiar o repreguntar
 
 - «What would make you choose a product SWE role instead?»
 - Un con de un trabajo anterior: «so why should we trust you’ll stay?»
 
-## Tiempo
+## Para profundizar
 
-4–6 min (o 15 min si es el screen completo).
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». FDE vs. otro rol de cliente, útil para Why FDSE y no SWE.
+2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Career fit, para una razón específica y no un eslogan.
+3. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Definición del rol, en boca de un FDE de Rippling.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

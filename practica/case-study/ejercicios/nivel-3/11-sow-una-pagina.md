@@ -4,20 +4,16 @@
 
 Case / scoping de 45 min. El cliente llega con un pedido vago después de un demo. Tu entrega no es un diseño de sistema: es un statement of work que se pueda firmar.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
 > [!IMPORTANT]
 > **Inspirado en el libro, consigna inventada.** Sale de ideas de Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, early release, cap. 3: el SOW como spec). Puerto Norte Distribución, el demo, los números de práctica y el pedido no son un caso de O'Reilly ni de un loop de empresa. No afirmamos que te lo hayan preguntado así en una entrevista.
 
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* Puerto Norte Distribución es un mayorista regional (alimentos secos, unas 80 personas). El champion es la gerenta de operaciones: vio un demo de «un agente que corre la operación» y consiguió presupuesto para un piloto antes del cierre del trimestre, en seis semanas. En la sala también están el lead de depósitos (teme que le cambien el flujo de picking), IT (el ERP es de 2014 y no hay vendor nuevo sin review) y quien lleva las cuentas corrientes (quiere «que el agente le hable al cliente»). Nadie trajo una spec. El demo mostraba un chat que contestaba stock y estado de pedido. Hoy el estado de un pedido se arma a mano: una planilla de un supervisor, un export del viernes y tres chats de WhatsApp.
 
 No uses un cliente real ni un empleador. Las métricas de esta página son de práctica, no de un caso real.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -29,27 +25,31 @@ flowchart LR
   FDE --> SOW["SOW de una página\n(done, exclusiones, dependencias)"]
 ```
 
-### Videos
-
-1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo no irse a la solución en el minuto uno cuando el pedido es una visión.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido de una frase a un alcance que se puede discutir.
-
-## El pedido
+## Qué tenés que hacer
 
 «Queremos ese agente, para toda la operación, listo para el cierre del trimestre.» En 45 minutos, hacé discovery y dejá un **SOW de una página** que un no ingeniero podría firmar: destino, definición de *done* verificable, exclusiones, dependencias del cliente con fechas, y qué pasa si una hipótesis (por ejemplo, el estado de los datos) no se cumple.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.** El artefacto de cierre es la página (podés dictarla o escribirla).
+
+## Qué tiene que incluir
 
 - Los primeros 10 minutos, solo preguntas.
 - El *done* lo puede chequear el cliente sin vos en la sala (un rol, una acción, un resultado observable, y qué hace el sistema cuando no sabe).
 - Hay exclusiones explícitas y al menos una obligación del cliente con fecha.
 - Dejás por escrito si el piloto es un worker, un agente, automatización sin modelo, o un recorte que todavía no es software. No hace falta el diagrama interno de módulos.
 
-## Restricciones
+**Límites:** 45 min. El presupuesto y la fecha del trimestre no los podés mover en esta sala; el alcance, sí. No prometas «la operación entera». No inventes un vendor ni un modelo de costo con cifras que no te dieron.
 
-45 min. El presupuesto y la fecha del trimestre no los podés mover en esta sala; el alcance, sí. No prometas «la operación entera». No inventes un vendor ni un modelo de costo con cifras que no te dieron.
+> [!WARNING]
+> **Spoiler.** Si ya cronometraste esta consigna, las notas del [capítulo 3 del libro](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md) tienen el checklist del SOW y ejemplos de *done* que aguantan. No las uses como enunciado oficial ni como plantilla para copiar cifras.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, exclusiones y un próximo paso. Acá se suma si el *done* es verificable y si no te dejás empujar al agente del demo cuando un recorte más chico llega al mismo destino. No invento una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - Cuando esto esté listo, ¿qué tiene que ser verdad, y para quién? ¿Dónde aterriza el valor?
 - ¿Quién arma hoy el estado de un pedido, con qué planilla o export, y qué pasa cuando está mal?
@@ -57,19 +57,18 @@ flowchart LR
 - ¿Qué queda fuera sí o sí (otros depósitos, facturación, el WhatsApp con el cliente final)?
 - Si los datos del ERP no están en la condición que asumimos, ¿renegociamos o lo absorbemos?
 
-## Qué suele evaluar el entrevistador
-
-En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, exclusiones y un próximo paso. Acá se suma si el *done* es verificable y si no te dejás empujar al agente del demo cuando un recorte más chico llega al mismo destino. No invento una rúbrica de empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - A los 20 min: cuentas corrientes insiste en que el agente «le hable al cliente final por WhatsApp» en este piloto.
 - IT dice que un datastore nuevo no pasa en seis semanas; el ERP de lectura, sí, si el alcance queda por escrito.
 - «So you'll have the agent running the warehouse by the deadline, right?»
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.** El artefacto de cierre es la página (podés dictarla o escribirla).
+Videos que ayudan con esta consigna:
+
+1. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Cómo no irse a la solución en el minuto uno cuando el pedido es una visión.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido de una frase a un alcance que se puede discutir.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -91,9 +90,6 @@ En un case FDE, si aclarás un pedido vago antes de diseñar: destino, recorte, 
 5. Forma del piloto (la menos autónoma que llegue) y cómo se maneja un pedido fuera de alcance (change order).
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya cronometraste esta consigna, las notas del [capítulo 3 del libro](../../../../material/libro-fde-oreilly/03-discovery-y-scoping.md) tienen el checklist del SOW y ejemplos de *done* que aguantan. No las uses como enunciado oficial ni como plantilla para copiar cifras.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

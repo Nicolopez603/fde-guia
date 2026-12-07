@@ -4,15 +4,11 @@
 
 Práctica a partir de un relato de Scale AI: en el onsite, debuggear un repo gigante. El enunciado exacto no está.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Elegí un repo open source o uno tuyo que no conozcas bien (sin secretos). El ejercicio es entrar en frío, ubicar un fallo (un issue abierto, un test rojo, o un bug que vos hayas plantado) y proponer un fix mínimo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -22,41 +18,41 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Cómo orientarse en un flujo que no escribiste vos.
-2. **[Senior Engineer Breaks Down Systems Design Interview](https://www.youtube.com/watch?v=oHyaRvnX2G8&t=47s)** (EN, ~68 min). interviewing.io. Empieza en 00:47 (`t=47s`), capítulo «Interview starts». Una ronda larga frente a un sistema grande: cómo no perderse (es system design, no un repo, pero el modo de navegación sirve).
-
-## El pedido
+## Qué tenés que hacer
 
 En 45 min, orientarte, reproducir, proponer (o hacer) un fix mínimo y explicar cómo lo encontraste. No hace falta entender todo el repo.
 
-## Requisitos
+**Tiempo:** 45 min.
+
+## Qué tiene que incluir
 
 Un mapa mental de por dónde entra el fallo; un repro; un cambio chico o un plan de cambio si el timer no da.
 
-## Restricciones
+**Límites:** 45 min. No hace falta un monorepo de verdad: alcanza uno «más grande de lo que podés leer entero». Sin secretos.
 
-45 min. No hace falta un monorepo de verdad: alcanza uno «más grande de lo que podés leer entero». Sin secretos.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+La fuente solo dice el formato. En FDE pesa no bloquearse en un repo ajeno y no proponer un rewrite. Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay un issue o un test que falle, o tengo que encontrar el bug yo?
 - ¿Puedo preguntar al entrevistador por la arquitectura?
 - ¿El éxito es el fix o el diagnóstico?
 
-## Qué suele evaluar el entrevistador
-
-La fuente solo dice el formato. En FDE pesa no bloquearse en un repo ajeno y no proponer un rewrite. Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* el test de integración tarda 10 min; tenés que encontrar un repro más chico.
 - El módulo está mal documentado.
 
-## Tiempo
+## Para profundizar
 
-45 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Cómo orientarse en un flujo que no escribiste vos.
+2. **[Senior Engineer Breaks Down Systems Design Interview](https://www.youtube.com/watch?v=oHyaRvnX2G8&t=47s)** (EN, ~68 min). interviewing.io. Empieza en 00:47 (`t=47s`), capítulo «Interview starts». Una ronda larga frente a un sistema grande: cómo no perderse (es system design, no un repo, pero el modo de navegación sirve).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Práctica de review, en el formato que un comentario asocia a OpenAI (code review) y que Se suelen describir en su guía de take-homes. No hay un PR oficial.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Te pasan un PR corto (un tool de un agente que no valida el input, un off-by-one, o una race). Tenés que comentar como en un review, no reescribir todo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,40 +19,40 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Cómo se comenta un enfoque y qué se pide mejorar, cercano a un review (no es un PR formal).
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Hallazgos de error handling, un tipo de comentario de alto impacto en un review.
-
-## El pedido
+## Qué tenés que hacer
 
 Hacé el review: qué está mal, qué riesgo hay, qué test falta, y qué cambiarías. Priorizá hallazgos. No es un nitpick de estilo por 20 minutos.
 
-## Requisitos
+**Tiempo:** 20–40 min.
+
+## Qué tiene que incluir
 
 Al menos un bug real o un riesgo; un comentario accionable; un test que propondrías. Sé explícito si algo te parece bien.
 
-## Restricciones
+**Límites:** 20–40 min. Un PR de pocas decenas de líneas. Sin secretos.
 
-20–40 min. Un PR de pocas decenas de líneas. Sin secretos.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El criterio es encontrar el bug, o también el diseño?
 - ¿Puedo correr los tests?
 
-## Qué suele evaluar el entrevistador
-
-Un review en FDE mira si ves el fallo que llega a producción (validación, bordes, un tool sin guardrail). Ver [plantilla](../../README.md) y la guía.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - El autor dice que «el modelo ya valida». ¿Qué respondés?
 - Hay un problema de concurrencia además del off-by-one.
 
-## Tiempo
+## Para profundizar
 
-20–40 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1536s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 25:36 (`t=1536s`), capítulo «Interview debrief». Cómo se comenta un enfoque y qué se pide mejorar, cercano a un review (no es un PR formal).
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Hallazgos de error handling, un tipo de comentario de alto impacto en un review.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

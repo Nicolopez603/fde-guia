@@ -4,47 +4,43 @@
 
 Práctica STAR del tema «work in a team you weren’t familiar with», atribuido a Palantir, 02/2026, en esta ronda.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Te preguntan por una vez que entraste a un equipo (o a un cliente) que no conocías. En FDE es el día a día: llegar a un context ajeno y entregar igual.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=654s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 10:54 (`t=654s`), capítulo «Cross-functional collaboration». Cross-functional collaboration en un mock FDE, cercano a entrar a un equipo que no conocías.
-2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0)** (ES, ~8 min). Michelle Engelmann. Armar la historia en STAR, en español.
-
-## El pedido
+## Qué tenés que hacer
 
 STAR de 2–3 min, español e inglés. Mostrá cómo agarraste contexto, qué pediste, y un resultado concreto. Sin datos personales.
 
-## Requisitos
+**Tiempo:** 2–3 min.
+
+## Qué tiene que incluir
 
 Cómo entraste; qué no sabías; qué hiciste vos para destrabar; qué quedó andando.
 
-## Restricciones
+**Límites:** 2–3 min. Sin datos de terceros. No inventes que «al día 2 ya liderabas todo».
 
-2–3 min. Sin datos de terceros. No inventes que «al día 2 ya liderabas todo».
-
-## Preguntas que deberías hacer
-
-- ¿Puede ser un cliente, o tiene que ser un equipo interno?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Si entrás en frío sin bloquearte y sin pisar a la gente que ya está. [Plantilla STAR](../../README.md).
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Puede ser un cliente, o tiene que ser un equipo interno?
+
+### Qué te pueden cambiar o repreguntar
 
 - «What did you get wrong in the first week?»
 - «How did you earn trust?»
 
-## Tiempo
+## Para profundizar
 
-2–3 min.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=654s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 10:54 (`t=654s`), capítulo «Cross-functional collaboration». Cross-functional collaboration en un mock FDE, cercano a entrar a un equipo que no conocías.
+2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0)** (ES, ~8 min). Michelle Engelmann. Armar la historia en STAR, en español.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,17 +4,13 @@
 
 Práctica de system design (45–60 min) a partir de un ejemplo que Aced asocia a Sierra: diseñar un servicio agéntico, por ejemplo un flujo de cancelación de suscripción.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.*
 
 Una app de suscripción mensual (genérica) quiere un agente de voz o chat que atienda «quiero cancelar», entienda el motivo, ofrezca una alternativa si aplica (pausa, downgrade) y, si el usuario confirma, ejecute la baja. Hoy vive en un call center con un script. Legal exige que cancelar no sea más difícil que suscribirse, y que quede constancia de lo que se dijo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -26,17 +22,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Flujos agénticos simples (un job, tools, un humano), cercano a un cancel de suscripción.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements». Bajar el flujo a requisitos funcionales y no funcionales.
-3. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Mock FDE de un problema vago: los primeros minutos son solo aclarar alcance.
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá el servicio agéntico. Aclará canales (chat, voz), qué tools tiene (consultar plan, aplicar un descuento, cancelar, abrir un ticket) y dónde entra un humano. El ejemplo de cancelación sí está en la fuente de prep; los detalles del flujo no.
 
-## Requisitos
+**Tiempo:** 45–60 min (el loop menciona un screen de 60 min que a veces es este diseño). Los primeros 8–10 min, solo para preguntar.
+
+## Qué tiene que incluir
 
 *Inventados, sobre ese ejemplo.*
 
@@ -44,7 +36,7 @@ Funcionales: identificar al usuario; confirmar el plan; registrar el motivo; ofr
 
 No funcionales: no cancelar sin confirmación; no «esconder» el botón o la tool de baja; audit trail de la conversación y de las tools; latencia de conversación aceptable; horario o fallback si el billing está caído.
 
-## Restricciones
+**Límites:**
 
 *Inventadas.*
 
@@ -53,7 +45,13 @@ No funcionales: no cancelar sin confirmación; no «esconder» el botón o la to
 - Compliance: consentimiento, registro, no retener a la fuerza; cuidado con grabaciones y datos personales.
 - Presupuesto: un canal (chat) en el MVP; la voz, si entra, después.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversible, las tools, el tono y el rastro de auditoría. Acá, además, la fuente es un compilado: demostrá el oficio, no «así entrevista Sierra». Ver la [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay política de retención o hay que cancelar en el primer pedido claro?
 - ¿La identidad cómo se verifica?
@@ -61,11 +59,7 @@ No funcionales: no cancelar sin confirmación; no «esconder» el botón o la to
 - ¿Quién es dueño de la política de descuentos que el agente puede ofrecer?
 - ¿Hay casos que nunca maneja el agente (fallecimiento, fraude, menor)?
 
-## Qué suele evaluar el entrevistador
-
-En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversible, las tools, el tono y el rastro de auditoría. Acá, además, la fuente es un compilado: demostrá el oficio, no «así entrevista Sierra». Ver la [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 *Inventados.*
 
@@ -73,9 +67,13 @@ En un diseño agéntico de este tipo suele pesar el manejo de un flujo irreversi
 - El agente ofreció un descuento que no existía. ¿Cómo lo evités y cómo lo corregís?
 - Legal pide la transcripción de una baja de hace 60 días.
 
-## Tiempo
+## Para profundizar
 
-45–60 min (el loop menciona un screen de 60 min que a veces es este diseño). Los primeros 8–10 min, solo para preguntar.
+Videos que ayudan con esta consigna:
+
+1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Flujos agénticos simples (un job, tools, un humano), cercano a un cancel de suscripción.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements». Bajar el flujo a requisitos funcionales y no funcionales.
+3. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Mock FDE de un problema vago: los primeros minutos son solo aclarar alcance.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

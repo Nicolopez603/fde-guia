@@ -4,12 +4,10 @@
 
 System design de 45 min. El invoice subió. El lead de ingeniería quiere bajar de modelo en todo el pipeline. Vos no pagás la factura, pero tus decisiones la fijan.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
 > [!IMPORTANT]
 > **Inspirado en el libro, consigna inventada.** Sale de ideas de Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, early release, cap. 2: optimizar cuando la factura no está a tu nombre). MesaClara, los volúmenes y la cifra del piloto son de práctica; no son el caso de estudio del libro ni un enunciado oficial de una empresa.
 
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* MesaClara es un helpdesk B2B. Hay dos rutas en producción, las dos contra el mismo modelo de frontera:
 
@@ -20,9 +18,7 @@ El piloto, hace dos meses, se presupuestó «del orden de unos cientos de dólar
 
 No uses un cliente real ni cifras de un empleador. Si mencionás un monto, que sea de práctica y que lo digas.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -33,27 +29,31 @@ flowchart LR
   Factura --> Finanzas
 ```
 
-### Videos
-
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo un workflow fijo alcanza, y qué se paga cuando subís autonomía.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo estructurar un diseño de 45 min cuando el giro es una restricción (acá, el costo).
-
-## El pedido
+## Qué tenés que hacer
 
 El lead te dice: «Swap the model everywhere and get the bill back to the pilot number.» En 45 minutos, proponé un plan: qué medirías primero, qué palanca tocarías (qué harías para bajar el costo, y qué no), cómo le explicarías la previsión a quien paga, y qué dejarías escrito para el equipo que hereda el sistema.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros minutos, preguntas y un recorte de qué vas a medir. El cierre es una previsión y dos o tres decisiones, no un rediseño completo de la plataforma.
+
+## Qué tiene que incluir
 
 - Medís antes de elegir palanca: qué paso domina la factura, y de quién es el número que duele (finanzas vs. el agente que espera).
 - Distinguís ruta interactiva y ruta batch. La latencia no es un solo número.
 - Publicás un modelo de costo simple: costo por cada trabajo de verdad (un ticket, un registro), orden de magnitud a su volumen, y qué decisiones lo mueven. No hace falta una planilla perfecta.
 - El sistema tiene que poder operarlo el cliente cuando te vas (nada que solo vos sepas reiniciar).
 
-## Restricciones
+**Límites:** 45 min. La factura no está a tu nombre, ni la cuenta del proveedor. No podés «pedir más presupuesto» como cierre. No inventes un precio por token como si fuera un dato del proveedor. No uses cifras de un cliente real.
 
-45 min. La factura no está a tu nombre, ni la cuenta del proveedor. No podés «pedir más presupuesto» como cierre. No inventes un precio por token como si fuera un dato del proveedor. No uses cifras de un cliente real.
+> [!WARNING]
+> **Spoiler.** Si ya cronometraste esta consigna, las notas del [capítulo 2](../../../../material/libro-fde-oreilly/02-el-deployment-stack.md) (palancas y el caso de la factura de enrichment) van en la misma línea que este ejercicio. El caso del libro no es MesaClara: no lo copies como si fuera la respuesta oficial.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En system design FDE, si podés hablar de costo, latencia y falla del modelo como decisiones de diseño, no como un afterthought. Acá se mira si resistís el atajo de «más barato en todos lados» y si publicás números que el cliente puede usar. No invento una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿La factura se rompe por las calls interactivas, por las nocturnas, o por las dos?
 - ¿Cuánto contexto lleva hoy cada call del worker? ¿Crece noche a noche?
@@ -61,19 +61,18 @@ El lead te dice: «Swap the model everywhere and get the bill back to the pilot 
 - Si la ruta interactiva se pone más lenta, ¿qué le pasa a la cola de soporte?
 - ¿Hay una lista de modelos aprobados, o el swap también entra a review?
 
-## Qué suele evaluar el entrevistador
-
-En system design FDE, si podés hablar de costo, latencia y falla del modelo como decisiones de diseño, no como un afterthought. Acá se mira si resistís el atajo de «más barato en todos lados» y si publicás números que el cliente puede usar. No invento una rúbrica de empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - El lead insiste: «Just downgrade both paths; we'll look at quality later.»
 - A los 25 min: te muestran que el worker nocturno ya manda, por cada ticket, el lote entero de la noche.
 - «What if finance wants a number by Friday?»
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros minutos, preguntas y un recorte de qué vas a medir. El cierre es una previsión y dos o tres decisiones, no un rediseño completo de la plataforma.
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo un workflow fijo alcanza, y qué se paga cuando subís autonomía.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Cómo estructurar un diseño de 45 min cuando el giro es una restricción (acá, el costo).
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -95,9 +94,6 @@ En system design FDE, si podés hablar de costo, latencia y falla del modelo com
 5. Cómo se lo presentás al lead (una sesión, trade-offs incluidos) y qué queda documentado.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya cronometraste esta consigna, las notas del [capítulo 2](../../../../material/libro-fde-oreilly/02-el-deployment-stack.md) (palancas y el caso de la factura de enrichment) van en la misma línea que este ejercicio. El caso del libro no es MesaClara: no lo copies como si fuera la respuesta oficial.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

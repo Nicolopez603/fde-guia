@@ -4,47 +4,43 @@
 
 Práctica de cierre de screen, con preguntas del FDE Club (11/2026) ya citadas en este repo. No es un enunciado de una empresa.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Cierre de un screen de 10–20 min. Te preguntan si tenés dudas. Es tu momento de entender el proceso y de dejar una buena última impresión.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Cómo se ve la preparación y el loop, para preguntar por fases y criterios.
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=1280s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 21:20 (`t=1280s`), capítulo «Interviewing and preparation». Interviewing and preparation, desde el lado de un FDE.
-
-## El pedido
+## Qué tenés que hacer
 
 Tres preguntas, en español y en inglés: cómo es el proceso (fases), qué se evalúa en cada una, y cómo se parte el tiempo entre código y cliente. Escuchá y hacé un follow-up. Cerrá con el próximo paso.
 
-## Requisitos
+**Tiempo:** 5 min.
+
+## Qué tiene que incluir
 
 Preguntas que no estén en la web; un follow-up; no uses este bloque para negociar salario (eso es el ejercicio 6, si ya salió).
 
-## Restricciones
+**Límites:** 5 min. No preguntes lo que se busca en Google.
 
-5 min. No preguntes lo que se busca en Google.
-
-## Preguntas que deberías hacer
-
-What are the stages, and what does each one evaluate? How do FDEs here split time between writing code and being with the customer? What’s the typical time between this call and the próximo paso?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Si las preguntas muestran que entendés el rol y el proceso. criterio habitual de esta ronda + FDE Club.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+What are the stages, and what does each one evaluate? How do FDEs here split time between writing code and being with the customer? What’s the typical time between this call and the próximo paso?
+
+### Qué te pueden cambiar o repreguntar
 
 - Respuesta vaga: pedí un ejemplo de un loop reciente (sin pedir que te adelanten las preguntas).
 - Te preguntan si estás en otros procesos: verdad, sin teatro.
 
-## Tiempo
+## Para profundizar
 
-5 min.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=873s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 14:33 (`t=873s`), capítulo «Interview preparation». Cómo se ve la preparación y el loop, para preguntar por fases y criterios.
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=1280s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 21:20 (`t=1280s`), capítulo «Interviewing and preparation». Interviewing and preparation, desde el lado de un FDE.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

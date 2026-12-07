@@ -14,7 +14,7 @@ Palantir dice oficialmente que el loop se arma a medida de cada candidato. Los r
 3. **Onsite corto (relato de 08/2026).** 20 minutos de decomp y 20 de coding que no era estilo LeetCode. Para la decomp, el candidato recomienda cubrir entidades de datos, funcionalidades centrales, tecnologías, la mirada del usuario y casos borde. Lo rechazaron y él lo atribuye a que se comunicó mal, aclaró poco con el entrevistador y metió un bug en medio del coding. Entre una entrevista y otra pasaron 3 a 4 semanas.
 4. **Decomposition (45 a 60 min).** Un problema vago, como asignar habitaciones de hospital o armar una cadena de suministro. Modelás datos, APIs, restricciones y trade-offs, casi sin código, y te cambian los requisitos en el medio.
 5. **Learning (45 min más behavioral).** Te dan un schema y documentación que no conocés, y tenés que implementar funciones en el momento.
-6. **Hiring manager (60 min).** Deep dive de tu experiencia más una parte técnica que se parece al learning. Uno de los candidatos quedó afuera por alineación con la misión.
+6. **Hiring manager (60 min).** Preguntas en profundidad sobre tu experiencia más una parte técnica que se parece al learning. A uno de los candidatos lo rechazaron porque no compartía la misión de la empresa.
 
 </details>
 
@@ -26,7 +26,7 @@ Google no publica el loop de FDE. Hay varios relatos de 2026 y coinciden en tres
 <summary>Ver las rondas (5)</summary>
 
 1. **Recruiter técnico.** Screening inicial.
-2. **Diseño de sistemas agénticos (alrededor de 1 h).** Orquestación, guardrails, qué hacés si un agente entra en loop, monitoreo y humano en el circuito. Otro relato: diseñar un agente creativo de escritura de historias. Según Blind (06/2026), la ronda RRK es system design con mucho foco en sistemas agénticos aplicados, y en otro relato podías elegir un enfoque de workflow o uno enterprise.
+2. **Diseño de sistemas agénticos (alrededor de 1 h).** Orquestación, guardrails, qué hacés si un agente entra en loop, monitoreo y humano en el circuito. Otro relato: diseñar un agente creativo de escritura de historias. Según Blind (06/2026), la ronda RRK (*Role-Related Knowledge*, conocimiento específico del puesto) es system design con mucho foco en sistemas agénticos aplicados, y en otro relato podías elegir un enfoque de workflow o uno enterprise.
 3. **Coding (DSA).** Hasta 3 preguntas. Por ejemplo, convertir identificadores y después pensar cómo aplicarlo en una migración de todo un repositorio, o un autocomplete con Trie.
 4. **Debugging con herramientas de IA.** Según Eric Tech: te dan código existente y lo arreglás usando IA.
 5. **Googleyness y behavioral.** Cómo sos como persona y cómo resolviste problemas reales de negocio.
@@ -40,7 +40,7 @@ OpenAI publica una guía general para todos los roles, no una específica de FDE
 <details>
 <summary>Ver las rondas (5)</summary>
 
-1. **Recruiter o hiring manager.** Experiencia, motivación y lo último que sacó OpenAI. En un relato de 02/2025 el screen de 30 minutos se cortó 17 minutos antes y el rechazo fue por «lacked signals»: «For the first time I didn't receive a single question that allowed me to show alignment to the role». Llevá tus historias listas aunque no te las pidan.
+1. **Recruiter o hiring manager.** Experiencia, motivación y lo último que sacó OpenAI. En un relato de 02/2025 el screen de 30 minutos se cortó 17 minutos antes y el rechazo decía «lacked signals» (no mostró señales suficientes de que encajaba). El candidato escribió: «For the first time I didn't receive a single question that allowed me to show alignment to the role» (por primera vez no me hicieron ni una pregunta que me dejara mostrar que encajaba con el puesto). Llevá tus historias listas aunque no te las pidan.
 2. **Take-home (1 semana).** Búsqueda semántica sobre productos de Amazon para que ChatGPT la use. Se entrega el código y una app andando.
 3. **Defensa del take-home con el equipo.** Te preguntan por el caso de uso, por qué tomaste cada decisión y qué tan específica tiene que ser la búsqueda.
 4. **Coding con IA habilitada.** Un LeetCode fácil de varios pasos. Igual te preguntan por la complejidad en tiempo y en memoria. Un comentario de 04/2026 suma muchas repreguntas, problemas estilo code review y DSA aplicado a casos prácticos, por ejemplo uno que se resolvía con dos heaps.
@@ -55,12 +55,12 @@ Anthropic no publica el loop. Lo oficial es que no se usa IA en entrevistas en v
 <details>
 <summary>Ver las rondas (6)</summary>
 
-1. **Recruiter (se puede reprobar).** Misión: por qué Anthropic de verdad, no «Claude es bueno».
+1. **Recruiter (se puede reprobar).** Te preguntan por qué querés trabajar en Anthropic. Esperan una razón real ligada a su misión, no algo genérico como «Claude es bueno».
 2. **Screen técnico práctico.** Python o TypeScript, sin DSA. Por ejemplo, un cliente de API con paginación y reintentos que después extendés.
 3. **Build de IA aplicada.** Construir con Claude usando tool use, un servidor de tools tipo MCP y subagentes, escribir evals y debuggear un trace que falla. Otro relato: modificar un agent loop existente para sumar tool calls.
 4. **Caso de discovery con cliente.** Escenario enterprise ambiguo: piloto, revisión de seguridad, rollout y métricas de adopción.
 5. **Diseño enterprise.** Un agente de revisión de fraude con auditoría. Se espera ver read-only, draft o write, aprobación humana, ACL y audit trail.
-6. **Valores (1 h).** Entrevistadores no técnicos. Valoran que discrepes con argumentos, no que actúes alineado.
+6. **Valores (1 h).** Con entrevistadores no técnicos. Valoran que discrepes con argumentos cuando no estás de acuerdo, en lugar de decir lo que creés que quieren escuchar.
 
 </details>
 
@@ -73,7 +73,7 @@ Un relato completo con oferta en Aced y 4 relatos cortos en Glassdoor. El proces
 
 1. **OA difícil.** Assessment online.
 2. **Recruiter, screen no técnico y coding por teléfono.** Tres llamadas antes del onsite.
-3. **Onsite de 5 partes.** Credo (valores), coding, system design, debuggear un repo gigante y hiring manager.
+3. **Onsite de 5 partes.** Valores de la empresa (que Scale llama *Credo*), coding, system design, encontrar errores en un repositorio de código enorme, y la entrevista con quien sería tu jefe.
 4. **Variante corta (Glassdoor, 03/2026).** Recruiter, otra llamada de 30 minutos con recruiter y 45 minutos de live coding con un ingeniero del equipo. Otro relato con oferta (06/2025) habla de 3 o 4 rondas con 6 o 7 entrevistas, no muy difíciles en lo técnico pero muy variadas.
 
 </details>
@@ -99,11 +99,11 @@ Tiene FDE en Argentina. En Glassdoor hay relatos cortos y con experiencias malas
 <details>
 <summary>Ver las rondas (5)</summary>
 
-1. **Recruiter o fit call.** Proyectos y autonomía.
+1. **Recruiter o charla de encaje (*fit call*).** Tus proyectos y cuánto trabajaste sin que te dijeran qué hacer.
 2. **Coding challenge (CodeSignal, 60 min).** 3 ejercicios: los 2 primeros fáciles y el último difícil, según un relato de Madrid.
-3. **Entrevista técnica o caso con código.** Diseñar un sistema de permisos (feedback: «esperaban más autonomía»), o un caso con código para resolver un problema de un cliente.
-4. **Caso con cliente en Excalidraw.** Discovery primero y después una solución que se pueda adoptar (según Aced).
-5. **Founder o CTO.** Proyectos que lideraste vos (según Aced).
+3. **Entrevista técnica o caso con código.** Diseñar un sistema de permisos de archivos, o resolver con código un problema de un cliente. A un candidato lo rechazaron con el comentario «esperaban más autonomía»: querían que tomara las decisiones de diseño por su cuenta, sin esperar a que el entrevistador lo guiara.
+4. **Caso con cliente en Excalidraw.** Primero entender el problema del cliente haciendo preguntas, y después proponer una solución que el cliente pueda empezar a usar de verdad (según la guía de Aced). Excalidraw es una pizarra online para dibujar.
+5. **Con un fundador o el CTO.** Te preguntan por proyectos que lideraste vos (según la guía de Aced).
 
 </details>
 
@@ -119,7 +119,7 @@ Es lo más parecido a una consultora de agentes, como Laburen. Hay relatos de ag
 3. **Caso con un Deployment Strategist (alrededor de 1 h).** Decomposition de un problema. Para Deployment Strategist es una conversación simulada con la dirección de una empresa: guiarla, explorar casos de uso y proponer próximos pasos.
 4. **CTO.** En un relato duró menos de 15 minutos y terminó en rechazo sin feedback.
 5. **Variante de Estambul (FDE, 08/2026).** 30 minutos con una persona de hiring, 15 con un FDE y una técnica con un caso de negocio vago que tenías que ir aclarando con preguntas paso a paso: «A bank wants to improve its VIP contact service lines. What would you do?». Lo rechazaron 3 días después sin explicación.
-6. **Variante de Roma (10/2026, rol no indicado).** Recruiter, técnica en vivo, case study, demo de producto y reuniones con el CTO y el General Manager. Pasó lo técnico y lo rechazaron por «seniority» y actitud hacia la cultura después de unos 11 minutos con el GM.
+6. **Variante de Roma (10/2026, rol no indicado).** Recruiter, técnica en vivo, case study, demo de producto y reuniones con el CTO y el General Manager. Pasó las partes técnicas, pero después de unos 11 minutos con el General Manager lo rechazaron: le dijeron que le faltaba experiencia (*seniority*) y que su actitud no encajaba con la cultura.
 
 </details>
 
@@ -148,7 +148,7 @@ Varios relatos de 12/2025 a 10/2026 en Reddit y Glassdoor, todos anecdóticos. C
 2. **Director o manager técnico (30 min).** Tu proyecto actual, un problema de producción que hayas tenido y algunas preguntas de system design.
 3. **HackerRank.** 4 partes: una tarea de prompt engineering sobre un escenario de agente, Python fácil, SQL fácil y preguntas de escenario. Un relato menciona 4 preguntas de system design en multiple choice y una de cómo convencerías a un cliente.
 4. **Ronda final.** Según la invitación: mostrar un proyecto, recorrer un escenario de cliente y behavioral. Un candidato con oferta tuvo una ronda con un FDE senior sobre cómo armaría un agente y otra con un Director que fue casi charla. En otro relato, 2 managers te aprietan sobre tu experiencia, IA agéntica y la plataforma Salesforce.
-5. **Conceptos de LLM (relato con oferta en Europa).** RAG, bases vectoriales, agentes de Agentforce y Prompt Builder. Recomienda estar al día con Agentforce Voice y A2A.
+5. **Conceptos de LLM (relato con oferta en Europa).** RAG, bases vectoriales, agentes de Agentforce y Prompt Builder. Recomienda conocer las novedades de la plataforma, como Agentforce Voice (agentes por voz) y A2A (un protocolo para que agentes se comuniquen entre sí).
 
 </details>
 
@@ -202,7 +202,7 @@ Datos sueltos, cada uno de una o dos personas.
 <summary>Ver los relatos (3)</summary>
 
 1. **Postman (08 a 10/2025).** Hiring manager y 3 onsite: un case study de diseño, después codear una parte de esa solución, y behavioral sobre incertidumbre y equipos del cliente.
-2. **Ramp (11/2025).** Talent, screens técnicos y onsite con preguntas situacionales. El líder de FDE de Ramp dice que suman una etapa extra para ver si sabés comunicar.
+2. **Ramp (11/2025).** Una charla con el equipo de selección (*talent*), entrevistas técnicas cortas y onsite con preguntas situacionales. El líder de FDE de Ramp dice que suman una etapa extra para ver si sabés comunicar.
 3. **Cognition (09/2026).** Recruiter con preguntas de criterio y un take-home con la API de Devin más un video demo de 5 minutos, con muy poco plazo.
 
 </details>

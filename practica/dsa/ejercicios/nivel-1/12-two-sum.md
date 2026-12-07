@@ -4,28 +4,11 @@
 
 El easy clásico de un mapa de complementos. Sigue Arrays & Hashing de NeetCode. Inventado acá como práctica; el enunciado de LeetCode no es de una entrevista real de FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 15–25 min, Python, editor simple. Es el segundo easy de la ruta.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  I["nums = [2, 7, 11, 15], target = 9"] --> Q["¿Qué dos índices suman 9?"]
-  Q --> O["Output: [0, 1] porque 2 + 7 = 9"]
-
-```
-
-### Videos
-
-1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de una entrevista real de FDE, pero el tipo coincide.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado inventado.**
 
@@ -39,30 +22,43 @@ nums = [3, 2, 4], target = 6 → [1, 2]
 nums = [3, 3], target = 6 → [0, 1]
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  I["nums = [2, 7, 11, 15], target = 9"] --> Q["¿Qué dos índices suman 9?"]
+  Q --> O["Output: [0, 1] porque 2 + 7 = 9"]
+
+```
+
+**Tiempo:** 15–25 min.
+
+## Qué tiene que incluir
 
 Los ejemplos; O(n) con un mapa valor→índice (no la fuerza bruta O(n²) como solución final).
 
-## Restricciones
+**Límites:** **Constraints inventados:** `2 <= len(nums) <= 10^5`. Timer: 15–25 min.
 
-**Constraints inventados:** `2 <= len(nums) <= 10^5`. Timer: 15–25 min.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Plantilla de la ronda: mapa de complementos y bordes (dos iguales).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Hay siempre una solución? (sí, en esta versión.)
 - ¿Puedo devolver cualquier par si hubiera más de uno? (acá hay uno solo.)
 
-## Qué suele evaluar el entrevistador
-
-Plantilla de la ronda: mapa de complementos y bordes (dos iguales).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-15–25 min.
+Videos que ayudan con esta consigna:
+
+1. **[Two Sum - Leetcode 1 - HashMap - Python](https://www.youtube.com/watch?v=KLlXCFG5TnA&t=110s)** (EN, ~8 min). NeetCode. Empieza en 01:50 (`t=110s`), capítulo «One Pass (Conceptual)». Explicación del mismo problema clásico (Two Sum). El enunciado de LeetCode no es el de una entrevista real de FDE, pero el tipo coincide.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,15 +4,11 @@
 
 Role-play inventado y corto para entrenar la plantilla en inglés, con un dolor vago de una frase. No es una entrevista real de FDE.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Un stakeholder te dice, en inglés: «The app is slow, can you fix it?» Está un poco impaciente. 5–8 min. Grabate.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 sequenceDiagram
@@ -25,41 +21,44 @@ sequenceDiagram
 
 ```
 
-### Videos
-
-1. **[How to Explain Technical Concepts to Non-Technical Stakeholders](https://www.youtube.com/watch?v=6Fx2dDs4qdU&t=21s)** (EN, ~5 min). Clear English Communication. Empieza en 00:21 (`t=21s`), capítulo «The 3-Step Method Explained». Cómo traducir un dolor técnico a un stakeholder, en inglés, con un método de 3 pasos. El oEmbed de YouTube no devolvió 200; confirmé título, canal, duración y capítulos con los metadatos públicos del video el 27/11/2026.
-2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Preguntar antes de «arreglar» un problema vago.
-
-## El pedido
+## Qué tenés que hacer
 
 No ofrezcas una solución en el minuto uno. Preguntá qué es «slow», para quién, desde cuándo, cómo lo miden. Restate. Un próximo paso (por ejemplo, un perfil de las 3 pantallas peores, el viernes). En inglés.
 
-## Requisitos
+**Tiempo:** 5–8 min. Después, una segunda toma solo en inglés.
+
+## Qué tiene que incluir
 
 Un restate de 2–4 frases; una métrica pedida (p95, una pantalla, un usuario); un próximo paso con dueño y fecha. Sin un rediseño de infra.
 
-## Restricciones
+**Límites:** 5–8 min. Inglés. Sin métricas inventadas de un cliente real.
 
-5–8 min. Inglés. Sin métricas inventadas de un cliente real.
+> [!WARNING]
+> **Spoiler.** Si ya intentaste esta consigna, hay un [diálogo modelo](../../ejemplos/01-dialogo-app-lenta.md). Grabá una toma tuya antes.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Si reformulás y cerrás, no si adivinás un índice de base de datos.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - What does slow mean, and on which screen?
 - When did it start?
 - How are you measuring it today?
 - Who is affected?
 
-## Qué suele evaluar el entrevistador
-
-Si reformulás y cerrás, no si adivinás un índice de base de datos.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-5–8 min. Después, una segunda toma solo en inglés.
+Videos que ayudan con esta consigna:
+
+1. **[How to Explain Technical Concepts to Non-Technical Stakeholders](https://www.youtube.com/watch?v=6Fx2dDs4qdU&t=21s)** (EN, ~5 min). Clear English Communication. Empieza en 00:21 (`t=21s`), capítulo «The 3-Step Method Explained». Cómo traducir un dolor técnico a un stakeholder, en inglés, con un método de 3 pasos. El oEmbed de YouTube no devolvió 200; confirmé título, canal, duración y capítulos con los metadatos públicos del video el 27/11/2026.
+2. **[FDE Mock Interview: How Would You Tackle SF Homelessness?](https://www.youtube.com/watch?v=fOLS2Hoougo&t=122s)** (EN, ~32 min). Aced (formerly Exponent). Empieza en 02:02 (`t=122s`), capítulo «Clarifying the problem scope». Preguntar antes de «arreglar» un problema vago.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -75,9 +74,6 @@ Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un
 1. Permiso para preguntar. 2. 4 preguntas. 3. Restate. 4. Next step.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya intentaste esta consigna, hay un [diálogo modelo](../../ejemplos/01-dialogo-app-lenta.md). Grabá una toma tuya antes.
 
 <details>
 <summary>De dónde sale esta consigna</summary>

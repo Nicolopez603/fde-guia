@@ -4,28 +4,11 @@
 
 Práctica de un problema de grafos / grilla reportado en Palantir / Karat (02/2026). El enunciado de abajo es reconstruido.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Live coding, segundo problema típico de una ronda Karat (grafos). 25–35 min.
 
-## Para entender la consigna
-
-### Ejemplo de entrada y salida (no es la solución)
-
-```mermaid
-flowchart TB
-  G["Grilla 3x3, el centro está bloqueado\npor nivel de acceso"] --> P["Un camino válido:\n(0,0) (0,1) (0,2) (1,2) (2,2)"]
-  P --> C["Costo 1+3+1+1+1 = 7"]
-
-```
-
-### Videos
-
-1. **[Network Delay Time - Dijkstra's algorithm - Leetcode 743](https://www.youtube.com/watch?v=EaphyqKU4PQ&t=277s)** (EN, ~20 min). NeetCode. Empieza en 04:37 (`t=277s`), capítulo «Drawing Explanation». Dijkstra sobre un grafo ponderado, el algoritmo típico cuando los costos de la grilla no son 1. El tablero de este video no es el de la consigna.
-
-## El pedido
+## Qué tenés que hacer
 
 **Enunciado reconstruido (inventado).**
 
@@ -52,13 +35,24 @@ Un camino válido: (0,0)→(0,1)→(0,2)→(1,2)→(2,2) con costo 1+3+1+1+1 = 7
 Output: 7
 ```
 
-## Requisitos
+### Un ejemplo (no es la solución)
+
+```mermaid
+flowchart TB
+  G["Grilla 3x3, el centro está bloqueado\npor nivel de acceso"] --> P["Un camino válido:\n(0,0) (0,1) (0,2) (1,2) (2,2)"]
+  P --> C["Costo 1+3+1+1+1 = 7"]
+
+```
+
+**Tiempo:** 25–35 min.
+
+## Qué tiene que incluir
 
 Funcionales: el ejemplo; start == end (devolver `cost[start]` si el acceso alcanza); sin camino → `-1`; start o end bloqueados → `-1`.
 
 No funcionales: explicar por qué no alcanza un BFS no ponderado si los costos no son uniformes.
 
-## Restricciones
+**Límites:**
 
 **Constraints inventados:**
 
@@ -69,24 +63,28 @@ No funcionales: explicar por qué no alcanza un BFS no ponderado si los costos n
 
 Timer: 25–35 min.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Tema de grafos en Karat, según el banco. Pesan el modelo (grilla → grafo), Dijkstra o un algoritmo correcto, y los bordes. [Plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El costo se suma al entrar, y start cuenta?
 - ¿4 direcciones o 8?
 - ¿Se puede pisar una celda dos veces? (en costos positivos, no conviene.)
 
-## Qué suele evaluar el entrevistador
-
-Tema de grafos en Karat, según el banco. Pesan el modelo (grilla → grafo), Dijkstra o un algoritmo correcto, y los bordes. [Plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* costos 0 o un atajo con level más alto.
 - «¿Qué cambia si todos los costos son 1?» (BFS).
 
-## Tiempo
+## Para profundizar
 
-25–35 min.
+Videos que ayudan con esta consigna:
+
+1. **[Network Delay Time - Dijkstra's algorithm - Leetcode 743](https://www.youtube.com/watch?v=EaphyqKU4PQ&t=277s)** (EN, ~20 min). NeetCode. Empieza en 04:37 (`t=277s`), capítulo «Drawing Explanation». Dijkstra sobre un grafo ponderado, el algoritmo típico cuando los costos de la grilla no son 1. El tablero de este video no es el de la consigna.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

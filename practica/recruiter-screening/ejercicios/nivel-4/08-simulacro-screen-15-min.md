@@ -4,15 +4,11 @@
 
 Simulacro inventado que une las piezas de esta ronda (pitch, tell me, Why FDE, banda si sale, preguntas tuyas). No es el script de una empresa.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 Te hace el screen un amigo, una grabación con pausas, o vos mismo con una lista de preguntas. 15–20 min, en inglés si podés (si no, una toma en español y otra en inglés).
 
-## Para entender la consigna
-
-### Escenario, como lo ve el recruiter
+### Cómo lo ve el recruiter
 
 ```mermaid
 sequenceDiagram
@@ -29,13 +25,7 @@ sequenceDiagram
 
 ```
 
-### Videos
-
-1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». El arranque típico del screen.
-2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Why this role, en el mismo bloque.
-3. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=27s)** (EN, ~11 min). Farah Sharghi. Empieza en 00:27 (`t=27s`), capítulo «Why Recruiters Ask About Salary Expectations». Si sale plata: por qué lo preguntan (después ensayá pedir la banda, como en el ejercicio 6).
-
-## El pedido
+## Qué tenés que hacer
 
 **Guion del simulacro (inventado; el «recruiter» puede saltar o recortar):**
 
@@ -46,31 +36,37 @@ sequenceDiagram
 
 Vos: saludás, dejás la agenda, contestás, pedís la banda si sale (sin cerrar un número), hacés tres preguntas, cerrás con el próximo paso.
 
-## Requisitos
+**Tiempo:** 15–20 min. Dos tomas si la primera se va de tiempo.
+
+## Qué tiene que incluir
 
 Entra en 15–20 min; el pitch no se come todo; si sale plata, pedís la banda; tres preguntas que no están en la web; un cierre.
 
-## Restricciones
+**Límites:** 15–20 min cronometrados. Sin datos personales. El número salarial, si lo das, que sea uno de verdad pensado — o ensayá solo la forma.
 
-15–20 min cronometrados. Sin datos personales. El número salarial, si lo das, que sea uno de verdad pensado — o ensayá solo la forma.
-
-## Preguntas que deberías hacer
-
-(Las hace el recruiter, arriba.) Las tuyas: fases, qué evalúa cada una, código vs. cliente, próximo paso.
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 criterio habitual de esta ronda + plantilla de la ronda. Un relato de OpenAI: un screen se cortó por «lacked signals» — llevá las historias listas.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+(Las hace el recruiter, arriba.) Las tuyas: fases, qué evalúa cada una, código vs. cliente, próximo paso.
+
+### Qué te pueden cambiar o repreguntar
 
 - Te cortan el pitch a los 45 s.
 - «I need a number to continue.»
 - Una pregunta que no ensayaste: «What would you do in the first 30 days?»
 
-## Tiempo
+## Para profundizar
 
-15–20 min. Dos tomas si la primera se va de tiempo.
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». El arranque típico del screen.
+2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Why this role, en el mismo bloque.
+3. **[Ex-Google Recruiter Explains: How to Answer 'What Are Your Salary Expectations?' AND How Comp Works](https://www.youtube.com/watch?v=x37O-PUBvw0&t=27s)** (EN, ~11 min). Farah Sharghi. Empieza en 00:27 (`t=27s`), capítulo «Why Recruiters Ask About Salary Expectations». Si sale plata: por qué lo preguntan (después ensayá pedir la banda, como en el ejercicio 6).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

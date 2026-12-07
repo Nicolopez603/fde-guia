@@ -4,47 +4,43 @@
 
 Práctica de un screen que esta ronda atribuye a Sierra (Levels, 10/2025). El loop de Aced (11/2026) describe un recruiter de 30 min: motivación, lenguajes y rango salarial. El relato de Levels no está linkeado en `fuentes.md` en esta pasada.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Recruiter o hiring, ~30 min. Pueden preguntar por un gap o por qué te irías ahora.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Career fit y por qué este tipo de rol, materia prima de motivación.
-2. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». Cómo contar el arco sin leer el CV.
-
-## El pedido
+## Qué tenés que hacer
 
 Prepará respuestas honestas de 1–2 min cada una: motivación para Sierra o para un rol de Agent Engineer, cómo explicás un gap si lo hay, y por qué te irías del trabajo actual sin quemar el puente ni filtrar datos internos.
 
-## Requisitos
+**Tiempo:** 5–8 min el bloque completo.
+
+## Qué tiene que incluir
 
 Motivación específica (agentes en producción, cara al cliente — lo que sea verdad); gap sin drama innecesario; un «por qué me iría» de rol o de crecimiento, no un chisme.
 
-## Restricciones
+**Límites:** 1–2 min por bloque. Si no tenés gap, decilo y listo: no inventes uno. Sin datos internos de un empleador.
 
-1–2 min por bloque. Si no tenés gap, decilo y listo: no inventes uno. Sin datos internos de un empleador.
-
-## Preguntas que deberías hacer
-
-- ¿Ya salió el tema de compensación? (si sí, ver [recruiter #6](../../../recruiter-screening/ejercicios/nivel-2/06-expectativa-salarial.md).)
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Coherencia y madurez. No invento rúbrica de Sierra.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Ya salió el tema de compensación? (si sí, ver [recruiter #6](../../../recruiter-screening/ejercicios/nivel-2/06-expectativa-salarial.md).)
+
+### Qué te pueden cambiar o repreguntar
 
 - «Why now, not a year ago?»
 - «What would make you stay where you are?»
 
-## Tiempo
+## Para profundizar
 
-5–8 min el bloque completo.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Career fit y por qué este tipo de rol, materia prima de motivación.
+2. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». Cómo contar el arco sin leer el CV.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

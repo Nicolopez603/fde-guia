@@ -4,20 +4,16 @@
 
 Role-play de 45 min. El entrevistador hace de compañero y después de cliente. A mitad de camino se cae un permiso. Tenés que priorizar y no tirar el plan.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#ruta-nivel-2--4)
-
 > [!IMPORTANT]
 > **Inspirado en entrevista pública, consigna inventada.** El formato sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. FaroLogística, el TMS, el pico del viernes y los números de práctica no son un caso de OpenAI ni de ese artículo.
 
-## Contexto
+## La situación
 
 *Inventado para practicar.* FaroLogística es un operador regional de entrega (unas 120 personas). Cuando un envío se atrasa, el cliente final llama al call center. Hoy un supervisor arma a mano una lista a partir de un export del TMS (el sistema de transporte) y de tres chats con los choferes. El champion es la gerenta de operaciones: quiere **menos llamadas enojadas antes del pico del viernes**. Tu compañero de equipo quiere «un agente que le escriba al cliente y actualice el TMS». IT todavía no aprobó escritura en el TMS.
 
 No uses un cliente real. Si al cierre querés, en una línea, aplicar el mismo recorte a un sistema tuyo, podés; no es obligatorio.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -27,44 +23,47 @@ flowchart LR
   Comp["Compañero de equipo"] --> Agente["Un agente que escriba\nal cliente y al TMS"]
 ```
 
-### Videos
-
-1. **[Colin Jarvis: Trust. Product. Impact.](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s)** (EN, ~40 min). Altimeter Capital, 26/11/2025. Empieza en 09:00 (`t=540s`), capítulo «FDE's Eval Driven Development». Cómo un FDE habla de medir si algo mejoró, no solo de construirlo.
-2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework»,
-
-## El pedido
+## Qué tenés que hacer
 
 El compañero abre con: «Let's ship an agent that messages the customer and updates the TMS whenever a shipment slips.» En 45 minutos, recortá, explicalo al compañero y después a la gerenta, y adaptate cuando un permiso se caiga.
 
-## Requisitos
+**Tiempo:** **45 min.** Más o menos: 15–18 min con el compañero, cambio de registro, ~20 min con el cliente (giro incluido), cierre con próximo paso.
+
+## Qué tiene que incluir
 
 - Los primeros minutos, preguntas. Después, un recorte con exclusiones.
 - Al compañero: flujo, dónde entra un humano, cómo lo medís (un eval o un chequeo que operaciones pueda ver).
 - Al cliente: el mismo recorte, en su idioma, con un próximo paso (quién, cuándo).
 - Si te sacan la escritura al TMS, no prometas esa escritura «igual, un ratito».
 
-## Restricciones
+**Límites:** 45 min. El pico del viernes no se mueve. No inventes un volumen de llamadas ni un costo de tokens. No hace falta el diagrama interno de módulos.
 
-45 min. El pico del viernes no se mueve. No inventes un volumen de llamadas ni un costo de tokens. No hace falta el diagrama interno de módulos.
+> [!WARNING]
+> **Spoiler.** Si ya cronometraste esta consigna, hay un [ejemplo resuelto](../../ejemplos/01-farologistica-demoras.md). No lo uses como enunciado oficial.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+Si priorizás en voz alta, si el plan sobrevive un no de IT, y si el cliente se lleva un recorte que puede repetir. Rúbrica de práctica: [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Quién se entera hoy de una demora, y cuánto tarda en avisar?
 - ¿Qué es «mejor» para el viernes: menos llamadas, o que el TMS quede actualizado solo?
 - ¿Se puede leer el TMS? ¿Se puede escribir? ¿Hay un canal ya aprobado para hablarle al cliente?
 - Si el dato de la demora está mal, ¿quién lo corrige antes de que salga un mensaje?
 
-## Qué suele evaluar
-
-Si priorizás en voz alta, si el plan sobrevive un no de IT, y si el cliente se lleva un recorte que puede repetir. Rúbrica de práctica: [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
-
-## Giros
+### Qué te pueden cambiar o repreguntar
 
 A los ~20 min, el entrevistador pasa a cliente. A los ~30 min, la gerenta (avisada por IT) dice: «We can't write to the TMS this month. I still need fewer angry calls by Friday.» Un poco después: «Also, can it just text every customer automatically?»
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Más o menos: 15–18 min con el compañero, cambio de registro, ~20 min con el cliente (giro incluido), cierre con próximo paso.
+Videos que ayudan con esta consigna:
+
+1. **[Colin Jarvis: Trust. Product. Impact.](https://www.youtube.com/watch?v=cBD7_R-Cizg&t=540s)** (EN, ~40 min). Altimeter Capital, 26/11/2025. Empieza en 09:00 (`t=540s`), capítulo «FDE's Eval Driven Development». Cómo un FDE habla de medir si algo mejoró, no solo de construirlo.
+2. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework»,
 
 <details>
 <summary>Pistas (no es la solución)</summary>
@@ -86,9 +85,6 @@ A los ~20 min, el entrevistador pasa a cliente. A los ~30 min, la gerenta (avisa
 5. Ajuste cuando se cae la escritura; no a «text every customer» sin un freno.
 
 </details>
-
-> [!WARNING]
-> **Spoiler.** Si ya cronometraste esta consigna, hay un [ejemplo resuelto](../../ejemplos/01-farologistica-demoras.md). No lo uses como enunciado oficial.
 
 ## Guion del entrevistador (spoiler)
 

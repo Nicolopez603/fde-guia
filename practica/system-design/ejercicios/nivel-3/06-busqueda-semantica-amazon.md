@@ -4,17 +4,13 @@
 
 Práctica de system design / defensa de un take-home (45–60 min de diseño, o el take-home aparte) a partir de un relato de OpenAI FDE de 05/2026: búsqueda semántica sobre productos de Amazon para que ChatGPT la use, y qué tan específica tiene que ser según la intención.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *El dominio (productos de Amazon + ChatGPT) sí está en la fuente. El usuario y las métricas de abajo son un recorte inventado para practicar.*
 
 Un usuario le pide a ChatGPT algo como «necesito un regalito para una persona que empieza a correr» o «el cable exacto de este modelo». El sistema tiene que recuperar productos y devolver algo útil: a veces un set amplio, a veces un ítem preciso. No tenés el catálogo real de Amazon en esta práctica: usá un corpus chico y decilo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -24,17 +20,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval». Retrieval, híbrido y rerank en un diseño de RAG; calza con especificidad vs. recall.
-2. **[Design YouTube Recommendation System: Systems Design Interview with a Google Engineer](https://www.youtube.com/watch?v=qHNlmSnxal0&t=256s)** (EN, ~66 min). interviewing.io. Empieza en 04:16 (`t=256s`), capítulo «Requirements gathering and business objectives». Mock de un sistema de recomendación/búsqueda: cómo arrancan por requisitos de negocio.
-3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». El marco para no saltar al modelo de embeddings sin aclarar el job-to-be-done.
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá (y, si lo hacés como take-home, implementá un recorte de) la búsqueda. El punto que la fuente marca en la defensa: **qué tan específica es la búsqueda según la intención**. Explicá cómo detectás o inferís esa intención y cómo cambia el retrieval (recall amplio vs. un SKU).
 
-## Requisitos
+**Tiempo:** Como system design: 45–60 min. Como take-home: ver la [consigna hermana](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md).
+
+## Qué tiene que incluir
 
 Funcionales (el recorte de intención sí está inspirado en la fuente; el detalle es inventado):
 
@@ -45,7 +37,7 @@ Funcionales (el recorte de intención sí está inspirado en la fuente; el detal
 
 No funcionales: una app o un endpoint que corre; latencia aceptable en un corpus chico; no alucinar un producto que no está en el índice.
 
-## Restricciones
+**Límites:**
 
 *Inventadas, más lo de «código y app andando» de la fuente.*
 
@@ -54,7 +46,13 @@ No funcionales: una app o un endpoint que corre; latencia aceptable en un corpus
 - Compliance: no scrapees ni subas un catálogo que no te pertenece a un repo público.
 - Presupuesto / tiempo: si lo pensás como take-home, acotá el MVP (el relato habla de 1 semana; otros comentarios de OpenAI hablan de 4–15 h; no lo tomes como cifra única).
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En el relato: decisiones de diseño, el caso de uso y la especificidad según intención, más que un ranking perfecto. También, en este repo, que lo entregado **corra**. La [plantilla](../../README.md) ayuda a hablar de retrieval, evals y fallback.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿La «especificidad» la decide un clasificador de intención, el propio LLM, o reglas?
 - ¿Hay filtros estructurados (precio, marca, talle) además del vector?
@@ -62,19 +60,19 @@ No funcionales: una app o un endpoint que corre; latencia aceptable en un corpus
 - ¿Qué hacés cuando no hay un match bueno?
 - ¿ChatGPT llama a tu API como tool y después redacta, o mostrás cards?
 
-## Qué suele evaluar el entrevistador
-
-En el relato: decisiones de diseño, el caso de uso y la especificidad según intención, más que un ranking perfecto. También, en este repo, que lo entregado **corra**. La [plantilla](../../README.md) ayuda a hablar de retrieval, evals y fallback.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - «Traeme *ese* cargador y no uno parecido.» ¿Cómo evitás un vector que devuelve «parecidos»?
 - «Necesito ideas para un regalo de 30 dólares.» ¿Cómo abrís la búsqueda a propósito?
 - El catálogo tiene 100× más ítems. ¿Qué se rompe (índice, latencia, precisión)?
 
-## Tiempo
+## Para profundizar
 
-Como system design: 45–60 min. Como take-home: ver la [consigna hermana](../../../take-home/ejercicios/nivel-4/03-busqueda-semantica-amazon.md).
+Videos que ayudan con esta consigna:
+
+1. **[AI Engineer System Design Interview: Design a RAG System](https://www.youtube.com/watch?v=Gvqu0YXxlto&t=373s)** (EN, ~11 min). DataInterview. Empieza en 06:13 (`t=373s`), capítulo «Step 4: Retrieval». Retrieval, híbrido y rerank en un diseño de RAG; calza con especificidad vs. recall.
+2. **[Design YouTube Recommendation System: Systems Design Interview with a Google Engineer](https://www.youtube.com/watch?v=qHNlmSnxal0&t=256s)** (EN, ~66 min). interviewing.io. Empieza en 04:16 (`t=256s`), capítulo «Requirements gathering and business objectives». Mock de un sistema de recomendación/búsqueda: cómo arrancan por requisitos de negocio.
+3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». El marco para no saltar al modelo de embeddings sin aclarar el job-to-be-done.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

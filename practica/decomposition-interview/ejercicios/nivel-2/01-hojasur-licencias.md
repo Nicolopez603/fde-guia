@@ -4,20 +4,16 @@
 
 Role-play de 25 min. El entrevistador hace de compañero de equipo y después de cliente. Tu trabajo es recortar el problema y explicarle el mismo plan a los dos.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#ruta-nivel-2--4)
-
 > [!IMPORTANT]
 > **Inspirado en entrevista pública, consigna inventada.** El formato (compañero de equipo → cliente, priorizar rápido) sale de Gregor Ojstersek, [Inside OpenAI's Forward Deployed Engineer Role](https://newsletter.eng-leadership.com/p/inside-openais-forward-deployed-engineer) (15/8/2026), entrevista a Colin Jarvis. Hojasur RR.HH., el pedido y los números de práctica no son un caso de OpenAI ni de ese artículo.
 
-## Contexto
+## La situación
 
 *Inventado para practicar.* Hojasur RR.HH. es el equipo de personas de una empresa de 400 empleados. Tienen un asistente interno por chat: el empleado pide una licencia y el bot debería dejar el pedido en la cola correcta (vacaciones, enfermedad, home office). Hoy una parte termina en la cola general de «consultas», y RR.HH. las reubica a mano. La jefa de RR.HH. quiere menos tickets mal derivados **esta semana**, antes de un feriado largo. Tu compañero de equipo (el entrevistador, al principio) sugiere «un agente que resuelva todo el circuito de licencias».
 
 No uses un cliente real ni métricas de un sistema propio como si fueran de Hojasur. Si querés, al final, en una línea, podés decir cómo aplicarías el mismo recorte a un sistema tuyo; no es obligatorio.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -27,43 +23,43 @@ flowchart LR
   Mal --> RRHH["RR.HH. lo mueve a mano"]
 ```
 
-### Videos
-
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido vago a un recorte que se puede discutir.
-
-## El pedido
+## Qué tenés que hacer
 
 El compañero abre con: «We need an agent that handles the whole leave workflow.» En 25 minutos, aclará, recortá y explicale el plan primero a tu compañero y después a la jefa de RR.HH. (el mismo entrevistador, en otro registro).
 
-## Requisitos
+**Tiempo:** **25 min.** Más o menos: 8 min con el compañero (preguntas + recorte técnico), cambio de registro, 12 min con el cliente, 5 min para cerrar el próximo paso.
+
+## Qué tiene que incluir
 
 - Priorizá en voz alta: qué entra esta semana, qué no.
 - El plan para el compañero incluye cómo sabrías que mejoró (un chequeo simple, no un laboratorio).
 - El plan para el cliente es el mismo, dicho sin despiece interno, con un próximo paso.
 - Cuando cambie la prioridad, ajustá el recorte; no empieces de cero.
 
-## Restricciones
+**Límites:** 25 min. No prometas «todo el circuito de licencias» en una semana. No inventes una cifra de tickets ni un vendor. No hace falta un diagrama de módulos.
 
-25 min. No prometas «todo el circuito de licencias» en una semana. No inventes una cifra de tickets ni un vendor. No hace falta un diagrama de módulos.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Si recortás un pedido grande a algo verificable, si cambias el registro al hablarle al cliente, y si no te trabás cuando te piden un resultado para esta semana. La rúbrica de práctica está en el [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Quién se entera hoy de que un ticket está en la cola incorrecta, y cuánto le lleva moverlo?
 - ¿Qué es «mejor» esta semana: menos tickets mal derivados, o que el bot además apruebe la licencia?
 - ¿El bot hoy solo clasifica, o también escribe en el sistema de RR.HH.?
 - Si no podemos tocar el sistema core esta semana, ¿qué sí podemos hacer?
 
-## Qué suele evaluar
-
-Si recortás un pedido grande a algo verificable, si cambias el registro al hablarle al cliente, y si no te trabás cuando te piden un resultado para esta semana. La rúbrica de práctica está en el [README de la ronda](../../README.md#qué-evalúa). No es una rúbrica de empresa.
-
-## Giros
+### Qué te pueden cambiar o repreguntar
 
 A mitad de la fase cliente, la jefa dice: «Forget the full workflow. I just need fewer tickets in the general queue before the long weekend.»
 
-## Tiempo
+## Para profundizar
 
-**25 min.** Más o menos: 8 min con el compañero (preguntas + recorte técnico), cambio de registro, 12 min con el cliente, 5 min para cerrar el próximo paso.
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». De un pedido vago a un recorte que se puede discutir.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

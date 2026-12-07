@@ -4,15 +4,11 @@
 
 Case / decomposition de 45 min. La fuente (Taro) reporta «decompose an internal LinkedIn-like system».
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.* Una empresa grande quiere un directorio interno «tipo LinkedIn»: perfiles, quién conoce a quién, y poder encontrar a alguien por skill o por proyecto. No es la red pública. El relato no dice qué recorte le dieron; vos tenés que proponer uno y aclararlo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,27 +19,27 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Decomposition de un producto con varias entidades (el ejemplo del video no es un LinkedIn interno).
-2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Guía corta para no perder el problema de vista.
-3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español de system design / case.
-
-## El pedido
+## Qué tenés que hacer
 
 Hacé la decomposition de ese sistema interno. Elegí un recorte (por ejemplo perfiles + búsqueda + grafo de «trabajó con») y bajalo a entidades, flujos y un MVP. No intentes clonar todo LinkedIn en 45 min.
 
-## Requisitos
+**Tiempo:** **45 min.** Los primeros **10 solo para preguntar.**
+
+## Qué tiene que incluir
 
 *Inventados.* Funcionales del recorte sugerido: alta de perfil, conexiones o «trabajó en el mismo proyecto», búsqueda por nombre y skill.
 
 No funcionales: permisos (no todos ven a todos, si el cliente lo pide); una búsqueda útil en una org de miles, no de cientos de millones.
 
-## Restricciones
+**Límites:** *Inventadas.* Datos: un HRIS o un export como semilla; los perfiles se completan a mano. Latencia: búsqueda en un par de segundos. Compliance: datos de empleados, sin scrapear LinkedIn de verdad. Presupuesto: un directorio interno, no un feed de ads.
 
-*Inventadas.* Datos: un HRIS o un export como semilla; los perfiles se completan a mano. Latencia: búsqueda en un par de segundos. Compliance: datos de empleados, sin scrapear LinkedIn de verdad. Presupuesto: un directorio interno, no un feed de ads.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Decomp Palantir: acotar un sistema enorme, modelar, no perderse en features. La frase de Taro es el prompt; el recorte lo ponés vos, en voz alta.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Para qué lo quieren (encontrar expertos, onboarding, staffing)?
 - ¿Cuáles son las 3 features del día uno?
@@ -51,18 +47,18 @@ No funcionales: permisos (no todos ven a todos, si el cliente lo pide); una bús
 - ¿Quién ve qué?
 - ¿De dónde sale el dato inicial?
 
-## Qué suele evaluar el entrevistador
-
-Decomp Palantir: acotar un sistema enorme, modelar, no perderse en features. La frase de Taro es el prompt; el recorte lo ponés vos, en voz alta.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - *Inventado:* ahora también quieren un feed. ¿Qué entra y qué dejás afuera?
 - *Inventado:* el directorio no puede mostrar a gente de otra unidad de negocio.
 
-## Tiempo
+## Para profundizar
 
-**45 min.** Los primeros **10 solo para preguntar.**
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=51s)** (EN, ~14 min). Hello Interview. Empieza en 00:51 (`t=51s`), capítulo «The Delivery Framework». Decomposition de un producto con varias entidades (el ejemplo del video no es un LinkedIn interno).
+2. **[System Design Interview: A Step-By-Step Guide](https://www.youtube.com/watch?v=i7twT3x5yv8&t=99s)** (EN, ~10 min). ByteByteGo. Empieza en 01:39 (`t=99s`), capítulo «Step 1 Understand the Problem». Guía corta para no perder el problema de vista.
+3. **[System Design I - Preview de system design](https://www.youtube.com/watch?v=ch8sLOXAQoc)** (ES, ~4 min). Preview en español de system design / case.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

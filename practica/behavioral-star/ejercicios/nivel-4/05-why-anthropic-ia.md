@@ -4,48 +4,44 @@
 
 Práctica de un screen que el banco cita para Anthropic (rol vecino no técnico, Glassdoor, 07/2026). Un candidato reprobó este tipo de screen, según el loop.
 
-**Nivel 4 — Nivel entrevista FDE real** · [Ruta de la ronda](../../README.md#nivel-4)
-
-## Contexto del cliente
+## La situación
 
 Un screen de 20–30 min, en inglés o en español. No alcanza un elogio genérico del modelo.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=855s)** (EN, ~19 min). Anthropic. Empieza en 14:15 (`t=855s`), capítulo «Common agent failure modes». Un nervio concreto de la IA (fallos de agentes), útil para no responder un meme.
-2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Por qué este tipo de empresa/rol, con una razón no intercambiable.
-
-## El pedido
+## Qué tenés que hacer
 
 Respondé las tres (o cuatro) en ~5 min: por qué Anthropic (específico y verdadero), qué te pone nervioso de la IA (un riesgo real, no un meme), y cómo usás los modelos en el día a día (un caso concreto, sin datos de un cliente). Grabate.
 
-## Requisitos
+**Tiempo:** ~5 min.
+
+## Qué tiene que incluir
 
 Una razón no intercambiable con otra lab de modelos; un nervio concreto (auditoría, overreliance, escritura en un core, evals débiles); un uso real.
 
-## Restricciones
+**Límites:** ~5 min. No inventes que usás Claude si no lo usás: sé honesto y hablá de los modelos que sí usás. Sin secretos ni prompts internos de un empleador.
 
-~5 min. No inventes que usás Claude si no lo usás: sé honesto y hablá de los modelos que sí usás. Sin secretos ni prompts internos de un empleador.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+El loop: alineación real, no eslóganes. Ver [plantilla](../../README.md).
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El screen es para FDE o para el rol vecino del relato?
 - ¿Esperan que hayas usado Claude específicamente?
 
-## Qué suele evaluar el entrevistador
-
-El loop: alineación real, no eslóganes. Ver [plantilla](../../README.md).
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - «So what would you not automate?»
 - «How do you keep up with new models without chasing every release?»
 
-## Tiempo
+## Para profundizar
 
-~5 min.
+Videos que ayudan con esta consigna:
+
+1. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=855s)** (EN, ~19 min). Anthropic. Empieza en 14:15 (`t=855s`), capítulo «Common agent failure modes». Un nervio concreto de la IA (fallos de agentes), útil para no responder un meme.
+2. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=348s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 05:48 (`t=348s`), capítulo «Career fit and suitability». Por qué este tipo de empresa/rol, con una razón no intercambiable.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

@@ -4,48 +4,44 @@
 
 Práctica STAR de una pregunta que esta ronda atribuye a Palantir (02/2026). El banco no transcribe un texto oficial; las frases entre comillas salen del README de esta ronda.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Una ronda técnica de Palantir (o un simulacro) se corta 10–15 min para behavioral. Te preguntan por una vez que te equivocaste o tuviste que ser humilde.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en un behavioral FDE, útil para una historia de error / humildad.
-2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Estructura STAR en español, para no perder el Resultado.
-
-## El pedido
+## Qué tenés que hacer
 
 Contá una historia en STAR, 2–3 min, en español y después en inglés. El Resultado no puede ser «y por eso nunca me equivoco». Sin métricas en disputa.
 
-## Requisitos
+**Tiempo:** 2–3 min hablados + 10 min para escribir el STAR antes.
+
+## Qué tiene que incluir
 
 Un error o una corrección real; qué hiciste vos (no el equipo en abstracto); qué cambió; opcional, qué harías distinto. Nada de datos personales.
 
-## Restricciones
+**Límites:** 2–3 min. Si la métrica no es firme, usá el resultado cualitativo. No inventes una historia de un cliente con datos internos.
 
-2–3 min. Si la métrica no es firme, usá el resultado cualitativo. No inventes una historia de un cliente con datos internos.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Historias concretas, en primera persona. No invento rúbrica de Palantir.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Buscan un error técnico, uno con un cliente, o da igual?
 - ¿Puedo usar un ejemplo de un equipo interno?
 
-## Qué suele evaluar el entrevistador
-
-En Palantir el behavioral está en todas las rondas técnicas (loop de este repo). Historias concretas, en primera persona. No invento rúbrica de Palantir.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - «What would you do differently now?»
 - «How did the other person take it?»
 
-## Tiempo
+## Para profundizar
 
-2–3 min hablados + 10 min para escribir el STAR antes.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en un behavioral FDE, útil para una historia de error / humildad.
+2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Estructura STAR en español, para no perder el Resultado.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

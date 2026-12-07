@@ -4,47 +4,43 @@
 
 Pregunta citada en el banco para Palantir FDSE New Grad, Glassdoor, 02/2026. Útil aunque no seas new grad: es el contraste de rol + empresa + sector.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 Recruiter o hiring de Palantir (track FDSE). Tres partes: por qué FDSE y no SWE, por qué la empresa, por qué el sector (si te lo preguntan: comercial, gov, etc.).
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». FDE vs. un rol más clásico de arquitectura/soluciones; el contraste FDSE vs. SWE es primo.
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Qué es el rol, para no responder solo «me gusta el cliente».
-
-## El pedido
+## Qué tenés que hacer
 
 Tres bloques de ~45–60 s, en inglés y en español. Honesto: si tu pull es el cliente y el last-mile, decilo; si un sector no te cierra, no lo finjas.
 
-## Requisitos
+**Tiempo:** 3–4 min.
+
+## Qué tiene que incluir
 
 Un contraste FDSE vs. SWE; una razón de empresa específica; un sector (o la honestidad de «todavía lo estoy entendiendo, y esto es lo que sé»).
 
-## Restricciones
+**Límites:** 3–4 min el bloque. No inventes una vocación de gobierno si no la tenés (el banco cita «por qué gobierno» en el track Gov, ~2025).
 
-3–4 min el bloque. No inventes una vocación de gobierno si no la tenés (el banco cita «por qué gobierno» en el track Gov, ~2025).
-
-## Preguntas que deberías hacer
-
-- ¿Es el track Gov o comercial?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Alineación rol + misión + sector. Ver loop de Palantir.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Es el track Gov o comercial?
+
+### Qué te pueden cambiar o repreguntar
 
 - «If we offered you a core SWE seat, would you take it?»
 - «What does the sector you chose look like in practice?»
 
-## Tiempo
+## Para profundizar
 
-3–4 min.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». FDE vs. un rol más clásico de arquitectura/soluciones; el contraste FDSE vs. SWE es primo.
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Qué es el rol, para no responder solo «me gusta el cliente».
 
 <details>
 <summary>Pistas (no es la solución)</summary>

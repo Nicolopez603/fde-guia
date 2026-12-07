@@ -4,12 +4,10 @@
 
 Behavioral STAR, 2–3 min. El criterio no es «ganar la discusión»: es proteger el destino que el cliente (o el equipo) ya nombró, temprano, con una alternativa, y dejarlo por escrito.
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
 > [!IMPORTANT]
 > **Inspirado en el libro, consigna inventada** en el enunciado de práctica. La pregunta es un clásico de behavioral; el modo de ensayarla (temprano, en términos de su destino, con alternativa, anclado a un alcance escrito) sigue a Paden Gayle, *The Forward Deployed Engineer* (O'Reilly, early release, cap. 3). No uses esta consigna para inventar datos internos de un empleador.
 
-## Contexto
+## La situación
 
 Contá un caso **tuyo** si lo tenés, con hechos que puedas respaldar. Si el pedido, el riesgo o lo acordado no están claros, no los completes para que la historia cierre. En ese caso usá una escena **inventada de práctica**, y decí que es inventada: no la atribuyas a un empleador o a un cliente real, y no uses datos internos.
 
@@ -17,43 +15,41 @@ Una escena de práctica (inventada, no es un cliente real): un champion te pide,
 
 Si aparece un resultado, que sea cualitativo, o un número de la escena inventada, claramente marcado.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en un behavioral FDE.
-2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Para no perder el Resultado.
-
-## El pedido
+## Qué tenés que hacer
 
 En inglés, 2–3 min, STAR: «Tell me about a time you pushed back on a stakeholder.» Después, la versión breve en español. El Resultado no puede ser «y por eso me hicieron caso y todos felices» sin decir qué quedó acordado.
 
-## Requisitos
+**Tiempo:** 2–3 min hablados + 10 min para escribir el STAR antes, si es el primer ensayo.
+
+## Qué tiene que incluir
 
 Situación concreta; qué te pedían a vos; qué dijiste y qué ofreciste en su lugar (Action ~60%); qué quedó por escrito o qué cambió. Si usás la escena inventada, nombrala como práctica.
 
-## Restricciones
+**Límites:** 2–3 min hablados. Sin cifras que no puedas respaldar. Sin datos internos de un empleador.
 
-2–3 min hablados. Sin cifras que no puedas respaldar. Sin datos internos de un empleador.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+Si podés decir que no sin pelear el ego, si el no llega temprano, si está atado al objetivo del otro y no solo a tu preferencia, y si el acuerdo no se evaporó en el chat. En una entrevista de FDE esto puede aparecer en una ronda técnica, no solo en un bloque «behavioral». No invento rúbrica de empresa.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Buscan un no a un cliente, a un manager interno, o da igual?
 - ¿Puedo usar un ejemplo de práctica si el caso real todavía tiene huecos?
 
-## Qué suele evaluar el entrevistador
-
-Si podés decir que no sin pelear el ego, si el no llega temprano, si está atado al objetivo del otro y no solo a tu preferencia, y si el acuerdo no se evaporó en el chat. En una entrevista de FDE esto puede aparecer en una ronda técnica, no solo en un bloque «behavioral». No invento rúbrica de empresa.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - «How did they take it?»
 - «What would you do differently now?»
 - «What if they had insisted anyway?»
 
-## Tiempo
+## Para profundizar
 
-2–3 min hablados + 10 min para escribir el STAR antes, si es el primer ensayo.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer Behavioral Mock Interview (ft. Rippling FDE)](https://www.youtube.com/watch?v=-Y6YmuqGLpY&t=1097s)** (EN, ~26 min). Aced (formerly Exponent). Empieza en 18:17 (`t=1097s`), capítulo «Interview debrief and advice». Qué se evalúa en un behavioral FDE.
+2. **[¿Cómo superar una entrevista de trabajo con el MÉTODO STAR?](https://www.youtube.com/watch?v=f2GQPmPVEK0&t=61s)** (ES, ~8 min). Michelle Engelmann. Empieza en 01:01 (`t=61s`), capítulo «S: situación». Para no perder el Resultado.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

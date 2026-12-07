@@ -4,47 +4,43 @@
 
 Pregunta citada en el banco para Palantir FDE Londres, Glassdoor, 08/2026. Acá es la versión corta de un screen, no el deep-dive de hiring.
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 Un ingeniero o un recruiter, a veces 15 min, en un relato de Londres: experiencia, pros y contras, y preguntas que te pueden agarrar desprevenido.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». Why FDE y no otro rol de cliente/producto.
-2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Definición del rol para anclar la respuesta.
-
-## El pedido
+## Qué tenés que hacer
 
 Respondé en 60–90 s, en inglés y en español: por qué FDE (o FDSE), con un ejemplo de tu trabajo cara al cliente + técnico. Una razón específica si el proceso es Palantir.
 
-## Requisitos
+**Tiempo:** 60–90 s, más 2 min de follow-up.
+
+## Qué tiene que incluir
 
 Contraste con un SWE de producto, si aplica; un ejemplo real; nada de eslóganes vacíos («me gustan los problemas difíciles» solo).
 
-## Restricciones
+**Límites:** 60–90 s en el screen corto; hasta 2 min si te dejan. Sin métricas en disputa.
 
-60–90 s en el screen corto; hasta 2 min si te dejan. Sin métricas en disputa.
-
-## Preguntas que deberías hacer
-
-- ¿También va a salir «why Palantir» en el mismo bloque? (sí, en varios relatos; tené los dos.)
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Alineación con el rol. En Palantir hay relatos de rechazo por misión. No invento rúbrica.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿También va a salir «why Palantir» en el mismo bloque? (sí, en varios relatos; tené los dos.)
+
+### Qué te pueden cambiar o repreguntar
 
 - «Why not a solutions engineer or a consultant?»
 - Pros y contras de un trabajo anterior, en la misma llamada.
 
-## Tiempo
+## Para profundizar
 
-60–90 s, más 2 min de follow-up.
+Videos que ayudan con esta consigna:
+
+1. **[Forward Deployed Engineer | Role & Interview Overview](https://www.youtube.com/watch?v=qZgErBZk0GY&t=214s)** (EN, ~22 min). Aced (formerly Exponent). Empieza en 03:34 (`t=214s`), capítulo «FDE vs. Solutions Architect». Why FDE y no otro rol de cliente/producto.
+2. **[What is a Forward Deployed Engineer? (with Founding Rippling FDE)](https://www.youtube.com/watch?v=Ck-LeYlAVbY&t=226s)** (EN, ~38 min). Aced (formerly Exponent). Empieza en 03:46 (`t=226s`), capítulo «Defining the FDE role». Definición del rol para anclar la respuesta.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

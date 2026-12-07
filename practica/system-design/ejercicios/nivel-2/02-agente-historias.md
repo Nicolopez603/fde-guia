@@ -4,17 +4,13 @@
 
 Práctica de system design (45–60 min) a partir de un relato de Google FDE: «¿Cómo diseñarías un agente de escritura creativa de historias?»
 
-**Nivel 2 — Intermedio** · [Ruta de la ronda](../../README.md#nivel-2)
-
-## Contexto del cliente
+## La situación
 
 *Inventado para practicar.*
 
 Un estudio chico de contenido (no es un producto de Google) quiere un agente que, a partir de un brief de un editor, arme un borrador de historia corta (personajes, arco, escenas) y lo itere con comentarios. El editor no es ingeniero. Les importa no plagiar, no alucinar hechos si la historia es «sobre un hecho real» y poder volver a una versión anterior.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -25,17 +21,13 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo tiene sentido un agente frente a un workflow más simple. El caso del video no es un escritor de historias.
-2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Por qué Anthropic recomienda arrancar con arquitecturas simples.
-3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements». Cómo bajar un pedido vago a requisitos funcionales, útil en un agente creativo.
-
-## El pedido
+## Qué tenés que hacer
 
 Diseñá el agente y el sistema alrededor. Partí de la pregunta de la fuente y aclará alcance: ¿un one-shot que escribe un cuento, o un flujo con tools (búsqueda, memoria del canon, control de consistencia) y un humano que aprueba?
 
-## Requisitos
+**Tiempo:** 45–60 min. Los primeros 8–10 min, solo para preguntar.
+
+## Qué tiene que incluir
 
 *Inventados para el ejercicio, salvo el pedido de «diseñar un agente de escritura creativa de historias».*
 
@@ -43,7 +35,7 @@ Funcionales: tomar un brief (género, tono, largo, restricciones); proponer un o
 
 No funcionales: consistencia entre escenas; poder explicar por qué un personaje hizo X (citar el brief o la biblia); latencia aceptable para un borrador de ~1.500 palabras; costo acotado por historia; no entrenar sobre textos que el cliente no puede usar.
 
-## Restricciones
+**Límites:**
 
 *Inventadas.*
 
@@ -52,7 +44,13 @@ No funcionales: consistencia entre escenas; poder explicar por qué un personaje
 - Compliance: si el brief pide «basado en una persona real», no inventar datos biográficos; filtro de contenido.
 - Presupuesto: un editor, no 10.000 usuarios concurrentes el día uno. El diseño a escala se puede discutir después, si preguntan.
 
-## Preguntas que deberías hacer
+## Qué suelen evaluar
+
+En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h): no solo el prompt, también orquestación, estado, fallas y el rol del humano. No hay rúbrica oficial en el repo. Sirve la [plantilla de la ronda](../../README.md): aclarar, MVP, componentes, riesgos, evals, rollout.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿Es un copiloto del editor o un generador que publica solo?
 - ¿Hay canon previo (saga, personajes fijos) o cada historia arranca de cero?
@@ -60,11 +58,7 @@ No funcionales: consistencia entre escenas; poder explicar por qué un personaje
 - ¿Hay tools (búsqueda, imágenes, TTS) o solo texto?
 - ¿Qué está prohibido (plagio, temas, datos de personas reales)?
 
-## Qué suele evaluar el entrevistador
-
-En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h): no solo el prompt, también orquestación, estado, fallas y el rol del humano. No hay rúbrica oficial en el repo. Sirve la [plantilla de la ronda](../../README.md): aclarar, MVP, componentes, riesgos, evals, rollout.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 *Inventados para practicar, no reportados en esa fuente.*
 
@@ -72,9 +66,13 @@ En el loop de Google FDE de este repo esta ronda es de sistemas agénticos (~1 h
 - El editor quiere «que sea tan bueno como un autor humano, 100%». ¿Qué le decís y qué métrica ofrecés?
 - Hay que escalar a 50 editores y a historias de novela. ¿Qué se rompe (contexto, costo, consistencia)?
 
-## Tiempo
+## Para profundizar
 
-45–60 min. Los primeros 8–10 min, solo para preguntar.
+Videos que ayudan con esta consigna:
+
+1. **[How We Build Effective Agents: Barry Zhang, Anthropic](https://www.youtube.com/watch?v=D7_ipDqhtwk&t=151s)** (EN, ~15 min). AI Engineer. Empieza en 02:31 (`t=151s`), capítulo «When to build an agent». Cuándo tiene sentido un agente frente a un workflow más simple. El caso del video no es un escritor de historias.
+2. **[Building more effective AI agents](https://www.youtube.com/watch?v=uhJJgc-0iTQ&t=510s)** (EN, ~19 min). Anthropic. Empieza en 08:30 (`t=510s`), capítulo «The value of simple agent architectures». Por qué Anthropic recomienda arrancar con arquitecturas simples.
+3. **[How to Answer Any System Design Interview (The Delivery Framework)](https://www.youtube.com/watch?v=FkLAEAcQXcc&t=90s)** (EN, ~14 min). Hello Interview. Empieza en 01:30 (`t=90s`), capítulo «Functional requirements». Cómo bajar un pedido vago a requisitos funcionales, útil en un agente creativo.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

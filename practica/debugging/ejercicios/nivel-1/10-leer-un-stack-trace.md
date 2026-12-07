@@ -4,15 +4,11 @@
 
 15–20 min: te dan un traceback (Python o el lenguaje que uses) y tenés que decir *dónde* y *por qué*, antes de pegar el parche. Inventado.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Un script de 20–40 líneas rompe al procesar una lista vacía o un None. Tenés el stack trace y el archivo.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart TB
@@ -24,38 +20,38 @@ flowchart TB
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Cómo leer un flujo que ya existe antes de tocar código.
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Error handling en un mock en vivo.
-
-## El pedido
+## Qué tenés que hacer
 
 Señalá el frame que importa, la causa raíz, y el fix mínimo. Un test o un repro de una línea.
 
-## Requisitos
+**Tiempo:** 15–20 min.
+
+## Qué tiene que incluir
 
 No te quedes en el último frame si el error nació arriba. Una frase de causa.
 
-## Restricciones
+**Límites:** 15–20 min. Sin un monorepo.
 
-15–20 min. Sin un monorepo.
-
-## Preguntas que deberías hacer
-
-- ¿Es un dato vacío esperado o un bug de un caller?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 Si leés el stack con método, no si adivinás.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Es un dato vacío esperado o un bug de un caller?
+
+### Qué te pueden cambiar o repreguntar
 
 Si terminás antes, agregá un caso borde o un follow-up chico. No hace falta un giro de entrevista real.
 
-## Tiempo
+## Para profundizar
 
-15–20 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Cómo leer un flujo que ya existe antes de tocar código.
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Error handling en un mock en vivo.
 
 <details>
 <summary>Pistas (no es la solución)</summary>

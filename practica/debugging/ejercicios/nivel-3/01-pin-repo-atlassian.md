@@ -4,15 +4,11 @@
 
 Práctica de debugging / extensión en un repo ajeno, a partir de un relato de Atlassian FDE (11/2026).
 
-**Nivel 3 — Avanzado** · [Ruta de la ronda](../../README.md#nivel-3)
-
-## Contexto del cliente
+## La situación
 
 *Inventado.* Te pasan un repo chico (podés armar uno de práctica) con un flujo de «cambiar PIN» de 4 dígitos. Algunos tests ya existen y fallan, o faltan. Podés usar IA si en tu simulacro lo habilitás, como en el relato.
 
-## Para entender la consigna
-
-### Escenario, como lo ve el cliente
+### Cómo lo ve el cliente
 
 ```mermaid
 flowchart LR
@@ -23,44 +19,44 @@ flowchart LR
 
 ```
 
-### Videos
-
-1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Extender un flujo existente y no reescribir el repo.
-2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Tests y bordes cuando agregás una regla (acá, los últimos 3 PIN).
-
-## El pedido
+## Qué tenés que hacer
 
 Hacé pasar el cambio de PIN, implementá que no se puedan reusar los últimos 3, y agregá tests unitarios desde cero para eso. No rompas el resto. Explicá la causa de lo que estaba roto.
 
-## Requisitos
+**Tiempo:** 45–60 min.
+
+## Qué tiene que incluir
 
 Funcionales: el PIN nuevo es válido (4 dígitos, o la regla que fijes); distinto de los últimos 3; se persiste. Tests que fallen sin el fix y pasen con él.
 
 No funcionales: cambio mínimo; no refactors de más si hay timer.
 
-## Restricciones
+**Límites:** *Inventadas, más «repo existente + IA» de la fuente.* Tiempo de ronda tipo live: 45–60 min. No subas secretos. El historial de PINs puede estar incompleto: aclará el comportamiento.
 
-*Inventadas, más «repo existente + IA» de la fuente.* Tiempo de ronda tipo live: 45–60 min. No subas secretos. El historial de PINs puede estar incompleto: aclará el comportamiento.
+## Qué suelen evaluar
 
-## Preguntas que deberías hacer
+En el relato es extensión + tests en código ajeno, con IA. La [plantilla de debugging](../../README.md): reproducir, aislar, arreglar, testear, explicar.
+
+## Para practicar más
+
+### Preguntas que conviene hacer
 
 - ¿El PIN es numérico de 4? ¿Hay hashing?
 - ¿«Últimos 3» es por usuario?
 - ¿Puedo usar IA? ¿Me van a preguntar igual por el fix?
 - ¿Hay tests que no debo tocar?
 
-## Qué suele evaluar el entrevistador
-
-En el relato es extensión + tests en código ajeno, con IA. La [plantilla de debugging](../../README.md): reproducir, aislar, arreglar, testear, explicar.
-
-## Giros y repreguntas
+### Qué te pueden cambiar o repreguntar
 
 - Un test de un caso borde (PIN igual al anteúltimo) sigue rojo.
 - *Inventado:* el historial tiene PINs repetidos o nulos.
 
-## Tiempo
+## Para profundizar
 
-45–60 min.
+Videos que ayudan con esta consigna:
+
+1. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=264s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 04:24 (`t=264s`), capítulo «Analyzing current flow». Extender un flujo existente y no reescribir el repo.
+2. **[AI Coding Mock Interview (with Senior FAANG Engineer)](https://www.youtube.com/watch?v=ZE_YEn-okfk&t=1261s)** (EN, ~36 min). Aced (formerly Exponent). Empieza en 21:01 (`t=1261s`), capítulo «Error handling». Tests y bordes cuando agregás una regla (acá, los últimos 3 PIN).
 
 <details>
 <summary>Pistas (no es la solución)</summary>

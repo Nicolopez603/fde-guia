@@ -4,47 +4,43 @@
 
 Pregunta clásica documentada por , y la primera de casi cualquier screen.
 
-**Nivel 1 — Básico** · [Ruta de la ronda](../../README.md#nivel-1)
-
-## Contexto del cliente
+## La situación
 
 Es la pregunta con la que arranca casi toda primera llamada de 10–20 min. No es lo mismo que la presentación de por qué FDE: acá contás tu recorrido profesional, con un poco más de contexto, pero solo lo que importa para este puesto.
 
-## Para entender la consigna
-
-### Videos
-
-1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». La misma pregunta, con tips de Aced (formerly Exponent).
-2. **[Tell Me About Yourself - Structure a Strong Answer](https://www.youtube.com/watch?v=es7XtrloDIQ&t=64s)** (EN, ~9 min). Jeff Su. Empieza en 01:04 (`t=64s`), capítulo «Present, Past, Future answer structure». Estructura Present-Past-Future, un clásico para no divagar.
-
-## El pedido
+## Qué tenés que hacer
 
 2–3 min, español e inglés. Presente, pasado relevante, por qué estás acá. Grabate.
 
-## Requisitos
+**Tiempo:** 2–3 min.
+
+## Qué tiene que incluir
 
 Cronología breve y selectiva; un resultado para un cliente o un equipo (sin métricas en disputa); un puente al rol. No empieces por el DNI ni por la primaria.
 
-## Restricciones
+**Límites:** ≤ 3 min. Sin datos personales.
 
-≤ 3 min. Sin datos personales.
-
-## Preguntas que deberías hacer
-
-- ¿Lo digo más técnico o más de cliente, según la empresa?
-
-## Qué suele evaluar el entrevistador
+## Qué suelen evaluar
 
 : claridad y relevancia. El recruiter predice si vas a pasar lo técnico; no es el filtro de código.
 
-## Giros y repreguntas
+## Para practicar más
+
+### Preguntas que conviene hacer
+
+- ¿Lo digo más técnico o más de cliente, según la empresa?
+
+### Qué te pueden cambiar o repreguntar
 
 - «OK, but why *this* company?» (pasá al why).
 - «What’s the most FDE-like thing you’ve done?» (¿qué es lo más parecido al trabajo de un FDE que hiciste?)
 
-## Tiempo
+## Para profundizar
 
-2–3 min.
+Videos que ayudan con esta consigna:
+
+1. **[How to Answer "Tell Me About Yourself" in a Job Interview (Answering Tips and Tricks)](https://www.youtube.com/watch?v=Hz_NlUwLMxQ&t=35s)** (EN, ~5 min). Aced (formerly Exponent). Empieza en 00:35 (`t=35s`), capítulo «Tell a story». La misma pregunta, con tips de Aced (formerly Exponent).
+2. **[Tell Me About Yourself - Structure a Strong Answer](https://www.youtube.com/watch?v=es7XtrloDIQ&t=64s)** (EN, ~9 min). Jeff Su. Empieza en 01:04 (`t=64s`), capítulo «Present, Past, Future answer structure». Estructura Present-Past-Future, un clásico para no divagar.
 
 <details>
 <summary>Pistas (no es la solución)</summary>
