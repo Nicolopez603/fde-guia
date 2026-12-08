@@ -10,7 +10,8 @@ const TRANSLATED = new Set([
   '/entrevistas/',
   '/entrevistas/por-empresa',
   '/entrevistas/por-que-rechazan',
-  '/entrevistas/preguntas-reales'
+  '/entrevistas/preguntas-reales',
+  '/agente/'
 ])
 
 export function normalizePath(path: string): string {

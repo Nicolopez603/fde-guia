@@ -16,6 +16,7 @@ This site explains **what the role is, what its interviews look like and how to 
 | Understand the jargon you’ll hear (loop, onsite, discovery…) | [Glossary](rol/glosario.md) |
 | Practice for an interview (in Spanish) | [Práctica](../practica/README.md) |
 | Read more: videos, a book, free resources, a portfolio project (in Spanish) | [Recursos](../material/README.md) |
+| Ask ChatGPT, Claude, Gemini or another assistant about the guide | [Talk to an agent](agente/README.md) |
 
 ## The four FDE profiles, in one line each
 
@@ -29,6 +30,10 @@ This is not an official classification. Each profile, with what the interview re
 ## How to practice
 
 FDE interviews combine nine kinds of rounds: from the first call with a recruiter to an ambiguous customer case or a take-home assignment. Each round has exercises in four levels (from basic to real interview) and most have a worked example. The full map is in [Práctica](../practica/README.md), in Spanish for now.
+
+## Ask an agent
+
+Would you rather ask than read? You can talk about this guide with the AI assistant you already use (ChatGPT, Claude, Gemini, Copilot, Cursor, Codex or another): ask it "what is an FDE?" or "how does Palantir interview?", it answers with what the guide says, tells you which page it comes from, and you follow up. It can also play the interviewer so you can practice. How to do it, in a chat or with an agent on your computer, in [Talk to an agent](agente/README.md).
 
 ---
 

@@ -16,6 +16,7 @@ Este sitio explica **qué es el rol, cómo son sus entrevistas y cómo practicar
 | Entender las palabras en inglés que vas a escuchar (loop, onsite, discovery…) | [Glosario](rol/glosario.md) |
 | Practicar para una entrevista | [Práctica](practica/README.md) |
 | Leer más: videos, un libro, recursos gratis, un proyecto de portfolio | [Recursos](material/README.md) |
+| Hacerle preguntas sobre la guía a ChatGPT, Claude, Gemini u otro asistente | [Conversar con un agente](agente/README.md) |
 
 ## Los cuatro perfiles de FDE, en una línea
 
@@ -30,8 +31,12 @@ No es una clasificación oficial. Cada uno, con lo que muestran los relatos de e
 
 Las entrevistas de FDE combinan nueve tipos de ronda: desde el primer llamado con un recruiter hasta un caso de cliente ambiguo o un take-home. Cada ronda tiene ejercicios en cuatro niveles (de básico a entrevista real) y, en la mayoría, un ejemplo resuelto. El mapa completo está en [Práctica](practica/README.md).
 
+## Preguntale a un agente
+
+¿Preferís preguntar en vez de leer? Podés conversar sobre esta guía con el asistente de IA que ya uses (ChatGPT, Claude, Gemini, Copilot, Cursor, Codex u otro): le preguntás «¿qué es un FDE?» o «¿cómo entrevista Palantir?», te contesta con lo que dice la guía, te dice de qué página lo saca y vos repreguntás. También puede hacerte de entrevistador para practicar. Cómo hacerlo, en el chat o con un agente en tu computadora, en [Conversar con un agente](agente/README.md).
+
 <details>
-<summary>Descargarlo, usarlo con Cursor o Claude Code, o colaborar</summary>
+<summary>Descargarlo, instalar las skills o colaborar</summary>
 
 ```bash
 # La más corta (hace falta Node)
@@ -51,7 +56,7 @@ curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills cursor
 curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills claude
 ```
 
-Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-guia.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
+Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. Cualquier otro agente (Codex, Copilot, Gemini CLI…) las puede usar igual, porque `AGENTS.md` le indica que lea esos archivos; más detalle en [Conversar con un agente](agente/README.md). En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-guia.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
 
 Todo es Markdown, con diagramas en Mermaid. Si lo leés en GitHub, funciona tal cual. También hay un sitio de documentación (VitePress, carpeta `site/`) que genera la navegación y la búsqueda a partir de las mismas carpetas:
 
