@@ -38,15 +38,35 @@ Las entrevistas de FDE combinan nueve tipos de ronda: desde el primer llamado co
 <details>
 <summary>Descargarlo, instalar las skills o colaborar</summary>
 
+Podés [descargar las páginas principales en un archivo de texto](https://fde-guia.vercel.app/llms-full.txt) sin instalar nada ni tener cuenta de GitHub. Para guardarlo desde una terminal:
+
 ```bash
-# La más corta (hace falta Node)
-npx degit Nicolopez603/fde-publico fde
+curl -fL https://fde-guia.vercel.app/llms-full.txt -o fde-guia.txt
+```
 
-# Con git
-git clone https://github.com/Nicolopez603/fde-publico.git fde
+**Repositorio completo, ejercicios y skills.** Necesitás una cuenta de GitHub con acceso al [repositorio privado](https://github.com/Nicolopez603/fde-guia). Si tenés Git configurado con esa cuenta, elegí una de estas opciones:
 
-# Sin git ni Node: el script baja el archivo del repo
+```bash
+# Clonar el repositorio
+git clone https://github.com/Nicolopez603/fde-guia.git fde
+
+# Instalar una copia en macOS o Linux con tus credenciales de Git
 curl -fsSL https://fde-guia.vercel.app/install.sh | bash
+```
+
+**Sin Git ni Node.** Con tu cuenta autorizada abierta en GitHub, [descargá el archivo de la rama principal](https://github.com/Nicolopez603/fde-guia/archive/refs/heads/main.tar.gz). En macOS o Linux, desde la carpeta de la descarga:
+
+```bash
+curl -fsSLO https://fde-guia.vercel.app/install.sh
+FDE_TARBALL=./fde-guia-main.tar.gz bash install.sh
+```
+
+En Windows, descargá el mismo archivo y corré en PowerShell:
+
+```powershell
+Invoke-WebRequest https://fde-guia.vercel.app/install.ps1 -OutFile install.ps1
+$env:FDE_TARBALL = ".\fde-guia-main.tar.gz"
+.\install.ps1
 ```
 
 El script deja el material en `./fde`. Podés pasar otro directorio. Si esa carpeta ya existe, agregá `--force` para reemplazarla (solo si parece una instalación previa de este repo). Si usás Cursor o Claude Code, también podés copiar las skills de la carpeta `skills/`:

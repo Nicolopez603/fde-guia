@@ -24,13 +24,13 @@ El nombre `llms-full.txt` sigue una convención de la web: `llms.txt` es un índ
 
 Sirve para agentes que leen archivos de tu computadora: Codex, Cursor, GitHub Copilot, Claude Code, Gemini CLI y otros. Tiene una ventaja sobre la opción 1: el agente puede leer **todo** el repositorio, incluidos todos los ejercicios de práctica con sus rúbricas.
 
-1. **Bajá la guía.** Toda la guía es un [repositorio público en GitHub](https://github.com/Nicolopez603/fde-publico) (una carpeta con todos los archivos, con su historial de cambios). Elegí una forma:
+1. **Bajá la guía.** Para descargar todos los ejercicios y las skills, necesitás una cuenta de GitHub con acceso al [repositorio privado fde-guia](https://github.com/Nicolopez603/fde-guia). Si solo querés hacer preguntas, podés abrir [el archivo público de la guía](https://fde-guia.vercel.app/llms-full.txt) con tu agente. Con Git configurado para esa cuenta, elegí una forma de instalar el repositorio completo:
 
    ```bash
    # Con git
-   git clone https://github.com/Nicolopez603/fde-publico.git fde
+   git clone https://github.com/Nicolopez603/fde-guia.git fde
 
-   # Sin git, en Mac o Linux
+   # Con el instalador, en macOS o Linux
    curl -fsSL https://fde-guia.vercel.app/install.sh | bash
    ```
 
@@ -41,7 +41,7 @@ Sirve para agentes que leen archivos de tu computadora: Codex, Cursor, GitHub Co
    .\install.ps1
    ```
 
-   Las tres dejan la guía en una carpeta llamada `fde`.
+   Las tres dejan la guía en una carpeta llamada `fde`. Sin Git ni Node, podés bajar [el archivo del repositorio](https://github.com/Nicolopez603/fde-guia/archive/refs/heads/main.tar.gz) con tu sesión iniciada y extraerlo en una carpeta llamada `fde`.
 
 2. **Abrí la carpeta `fde` en tu agente.** En un editor como Cursor o VS Code con Copilot, abrí la carpeta. En un agente de terminal, entrá a la carpeta y arrancalo ahí (por ejemplo, `cd fde` y después `codex`, `claude` o `gemini`).
 

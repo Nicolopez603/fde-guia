@@ -7,8 +7,8 @@
 #   FDE_SOURCE=./carpeta bash install.sh [dir] --skills cursor
 set -euo pipefail
 
-REPO_SLUG="Nicolopez603/fde-publico"
-TARBALL_URL="https://github.com/${REPO_SLUG}/archive/refs/heads/main.tar.gz"
+REPO_SLUG="Nicolopez603/fde-guia"
+REPO_URL="https://github.com/${REPO_SLUG}.git"
 DEFAULT_DIR="fde"
 
 usage() {
@@ -23,7 +23,7 @@ Uso:
   --skills cursor   Copia las skills a ./.cursor/skills
   --skills claude   Copia las skills a ~/.claude/skills
 
-Sin git: el script baja el .tar.gz del repo. Para probar en local:
+La descarga completa usa Git con acceso al repositorio privado. Sin Git, usá una copia o un archivo local:
   FDE_TARBALL=archivo.tar.gz bash install.sh
   FDE_SOURCE=./carpeta bash install.sh --skills cursor
 
@@ -131,7 +131,7 @@ if [ -e "$TARGET" ]; then
       echo "$TARGET ya existe y no parece una instalación previa de este material. No lo piso aunque pases --force. Borrálo a mano si estás seguro." >&2
       exit 1
     fi
-    rm -rf -- "$TARGET"
+    # Se reemplaza después de obtener la fuente.
   elif looks_like_repo "$TARGET" && [ -n "$SKILLS" ]; then
     echo "$TARGET ya está instalado. Solo copio las skills."
     download_needed=0
@@ -171,37 +171,28 @@ if [ "$download_needed" -eq 1 ]; then
   else
     tarball="${FDE_TARBALL:-}"
     if [ -z "$tarball" ]; then
-      tarball="$tmp/repo.tar.gz"
-      echo "Bajando $TARBALL_URL"
-      if command -v curl >/dev/null 2>&1; then
-        if ! curl -fsSL "$TARBALL_URL" -o "$tarball"; then
-          echo "No pude bajar el repo. Si todavía es privado, el comando funciona recién cuando lo hagan público. Para probar en local: FDE_TARBALL=archivo.tar.gz bash install.sh" >&2
-          exit 1
-        fi
-      elif command -v wget >/dev/null 2>&1; then
-        if ! wget -q -O "$tarball" "$TARBALL_URL"; then
-          echo "No pude bajar el repo. Si todavía es privado, el comando funciona recién cuando lo hagan público." >&2
-          exit 1
-        fi
-      else
-        echo "Hace falta curl o wget para bajar el material." >&2
+      src_root="$tmp/repo"
+      if ! git clone --depth 1 --branch main -- "$REPO_URL" "$src_root"; then
+        echo "Para instalar el repo completo necesitás Git con acceso a $REPO_SLUG. La guía en texto está en https://fde-guia.vercel.app/llms-full.txt" >&2
         exit 1
       fi
     else
-      if [ ! -f "$tarball" ]; then
-        echo "No encuentro el tarball: $tarball" >&2
+      [ -f "$tarball" ] || { echo "No encuentro el archivo: $tarball" >&2; exit 1; }
+      mkdir -p "$tmp/extract"
+      tar -xzf "$tarball" -C "$tmp/extract"
+      src_root=$(find_repo_root "$tmp/extract") || {
+        echo "El archivo no contiene una copia de la guía." >&2
         exit 1
-      fi
+      }
     fi
-    # Extraer en un temp y exigir un único directorio raíz (o el propio árbol).
-    mkdir -p "$tmp/extract"
-    tar -xzf "$tarball" -C "$tmp/extract"
-    src_root=$(find_repo_root "$tmp/extract") || {
-      echo "El archivo bajado no parece este repo (falta README.md o practica/)." >&2
-      exit 1
-    }
   fi
 
+  if [ -d "$TARGET" ] && [ "$FORCE" -eq 1 ]; then
+    case "$src_root/" in
+      "$(cd "$TARGET" && pwd)/"*) echo "La fuente está dentro del destino." >&2; exit 1 ;;
+    esac
+    rm -rf -- "$TARGET"
+  fi
   mkdir -p -- "$TARGET"
   # Copia sin node_modules ni builds.
   if command -v rsync >/dev/null 2>&1; then

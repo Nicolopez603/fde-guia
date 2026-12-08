@@ -5,7 +5,7 @@ description: Evaluá una respuesta de práctica para entrevistas de Forward Depl
 
 # Evaluar una respuesta con la rúbrica
 
-Esta skill asume que el material de práctica está a mano (el repo `fde-publico`, en general en `./fde` o en el workspace actual).
+Esta skill asume que el material de práctica está a mano (el repo `fde-guia`, en general en `./fde` o en el workspace actual).
 
 ## Antes de opinar
 

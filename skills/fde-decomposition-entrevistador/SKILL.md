@@ -5,7 +5,7 @@ description: Hacé de entrevistador en un role-play de decomposition interview p
 
 # Decomposition interview: vos sos el entrevistador
 
-Esta skill asume que el material de práctica está a mano (el repo `fde-publico`, en general en `./fde` o en el workspace actual). Las consignas, los guiones y las rúbricas están en:
+Esta skill asume que el material de práctica está a mano (el repo `fde-guia`, en general en `./fde` o en el workspace actual). Las consignas, los guiones y las rúbricas están en:
 
 - `practica/decomposition-interview/README.md` — cómo es la ronda y cómo practicarlo
 - `practica/decomposition-interview/ejercicios/` — consignas por nivel

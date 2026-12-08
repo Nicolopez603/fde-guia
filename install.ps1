@@ -15,8 +15,8 @@ param(
 Set-StrictMode -Version Latest
 $ErrorActionPreference = "Stop"
 
-$RepoSlug = "Nicolopez603/fde-publico"
-$TarballUrl = "https://github.com/$RepoSlug/archive/refs/heads/main.tar.gz"
+$RepoSlug = "Nicolopez603/fde-guia"
+$RepoUrl = "https://github.com/$RepoSlug.git"
 
 if ($Help) {
     @"
@@ -30,7 +30,7 @@ Uso:
   -Skills cursor    Copia las skills a .\.cursor\skills
   -Skills claude    Copia las skills a ~\.claude\skills
 
-Sin git: el script baja el .tar.gz del repo. Para probar en local:
+La descarga completa usa Git con acceso al repositorio privado. Sin Git, usá una copia o un archivo local:
   `$env:FDE_TARBALL = "archivo.tar.gz"; .\install.ps1
   `$env:FDE_SOURCE = ".\carpeta"; .\install.ps1 -Skills cursor
 "@ | Write-Host
@@ -78,7 +78,7 @@ if (Test-Path -LiteralPath $Target) {
             Write-Error "$Target ya existe y no parece una instalación previa de este material. No lo piso aunque pases -Force. Borrálo a mano si estás seguro."
             exit 1
         }
-        Remove-Item -LiteralPath $Target -Recurse -Force
+        # Se reemplaza después de obtener la fuente.
     } elseif ((Test-LooksLikeRepo $Target) -and $Skills) {
         Write-Host "$Target ya está instalado. Solo copio las skills."
         $downloadNeeded = $false
@@ -101,27 +101,34 @@ if ($downloadNeeded) {
             $srcRoot = (Resolve-Path -LiteralPath $srcRoot).Path
         } else {
             $tarball = $env:FDE_TARBALL
-            if (-not $tarball) {
-                $tarball = Join-Path $tmp "repo.tar.gz"
-                Write-Host "Bajando $TarballUrl"
-                try {
-                    Invoke-WebRequest -Uri $TarballUrl -OutFile $tarball -UseBasicParsing
-                } catch {
-                    Write-Error "No pude bajar el repo. Si todavía es privado, el comando funciona recién cuando lo hagan público. Para probar en local: `$env:FDE_TARBALL = 'archivo.tar.gz'; .\install.ps1"
-                    exit 1
+            if ($tarball) {
+                if (-not (Test-Path -LiteralPath $tarball -PathType Leaf)) {
+                    throw "No encuentro el archivo: $tarball"
                 }
-            } elseif (-not (Test-Path -LiteralPath $tarball -PathType Leaf)) {
-                Write-Error "No encuentro el tarball: $tarball"
-                exit 1
+                $extract = Join-Path $tmp "extract"
+                New-Item -ItemType Directory -Path $extract | Out-Null
+                tar -xzf $tarball -C $extract
+                if ($LASTEXITCODE -ne 0) { throw "No se pudo extraer $tarball" }
+                $srcRoot = Find-RepoRoot $extract
+                if (-not $srcRoot) { throw "El archivo no contiene una copia de la guía." }
+            } else {
+                $srcRoot = Join-Path $tmp "repo"
+                if (Get-Command git -ErrorAction SilentlyContinue) {
+                    git clone --depth 1 --branch main -- $RepoUrl $srcRoot
+                    if ($LASTEXITCODE -ne 0) { throw "Git necesita acceso a $RepoSlug. Guía en texto: https://fde-guia.vercel.app/llms-full.txt" }
+                } else {
+                    throw "Instalá Git o indicá FDE_SOURCE o FDE_TARBALL. Guía en texto: https://fde-guia.vercel.app/llms-full.txt"
+                }
             }
-            $extract = Join-Path $tmp "extract"
-            New-Item -ItemType Directory -Path $extract | Out-Null
-            tar -xzf $tarball -C $extract
-            $srcRoot = Find-RepoRoot $extract
-            if (-not $srcRoot) {
-                Write-Error "El archivo bajado no parece este repo (falta README.md o practica/)."
-                exit 1
+        }
+        if ($Force -and (Test-Path -LiteralPath $Target)) {
+            $separator = [IO.Path]::DirectorySeparatorChar
+            $targetPrefix = (Resolve-Path -LiteralPath $Target).Path.TrimEnd($separator) + $separator
+            $sourcePrefix = (Resolve-Path -LiteralPath $srcRoot).Path.TrimEnd($separator) + $separator
+            if ($sourcePrefix.StartsWith($targetPrefix, [StringComparison]::OrdinalIgnoreCase)) {
+                throw "La fuente está dentro del destino."
             }
+            Remove-Item -LiteralPath $Target -Recurse -Force
         }
         New-Item -ItemType Directory -Path $Target | Out-Null
         $destAbs = (Resolve-Path -LiteralPath $Target).Path
