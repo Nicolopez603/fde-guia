@@ -1,4 +1,4 @@
-import { h } from 'vue'
+import { defineAsyncComponent, h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import NotFound from './NotFound.vue'
@@ -18,7 +18,8 @@ export default {
       'home-hero-image': () => h(HeroMark),
       'doc-before': () => h(EnglishNotice)
     }),
-  enhanceApp({ router }) {
+  enhanceApp({ app, router }) {
+    app.component('Mermaid', defineAsyncComponent(() => import('./GuideDiagram.vue')))
     if (typeof window === 'undefined') return
     // Vercel Web Analytics (plan gratis): cuenta visitas por página sin cookies ni datos personales.
     // Carga un script del mismo sitio (/_vercel/insights/script.js) y no hace nada en desarrollo.

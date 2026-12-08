@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { defineConfig, type DefaultTheme } from 'vitepress'
-import { withMermaid } from 'vitepress-plugin-mermaid'
+import { MermaidMarkdown } from 'vitepress-plugin-mermaid'
 
 const vitepressRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const srcDir = path.resolve(vitepressRoot, '..')
@@ -506,8 +506,7 @@ function socialHead({ page, pageData, content }: { page: string; pageData: { tit
   ] as [string, Record<string, string>][]
 }
 
-export default withMermaid(
-  defineConfig({
+export default defineConfig({
     lang: 'es-AR',
     title: 'FDE',
     description: SITE_DESCRIPTION_ES,
@@ -521,6 +520,12 @@ export default withMermaid(
     lastUpdated: false,
     transformHead: (ctx) => socialHead(ctx),
     transformPageData(pageData) {
+      const page = pageData.relativePath
+      const source = page.replace(/(^|\/)index\.md$/, '$1README.md')
+      if (!page.startsWith('en/') && !fs.existsSync(path.join(srcDir, 'en', source))) {
+        pageData.frontmatter.localeLinks = { en: { text: 'English home', link: '/en/' } }
+      }
+
       // La portada es el README del repo (tiene que seguir leyéndose bien en GitHub),
       // así que el encabezado visual y las tarjetas se agregan acá y no en el Markdown.
       if (pageData.relativePath === 'index.md') {
@@ -534,6 +539,7 @@ export default withMermaid(
       gfmAlerts: true,
       theme: { light: 'github-light', dark: 'github-dark' },
       config(md) {
+        MermaidMarkdown(md, {})
         // VitePress 1.6 no traduce los títulos de los avisos de GitHub (> [!NOTE]): los pasamos al castellano.
         const ALERT_TITLES: Record<string, string> = {
           NOTE: 'Nota', TIP: 'Consejo', INFO: 'Info', IMPORTANT: 'Importante',
@@ -570,9 +576,6 @@ export default withMermaid(
           return htmlBlock ? htmlBlock(tokens, idx, options, env, self) : self.renderToken(tokens, idx, options)
         }
       }
-    },
-    mermaid: {
-      theme: 'neutral'
     },
     head: [
       ['meta', { name: 'robots', content: 'noindex, nofollow' }],
@@ -678,5 +681,4 @@ export default withMermaid(
       sidebarMenuLabel: 'Menú',
       returnToTopLabel: 'Volver arriba'
     }
-  })
-)
+})
