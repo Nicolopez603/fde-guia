@@ -2,6 +2,7 @@ import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
 import NotFound from './NotFound.vue'
+import HeroMark from './HeroMark.vue'
 import './custom.css'
 
 // Idioma: la primera vez que alguien entra a la portada con el navegador en otro idioma que no sea
@@ -27,7 +28,10 @@ function detectLanguage() {
 
 export default {
   extends: DefaultTheme,
-  Layout: () => h(DefaultTheme.Layout, null, { 'not-found': () => h(NotFound) }),
+  Layout: () => h(DefaultTheme.Layout, null, {
+      'not-found': () => h(NotFound),
+      'home-hero-image': () => h(HeroMark)
+    }),
   enhanceApp({ router }) {
     if (typeof window === 'undefined') return
     detectLanguage()
