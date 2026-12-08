@@ -47,17 +47,17 @@ npx degit Nicolopez603/fde-publico fde
 git clone https://github.com/Nicolopez603/fde-publico.git fde
 
 # Sin git ni Node: el script baja el archivo del repo
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash
 ```
 
 El script deja el material en `./fde`. Podés pasar otro directorio. Si esa carpeta ya existe, agregá `--force` para reemplazarla (solo si parece una instalación previa de este repo). Si usás Cursor o Claude Code, también podés copiar las skills de la carpeta `skills/`:
 
 ```bash
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills cursor
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills claude
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills cursor
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills claude
 ```
 
-Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-publico.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
+Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-guia.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
 
 Todo es Markdown, con diagramas en Mermaid. Si lo leés en GitHub, funciona tal cual. También hay un sitio de documentación (VitePress, carpeta `site/`) que genera la navegación y la búsqueda a partir de las mismas carpetas:
 

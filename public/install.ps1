@@ -1,5 +1,5 @@
 # Instala el material de práctica para entrevistas de FDE.
-#   irm https://fde-publico.vercel.app/install.ps1 -OutFile install.ps1
+#   irm https://fde-guia.vercel.app/install.ps1 -OutFile install.ps1
 #   .\install.ps1 [[-Target] dir] [-Force] [-Skills cursor|claude]
 #   $env:FDE_TARBALL = "archivo.tar.gz"; .\install.ps1
 [CmdletBinding()]
