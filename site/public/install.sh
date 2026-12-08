@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # Instala el material de práctica para entrevistas de FDE.
 # Uso:
-#   curl -fsSL https://fde-publico.vercel.app/install.sh | bash
-#   curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- [dir] [--force] [--skills cursor|claude]
+#   curl -fsSL https://fde-guia.vercel.app/install.sh | bash
+#   curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- [dir] [--force] [--skills cursor|claude]
 #   FDE_TARBALL=archivo.tar.gz bash install.sh [dir]
 #   FDE_SOURCE=./carpeta bash install.sh [dir] --skills cursor
 set -euo pipefail

@@ -219,7 +219,7 @@ const HOME_FRONTMATTER = {
     tagline:
       'Un FDE es un ingeniero de software que trabaja pegado al cliente: entiende su problema, construye la solución dentro de sus sistemas y se queda a cargo hasta que funciona. Acá vas a encontrar qué es el rol, cómo son sus entrevistas y cómo practicarlas, gratis.',
     actions: [
-      { theme: 'brand', text: 'Empezar por el rol', link: '/rol/' },
+      { theme: 'brand', text: '¿Qué es?', link: '/rol/' },
       { theme: 'alt', text: 'Ir a practicar', link: '/practica/' }
     ]
   },
@@ -342,6 +342,15 @@ function prepareMarkdown(code: string, filePath: string): string {
     .join('')
 }
 
+// En la portada del sitio, el título, la intro y la tabla «Por dónde empezar» del README ya están
+// en el encabezado y las tarjetas (HOME_FRONTMATTER). Se sacan acá para no repetirlos; en GitHub siguen.
+function trimHomeReadme(code: string): string {
+  let out = code
+  const note = out.indexOf('> [!NOTE]')
+  if (out.startsWith('# ') && note > 0) out = out.slice(note)
+  return out.replace(/^## Por dónde empezar\n[\s\S]*?(?=^## )/m, '')
+}
+
 function directoryLinkPlugin() {
   return {
     name: 'fde-dir-readme-links',
@@ -350,7 +359,8 @@ function directoryLinkPlugin() {
       const file = id.split('?')[0]
       if (!file.endsWith('.md')) return
       if (!file.startsWith(srcDir)) return
-      const next = prepareMarkdown(code, file)
+      const source = file === path.join(srcDir, 'README.md') ? trimHomeReadme(code) : code
+      const next = prepareMarkdown(source, file)
       if (next !== code) return next
     }
   }
@@ -417,7 +427,13 @@ export default withMermaid(
     },
     head: [
       ['meta', { name: 'robots', content: 'noindex, nofollow' }],
-      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }]
+      // Ícono de la pestaña: SVG para los navegadores que lo aceptan, PNG/ICO para Safari y los viejos,
+      // y uno grande para cuando alguien guarda el sitio en la pantalla de inicio del celular.
+      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32.png' }],
+      ['link', { rel: 'shortcut icon', href: '/favicon.ico' }],
+      ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+      ['meta', { name: 'theme-color', content: '#4f46e5' }]
     ],
     vite: {
       plugins: [directoryLinkPlugin()],

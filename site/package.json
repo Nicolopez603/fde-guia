@@ -4,8 +4,9 @@
   "type": "module",
   "scripts": {
     "dev": "vitepress dev .",
-    "build": "vitepress build .",
-    "preview": "vitepress preview ."
+    "build": "node scripts/check-mermaid.mjs && vitepress build .",
+    "preview": "vitepress preview .",
+    "check:diagramas": "node scripts/check-mermaid.mjs"
   },
   "devDependencies": {
     "mermaid": "^11.12.0",

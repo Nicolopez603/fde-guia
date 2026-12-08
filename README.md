@@ -30,12 +30,6 @@ No es una clasificación oficial. Cada uno, con lo que muestran los relatos de e
 
 Las entrevistas de FDE combinan nueve tipos de ronda: desde el primer llamado con un recruiter hasta un caso de cliente ambiguo o un take-home. Cada ronda tiene ejercicios en cuatro niveles (de básico a entrevista real) y, en la mayoría, un ejemplo resuelto. El mapa completo está en [Práctica](practica/README.md).
 
-Si tenés poco tiempo, empezá por estas tres cosas:
-
-1. **Tu presentación:** [Tell me about yourself](practica/recruiter-screening/ejercicios/nivel-1/02-tell-me-about-yourself.md) y [una historia con formato STAR](practica/behavioral-star/ejercicios/nivel-1/10-un-star-sin-timer.md).
-2. **Un caso de 45 minutos**, con los primeros 10 solo para preguntar: [asignar mesas](practica/case-study/ejercicios/nivel-1/09-asignar-mesas.md).
-3. **Una ronda de código** en voz alta: [elementos duplicados](practica/dsa/ejercicios/nivel-1/11-elementos-duplicados.md).
-
 <details>
 <summary>Descargarlo, usarlo con Cursor o Claude Code, o colaborar</summary>
 
@@ -47,17 +41,17 @@ npx degit Nicolopez603/fde-publico fde
 git clone https://github.com/Nicolopez603/fde-publico.git fde
 
 # Sin git ni Node: el script baja el archivo del repo
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash
 ```
 
 El script deja el material en `./fde`. Podés pasar otro directorio. Si esa carpeta ya existe, agregá `--force` para reemplazarla (solo si parece una instalación previa de este repo). Si usás Cursor o Claude Code, también podés copiar las skills de la carpeta `skills/`:
 
 ```bash
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills cursor
-curl -fsSL https://fde-publico.vercel.app/install.sh | bash -s -- --skills claude
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills cursor
+curl -fsSL https://fde-guia.vercel.app/install.sh | bash -s -- --skills claude
 ```
 
-Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-publico.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
+Hay tres skills: una para hacer de entrevistador en un role-play de *decomposition interview*, otra para evaluar una respuesta con la rúbrica de la consigna, y otra para correr un case study. En Windows, bajá `install.ps1` (queda en la raíz del repo y también en `https://fde-guia.vercel.app/install.ps1`) y corrélo con `.\install.ps1` (mismos argumentos: un directorio, `-Force`, `-Skills cursor` o `-Skills claude`).
 
 Todo es Markdown, con diagramas en Mermaid. Si lo leés en GitHub, funciona tal cual. También hay un sitio de documentación (VitePress, carpeta `site/`) que genera la navegación y la búsqueda a partir de las mismas carpetas:
 
