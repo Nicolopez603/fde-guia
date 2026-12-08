@@ -173,6 +173,33 @@
   padding-top: 64px;
 }
 
+/* La portada funciona como un índice de lectura. */
+.VPHome .VPHero .name,
+.VPHome .VPHero .text { text-wrap: balance; }
+.VPHome .VPHero .tagline { max-width: 55ch; text-wrap: pretty; }
+.VPHome .VPFeature {
+  border: 0;
+  border-top: 1px solid var(--vp-c-divider);
+  border-radius: 0;
+  background: transparent;
+}
+.VPHome .VPFeature .box { padding: 20px 12px 16px 0; }
+.VPHome .VPFeature.link:hover { border-top-color: var(--vp-c-brand-1); }
+.VPHome :is(.VPFeature, .VPButton):focus-visible {
+  outline: 2px solid var(--vp-c-text-1);
+  outline-offset: 3px;
+}
+.VPHome .VPHero .VPButton { min-height: 44px; display: inline-grid; align-items: center; }
+@media (max-width: 959px) {
+  .VPHome .VPHero .image { margin: -24px 0 16px; }
+  .VPHome .VPHero .image-container { width: min(100%, 400px); height: 172px; }
+  .VPHome .VPHero .fde-mark .flow { width: 200px; }
+  .VPHome .VPHero .tagline { margin-inline: auto; }
+}
+@media (min-width: 960px) {
+  .VPHome .VPHero .image-container { transform: none; }
+}
+
 /* Los callouts de GitHub ya usan las clases custom-block de VitePress. */
 .vp-doc .custom-block.github-alert {
   margin-top: 16px;
