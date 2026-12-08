@@ -15,6 +15,7 @@ const FOLDER_LABELS: Record<string, string> = {
   portfolio: 'Proyecto de portfolio',
   openings: 'Openings',
   material: 'Recursos',
+  agente: 'Conversar con un agente',
   'libro-fde-oreilly': 'Libro de O’Reilly sobre FDE',
   ingles: 'Inglés',
   pendientes: 'Pendientes',
@@ -43,6 +44,7 @@ const TOP_LEVEL_ORDER = [
   'practica',
   'openings',
   'material',
+  'agente',
   'ingles',
   'pendientes'
 ]
@@ -313,6 +315,7 @@ function buildEnSidebar(): DefaultTheme.SidebarItem[] {
         en('entrevistas/por-que-rechazan.md', 'Why candidates get rejected')
       ]
     },
+    { text: 'Talk to an agent', link: '/en/agente/' },
     {
       text: 'In Spanish for now (translation in progress)',
       collapsed: false,
@@ -512,7 +515,7 @@ export default defineConfig({
     description: SITE_DESCRIPTION_ES,
     srcDir,
     publicDir: path.resolve(vitepressRoot, 'public'),
-    srcExclude: ['site/**', 'scripts/**', 'skills/**', 'public/**', 'install.sh', 'install.ps1', '**/node_modules/**'],
+    srcExclude: ['site/**', 'scripts/**', 'skills/**', 'public/**', 'install.sh', 'install.ps1', 'AGENTS.md', 'CLAUDE.md', '**/node_modules/**'],
     outDir: path.join(vitepressRoot, '.vitepress/dist'),
     cleanUrls: true,
     rewrites: collectReadmeRewrites(srcDir),
@@ -611,7 +614,8 @@ export default defineConfig({
           nav: [
             { text: 'What is an FDE', link: '/en/rol/' },
             { text: 'Interviews', link: '/en/entrevistas/' },
-            { text: 'Práctica (ES)', link: '/practica/' }
+            { text: 'Práctica (ES)', link: '/practica/' },
+            { text: 'Ask an agent', link: '/en/agente/' }
           ],
           sidebar: buildEnSidebar(),
           outline: { level: [2, 3], label: 'On this page' },
@@ -668,7 +672,11 @@ export default defineConfig({
         { text: 'Qué es un FDE', link: '/rol/' },
         { text: 'Entrevistas', link: '/entrevistas/' },
         { text: 'Práctica', link: '/practica/' },
-        { text: 'Recursos', link: '/material/' }
+        { text: 'Recursos', link: '/material/' },
+        { text: 'Preguntale a un agente', link: '/agente/' }
+      ],
+      socialLinks: [
+        { icon: 'github', link: 'https://github.com/Nicolopez603/fde-publico', ariaLabel: 'Repositorio en GitHub' }
       ],
       sidebar: buildSidebar(),
       docFooter: {

@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "dev": "vitepress dev .",
-    "build": "node scripts/check-mermaid.mjs && vitepress build .",
+    "build": "node scripts/check-mermaid.mjs && vitepress build . && node scripts/llms.mjs",
     "preview": "vitepress preview .",
     "check:diagramas": "node scripts/check-mermaid.mjs",
     "postinstall": "patch-package"
