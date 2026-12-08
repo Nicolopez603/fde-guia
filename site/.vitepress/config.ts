@@ -219,7 +219,7 @@ const HOME_FRONTMATTER = {
     tagline:
       'Un FDE es un ingeniero de software que trabaja pegado al cliente: entiende su problema, construye la solución dentro de sus sistemas y se queda a cargo hasta que funciona. Acá vas a encontrar qué es el rol, cómo son sus entrevistas y cómo practicarlas, gratis.',
     actions: [
-      { theme: 'brand', text: 'Empezar por el rol', link: '/rol/' },
+      { theme: 'brand', text: '¿Qué es?', link: '/rol/' },
       { theme: 'alt', text: 'Ir a practicar', link: '/practica/' }
     ]
   },
