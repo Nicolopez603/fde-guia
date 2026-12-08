@@ -3,5 +3,6 @@
   "framework": "vitepress",
   "installCommand": "npm --prefix site install",
   "buildCommand": "npm --prefix site run build",
-  "outputDirectory": "site/.vitepress/dist"
+  "outputDirectory": "site/.vitepress/dist",
+  "cleanUrls": true
 }
