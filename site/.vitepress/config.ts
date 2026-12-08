@@ -427,7 +427,13 @@ export default withMermaid(
     },
     head: [
       ['meta', { name: 'robots', content: 'noindex, nofollow' }],
-      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }]
+      // Ícono de la pestaña: SVG para los navegadores que lo aceptan, PNG/ICO para Safari y los viejos,
+      // y uno grande para cuando alguien guarda el sitio en la pantalla de inicio del celular.
+      ['link', { rel: 'icon', type: 'image/svg+xml', href: '/logo.svg' }],
+      ['link', { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicon-32.png' }],
+      ['link', { rel: 'shortcut icon', href: '/favicon.ico' }],
+      ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+      ['meta', { name: 'theme-color', content: '#4f46e5' }]
     ],
     vite: {
       plugins: [directoryLinkPlugin()],
