@@ -261,7 +261,7 @@ const HOME_FRONTMATTER_EN = {
     tagline:
       'An FDE is a software engineer who works side by side with the customer: they understand the problem, build the solution inside the customer’s systems and stay on it until it works. Here you’ll find what the role is, what its interviews look like and how to practice for them, for free.',
     actions: [
-      { theme: 'brand', text: 'Start with the role', link: '/en/rol/' },
+      { theme: 'brand', text: 'What is it?', link: '/en/rol/' },
       { theme: 'alt', text: 'See the interviews', link: '/en/entrevistas/' }
     ]
   },
