@@ -2,7 +2,7 @@
 
 ## v0.2.0
 
-- Cómo instalar el material: `npx degit Nicolopez603/fde-publico fde`, `git clone`, o `curl -fsSL https://fde-publico.vercel.app/install.sh | bash`. El script acepta un directorio, `--force` y `--skills cursor|claude` para copiar las skills a Cursor o a Claude Code. También está `install.ps1` para Windows.
+- Se incorporaron los instaladores de macOS, Linux y Windows, con selección de directorio, reemplazo de instalaciones previas y copia de skills para Cursor o Claude Code. Las instrucciones vigentes están en el [README](README.md).
 - Tres skills en `skills/`: hacer de entrevistador en una *decomposition interview*, evaluar una respuesta con la rúbrica, y correr un case study.
 - Se sacan las secciones y las menciones de programas de preparación de terceros (el material queda enfocado en las rondas, las fuentes públicas y la práctica).
 

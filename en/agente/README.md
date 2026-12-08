@@ -27,13 +27,13 @@ The name `llms-full.txt` follows a web convention: `llms.txt` is an index of a s
 
 Works with agents that read files on your computer: Codex, Cursor, GitHub Copilot, Claude Code, Gemini CLI and others. It has one advantage over option 1: the agent can read **the whole** repository, including every practice exercise with its rubric.
 
-1. **Download the guide.** The whole guide is a [public repository on GitHub](https://github.com/Nicolopez603/fde-publico) (a folder with all the files and their change history). Pick one way:
+1. **Download the guide.** To download all exercises and skills, you need a GitHub account with access to the [private fde-guia repository](https://github.com/Nicolopez603/fde-guia). To ask questions, you can open [the public guide file](https://fde-guia.vercel.app/llms-full.txt) in your agent. With Git configured for that account, pick one installation method:
 
    ```bash
    # With git
-   git clone https://github.com/Nicolopez603/fde-publico.git fde
+   git clone https://github.com/Nicolopez603/fde-guia.git fde
 
-   # Without git, on Mac or Linux
+   # With the installer on macOS or Linux
    curl -fsSL https://fde-guia.vercel.app/install.sh | bash
    ```
 
@@ -44,7 +44,7 @@ Works with agents that read files on your computer: Codex, Cursor, GitHub Copilo
    .\install.ps1
    ```
 
-   All three put the guide in a folder called `fde`.
+   Each method places the guide in a folder called `fde`. Without Git or Node, download [the source archive](https://github.com/Nicolopez603/fde-guia/archive/refs/heads/main.tar.gz) while signed in and extract it into a folder named `fde`.
 
 2. **Open the `fde` folder in your agent.** In an editor like Cursor or VS Code with Copilot, open the folder. With a terminal agent, go into the folder and start it there (for example, `cd fde` and then `codex`, `claude` or `gemini`).
 

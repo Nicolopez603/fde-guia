@@ -676,7 +676,7 @@ export default defineConfig({
         { text: 'Preguntale a un agente', link: '/agente/' }
       ],
       socialLinks: [
-        { icon: 'github', link: 'https://github.com/Nicolopez603/fde-publico', ariaLabel: 'Repositorio en GitHub' }
+        { icon: 'github', link: 'https://github.com/Nicolopez603/fde-guia', ariaLabel: 'GitHub · fde-guia (privado)' }
       ],
       sidebar: buildSidebar(),
       docFooter: {

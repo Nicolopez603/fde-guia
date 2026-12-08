@@ -5,7 +5,7 @@ description: Conducí una práctica de case study para un rol de Forward Deploye
 
 # Case study: correr una práctica
 
-Esta skill asume que el material de práctica está a mano (el repo `fde-publico`, en general en `./fde` o en el workspace actual). El mapa de la ronda está en:
+Esta skill asume que el material de práctica está a mano (el repo `fde-guia`, en general en `./fde` o en el workspace actual). El mapa de la ronda está en:
 
 - `practica/case-study/README.md`
 - `practica/case-study/ejercicios/` — consignas por nivel (el nivel 1 es un calentamiento; el 4 se acerca a una entrevista)

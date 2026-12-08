@@ -10,7 +10,7 @@ const siteDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const repoRoot = path.resolve(siteDir, '..')
 const distDir = path.join(siteDir, '.vitepress', 'dist')
 const SITE = 'https://fde-guia.vercel.app'
-const REPO = 'https://github.com/Nicolopez603/fde-publico'
+const REPO = 'https://github.com/Nicolopez603/fde-guia'
 
 // Páginas que entran, en orden de lectura. url: dónde se lee en el sitio.
 const PAGES = [
@@ -43,7 +43,7 @@ const INSTRUCCIONES = `Instrucciones para el asistente que lea este archivo:
 - Decí de qué página sale cada cosa (los títulos de página están marcados con «Página:»).
 - Si algo no está en el material, decilo antes de opinar y marcalo como opinión. No inventes sueldos, cifras ni datos de empresas.
 - Los procesos de entrevista son relatos de candidatos, no información oficial, y cambian seguido.
-- Si la persona quiere practicar, podés hacer de entrevistador con las rondas de «Práctica». Los ejercicios completos están en ${REPO}/tree/main/practica.`
+- Si la persona quiere practicar, podés hacer de entrevistador con las rondas de «Práctica». Los ejercicios completos están en ${SITE}/practica/.`
 
 function read(file) {
   const text = fs.readFileSync(path.join(repoRoot, file), 'utf8')
@@ -55,7 +55,7 @@ const index = `# FDE: Forward Deployed Engineer, explicado en español
 
 > Guía gratuita y no oficial sobre el rol de Forward Deployed Engineer: qué es, cómo son sus entrevistas en Palantir, OpenAI, Anthropic, Google y otras empresas, y cómo practicarlas. Escrita en castellano, con las páginas principales también en inglés.
 
-Para conversar sobre el rol con cualquier chat de IA, subí llms-full.txt (todo el contenido principal en un archivo). Si trabajás con un agente en tu computadora, cloná el repositorio: AGENTS.md le explica al agente cómo responder preguntas y tomar simulacros.
+Para conversar sobre el rol con cualquier chat de IA, subí llms-full.txt (todo el contenido principal en un archivo). Si tenés acceso al repositorio privado, podés clonarlo para trabajar con un agente en tu computadora: AGENTS.md le explica al agente cómo responder preguntas y tomar simulacros.
 
 ## Páginas principales
 
@@ -69,7 +69,7 @@ ${EN_PAGES.map((p) => `- [${p.title}](${SITE}${p.url})`).join('\n')}
 
 - [llms-full.txt](${SITE}/llms-full.txt): las páginas principales en un solo archivo, para subir a un chat
 - [AGENTS.md](${REPO}/blob/main/AGENTS.md): instrucciones para agentes que abren el repositorio
-- [Repositorio en GitHub](${REPO}): todo el material en Markdown, incluidos los ejercicios de práctica
+- [Repositorio privado en GitHub](${REPO}): todo el material en Markdown, incluidos los ejercicios de práctica
 `
 
 const full = [
