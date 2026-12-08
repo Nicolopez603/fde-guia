@@ -1,0 +1,184 @@
+diff --git a/node_modules/vitepress/dist/client/theme-default/components/VPLocalSearchBox.vue b/node_modules/vitepress/dist/client/theme-default/components/VPLocalSearchBox.vue
+index 951a753..8ddf569 100644
+--- a/node_modules/vitepress/dist/client/theme-default/components/VPLocalSearchBox.vue
++++ b/node_modules/vitepress/dist/client/theme-default/components/VPLocalSearchBox.vue
+@@ -34,7 +34,7 @@ import { LRUCache } from '../support/lru'
+ import { createSearchTranslate } from '../support/translation'
+ 
+ const emit = defineEmits<{
+-  (e: 'close'): void
++  (e: 'close', restoreFocus?: boolean): void
+ }>()
+ 
+ const el = shallowRef<HTMLElement>()
+@@ -331,7 +331,7 @@ onKeyStroke('Enter', (e) => {
+ 
+   if (selectedPackage) {
+     router.go(selectedPackage.id)
+-    emit('close')
++    emit('close', false)
+   }
+ })
+ 
+@@ -515,7 +515,7 @@ function onMouseMove(e: MouseEvent) {
+               :aria-label="[...p.titles, p.title].join(' > ')"
+               @mouseenter="!disableMouseOver && (selectedIndex = index)"
+               @focusin="selectedIndex = index"
+-              @click="$emit('close')"
++              @click="$emit('close', false)"
+               :data-index="index"
+             >
+               <div>
+diff --git a/node_modules/vitepress/dist/client/theme-default/components/VPNavBarSearch.vue b/node_modules/vitepress/dist/client/theme-default/components/VPNavBarSearch.vue
+index 64e6f85..efcc791 100644
+--- a/node_modules/vitepress/dist/client/theme-default/components/VPNavBarSearch.vue
++++ b/node_modules/vitepress/dist/client/theme-default/components/VPNavBarSearch.vue
+@@ -3,6 +3,7 @@ import '@docsearch/css'
+ import { onKeyStroke } from '@vueuse/core'
+ import {
+   defineAsyncComponent,
++  nextTick,
+   onMounted,
+   onUnmounted,
+   ref
+@@ -109,6 +110,12 @@ function isEditingContent(event: KeyboardEvent): boolean {
+ // Local search
+ 
+ const showSearch = ref(false)
++const searchTrigger = ref<HTMLElement>()
++
++function closeSearch(restoreFocus = true) {
++  showSearch.value = false
++  if (restoreFocus) nextTick(() => searchTrigger.value?.querySelector('button')?.focus())
++}
+ 
+ if (__VP_LOCAL_SEARCH__) {
+   onKeyStroke('k', (event) => {
+@@ -134,10 +141,10 @@ const provider = __ALGOLIA__ ? 'algolia' : __VP_LOCAL_SEARCH__ ? 'local' : ''
+     <template v-if="provider === 'local'">
+       <VPLocalSearchBox
+         v-if="showSearch"
+-        @close="showSearch = false"
++        @close="closeSearch"
+       />
+ 
+-      <div id="local-search">
++      <div id="local-search" ref="searchTrigger">
+         <VPNavBarSearchButton @click="showSearch = true" />
+       </div>
+     </template>
+diff --git a/node_modules/vitepress/dist/client/theme-default/components/VPSidebarItem.vue b/node_modules/vitepress/dist/client/theme-default/components/VPSidebarItem.vue
+index 022584e..08ed92c 100644
+--- a/node_modules/vitepress/dist/client/theme-default/components/VPSidebarItem.vue
++++ b/node_modules/vitepress/dist/client/theme-default/components/VPSidebarItem.vue
+@@ -1,6 +1,7 @@
+ <script setup lang="ts">
+ import type { DefaultTheme } from 'vitepress/theme'
+ import { computed } from 'vue'
++import { useData } from '../composables/data'
+ import { useSidebarControl } from '../composables/sidebar'
+ import VPLink from './VPLink.vue'
+ 
+@@ -31,7 +32,8 @@ const textTag = computed(() => {
+       : `h${props.depth + 2}`
+ })
+ 
+-const itemRole = computed(() => (isLink.value ? undefined : 'button'))
++const groupButton = computed(() => !isLink.value && collapsible.value && hasChildren.value)
++const { lang } = useData()
+ 
+ const classes = computed(() => [
+   [`level-${props.depth}`],
+@@ -42,32 +44,19 @@ const classes = computed(() => [
+   { 'has-active': hasActiveLink.value }
+ ])
+ 
+-function onItemInteraction(e: MouseEvent | Event) {
+-  if ('key' in e && e.key !== 'Enter') {
+-    return
+-  }
+-  !props.item.link && toggle()
+-}
+-
+-function onCaretClick() {
+-  props.item.link && toggle()
+-}
+ </script>
+ 
+ <template>
+   <component :is="sectionTag" class="VPSidebarItem" :class="classes">
+-    <div
++    <component
++      :is="groupButton ? 'button' : 'div'"
+       v-if="item.text"
+       class="item"
+-      :role="itemRole"
+-      v-on="
+-        item.items
+-          ? { click: onItemInteraction, keydown: onItemInteraction }
+-          : {}
+-      "
+-      :tabindex="item.items && 0"
++      :type="groupButton ? 'button' : undefined"
++      :aria-expanded="groupButton ? !collapsed : undefined"
++      @click="groupButton && toggle()"
+     >
+-      <div class="indicator" />
++      <span class="indicator" />
+ 
+       <VPLink
+         v-if="item.link"
+@@ -79,20 +68,22 @@ function onCaretClick() {
+       >
+         <component :is="textTag" class="text" v-html="item.text" />
+       </VPLink>
+-      <component v-else :is="textTag" class="text" v-html="item.text" />
++      <component v-else :is="groupButton ? 'span' : textTag" class="text" v-html="item.text" />
+ 
+-      <div
+-        v-if="item.collapsed != null && item.items && item.items.length"
++      <button
++        v-if="isLink && collapsible && hasChildren"
++        type="button"
+         class="caret"
+-        role="button"
+-        aria-label="toggle section"
+-        @click="onCaretClick"
+-        @keydown.enter="onCaretClick"
+-        tabindex="0"
++        :aria-expanded="!collapsed"
++        :aria-label="(lang.startsWith('en') ? 'Toggle section: ' : 'Alternar sección: ') + item.text"
++        @click="toggle"
+       >
+         <span class="vpi-chevron-right caret-icon" />
+-      </div>
+-    </div>
++      </button>
++      <span v-else-if="groupButton" class="caret" aria-hidden="true">
++        <span class="vpi-chevron-right caret-icon" />
++      </span>
++    </component>
+ 
+     <div v-if="item.items && item.items.length" class="items">
+       <template v-if="depth < 5">
+@@ -117,6 +108,7 @@ function onCaretClick() {
+ }
+ 
+ .item {
++  text-align: start;
+   position: relative;
+   display: flex;
+   width: 100%;
+diff --git a/node_modules/vitepress/dist/client/theme-default/composables/langs.js b/node_modules/vitepress/dist/client/theme-default/composables/langs.js
+index 2310aae..2c6ab6f 100644
+--- a/node_modules/vitepress/dist/client/theme-default/composables/langs.js
++++ b/node_modules/vitepress/dist/client/theme-default/composables/langs.js
+@@ -10,7 +10,7 @@ export function useLangs({ correspondingLink = false } = {}) {
+     }));
+     const localeLinks = computed(() => Object.entries(site.value.locales).flatMap(([key, value]) => currentLang.value.label === value.label
+         ? []
+-        : {
++        : page.value.frontmatter.localeLinks?.[key] ?? {
+             text: value.label,
+             link: normalizeLink(value.link || (key === 'root' ? '/' : `/${key}/`), theme.value.i18nRouting !== false && correspondingLink, page.value.relativePath.slice(currentLang.value.link.length - 1), !site.value.cleanUrls) + hash.value
+         }));

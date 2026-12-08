@@ -124,30 +124,22 @@
 }
 
 /* ---------- Avisos (Nota, Atención, Importante) ---------- */
-/* Una franja de color a la izquierda deja claro de qué tipo es cada aviso. */
-.vp-doc .custom-block {
-  border-left: 3px solid transparent;
-  border-radius: 8px;
+/* Las notas se leen como parte del texto. Los avisos de riesgo conservan su tratamiento semántico. */
+.vp-doc .custom-block:is(.note, .info, .tip, .important) {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--vp-c-text-2);
 }
-.vp-doc .custom-block.note,
-.vp-doc .custom-block.info {
-  border-left-color: var(--vp-c-text-3);
+.vp-doc .custom-block:is(.note, .info, .tip, .important) .custom-block-title {
+  margin-bottom: 2px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
 }
-.vp-doc .custom-block.tip,
-.vp-doc .custom-block.important {
-  border-left-color: var(--vp-c-brand-2);
-}
-.vp-doc .custom-block.warning {
-  border-left-color: var(--vp-c-warning-2);
-}
-.vp-doc .custom-block.danger,
-.vp-doc .custom-block.caution {
-  border-left-color: var(--vp-c-danger-2);
-}
-.vp-doc .custom-block-title {
-  font-size: 12px;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+.vp-doc .custom-block:is(.note, .info, .tip, .important) > p:nth-child(2) {
+  margin-top: 0;
 }
 
 /* ---------- Portada ---------- */
