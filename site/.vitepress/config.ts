@@ -441,11 +441,76 @@ function directoryLinkPlugin() {
   }
 }
 
+// Vista previa al compartir un link (WhatsApp, LinkedIn, Slack, X): título, resumen e imagen de cada página.
+// Las redes leen estas etiquetas (Open Graph) del HTML; sin ellas muestran solo la dirección pelada.
+const SITE_URL = 'https://fde-guia.vercel.app'
+const SITE_DESCRIPTION_ES = 'Qué es un Forward Deployed Engineer, cómo son sus entrevistas y cómo practicarlas, en español.'
+const SITE_DESCRIPTION_EN = 'What a Forward Deployed Engineer is, what their interviews look like and how to practice for them.'
+
+function decodeEntities(text: string): string {
+  return text
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&#x27;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
+}
+
+// Primer párrafo de la página como resumen, cortado en ~160 caracteres sin partir palabras.
+function firstParagraph(html: string): string | undefined {
+  for (const match of html.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
+    let text = decodeEntities(match[1].replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim()
+    if (text.includes('›')) continue // saltea las migas de pan
+    // Si el párrafo presenta una lista («Cada ronda tiene:»), esa última oración sola no dice nada.
+    if (text.endsWith(':')) text = text.replace(/(^|[.!?])\s*[^.!?]*:$/, '$1').trim()
+    if (text.length < 40) continue // saltea renglones sueltos
+    if (text.length <= 160) return text
+    return text.slice(0, 157).replace(/\s+\S*$/, '') + '…'
+  }
+  return undefined
+}
+
+function pageUrl(page: string): string {
+  const clean = page.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+  return `${SITE_URL}/${clean}`
+}
+
+function socialHead({ page, pageData, content }: { page: string; pageData: { title?: string; description?: string; frontmatter: Record<string, any> }; content: string }) {
+  const english = page.startsWith('en/')
+  const isHome = page === 'index.md' || page === 'en/index.md'
+  const title = isHome || !pageData.title ? 'FDE · Forward Deployed Engineer' : `${pageData.title} · FDE`
+  const description =
+    pageData.frontmatter.description ||
+    (isHome ? undefined : firstParagraph(content)) ||
+    (english ? SITE_DESCRIPTION_EN : SITE_DESCRIPTION_ES)
+  const image = `${SITE_URL}/${english ? 'og-en.png' : 'og-es.png'}`
+  const imageAlt = english
+    ? 'FDE: Forward Deployed Engineer explained in plain words'
+    : 'FDE: Forward Deployed Engineer explicado en español'
+  return [
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'FDE' }],
+    ['meta', { property: 'og:locale', content: english ? 'en_US' : 'es_AR' }],
+    ['meta', { property: 'og:title', content: title }],
+    ['meta', { property: 'og:description', content: description }],
+    ['meta', { property: 'og:url', content: pageUrl(page) }],
+    ['meta', { property: 'og:image', content: image }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
+    ['meta', { property: 'og:image:alt', content: imageAlt }],
+    ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:title', content: title }],
+    ['meta', { name: 'twitter:description', content: description }],
+    ['meta', { name: 'twitter:image', content: image }]
+  ] as [string, Record<string, string>][]
+}
+
 export default withMermaid(
   defineConfig({
     lang: 'es-AR',
     title: 'FDE',
-    description: 'Qué es un Forward Deployed Engineer, cómo son sus entrevistas y cómo practicarlas, en español.',
+    description: SITE_DESCRIPTION_ES,
     srcDir,
     publicDir: path.resolve(vitepressRoot, 'public'),
     srcExclude: ['site/**', 'scripts/**', 'skills/**', 'public/**', 'install.sh', 'install.ps1', '**/node_modules/**'],
@@ -454,6 +519,7 @@ export default withMermaid(
     rewrites: collectReadmeRewrites(srcDir),
     ignoreDeadLinks: false,
     lastUpdated: false,
+    transformHead: (ctx) => socialHead(ctx),
     transformPageData(pageData) {
       // La portada es el README del repo (tiene que seguir leyéndose bien en GitHub),
       // así que el encabezado visual y las tarjetas se agregan acá y no en el Markdown.
@@ -537,7 +603,7 @@ export default withMermaid(
         label: 'English',
         lang: 'en',
         link: '/en/',
-        description: 'What a Forward Deployed Engineer is, what their interviews look like and how to practice for them.',
+        description: SITE_DESCRIPTION_EN,
         themeConfig: {
           nav: [
             { text: 'What is an FDE', link: '/en/rol/' },

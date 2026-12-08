@@ -5,6 +5,7 @@ import NotFound from './NotFound.vue'
 import HeroMark from './HeroMark.vue'
 import EnglishNotice from './EnglishNotice.vue'
 import { redirectFirstVisit, rememberLanguage } from './language'
+import { inject as injectAnalytics } from '@vercel/analytics'
 import './custom.css'
 
 // Idioma: la primera vez que alguien entra a la portada con el navegador en otro idioma que no sea
@@ -19,6 +20,9 @@ export default {
     }),
   enhanceApp({ router }) {
     if (typeof window === 'undefined') return
+    // Vercel Web Analytics (plan gratis): cuenta visitas por página sin cookies ni datos personales.
+    // Carga un script del mismo sitio (/_vercel/insights/script.js) y no hace nada en desarrollo.
+    injectAnalytics({ framework: 'vitepress' })
     redirectFirstVisit()
     const previous = router.onAfterRouteChange
     router.onAfterRouteChange = (to: string) => {

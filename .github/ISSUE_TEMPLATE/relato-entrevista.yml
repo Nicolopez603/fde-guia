@@ -1,0 +1,68 @@
+name: Contá tu entrevista de FDE
+description: Compartí cómo fue tu proceso para un puesto de Forward Deployed Engineer. Lo revisamos antes de sumarlo al sitio.
+title: "[Relato] Empresa · año"
+labels: ["relato de entrevista"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Gracias por compartir. Tu relato ayuda a que otra persona llegue mejor preparada.
+
+        **Antes de escribir:** no pegues preguntas textuales si firmaste un acuerdo de confidencialidad (NDA), ni nombres de entrevistadores. Contá cómo fue el proceso con tus palabras.
+
+        Lo que escribas acá es público. Antes de sumarlo al sitio lo leemos, lo pasamos a un castellano claro y lo marcamos como «relato propio».
+  - type: input
+    id: empresa
+    attributes:
+      label: Empresa
+      placeholder: "Ejemplo: Palantir"
+    validations:
+      required: true
+  - type: input
+    id: fecha
+    attributes:
+      label: ¿Cuándo fue?
+      description: Mes y año aproximados.
+      placeholder: "Ejemplo: octubre de 2026"
+    validations:
+      required: true
+  - type: dropdown
+    id: resultado
+    attributes:
+      label: ¿Cómo terminó?
+      options:
+        - Me hicieron una oferta
+        - Me rechazaron
+        - Lo dejé yo
+        - Todavía está en curso
+        - Prefiero no decirlo
+    validations:
+      required: true
+  - type: textarea
+    id: rondas
+    attributes:
+      label: Las rondas, en orden
+      description: Una línea por ronda. Qué tipo de ronda era, cuánto duró, con quién y qué te pidieron.
+      placeholder: |
+        1. Llamado con recruiter (30 min): por qué FDE y por qué la empresa.
+        2. Programación en vivo (60 min): una API con reintentos en Python.
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: aprendizaje
+    attributes:
+      label: Lo que te hubiera servido saber antes
+      description: Un consejo, un error que cometiste, algo que te sorprendió o el feedback que te dieron.
+  - type: input
+    id: fuente
+    attributes:
+      label: Link público (opcional)
+      description: Si ya lo contaste en Reddit, Glassdoor, un blog u otro lado, pegá el link.
+  - type: checkboxes
+    id: permiso
+    attributes:
+      label: Permiso
+      options:
+        - label: Es mi propia experiencia y acepto que se resuma en el sitio, sin mi nombre.
+          required: true

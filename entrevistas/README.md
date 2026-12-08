@@ -48,6 +48,10 @@ Antes de aceptar una oferta, revisá [cómo leer un aviso de FDE](../rol/README.
 
 Cada dato lleva su origen al pie de cada empresa. «Relato propio» es alguien contando su entrevista; «segunda mano» es un sitio que republica relatos; «compilado» es un sitio de preparación que arma guías. Casi ninguna empresa publica oficialmente su proceso de FDE.
 
+## ¿Hiciste una entrevista de FDE?
+
+Contala. Casi todo lo que hay en esta sección sale de relatos de candidatos, así que el tuyo le sirve a la próxima persona. Completá [este formulario](https://github.com/Nicolopez603/fde-publico/issues/new?template=relato-entrevista.yml): te pregunta la empresa, cuándo fue, las rondas en orden y qué te hubiera servido saber antes. Necesitás una cuenta de GitHub, que es gratis. Antes de sumarlo al sitio lo leemos y lo marcamos como «relato propio». No incluyas preguntas textuales si firmaste un acuerdo de confidencialidad.
+
 ---
 
 [← Qué es un FDE](../rol/README.md) · [Entrevistas por empresa →](por-empresa.md)
