@@ -1,10 +1,29 @@
 import { h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import type { Theme } from 'vitepress'
+import NotFound from './NotFound.vue'
 import HeroMark from './HeroMark.vue'
+import EnglishNotice from './EnglishNotice.vue'
+import { redirectFirstVisit, rememberLanguage } from './language'
 import './custom.css'
+
+// Idioma: la primera vez que alguien entra a la portada con el navegador en otro idioma que no sea
+// castellano, lo mandamos a la versión en inglés. Después se recuerda lo que eligió (ver language.ts).
 
 export default {
   extends: DefaultTheme,
-  Layout: () => h(DefaultTheme.Layout, null, { 'home-hero-image': () => h(HeroMark) })
+  Layout: () => h(DefaultTheme.Layout, null, {
+      'not-found': () => h(NotFound),
+      'home-hero-image': () => h(HeroMark),
+      'doc-before': () => h(EnglishNotice)
+    }),
+  enhanceApp({ router }) {
+    if (typeof window === 'undefined') return
+    redirectFirstVisit()
+    const previous = router.onAfterRouteChange
+    router.onAfterRouteChange = (to: string) => {
+      previous?.(to)
+      rememberLanguage(to)
+    }
+  }
 } satisfies Theme
