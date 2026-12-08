@@ -43,17 +43,13 @@ Un diseño de 45 minutos con modelo de datos, las operaciones del servicio (la A
 
 ### Nivel 3. Avanzado
 
-Varias herramientas conectadas, búsqueda ajustada a la intención del usuario, o «cómo lanzarías X».
+Varias herramientas conectadas, búsqueda ajustada a la intención del usuario y el costo de usar un modelo.
 
 1. [Búsqueda semántica de productos](ejercicios/nivel-3/06-busqueda-semantica-amazon.md)
 2. [Asistente para una empresa grande](ejercicios/nivel-3/04-asistente-enterprise-atlassian.md)
-3. [«How would you ship X with our models» (cómo lanzarías X con nuestros modelos)](ejercicios/nivel-3/09-ship-x-con-nuestros-modelos.md)
-4. [Costo de un sistema que usa un modelo de lenguaje](ejercicios/nivel-3/13-costo-workload-llm.md) (inspirado en el libro, consigna inventada)
+3. [Costo de un sistema que usa un modelo de lenguaje](ejercicios/nivel-3/13-costo-workload-llm.md) (inspirado en el libro, consigna inventada)
 
 **Pasá al nivel 4 cuando**, con un reloj de 45 a 60 minutos, llegues a profundizar en un tema (evaluación, fallas del modelo, escala o costo) y todavía te sobren unos 15 minutos.
-
-> [!WARNING]
-> «How would you ship X with our models» viene de un comentario anónimo, **sin verificar**.
 
 <a id="nivel-4"></a>
 
