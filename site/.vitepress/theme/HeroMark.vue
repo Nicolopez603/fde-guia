@@ -1,9 +1,10 @@
 <script setup lang="ts">
 // Marca de la portada, a la derecha del título: un mini diagrama
 // con el FDE en el medio entre el cliente y el producto, y abajo el resultado.
-import { computed } from 'vue'
+import { computed, ref } from 'vue'
 import { useData } from 'vitepress'
 
+const paused = ref(false)
 const { lang } = useData()
 const isSpanish = computed(() => !lang.value.startsWith('en'))
 
@@ -25,13 +26,25 @@ const prompts = computed(() => isSpanish.value ? [
 </script>
 
 <template>
-  <div class="fde-mark" aria-hidden="true">
-    <div class="practice-lines">
-      <div v-for="[question, topic] in prompts" :key="topic">
-        <span>{{ question }}</span><b> → {{ topic }}</b>
+  <div class="fde-mark">
+    <div class="practice-lines" aria-hidden="true">
+      <div class="practice-track" :class="{ paused }">
+        <div v-for="copy in 2" :key="copy" class="practice-group">
+          <div v-for="[question, topic] in prompts" :key="topic">
+            <span>{{ question }}</span><b> → {{ topic }}</b>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="flow">
+    <button class="motion-control" type="button" :aria-pressed="paused"
+      :aria-label="isSpanish ? 'Pausar el fondo animado' : 'Pause animated background'"
+      @click="paused = !paused">
+      <svg aria-hidden="true" viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
+        <path v-if="paused" d="M4 2.5v11l9-5.5z" />
+        <path v-else d="M4 3h3v10H4zm5 0h3v10H9z" />
+      </svg>
+    </button>
+    <div class="flow" aria-hidden="true">
       <svg viewBox="0 0 400 300" class="lines">
         <path d="M 80 70 C 160 70, 160 150, 200 150" />
         <path d="M 320 70 C 240 70, 240 150, 200 150" />
@@ -54,6 +67,7 @@ const prompts = computed(() => isSpanish.value ? [
   align-items: center;
   justify-content: center;
   --mark-size: 76px;
+  transform: translateX(-8px);
   isolation: isolate;
   pointer-events: none;
   user-select: none;
@@ -62,7 +76,7 @@ const prompts = computed(() => isSpanish.value ? [
   .fde-mark { --mark-size: 128px; }
 }
 @media (min-width: 960px) {
-  .fde-mark { --mark-size: 148px; }
+  .fde-mark { --mark-size: 148px; transform: translateX(clamp(-40px, -2.5vw, -24px)); }
 }
 .sign { color: var(--vp-c-brand-2); }
 
@@ -105,9 +119,6 @@ const prompts = computed(() => isSpanish.value ? [
 .practice-lines {
   position: absolute;
   inset: 0;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-around;
   overflow: hidden;
   color: var(--vp-c-text-2);
   font: 12px/1.5 var(--vp-font-family-mono);
@@ -116,13 +127,27 @@ const prompts = computed(() => isSpanish.value ? [
   opacity: .53;
   mask-image: radial-gradient(ellipse at center, black 38%, transparent 84%);
 }
-.practice-lines > div:nth-child(odd) { padding-right: 8%; }
+.practice-track { height: 200%; animation: fde-scroll 24s linear infinite; }
+.practice-track.paused { animation-play-state: paused; }
+.practice-group { height: 50%; display: flex; flex-direction: column; justify-content: space-around; }
+@keyframes fde-scroll { to { transform: translateY(-50%); } }
+.motion-control {
+  position: absolute; right: 0; bottom: 0; z-index: 1;
+  display: grid; place-items: center; width: 44px; height: 44px;
+  color: var(--vp-c-text-2); pointer-events: auto; cursor: pointer;
+}
+.motion-control:focus-visible { outline: 2px solid currentColor; }
+@media (prefers-reduced-motion: reduce), (forced-colors: active) {
+  .practice-track { animation: none; }
+  .motion-control { display: none; }
+}
+.practice-group > div:nth-child(odd) { padding-right: 8%; }
 .practice-lines b { color: var(--vp-c-brand-1); font-weight: 500; }
 @media (min-width: 960px) {
   .practice-lines { inset: 0 -5%; font-size: clamp(13px, 1.15vw, 17px); }
 }
 @media (max-width: 639px) {
-  .practice-lines > div:nth-child(3n) { display: none; }
+  .practice-group > div:nth-child(3n) { display: none; }
 }
 @media (forced-colors: active) {
   .practice-lines { display: none; }
