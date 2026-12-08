@@ -4,9 +4,6 @@ Un **Forward Deployed Engineer (FDE)** es un ingeniero de software que trabaja p
 
 Este sitio explica **qué es el rol, cómo son sus entrevistas y cómo practicarlas**, en español y gratis.
 
-> [!NOTE]
-> Material de estudio **no oficial**, sin relación con las empresas que se nombran. Los procesos de entrevista los cuentan candidatos y cambian seguido.
-
 ## Por dónde empezar
 
 | Si querés… | Andá a |

@@ -421,10 +421,7 @@ function prepareMarkdown(code: string, filePath: string): string {
 // En la portada del sitio, el título, la intro y la tabla «Por dónde empezar» del README ya están
 // en el encabezado y las tarjetas (HOME_FRONTMATTER). Se sacan acá para no repetirlos; en GitHub siguen.
 function trimHomeReadme(code: string): string {
-  let out = code
-  const note = out.indexOf('> [!NOTE]')
-  if (out.startsWith('# ') && note > 0) out = out.slice(note)
-  return out.replace(/^## (Por dónde empezar|Where to start)\n[\s\S]*?(?=^## )/m, '')
+  return code.replace(/^# [^\n]+\n[\s\S]*?^## (?:Por dónde empezar|Where to start)\n[\s\S]*?(?=^## )/m, '')
 }
 
 const HOME_READMES = new Set([path.join(srcDir, 'README.md'), path.join(srcDir, 'en', 'README.md')])
@@ -510,6 +507,7 @@ function socialHead({ page, pageData, content }: { page: string; pageData: { tit
 }
 
 export default defineConfig({
+    appearance: 'dark',
     lang: 'es-AR',
     title: 'FDE',
     description: SITE_DESCRIPTION_ES,
@@ -633,7 +631,6 @@ export default defineConfig({
       siteTitle: 'FDE',
       langMenuLabel: 'Cambiar idioma',
       logo: '/logo.svg',
-      appearance: 'dark',
       outline: { level: [2, 3], label: 'En esta página' },
       search: {
         provider: 'local',

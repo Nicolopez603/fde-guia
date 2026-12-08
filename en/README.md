@@ -4,9 +4,6 @@ A **Forward Deployed Engineer (FDE)** is a software engineer who works side by s
 
 This site explains **what the role is, what its interviews look like and how to practice for them**, for free. It was written in Spanish; this English version covers the main pages. The practice exercises and resources are still in Spanish, and we're working on translating the whole guide into English.
 
-> [!NOTE]
-> **Unofficial** study material, not affiliated with any of the companies mentioned. Interview processes are reported by candidates and change often.
-
 ## Where to start
 
 | If you want to… | Go to |
