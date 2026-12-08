@@ -30,12 +30,6 @@ No es una clasificación oficial. Cada uno, con lo que muestran los relatos de e
 
 Las entrevistas de FDE combinan nueve tipos de ronda: desde el primer llamado con un recruiter hasta un caso de cliente ambiguo o un take-home. Cada ronda tiene ejercicios en cuatro niveles (de básico a entrevista real) y, en la mayoría, un ejemplo resuelto. El mapa completo está en [Práctica](practica/README.md).
 
-Si tenés poco tiempo, empezá por estas tres cosas:
-
-1. **Tu presentación:** [Tell me about yourself](practica/recruiter-screening/ejercicios/nivel-1/02-tell-me-about-yourself.md) y [una historia con formato STAR](practica/behavioral-star/ejercicios/nivel-1/10-un-star-sin-timer.md).
-2. **Un caso de 45 minutos**, con los primeros 10 solo para preguntar: [asignar mesas](practica/case-study/ejercicios/nivel-1/09-asignar-mesas.md).
-3. **Una ronda de código** en voz alta: [elementos duplicados](practica/dsa/ejercicios/nivel-1/11-elementos-duplicados.md).
-
 <details>
 <summary>Descargarlo, usarlo con Cursor o Claude Code, o colaborar</summary>
 
