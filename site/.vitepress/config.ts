@@ -280,13 +280,13 @@ const HOME_FRONTMATTER_EN = {
     },
     {
       title: '3 · Practice (in Spanish)',
-      details: 'Nine round types with exercises in four levels, from basic to real interview, plus worked examples. Only in Spanish for now.',
+      details: 'Nine round types with exercises in four levels, from basic to real interview, plus worked examples. In Spanish for now; the English version is on its way.',
       link: '/practica/',
       linkText: 'Go to Práctica'
     },
     {
       title: '4 · Keep reading (in Spanish)',
-      details: 'Videos, a book, free resources and a portfolio project to show in interviews. Only in Spanish for now.',
+      details: 'Videos, a book, free resources and a portfolio project to show in interviews. In Spanish for now; the English version is on its way.',
       link: '/material/',
       linkText: 'Go to Recursos'
     }
@@ -314,7 +314,7 @@ function buildEnSidebar(): DefaultTheme.SidebarItem[] {
       ]
     },
     {
-      text: 'Only in Spanish for now',
+      text: 'In Spanish for now (translation in progress)',
       collapsed: false,
       items: [
         { text: 'Práctica (practice exercises)', link: '/practica/' },

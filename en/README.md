@@ -2,7 +2,7 @@
 
 A **Forward Deployed Engineer (FDE)** is a software engineer who works side by side with the customer: they understand the customer’s problem, build the solution inside the customer’s systems and stay on it until it works. The role was born at Palantir and grew a lot with AI companies.
 
-This site explains **what the role is, what its interviews look like and how to practice for them**, for free. It was written in Spanish; this English version covers the main pages, and the practice exercises are still only in Spanish.
+This site explains **what the role is, what its interviews look like and how to practice for them**, for free. It was written in Spanish; this English version covers the main pages. The practice exercises and resources are still in Spanish, and we're working on translating the whole guide into English.
 
 > [!NOTE]
 > **Unofficial** study material, not affiliated with any of the companies mentioned. Interview processes are reported by candidates and change often.
