@@ -48,6 +48,10 @@ Before accepting an offer, check [how to read an FDE job post](../rol/README.md#
 
 Every fact carries its source at the bottom of each company. “First-hand report” is someone telling their own interview; “second-hand” is a site that republishes reports; “compiled” is a prep site that puts together guides. Almost no company officially publishes its FDE process.
 
+## Did you interview for an FDE role?
+
+Tell us about it. Almost everything in this section comes from candidates' reports, so yours helps the next person. Fill in [this form](https://github.com/Nicolopez603/fde-publico/issues/new?template=relato-entrevista.yml): it asks for the company, when it happened, the rounds in order and what you wish you had known before. You need a free GitHub account. The form is in Spanish, but you can answer in English. We read every report before adding it to the site and mark it as a first-hand report. Don't include exact questions if you signed a confidentiality agreement (NDA).
+
 ---
 
 [← What is an FDE](../rol/README.md) · [Interviews by company →](por-empresa.md)
