@@ -251,6 +251,79 @@ const HOME_FRONTMATTER = {
   ]
 }
 
+// Versión en inglés: solo las páginas principales (portada, rol, glosario, entrevistas) viven en en/.
+// Las secciones que siguen solo en castellano se enlazan desde el menú con su nombre y la aclaración.
+const HOME_FRONTMATTER_EN = {
+  layout: 'home',
+  hero: {
+    name: 'Forward Deployed Engineer',
+    text: 'explained',
+    tagline:
+      'An FDE is a software engineer who works side by side with the customer: they understand the problem, build the solution inside the customer’s systems and stay on it until it works. Here you’ll find what the role is, what its interviews look like and how to practice for them, for free.',
+    actions: [
+      { theme: 'brand', text: 'Start with the role', link: '/en/rol/' },
+      { theme: 'alt', text: 'See the interviews', link: '/en/entrevistas/' }
+    ]
+  },
+  features: [
+    {
+      title: '1 · Understand the role',
+      details: 'What an FDE does day to day and the four profiles out there, plus a glossary of the jargon you’ll hear.',
+      link: '/en/rol/',
+      linkText: 'What is an FDE'
+    },
+    {
+      title: '2 · Know the interviews',
+      details: 'How Palantir, OpenAI, Google, Anthropic and others interview, round by round, based on what candidates report.',
+      link: '/en/entrevistas/',
+      linkText: 'What the interviews look like'
+    },
+    {
+      title: '3 · Practice (in Spanish)',
+      details: 'Nine round types with exercises in four levels, from basic to real interview, plus worked examples. Only in Spanish for now.',
+      link: '/practica/',
+      linkText: 'Go to Práctica'
+    },
+    {
+      title: '4 · Keep reading (in Spanish)',
+      details: 'Videos, a book, free resources and a portfolio project to show in interviews. Only in Spanish for now.',
+      link: '/material/',
+      linkText: 'Go to Recursos'
+    }
+  ]
+}
+
+function buildEnSidebar(): DefaultTheme.SidebarItem[] {
+  const en = (rel: string, fallback: string) => fileItem(`en/${rel}`, fallback)
+  return [
+    { text: 'Home', link: '/en/' },
+    {
+      text: 'What is an FDE',
+      link: '/en/rol/',
+      collapsed: false,
+      items: [en('rol/glosario.md', 'Glossary')]
+    },
+    {
+      text: 'What the interviews look like',
+      link: '/en/entrevistas/',
+      collapsed: false,
+      items: [
+        en('entrevistas/por-empresa.md', 'Interviews by company'),
+        en('entrevistas/preguntas-reales.md', 'Real questions'),
+        en('entrevistas/por-que-rechazan.md', 'Why candidates get rejected')
+      ]
+    },
+    {
+      text: 'Only in Spanish for now',
+      collapsed: false,
+      items: [
+        { text: 'Práctica (practice exercises)', link: '/practica/' },
+        { text: 'Recursos (resources)', link: '/material/' }
+      ]
+    }
+  ]
+}
+
 const MD_LINK_RE = /(!?\[(?:[^\]]|\\.)*\]\()(<?)([^)\s>]+)(>?)((?:\s+"[^"]*")?\))/g
 
 function rewriteDirectoryLinks(code: string, filePath: string): string {
@@ -348,8 +421,10 @@ function trimHomeReadme(code: string): string {
   let out = code
   const note = out.indexOf('> [!NOTE]')
   if (out.startsWith('# ') && note > 0) out = out.slice(note)
-  return out.replace(/^## Por dónde empezar\n[\s\S]*?(?=^## )/m, '')
+  return out.replace(/^## (Por dónde empezar|Where to start)\n[\s\S]*?(?=^## )/m, '')
 }
+
+const HOME_READMES = new Set([path.join(srcDir, 'README.md'), path.join(srcDir, 'en', 'README.md')])
 
 function directoryLinkPlugin() {
   return {
@@ -359,7 +434,7 @@ function directoryLinkPlugin() {
       const file = id.split('?')[0]
       if (!file.endsWith('.md')) return
       if (!file.startsWith(srcDir)) return
-      const source = file === path.join(srcDir, 'README.md') ? trimHomeReadme(code) : code
+      const source = HOME_READMES.has(file) ? trimHomeReadme(code) : code
       const next = prepareMarkdown(source, file)
       if (next !== code) return next
     }
@@ -385,6 +460,9 @@ export default withMermaid(
       if (pageData.relativePath === 'index.md') {
         pageData.frontmatter = { ...HOME_FRONTMATTER, ...pageData.frontmatter }
       }
+      if (pageData.relativePath === 'en/index.md') {
+        pageData.frontmatter = { ...HOME_FRONTMATTER_EN, ...pageData.frontmatter }
+      }
     },
     markdown: {
       gfmAlerts: true,
@@ -395,11 +473,16 @@ export default withMermaid(
           NOTE: 'Nota', TIP: 'Consejo', INFO: 'Info', IMPORTANT: 'Importante',
           WARNING: 'Atención', CAUTION: 'Cuidado', DANGER: 'Cuidado'
         }
+        const ALERT_TITLES_EN: Record<string, string> = {
+          NOTE: 'Note', TIP: 'Tip', INFO: 'Info', IMPORTANT: 'Important',
+          WARNING: 'Warning', CAUTION: 'Caution', DANGER: 'Danger'
+        }
         const alertOpen = md.renderer.rules.github_alert_open
         if (alertOpen) {
           md.renderer.rules.github_alert_open = (tokens, idx, options, env, self) => {
             const meta = tokens[idx].meta as { title: string }
-            if (ALERT_TITLES[meta.title]) meta.title = ALERT_TITLES[meta.title]
+            const titles = String(env?.relativePath ?? '').startsWith('en/') ? ALERT_TITLES_EN : ALERT_TITLES
+            if (titles[meta.title]) meta.title = titles[meta.title]
             return alertOpen(tokens, idx, options, env, self)
           }
         }
@@ -448,14 +531,54 @@ export default withMermaid(
         fs: { allow: [srcDir, vitepressRoot] }
       }
     },
+    locales: {
+      root: { label: 'Español', lang: 'es-AR' },
+      en: {
+        label: 'English',
+        lang: 'en',
+        link: '/en/',
+        description: 'What a Forward Deployed Engineer is, what their interviews look like and how to practice for them.',
+        themeConfig: {
+          nav: [
+            { text: 'What is an FDE', link: '/en/rol/' },
+            { text: 'Interviews', link: '/en/entrevistas/' },
+            { text: 'Práctica (ES)', link: '/practica/' }
+          ],
+          sidebar: buildEnSidebar(),
+          outline: { level: [2, 3], label: 'On this page' },
+          docFooter: { prev: 'Previous', next: 'Next' },
+          darkModeSwitchLabel: 'Appearance',
+          lightModeSwitchTitle: 'Switch to light theme',
+          darkModeSwitchTitle: 'Switch to dark theme',
+          sidebarMenuLabel: 'Menu',
+          returnToTopLabel: 'Back to top',
+          langMenuLabel: 'Change language'
+        }
+      }
+    },
     themeConfig: {
       siteTitle: 'FDE',
+      langMenuLabel: 'Cambiar idioma',
       logo: '/logo.svg',
       appearance: 'dark',
       outline: { level: [2, 3], label: 'En esta página' },
       search: {
         provider: 'local',
         options: {
+          locales: {
+            en: {
+              translations: {
+                button: { buttonText: 'Search', buttonAriaLabel: 'Search' },
+                modal: {
+                  displayDetails: 'Show details',
+                  resetButtonTitle: 'Clear search',
+                  backButtonTitle: 'Close',
+                  noResultsText: 'No results for',
+                  footer: { selectText: 'to select', navigateText: 'to navigate', closeText: 'to close' }
+                }
+              }
+            }
+          },
           translations: {
             button: { buttonText: 'Buscar', buttonAriaLabel: 'Buscar' },
             modal: {
