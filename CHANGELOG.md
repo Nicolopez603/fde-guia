@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.0
+
+- [Recursos externos](material/recursos-externos.md) suma la sección 8, el [Claude Forward Deployed Engineer learning path](https://anthropic-partners.skilljar.com/path/claude-fde) de Anthropic: 11 cursos a tu ritmo (~9,5 horas), gratis, con el recorrido completo solo para socios de la Claude Partner Network. Se listan los 8 cursos públicos y los 3 que son solo para socios, se aclara que solo los dos últimos son propios de FDE y se recomiendan dos cursos públicos extra (*Introduction to evals* y *Tool use with the Messages API*). La página pasa a llamarse «Recursos gratis para preparar FDE».
+
 ## v0.2.0
 
 - Se incorporaron los instaladores de macOS, Linux y Windows, con selección de directorio, reemplazo de instalaciones previas y copia de skills para Cursor o Claude Code. Las instrucciones vigentes están en el [README](README.md).

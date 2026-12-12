@@ -1,8 +1,8 @@
 [fde](../README.md) › [Recursos](README.md) › **Recursos externos**
 
-# Siete recursos gratis para preparar FDE
+# Recursos gratis para preparar FDE
 
-Siete repositorios públicos que Reyhan Merekar juntó en una publicación de LinkedIn como lista de material gratis. Los revisamos en diciembre de 2026.
+Siete repositorios públicos que Reyhan Merekar juntó en una publicación de LinkedIn como lista de material gratis, más el recorrido de aprendizaje de FDE que armó Anthropic (sección 8). Los revisamos en diciembre de 2026.
 
 Esta página es un **resumen nuestro**: qué es cada uno, para qué ronda de este sitio sirve y en qué momento de la preparación conviene usarlo (al empezar, mientras practicás las rondas o cuando ya tengas un proyecto). No copiamos el contenido de esos repositorios; si hay alguna cita, es corta.
 
@@ -23,6 +23,7 @@ Los ordenamos por prioridad:
 | [The FDE Handbook (#7)](#_7-the-fde-handbook) | Útil | El trabajo en el cliente: relevar, llevar a producción y entregar | Cuando armes un proyecto completo, de principio a fin |
 | [Skills de rpraharaj (#6)](#_6-skills-de-rpraharaj) | Opcional | Debugging, trabajo para casa o cualquier repositorio ajeno | Cuando tengas código real delante, no para leer de corrido |
 | [FDEstack (#5)](#_5-fdestack) | Opcional | El día a día con Claude Code: relevar, definir el alcance, armar una prueba de concepto | Si ya usás Claude Code en un proyecto o con un cliente |
+| [Recorrido Claude FDE de Anthropic (#8)](#_8-claude-forward-deployed-engineer-learning-path) | Útil | La parte técnica: Claude Code, MCP, *skills*, evaluaciones y cómo se entrega un piloto | Para la base técnica, junto con los [cuadernos en Colab](#_2-notebooks-en-colab) y el [proyecto de portfolio](../portfolio/evals-atencion-al-cliente.md) |
 
 ## 1. Awesome FDE Roadmap
 
@@ -89,11 +90,49 @@ Es un libro gratis de Richard Xu (许良), en inglés y en chino, con 28 capítu
 
 **Cuándo usarlo.** Como lectura de fondo, junto con las [notas del libro de O'Reilly](libro-fde-oreilly/README.md), cuando quieras entender el trabajo real con el cliente más allá de la entrevista, por ejemplo mientras armás un proyecto completo. No sirve para conocer los procesos de entrevista de cada empresa.
 
+## 8. Claude Forward Deployed Engineer learning path
+
+[Claude Forward Deployed Engineer learning path](https://anthropic-partners.skilljar.com/path/claude-fde), de Anthropic Partner Academy. Lo revisamos en diciembre de 2026.
+
+Es un recorrido de Anthropic para quienes trabajan como FDE con Claude. Son **11 cursos** a tu ritmo, unas **9,5 horas** (~575 minutos) en total. Son gratis, pero **el recorrido completo solo está abierto a quienes son parte de la Claude Partner Network**, la red de empresas socias de Anthropic. Termina con un plan de piloto: definir un punto de partida medido y acordar las métricas antes de empezar a construir. No da una certificación ni una insignia propia de FDE; lleva hacia el examen *Claude Certified Developer - Foundations* (CCDV-F).
+
+**8 de los 11 cursos son gratis y públicos** en [Claude Academy](https://anthropic.skilljar.com/), así que los podés hacer sin ser socio:
+
+| # | Curso | Duración |
+| --- | --- | --- |
+| 1 | AI Capabilities and Limitations | 60 min |
+| 2 | AI Fluency for Builders | 45 min |
+| 4 | Choosing the right Claude model | 10 min |
+| 5 | Claude Platform 101 | 90 min |
+| 6 | Claude Code 101 | 60 min |
+| 7 | Claude Code in Action | 60 min |
+| 8 | Introduction to Model Context Protocol | 60 min |
+| 9 | Introduction to agent skills | 30 min |
+
+**3 cursos son solo para socios:**
+
+| # | Curso | Duración |
+| --- | --- | --- |
+| 3 | Claude Platform and Model Foundations | 60 min |
+| 10 | Delivery Methodology | 40 min |
+| 11 | Driving enterprise adoption of Claude | 60 min |
+
+Ojo con el foco: 9 de los 11 cursos coinciden con el recorrido *Claude Developer*. Solo los dos últimos (~100 minutos) son propios de FDE: cómo entregar un piloto y cómo lograr que una empresa adopte Claude.
+
+**Dos cursos públicos más que recomendamos**, también en Claude Academy. No están en el recorrido, pero vienen muy bien para el trabajo de FDE: *Introduction to evals* (~1 hora), sobre cómo medir qué tan bien responde un modelo o un agente, y *Tool use with the Messages API* (~1,5 horas), sobre cómo hacer que el modelo use herramientas.
+
+**Para qué te sirve en este sitio.** Para la parte técnica que aparece en un [trabajo para casa](../practica/take-home/README.md) o en un diseño con agentes: usar Claude Code, conectar el modelo con herramientas mediante MCP y armar *skills* (instrucciones listas para una tarea). El curso de evaluaciones acompaña el [proyecto de portfolio](../portfolio/evals-atencion-al-cliente.md). La idea del plan de piloto (medir el punto de partida y acordar las métricas antes de construir) sirve para practicar en un [case study](../practica/case-study/README.md). No es una lista de preguntas de entrevista.
+
+**Cuándo usarlo.** Es útil para la base técnica, junto con los [cuadernos en Colab](#_2-notebooks-en-colab). Si no sos socio, con los 8 cursos públicos y los dos extras ya cubrís lo más útil.
+
+**Fuentes.** [Anthropic Partner Academy, recorrido Claude FDE](https://anthropic-partners.skilljar.com/path/claude-fde) y el [catálogo público de Anthropic Academy](https://anthropic.skilljar.com/). El contenido y qué cursos son solo para socios se verificaron con dos reseñas públicas de diciembre de 2026: [AI Codex](https://www.aicodex.to/articles/claude-fde-learning-path) y [Cred Farmer](https://credfarmer.com/blog/claude-forward-deployed-engineer-certification). Es material de Anthropic; este resumen no tiene relación oficial con ellos.
+
 ## Cómo no ahogarse con tanto material
 
 1. **Al empezar:** la [guía de decomposition](#_3-guia-de-decomposition) junto con los ejercicios de este sitio; el [manual de entrevistas](#_4-handbook-de-entrevistas) para conocer los procesos y las preguntas; y los [cuadernos de Colab](#_2-notebooks-en-colab) un rato por semana.
 2. **Mientras practicás:** los cuadernos y el manual en los temas de la ronda que estés practicando; el [Roadmap](#_1-awesome-fde-roadmap) y el [libro de Xu](#_7-the-fde-handbook) cuando practiques el relevamiento con un cliente o cómo dejarle un sistema funcionando.
 3. **Los dos paquetes de *skills* (#5 y #6):** solo si ya estás trabajando en un repositorio o con un cliente.
+4. **El [recorrido de Anthropic (#8)](#_8-claude-forward-deployed-engineer-learning-path):** cuando quieras afianzar la parte técnica (Claude Code, MCP, *skills* y evaluaciones). Si no sos socio, alcanza con los cursos públicos.
 
 ---
 

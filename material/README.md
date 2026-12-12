@@ -7,7 +7,7 @@ Todo lo que sirve para profundizar después de practicar: videos sobre el rol, n
 | Recurso | Qué tiene |
 | --- | --- |
 | [Herramientas para practicar](herramientas.md) | Sitios para hacer simulacros con otra persona o con IA, plataformas de ejercicios de código, pizarras y grabadores |
-| [Siete recursos gratis](recursos-externos.md) | Repositorios y guías gratis (un mapa de temas, cuadernos de código, una guía de la *decomposition interview* y más), con cuáles conviene mirar primero y cuándo usarlos |
+| [Recursos gratis](recursos-externos.md) | Repositorios, guías y cursos gratis (un mapa de temas, cuadernos de código, una guía de la *decomposition interview*, el recorrido de FDE de Anthropic y más), con cuáles conviene mirar primero y cuándo usarlos |
 | [Libro de O'Reilly](libro-fde-oreilly/README.md) | Notas de los 3 capítulos publicados de *The Forward Deployed Engineer*, de Paden Gayle |
 | [Proyecto de portfolio](../portfolio/README.md) | Un proyecto para medir qué tan bien anda un agente de atención al cliente sobre una prueba pública, para tener algo concreto que mostrar |
 | [Videos sobre el rol](#videos-sobre-el-rol) | Cinco charlas resumidas, más abajo en esta página |

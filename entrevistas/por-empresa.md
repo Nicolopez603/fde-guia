@@ -246,7 +246,7 @@ Diferencias con lo que ya está acá: el take-home + defensa y el coding con IA 
 
 Diferencias: *decomposition* y *learning* ya estaban en nuestra lista, con más detalle de formato y de relatos (recruiter, coding screen / Karat, onsite corto de 08/2026, hiring manager). La ronda que el handbook llama *re-engineering* acá no está nombrada así; lo más cercano es el coding o el debugging de otras empresas. No contradice lo que tenemos: agrega un nombre y un foco (bugs reales vs. pistas falsas) que conviene tener en cuenta si aparece.
 
-La lista completa de los siete recursos, con prioridad y cuándo usarlos en el plan, está en [`../material/recursos-externos.md`](../material/recursos-externos.md).
+La lista completa de recursos externos, con prioridad y cuándo usarlos, está en [`../material/recursos-externos.md`](../material/recursos-externos.md).
 
 </details>
 
